@@ -2,3 +2,6 @@
 /audios
 *.joblib
 *.pkl
+
+__pycache__/
+*.pyc
