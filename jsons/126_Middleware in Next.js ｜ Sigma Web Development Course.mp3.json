@@ -1,0 +1,1762 @@
+{
+  "chunks": [
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.36,
+      "text": " in today's video, we are going to see about next GS middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 3.36,
+      "end": 4.7,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 4.7,
+      "end": 6.7,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 14.700000000000001,
+      "end": 17.06,
+      "text": " alright, so today we will see about middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 17.06,
+      "end": 18.8,
+      "text": " and what is middleware?"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 18.8,
+      "end": 20.8,
+      "text": " we have already seen it in express"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 20.8,
+      "end": 24.8,
+      "text": " so if you search middleware here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 24.8,
+      "end": 28.8,
+      "text": " then I have told you about express in video no.90"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 28.8,
+      "end": 34.3,
+      "text": " what will be the difference between express in middleware and next?"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 34.3,
+      "end": 38.3,
+      "text": " so in video no.126, I will open in terminal"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 38.3,
+      "end": 39.8,
+      "text": " and I will do the same in npm"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 39.8,
+      "end": 41.8,
+      "text": " npx create next app latest"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 41.8,
+      "end": 43.8,
+      "text": " and I will name it middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 43.8,
+      "end": 45.8,
+      "text": " I will name the app middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 45.8,
+      "end": 48.8,
+      "text": " I don't want to use TypeScript"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 48.8,
+      "end": 54.3,
+      "text": " so I will type TypeScript no middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 54.3,
+      "end": 56.8,
+      "text": " TypeScript no"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 56.8,
+      "end": 60.8,
+      "text": " and I will check the default options"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 60.8,
+      "end": 62.8,
+      "text": " and I will move forward"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 62.8,
+      "end": 65.8,
+      "text": " and you can see here, middleware name next app"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 65.8,
+      "end": 67.8,
+      "text": " now I will tell you about middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 67.8,
+      "end": 69.8,
+      "text": " if I talk about the basic definition"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 69.8,
+      "end": 74.8,
+      "text": " then middleware is useful to modify requests"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 74.8,
+      "end": 79.8,
+      "text": " before our request reaches its destination"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 79.8,
+      "end": 83.8,
+      "text": " and sends JSON data or whatever data it is sending"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 83.8,
+      "end": 86.8,
+      "text": " I will change something before that"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 86.8,
+      "end": 90.8,
+      "text": " I will say request, wait, I want to change you"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 90.8,
+      "end": 94.8,
+      "text": " so you can see here what is middleware in express apps"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 94.8,
+      "end": 98.8,
+      "text": " middleware functions are functions that have access to the request object"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 98.8,
+      "end": 101.8,
+      "text": " the response object and the next function"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 101.8,
+      "end": 104.8,
+      "text": " in applications request-response cycle"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 104.8,
+      "end": 106.8,
+      "text": " what happened to this?"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 106.8,
+      "end": 108.8,
+      "text": " it means whenever the request is coming"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 108.8,
+      "end": 110.8,
+      "text": " I will be able to modify it before that"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 110.8,
+      "end": 112.8,
+      "text": " so here we are"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 112.8,
+      "end": 116.8,
+      "text": " we will run our dev server"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 116.8,
+      "end": 121.8,
+      "text": " so I will run npm and I will check our server"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 121.8,
+      "end": 123.8,
+      "text": " and I will check if it is running or not"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 123.8,
+      "end": 127.8,
+      "text": " now suppose I want my app to redirect"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 127.8,
+      "end": 131.8,
+      "text": " if I go to slash then it will redirect to slash about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 131.8,
+      "end": 133.8,
+      "text": " suppose I want this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 133.8,
+      "end": 137.8,
+      "text": " or suppose I want the page that is talking about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 137.8,
+      "end": 141.8,
+      "text": " this particular thing to redirect to my dedicated website"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 141.8,
+      "end": 143.8,
+      "text": " what does this mean and how will it happen?"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 143.8,
+      "end": 145.8,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 145.8,
+      "end": 148.8,
+      "text": " so what we do is we create middleware.js file"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 148.8,
+      "end": 151.8,
+      "text": " so I will create a file named middleware.js"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 151.8,
+      "end": 154.8,
+      "text": " and we will get its documentation here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 154.8,
+      "end": 157.8,
+      "text": " so I will write middleware here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 157.8,
+      "end": 159.8,
+      "text": " and I will click on middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 159.8,
+      "end": 162.8,
+      "text": " and here you can ensure that this is an app router"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 162.8,
+      "end": 165.8,
+      "text": " and here you can select javascript and copy it"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 165.8,
+      "end": 168.8,
+      "text": " so here you can see that middleware.js file"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 168.8,
+      "end": 170.8,
+      "text": " will be created at the outer most level"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 170.8,
+      "end": 173.8,
+      "text": " and I have pasted this content inside it"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 173.8,
+      "end": 176.8,
+      "text": " now it is not necessary to copy paste"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 176.8,
+      "end": 179.8,
+      "text": " but I have used this starting template"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 179.8,
+      "end": 181.8,
+      "text": " from nextjs documentation"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 181.8,
+      "end": 183.8,
+      "text": " let me tell you what we are doing here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 183.8,
+      "end": 185.8,
+      "text": " we are importing next response"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 185.8,
+      "end": 187.8,
+      "text": " which is our response object"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 187.8,
+      "end": 189.8,
+      "text": " and what we can do with this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 189.8,
+      "end": 192.8,
+      "text": " we can use different functions"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 192.8,
+      "end": 195.8,
+      "text": " like redirect function, rewrite function"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 195.8,
+      "end": 197.8,
+      "text": " we can use all of them"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 197.8,
+      "end": 199.8,
+      "text": " what I did here is"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 199.8,
+      "end": 202.8,
+      "text": " I said that config is equal to matcher about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 202.8,
+      "end": 205.8,
+      "text": " and after about any path comes"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 205.8,
+      "end": 208.8,
+      "text": " so if I have a path about slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 208.8,
+      "end": 211.8,
+      "text": " suppose I have written about slash page.js"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 211.8,
+      "end": 214.8,
+      "text": " and I write about page"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 214.8,
+      "end": 217.8,
+      "text": " and if I go to slash about in my application"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 217.8,
+      "end": 220.8,
+      "text": " suppose for some reason I want"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 220.8,
+      "end": 222.8,
+      "text": " it to reach about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 222.8,
+      "end": 224.8,
+      "text": " actually I redirected it to slash home"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 224.8,
+      "end": 226.8,
+      "text": " through middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 226.8,
+      "end": 228.8,
+      "text": " so let me do one thing"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 228.8,
+      "end": 231.8,
+      "text": " I will do about to and show you about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 231.8,
+      "end": 234.8,
+      "text": " so this is how my about page looks like"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 234.8,
+      "end": 236.8,
+      "text": " like a normal about page"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 236.8,
+      "end": 238.8,
+      "text": " now what I want is"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 238.8,
+      "end": 241.8,
+      "text": " before someone comes to slash about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 241.8,
+      "end": 243.8,
+      "text": " and sees about page"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 243.8,
+      "end": 246.8,
+      "text": " I want to change that request object"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 246.8,
+      "end": 249.8,
+      "text": " and I want user to redirect to slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 249.8,
+      "end": 251.8,
+      "text": " so I will match this path"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 251.8,
+      "end": 254.8,
+      "text": " and for that I can use syntax like this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 254.8,
+      "end": 257.8,
+      "text": " I will say export const config is equal to matcher"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 257.8,
+      "end": 260.8,
+      "text": " and after slash about slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 260.8,
+      "end": 262.8,
+      "text": " match anything that comes"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 262.8,
+      "end": 264.8,
+      "text": " and here I am saying"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 264.8,
+      "end": 266.8,
+      "text": " what to do with match"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 266.8,
+      "end": 270.8,
+      "text": " I am saying redirect to slash home"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 270.8,
+      "end": 273.8,
+      "text": " redirect to slash home"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 273.8,
+      "end": 276.8,
+      "text": " and here I will refresh anything"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 276.8,
+      "end": 277.8,
+      "text": " and if I want to refresh it"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 277.8,
+      "end": 279.8,
+      "text": " it redirects to slash home"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 279.8,
+      "end": 281.8,
+      "text": " and if I want to redirect to slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 281.8,
+      "end": 283.8,
+      "text": " that is also possible"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 283.8,
+      "end": 285.8,
+      "text": " but you got the point"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 285.8,
+      "end": 287.8,
+      "text": " if I do about slash one"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 287.8,
+      "end": 289.8,
+      "text": " it redirects to slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 289.8,
+      "end": 291.8,
+      "text": " so I can do anything with my request object"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 291.8,
+      "end": 293.8,
+      "text": " and I can return any response"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 293.8,
+      "end": 296.8,
+      "text": " here once I have returned the response"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 296.8,
+      "end": 299.8,
+      "text": " then anything written in my about page"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 299.8,
+      "end": 301.8,
+      "text": " doesn't matter"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 301.8,
+      "end": 303.8,
+      "text": " if I write return"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 303.8,
+      "end": 306.8,
+      "text": " if I write next response.json"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 306.8,
+      "end": 309.8,
+      "text": " if I write next response.json"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 309.8,
+      "end": 311.8,
+      "text": " which is a method"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 311.8,
+      "end": 313.8,
+      "text": " and if I write something like this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 313.8,
+      "end": 315.8,
+      "text": " hello from the about page"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 315.8,
+      "end": 317.8,
+      "text": " so if I write slash about here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 317.8,
+      "end": 319.8,
+      "text": " then it doesn't matter"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 319.8,
+      "end": 322.8,
+      "text": " what is written in my slash about page.js"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 322.8,
+      "end": 325.8,
+      "text": " I have returned a response here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 325.8,
+      "end": 327.8,
+      "text": " so what middleware does"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 327.8,
+      "end": 330.8,
+      "text": " before your request reaches page.js"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 330.8,
+      "end": 333.8,
+      "text": " it can do something with the request"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 333.8,
+      "end": 335.8,
+      "text": " like if you want to add headers"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 335.8,
+      "end": 337.8,
+      "text": " then you can add custom headers"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 337.8,
+      "end": 339.8,
+      "text": " if you want you can send a json response"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 339.8,
+      "end": 341.8,
+      "text": " in your request"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 341.8,
+      "end": 343.8,
+      "text": " given a certain condition"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 343.8,
+      "end": 345.8,
+      "text": " if your database is not working"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 345.8,
+      "end": 347.8,
+      "text": " then you can stop here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 347.8,
+      "end": 349.8,
+      "text": " and send a response"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 349.8,
+      "end": 351.8,
+      "text": " the database is down at this point"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 351.8,
+      "end": 353.8,
+      "text": " please try again later"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 353.8,
+      "end": 355.8,
+      "text": " so you can do this kind of work"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 355.8,
+      "end": 358.8,
+      "text": " so if you want to access the request object beforehand"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 358.8,
+      "end": 360.8,
+      "text": " this is how you do it"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 360.8,
+      "end": 362.8,
+      "text": " we exported the config object"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 362.8,
+      "end": 364.8,
+      "text": " and we added a matcher key"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 364.8,
+      "end": 366.8,
+      "text": " which will match the path"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 366.8,
+      "end": 368.8,
+      "text": " for which middleware will run"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 368.8,
+      "end": 370.8,
+      "text": " so there is one more method"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 370.8,
+      "end": 372.8,
+      "text": " and that is"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 372.8,
+      "end": 374.8,
+      "text": " using if else"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 374.8,
+      "end": 376.8,
+      "text": " instead of saying match this pattern"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 376.8,
+      "end": 378.8,
+      "text": " we can also say"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 378.8,
+      "end": 382.8,
+      "text": " if request.nexturl.pathname.starts"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 382.8,
+      "end": 384.8,
+      "text": " with slash about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 384.8,
+      "end": 386.8,
+      "text": " if your path is starting with slash about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 386.8,
+      "end": 388.8,
+      "text": " then what you can do is"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 388.8,
+      "end": 390.8,
+      "text": " rewrite about2"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 390.8,
+      "end": 392.8,
+      "text": " now I will tell you the difference between"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 392.8,
+      "end": 394.8,
+      "text": " redirect and rewrite"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 394.8,
+      "end": 396.8,
+      "text": " redirect is basically"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 396.8,
+      "end": 398.8,
+      "text": " redirecting from slash about to slash about2"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 398.8,
+      "end": 400.8,
+      "text": " or slash about to slash block"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 400.8,
+      "end": 402.8,
+      "text": " what rewrite does is"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 402.8,
+      "end": 404.8,
+      "text": " it basically says"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 404.8,
+      "end": 406.8,
+      "text": " keep the url same"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 406.8,
+      "end": 408.8,
+      "text": " but return the same response"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 408.8,
+      "end": 410.8,
+      "text": " which would have been if about2 page would have been opened"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 410.8,
+      "end": 412.8,
+      "text": " do you understand"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 412.8,
+      "end": 414.8,
+      "text": " like suppose this response is coming on this url"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 414.8,
+      "end": 416.8,
+      "text": " if I say rewrite this response on slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 416.8,
+      "end": 418.8,
+      "text": " if I say next response.rewrite"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 418.8,
+      "end": 420.8,
+      "text": " and give this url"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 420.8,
+      "end": 422.8,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 422.8,
+      "end": 424.8,
+      "text": " on this url"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 424.8,
+      "end": 426.8,
+      "text": " this url's data will start showing"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 426.8,
+      "end": 428.8,
+      "text": " as simple as that"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 428.8,
+      "end": 430.8,
+      "text": " means if your page is about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 430.8,
+      "end": 432.8,
+      "text": " which is showing about text"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 432.8,
+      "end": 434.8,
+      "text": " and other is showing other text"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 434.8,
+      "end": 436.8,
+      "text": " if you have about next response.rewrite"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 436.8,
+      "end": 438.8,
+      "text": " on slash other"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 438.8,
+      "end": 440.8,
+      "text": " then you will see about on other too"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 440.8,
+      "end": 442.8,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 442.8,
+      "end": 444.8,
+      "text": " the difference between rewrite and redirect"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 444.8,
+      "end": 446.8,
+      "text": " here we are rewriting next response"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 446.8,
+      "end": 448.8,
+      "text": " so you don't need to"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 448.8,
+      "end": 450.8,
+      "text": " export a config object"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 450.8,
+      "end": 452.8,
+      "text": " this is totally optional"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 452.8,
+      "end": 454.8,
+      "text": " and if you"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 454.8,
+      "end": 456.8,
+      "text": " didn't write this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 456.8,
+      "end": 458.8,
+      "text": " if you didn't write the matcher in config"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 458.8,
+      "end": 460.8,
+      "text": " then your middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 460.8,
+      "end": 462.8,
+      "text": " will run for all urls"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 462.8,
+      "end": 464.8,
+      "text": " so if I go to slash urls"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 464.8,
+      "end": 466.8,
+      "text": " let me see what's wrong"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 466.8,
+      "end": 468.8,
+      "text": " basically what I am doing here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 468.8,
+      "end": 470.8,
+      "text": " I am redirecting to slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 470.8,
+      "end": 472.8,
+      "text": " so I am redirecting to slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 472.8,
+      "end": 474.8,
+      "text": " so here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 474.8,
+      "end": 476.8,
+      "text": " I am redirecting to redirect"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 476.8,
+      "end": 478.8,
+      "text": " so here it is writing error too many redirects"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 478.8,
+      "end": 480.8,
+      "text": " so basically it is redirecting to slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 480.8,
+      "end": 482.8,
+      "text": " so it is redirecting to slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 482.8,
+      "end": 484.8,
+      "text": " so let's do one thing"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 484.8,
+      "end": 486.8,
+      "text": " let's try this syntax"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 486.8,
+      "end": 488.8,
+      "text": " and what we will do here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 488.8,
+      "end": 490.8,
+      "text": " let me comment this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 490.8,
+      "end": 492.8,
+      "text": " this is one way"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 492.8,
+      "end": 494.8,
+      "text": " ok"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 494.8,
+      "end": 496.8,
+      "text": " second way is"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 496.8,
+      "end": 498.8,
+      "text": " what we did"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 498.8,
+      "end": 500.8,
+      "text": " so now our path name is starting"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 500.8,
+      "end": 502.8,
+      "text": " from slash about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 502.8,
+      "end": 504.8,
+      "text": " so what you do is"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 504.8,
+      "end": 506.8,
+      "text": " rewrite the data of slash about"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 506.8,
+      "end": 508.8,
+      "text": " so let me rewrite the data of slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 508.8,
+      "end": 510.8,
+      "text": " and I do it like this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 510.8,
+      "end": 512.8,
+      "text": " so what we will do here"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 512.8,
+      "end": 514.8,
+      "text": " if we go to slash dashboard"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 514.8,
+      "end": 516.8,
+      "text": " if we go to slash dashboard"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 516.8,
+      "end": 518.8,
+      "text": " then it will rewrite the data of slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 518.8,
+      "end": 520.8,
+      "text": " so the content that I see in slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 520.8,
+      "end": 522.8,
+      "text": " will be seen in slash dashboard"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 522.8,
+      "end": 524.8,
+      "text": " if I redirect then this url will change"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 524.8,
+      "end": 526.8,
+      "text": " and it will be slash"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 526.8,
+      "end": 528.8,
+      "text": " if I redirect like this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 528.8,
+      "end": 530.8,
+      "text": " then it will change"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 530.8,
+      "end": 532.8,
+      "text": " if I refresh then url will change"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 532.8,
+      "end": 534.8,
+      "text": " so we can do this kind of work"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 534.8,
+      "end": 536.8,
+      "text": " basically we get"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 536.8,
+      "end": 538.8,
+      "text": " request and response object"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 538.8,
+      "end": 540.8,
+      "text": " and next function"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 540.8,
+      "end": 542.8,
+      "text": " so basically we get access to request object"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 542.8,
+      "end": 544.8,
+      "text": " and we can do anything with request object"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 544.8,
+      "end": 546.8,
+      "text": " I hope you guys"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 546.8,
+      "end": 548.8,
+      "text": " understood the concept of middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 548.8,
+      "end": 550.8,
+      "text": " in next.js"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 550.8,
+      "end": 552.8,
+      "text": " how you can use middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 552.8,
+      "end": 554.8,
+      "text": " here we can add headers in middleware"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 554.8,
+      "end": 556.8,
+      "text": " if you want to add headers"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 556.8,
+      "end": 558.8,
+      "text": " then we can add headers"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 558.8,
+      "end": 560.8,
+      "text": " like this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 560.8,
+      "end": 562.8,
+      "text": " so to set headers"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 562.8,
+      "end": 564.8,
+      "text": " we can use response.headers.set"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 564.8,
+      "end": 566.8,
+      "text": " like this"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 566.8,
+      "end": 568.8,
+      "text": " and documentation is your best friend"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 568.8,
+      "end": 570.8,
+      "text": " because everything is written in documentation"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 570.8,
+      "end": 572.8,
+      "text": " what to use in next.js"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 572.8,
+      "end": 574.8,
+      "text": " next.js gives you"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 574.8,
+      "end": 576.8,
+      "text": " many syntactic sugar"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 576.8,
+      "end": 578.8,
+      "text": " means writing method is different"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 578.8,
+      "end": 580.8,
+      "text": " sometimes"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 580.8,
+      "end": 582.8,
+      "text": " so it's always recommended"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 582.8,
+      "end": 584.8,
+      "text": " to use documentation to copy code"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 584.8,
+      "end": 586.8,
+      "text": " if you don't want to access sigma playlist"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 586.8,
+      "end": 588.8,
+      "text": " then do it"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 588.8,
+      "end": 590.8,
+      "text": " click here and bookmark it"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 590.8,
+      "end": 592.8,
+      "text": " and click here and save the playlist"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 592.8,
+      "end": 594.8,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 594.8,
+      "end": 596.8,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "126",
+      "title": "Middleware in Next.js \uff5c Sigma Web Development Course",
+      "start": 612.8,
+      "end": 614.8,
+      "text": " bye"
+    }
+  ],
+  "text": " in today's video, we are going to see about next GS middleware let's go to the computer screen let's roll the intro alright, so today we will see about middleware and what is middleware? we have already seen it in express so if you search middleware here then I have told you about express in video no.90 what will be the difference between express in middleware and next? so in video no.126, I will open in terminal and I will do the same in npm npx create next app latest and I will name it middleware I will name the app middleware I don't want to use TypeScript so I will type TypeScript no middleware TypeScript no and I will check the default options and I will move forward and you can see here, middleware name next app now I will tell you about middleware if I talk about the basic definition then middleware is useful to modify requests before our request reaches its destination and sends JSON data or whatever data it is sending I will change something before that I will say request, wait, I want to change you so you can see here what is middleware in express apps middleware functions are functions that have access to the request object the response object and the next function in applications request-response cycle what happened to this? it means whenever the request is coming I will be able to modify it before that so here we are we will run our dev server so I will run npm and I will check our server and I will check if it is running or not now suppose I want my app to redirect if I go to slash then it will redirect to slash about suppose I want this or suppose I want the page that is talking about this particular thing to redirect to my dedicated website what does this mean and how will it happen? I will show you so what we do is we create middleware.js file so I will create a file named middleware.js and we will get its documentation here so I will write middleware here and I will click on middleware and here you can ensure that this is an app router and here you can select javascript and copy it so here you can see that middleware.js file will be created at the outer most level and I have pasted this content inside it now it is not necessary to copy paste but I have used this starting template from nextjs documentation let me tell you what we are doing here we are importing next response which is our response object and what we can do with this we can use different functions like redirect function, rewrite function we can use all of them what I did here is I said that config is equal to matcher about and after about any path comes so if I have a path about slash suppose I have written about slash page.js and I write about page and if I go to slash about in my application suppose for some reason I want it to reach about actually I redirected it to slash home through middleware so let me do one thing I will do about to and show you about so this is how my about page looks like like a normal about page now what I want is before someone comes to slash about and sees about page I want to change that request object and I want user to redirect to slash so I will match this path and for that I can use syntax like this I will say export const config is equal to matcher and after slash about slash match anything that comes and here I am saying what to do with match I am saying redirect to slash home redirect to slash home and here I will refresh anything and if I want to refresh it it redirects to slash home and if I want to redirect to slash that is also possible but you got the point if I do about slash one it redirects to slash so I can do anything with my request object and I can return any response here once I have returned the response then anything written in my about page doesn't matter if I write return if I write next response.json if I write next response.json which is a method and if I write something like this hello from the about page so if I write slash about here then it doesn't matter what is written in my slash about page.js I have returned a response here so what middleware does before your request reaches page.js it can do something with the request like if you want to add headers then you can add custom headers if you want you can send a json response in your request given a certain condition if your database is not working then you can stop here and send a response the database is down at this point please try again later so you can do this kind of work so if you want to access the request object beforehand this is how you do it we exported the config object and we added a matcher key which will match the path for which middleware will run so there is one more method and that is using if else instead of saying match this pattern we can also say if request.nexturl.pathname.starts with slash about if your path is starting with slash about then what you can do is rewrite about2 now I will tell you the difference between redirect and rewrite redirect is basically redirecting from slash about to slash about2 or slash about to slash block what rewrite does is it basically says keep the url same but return the same response which would have been if about2 page would have been opened do you understand like suppose this response is coming on this url if I say rewrite this response on slash if I say next response.rewrite and give this url then what will happen on this url this url's data will start showing as simple as that means if your page is about which is showing about text and other is showing other text if you have about next response.rewrite on slash other then you will see about on other too I hope you understood the difference between rewrite and redirect here we are rewriting next response so you don't need to export a config object this is totally optional and if you didn't write this if you didn't write the matcher in config then your middleware will run for all urls so if I go to slash urls let me see what's wrong basically what I am doing here I am redirecting to slash so I am redirecting to slash so here I am redirecting to redirect so here it is writing error too many redirects so basically it is redirecting to slash so it is redirecting to slash so let's do one thing let's try this syntax and what we will do here let me comment this this is one way ok second way is what we did so now our path name is starting from slash about so what you do is rewrite the data of slash about so let me rewrite the data of slash and I do it like this so what we will do here if we go to slash dashboard if we go to slash dashboard then it will rewrite the data of slash so the content that I see in slash will be seen in slash dashboard if I redirect then this url will change and it will be slash if I redirect like this then it will change if I refresh then url will change so we can do this kind of work basically we get request and response object and next function so basically we get access to request object and we can do anything with request object I hope you guys understood the concept of middleware in next.js how you can use middleware here we can add headers in middleware if you want to add headers then we can add headers like this so to set headers we can use response.headers.set like this and documentation is your best friend because everything is written in documentation what to use in next.js next.js gives you many syntactic sugar means writing method is different sometimes so it's always recommended to use documentation to copy code if you don't want to access sigma playlist then do it click here and bookmark it and click here and save the playlist thank you so much for watching this video and I will see you next time bye"
+}

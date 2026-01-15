@@ -1,0 +1,4009 @@
+{
+  "chunks": [
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 6.0,
+      "text": " In this video, I will tell you how you can work with classes and objects in JavaScript."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 6.0,
+      "end": 9.0,
+      "text": " We are going to see the programming of object-oriented programming closely."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 9.0,
+      "end": 14.0,
+      "text": " What are classes? What is constructor? Why and how to use it?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 14.0,
+      "end": 16.0,
+      "text": " I will tell you all this. Like this video."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 16.0,
+      "end": 19.0,
+      "text": " Do write JavaScript in the comment section below."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 19.0,
+      "end": 22.0,
+      "text": " Let's go to the computer screen. Let's roll the intro."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 31.0,
+      "end": 33.0,
+      "text": " So guys, I am here in my computer screen."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 33.0,
+      "end": 36.0,
+      "text": " Today, I will tell you about object-oriented programming."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 36.0,
+      "end": 42.0,
+      "text": " Object-oriented programming will not be used in the beginner level projects of JavaScript."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 42.0,
+      "end": 44.0,
+      "text": " What a great start to object-oriented programming."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 44.0,
+      "end": 47.0,
+      "text": " But when you will move towards complex JavaScript,"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 47.0,
+      "end": 51.0,
+      "text": " I will tell you that you will need object-oriented programming."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 51.0,
+      "end": 55.0,
+      "text": " That's why we are reading this topic because we are going to be a Sigma developer."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 55.0,
+      "end": 58.0,
+      "text": " So, here you see what is object-oriented programming."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 59.0,
+      "text": " Let's understand this first."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 59.0,
+      "end": 62.0,
+      "text": " Why do we consider object-oriented programming as money?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 65.0,
+      "text": " Let me tell you that object-oriented programming is nothing."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 65.0,
+      "end": 68.0,
+      "text": " You can achieve anything with object-oriented programming."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 70.0,
+      "text": " You can achieve it with functional programming too."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 70.0,
+      "end": 74.0,
+      "text": " The difference is that whenever you do object-oriented programming,"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 74.0,
+      "end": 78.0,
+      "text": " you make real-world objects with real-world templates."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 80.0,
+      "text": " What does this mean?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 80.0,
+      "end": 85.0,
+      "text": " Let's say that you go to the bank and fill in the form to open your account."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 85.0,
+      "end": 92.0,
+      "text": " If someone comes, he will write his name, address, phone number, and all that."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 93.0,
+      "text": " He will put all his data."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 93.0,
+      "end": 95.0,
+      "text": " If someone else comes, he will give all this information."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 98.0,
+      "text": " So, a template is made which is called a form."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 98.0,
+      "end": 104.0,
+      "text": " Let's say that Rohan filled the template and it becomes their form."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 104.0,
+      "end": 106.0,
+      "text": " So, it's the form of Rohan and Ramesh."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 106.0,
+      "end": 107.0,
+      "text": " These are objects."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 107.0,
+      "end": 108.0,
+      "text": " What is a class?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 108.0,
+      "end": 109.0,
+      "text": " Class is a blueprint."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 109.0,
+      "end": 110.0,
+      "text": " It's a template."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 111.0,
+      "text": " What is a template?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 111.0,
+      "end": 113.0,
+      "text": " It's a template to make these objects."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 113.0,
+      "end": 115.0,
+      "text": " You can consider it as a class."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 115.0,
+      "end": 117.0,
+      "text": " And you can consider a full form as an object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 117.0,
+      "end": 118.0,
+      "text": " What is a class?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 119.0,
+      "text": " Why is it needed?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 119.0,
+      "end": 122.0,
+      "text": " Let's say that I make an object in JavaScript."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 122.0,
+      "end": 130.0,
+      "text": " Let's say that I write here let obj is equal to and then I write a is 1 and b is my harry."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 132.0,
+      "text": " This is a very simple object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 135.0,
+      "text": " I'll call it console.log obj."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 135.0,
+      "end": 138.0,
+      "text": " If I show you its preview, it will look something like this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 141.0,
+      "text": " I'll inspect it and show you the preview."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 141.0,
+      "end": 145.0,
+      "text": " And you can see that this object looks something like this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 147.0,
+      "text": " Now, you can see this prototype."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 147.0,
+      "end": 151.0,
+      "text": " There are some functions which can be called in this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 153.0,
+      "text": " Which are not its own."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 155.0,
+      "text": " It has been added additionally."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 157.0,
+      "text": " What does it mean?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 160.0,
+      "text": " Let's say that I want to run some function on this object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 162.0,
+      "text": " It doesn't have its own property."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 162.0,
+      "end": 163.0,
+      "text": " It's inside its prototype."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 163.0,
+      "end": 165.0,
+      "text": " Why is it made?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 165.0,
+      "end": 167.0,
+      "text": " JavaScript objects have a special property called prototype."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 167.0,
+      "end": 170.0,
+      "text": " That is either null or references another object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 173.0,
+      "text": " So, JavaScript's prototype is another object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 173.0,
+      "end": 175.0,
+      "text": " If you open it, it's an object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 177.0,
+      "text": " You can see that there are some functions in it."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 177.0,
+      "end": 181.0,
+      "text": " And there are many things which we can use."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 186.0,
+      "text": " So, basically, the point is that if you write here obj.a."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 188.0,
+      "text": " Let's say that I write obj.a, then it's 1."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 193.0,
+      "text": " But if I write obj.c, then it's undefined."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 195.0,
+      "text": " Because c wasn't in it."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 195.0,
+      "end": 197.0,
+      "text": " But there is a chance that it could be in the prototype of c."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 197.0,
+      "end": 199.0,
+      "text": " So, why do we make prototypes?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 204.0,
+      "text": " We make prototypes so that we can do prototypal inheritance."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " What is this prototypal inheritance?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " Now, you guys can see this example here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " Here, I have made an object named animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " In which, there is a property called eats true."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " After this, I have made an object named rabbit."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " In which, there is a property called jumps true."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 218.0,
+      "text": " An animal eats and rabbit jumps."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " But rabbit is an animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 222.0,
+      "text": " Because rabbit is an animal, I want to associate it."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 222.0,
+      "end": 225.0,
+      "text": " And I want to make rabbits eat."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 230.0,
+      "text": " I don't want to copy and make eats inside the rabbit."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 230.0,
+      "end": 232.0,
+      "text": " Maybe I should write some function of eats."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 232.0,
+      "end": 234.0,
+      "text": " Maybe I should write something specific inside the eats."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 236.0,
+      "text": " Which I want to apply on both of them."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 236.0,
+      "end": 239.0,
+      "text": " Or let's say that I want to apply on 10-50 objects."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 243.0,
+      "text": " So, to do this, I will have to change all the objects one by one."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 246.0,
+      "text": " If I make different eats in all of them."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 246.0,
+      "end": 249.0,
+      "text": " But you guys can set prototypes in JavaScript."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " When we talk about object oriented programming,"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " Let's put it aside for a moment."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " Let's assume that we can set a prototype of this object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 255.0,
+      "end": 257.0,
+      "text": " Then you guys can see that we can set a prototype of this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 261.0,
+      "text": " Rabbit.proto__is equal to animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " And set its prototype."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " I will introduce you to the rabbit object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " If I write rabbit here, you guys can see that jumps true."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " But if you come to its prototype,"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " see eats true also."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 273.0,
+      "text": " Which means that I can say rabbit.eats."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " And true will come here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " It won't come undefined."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " So, this thing is the result of rabbit.eats."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " Because of its prototype."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " What is this?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " Some additional properties of an object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " Objects have its own properties."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " But there is a prototype."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " And this prototype helps in adding some additional properties."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " But it's not enough when we want to make real world objects."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " Through a template."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " We need proper object oriented programming."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " Which is done in JavaScript through class."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " So, we can write class."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " We can't just use prototypes."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " So, what I will do here is"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " I will comment out all of these codes."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " From here to here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " I will make a proper class."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " Suppose I say that"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " this is a class named animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " And in this, I want"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " to write some code"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " that I can make many animals."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " So, I will write here first."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " Constructor."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " What is this constructor?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " It will always run whenever I make an object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " I will write object is created."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " Now, if you guys think that"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " we don't understand anything."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " See, prototype doesn't work."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " So, if I want to add some more properties"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " then I will add prototype."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " Ok, you understood this much."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " But this prototype can't work."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " If we want to implement proper object oriented programming"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " which is a method of programming."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " Which is a programming construct."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " Then we need to use proper classes."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " Which JavaScript provides."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " And we are seeing that."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " That was the prototype."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " Now, see what class is."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " I have written this so far."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " And I will make some functions here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " This is a function."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " And here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " Suppose I write like this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " And here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " Suppose I copy this and make a function"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " called jumps."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " And here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " And I write here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " Then I can do like this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " I can say that"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " let A is equal to new animal"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " and console.log A."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " If I do like this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " Then you guys see that"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " it is created."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " See, object is created here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " Animal object is created."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " But it is not enough to create only animal object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " We want to have some properties"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " in animal object."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " So we will set that too."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " But I want to show you guys"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " that I can run A.run."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " And A.run is not a function."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " I didn't make run."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " I made eats."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " Ok."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " So I will do eats."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " And I will do jumps."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " So I am jumping."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " But if I do something else"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " like A.run"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " then it is not a function."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " So you guys will get an error"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " that I don't know what this is."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " This is not there."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " Now what we will do here is"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " I made A is equal to animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " Now I will show you"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " how we can pass some things"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " to constructor."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " Now if I want to set"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " its name in constructor."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " I will do something like"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " here name is set."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " So suppose I want to keep"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " an animal named bunny."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " So what I will do here is"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " I will take an argument in constructor"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " and I will write this.name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " is equal to name."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " What this keyword does is"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " this is a way for us"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " to create properties in an object"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " or that object which is being created."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " What does this mean?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " So whenever you write"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " new animal bunny here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " it will be created as name."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " And when I write this.name is equal to name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " then this.name is equal to bunny"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " then this A will be created"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " as a dot name."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " If I write A.name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " then bunny is created."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " So I can set many properties"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " of this class."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " It is very simple."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " And I will tell you"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " that this will be of use."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " Suppose I want to create"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " a new animal class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " class lion."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " I want lion to roar"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " and do many other things"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " like eats and jumps."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " So instead of"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " I have a way to copy this code"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " and put it in lion again"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " and then write some more code in lion."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " Listen to me again."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " I have a way to create"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " a lion class like I have created an animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " I will write this and"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " I will write more things"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " that I want to add but I will not do this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " I will use extends keyword"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " and I will write extends animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " This will automatically"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " create all the things in lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " which will be in animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " But now I can create a fresh"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " method for lion."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " What can I do here?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " I can write let L is equal"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " to new lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " and I can write"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " shera and I can"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " write soul.log"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " L"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " If I leave this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " and I see that this is working"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " and its prototype is animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " You can see here that"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " in JavaScript this inheritance"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " is done using prototypes."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " Now you can see that"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " in prototypes, constructor method is here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " and here the prototype of lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " is animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " So you have seen this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " Now what we will do is"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " we will change the constructor in the line."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " We will say that lion's constructor"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " should be good."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " One is name should be in lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 599.0,
+      "text": " and object is created"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 601.0,
+      "text": " and he is a lion."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " But if I leave it like this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " I will see an error"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " and that is I have to call super."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " Now I will show you what it means."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " It is telling me that"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " you created a new class lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " and you said that I extend animal."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " But you have to call animal constructor"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " using super keyword"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " before using this."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " So I will write super like this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " and when I write super"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " then this constructor will work"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " and when this will work"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " then only I can set this.name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " and I don't need to do it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " because you can see here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " that this.name is already set."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " So if I see here everything is fine."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " One minute, name is undefined here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " Let me see what happened."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 645.0,
+      "text": " I called lion, lion as name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " So I have to call super with name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 647.0,
+      "end": 649.0,
+      "text": " because this name will go here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " and finally this.name will be here."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 653.0,
+      "text": " So if you see here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 653.0,
+      "end": 655.0,
+      "text": " then lion will have name share."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 657.0,
+      "text": " So this is object-rodent programming"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 657.0,
+      "end": 659.0,
+      "text": " I told you about constructor method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " I told you about inheritance"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 663.0,
+      "text": " which is done with extends keyword"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 665.0,
+      "text": " and you can read notes."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 665.0,
+      "end": 667.0,
+      "text": " What is method overriding?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " What is method overriding?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 671.0,
+      "text": " If you want to change its eats method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 673.0,
+      "text": " and I want to"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " write road here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 675.0,
+      "end": 677.0,
+      "text": " and I write road here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 679.0,
+      "text": " so if I run lion eats method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 681.0,
+      "text": " let me show you"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 681.0,
+      "end": 683.0,
+      "text": " if I run l.eats method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 683.0,
+      "end": 685.0,
+      "text": " if I run l.eats method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 687.0,
+      "text": " then you can see that I am eating"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " and I am writing road here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " but if I run a.eats method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " then I will see that I am eating"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 693.0,
+      "end": 695.0,
+      "text": " so why this happened?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " because I overrided lion method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 699.0,
+      "text": " method overriding"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 699.0,
+      "end": 701.0,
+      "text": " so you can think of it as"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 703.0,
+      "text": " we changed this method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 705.0,
+      "text": " here it was this, here we did this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " so this is the whole thing"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " what is super keyword?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " if you want to run any super class method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 711.0,
+      "end": 713.0,
+      "text": " then you can use super keyword"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 715.0,
+      "text": " when we override a method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 717.0,
+      "text": " we don't want the method of previous class to go in vain"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " we can execute it using super keyword"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " so here what happens is"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " if I run super."
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " then I can run super class method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " like if I write super"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 729.0,
+      "text": " and write .eats"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 729.0,
+      "end": 731.0,
+      "text": " then I will run super class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 733.0,
+      "text": " when I write"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 735.0,
+      "text": " super keyword unexpected here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 735.0,
+      "end": 737.0,
+      "text": " let me see what's wrong"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " actually super doesn't have to be called like this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 741.0,
+      "text": " super is a keyword, so super.eats will write like this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 741.0,
+      "end": 743.0,
+      "text": " as I have written in notes"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " super.run, in the same way super.eats will write"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " now see everything is going well"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " now if I write l.eats then both are running"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " so this is our method, this is run"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 753.0,
+      "text": " and this is run of super class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 753.0,
+      "end": 755.0,
+      "text": " so in total you will practice object-oriented programming"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 755.0,
+      "end": 757.0,
+      "text": " so your work will be done"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 759.0,
+      "text": " then I have told you the same thing"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 759.0,
+      "end": 761.0,
+      "text": " in this overriding constructor"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 761.0,
+      "end": 763.0,
+      "text": " then there are static methods"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " what are static methods?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " they are used to implement functions that belong to a class as a whole"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 767.0,
+      "end": 769.0,
+      "text": " and not to any particular object"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " so what will happen is"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 771.0,
+      "end": 773.0,
+      "text": " if I create a static method"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " then I can call it from class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " now again, do you want to use it?"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 779.0,
+      "text": " do you want to use getters and setters"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 779.0,
+      "end": 781.0,
+      "text": " if you want to create javascript projects"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 781.0,
+      "end": 783.0,
+      "text": " maybe if you are writing a library"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 783.0,
+      "end": 785.0,
+      "text": " you are writing a lot of code"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 785.0,
+      "end": 787.0,
+      "text": " then you will see that you need to manage it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 787.0,
+      "end": 789.0,
+      "text": " then yes we will use all these things"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 789.0,
+      "end": 791.0,
+      "text": " otherwise if we are creating a website"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 791.0,
+      "end": 793.0,
+      "text": " let me tell you in most of the websites"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 793.0,
+      "end": 795.0,
+      "text": " that I have delivered to my clients"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 795.0,
+      "end": 797.0,
+      "text": " I have not used object-oriented programming"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 797.0,
+      "end": 799.0,
+      "text": " this is a fact"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 799.0,
+      "end": 801.0,
+      "text": " now many people can say"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 801.0,
+      "end": 803.0,
+      "text": " that you don't do it, you should do it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 803.0,
+      "end": 805.0,
+      "text": " I am very happy with the way"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 805.0,
+      "end": 807.0,
+      "text": " I write my code"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 807.0,
+      "end": 809.0,
+      "text": " and I am damn sure that the code I am writing"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 809.0,
+      "end": 811.0,
+      "text": " is at least at par"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 811.0,
+      "end": 813.0,
+      "text": " the quality that I want"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 813.0,
+      "end": 815.0,
+      "text": " so my work is done"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 815.0,
+      "end": 817.0,
+      "text": " the client's work is done"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 817.0,
+      "end": 819.0,
+      "text": " the code runs for years"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 819.0,
+      "end": 821.0,
+      "text": " there is no problem"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 821.0,
+      "end": 823.0,
+      "text": " the project is successful"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 823.0,
+      "end": 825.0,
+      "text": " so why should I complicate it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 825.0,
+      "end": 827.0,
+      "text": " that is how I think"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 827.0,
+      "end": 829.0,
+      "text": " but sometimes it happens that"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 829.0,
+      "end": 831.0,
+      "text": " you need to understand classes"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 831.0,
+      "end": 833.0,
+      "text": " so you need to have an understanding"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 833.0,
+      "end": 835.0,
+      "text": " and I have made my understanding"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 835.0,
+      "end": 837.0,
+      "text": " of all the classes and objects"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 837.0,
+      "end": 839.0,
+      "text": " when I started learning javascript"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 839.0,
+      "end": 841.0,
+      "text": " but I am just telling you the fact"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 841.0,
+      "end": 843.0,
+      "text": " that I will not be able to do anything"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 843.0,
+      "end": 845.0,
+      "text": " if I don't do this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 845.0,
+      "end": 847.0,
+      "text": " but let me tell you the fact"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 847.0,
+      "end": 849.0,
+      "text": " that it will be of very less use"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 849.0,
+      "end": 851.0,
+      "text": " but when it will be, you will have to do"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 851.0,
+      "end": 853.0,
+      "text": " use it or else you will be out of the project"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 853.0,
+      "end": 855.0,
+      "text": " so all these javascript concepts"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 855.0,
+      "end": 857.0,
+      "text": " that I have told you"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 857.0,
+      "end": 859.0,
+      "text": " about object-oriented programming"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 859.0,
+      "end": 861.0,
+      "text": " you can read them"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 861.0,
+      "end": 863.0,
+      "text": " and implement them"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 863.0,
+      "end": 865.0,
+      "text": " what is getter and setter"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 865.0,
+      "end": 867.0,
+      "text": " in classes include getters and setters"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 867.0,
+      "end": 869.0,
+      "text": " to get and set the computed properties"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 869.0,
+      "end": 871.0,
+      "text": " so you can use get and set"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 871.0,
+      "end": 873.0,
+      "text": " so just to save some time"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 873.0,
+      "end": 875.0,
+      "text": " I have a code here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 875.0,
+      "end": 877.0,
+      "text": " getter-setter.js"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 877.0,
+      "end": 879.0,
+      "text": " which I am going to plug"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 879.0,
+      "end": 881.0,
+      "text": " I am unplugging my javascript"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 881.0,
+      "end": 883.0,
+      "text": " and plugging in the json"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 883.0,
+      "end": 885.0,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 885.0,
+      "end": 887.0,
+      "text": " I have made a class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 887.0,
+      "end": 889.0,
+      "text": " and I have asked the constructor"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 889.0,
+      "end": 891.0,
+      "text": " what will it do"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 891.0,
+      "end": 893.0,
+      "text": " then I have made it with get"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 893.0,
+      "end": 895.0,
+      "text": " I have made a function with the name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 895.0,
+      "end": 897.0,
+      "text": " which I had the property"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 897.0,
+      "end": 899.0,
+      "text": " and here I have made a set name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 899.0,
+      "end": 901.0,
+      "text": " I have written it wrong"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 901.0,
+      "end": 903.0,
+      "text": " I need to connect these notes"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 903.0,
+      "end": 905.0,
+      "text": " I should have put brackets"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 905.0,
+      "end": 907.0,
+      "text": " after get name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 907.0,
+      "end": 909.0,
+      "text": " which I have made a mistake"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 909.0,
+      "end": 911.0,
+      "text": " now you can see"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 911.0,
+      "end": 913.0,
+      "text": " what we have done in this implementation"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 913.0,
+      "end": 915.0,
+      "text": " we have said"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 915.0,
+      "end": 917.0,
+      "text": " let user is equal to new john"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 917.0,
+      "end": 919.0,
+      "text": " I am going to do one thing"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 919.0,
+      "end": 921.0,
+      "text": " console.log"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 921.0,
+      "end": 923.0,
+      "text": " I don't want to use alert"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 923.0,
+      "end": 925.0,
+      "text": " I want everything to be logged on console"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 925.0,
+      "end": 927.0,
+      "text": " alerts are a bit annoying sometimes"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 927.0,
+      "end": 929.0,
+      "text": " you can see"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 929.0,
+      "end": 931.0,
+      "text": " I am going to refresh it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 931.0,
+      "end": 933.0,
+      "text": " so we have got john and name is too short"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 933.0,
+      "end": 935.0,
+      "text": " what happened is"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 935.0,
+      "end": 937.0,
+      "text": " we have made a new user"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 937.0,
+      "end": 939.0,
+      "text": " and we have said user.name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 939.0,
+      "end": 941.0,
+      "text": " so when I try to get user.name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 941.0,
+      "end": 943.0,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 943.0,
+      "end": 945.0,
+      "text": " this function will run"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 945.0,
+      "end": 947.0,
+      "text": " why this function will run"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 947.0,
+      "end": 949.0,
+      "text": " because we are using it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 949.0,
+      "end": 951.0,
+      "text": " to get the name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 951.0,
+      "end": 953.0,
+      "text": " so here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 953.0,
+      "end": 955.0,
+      "text": " we have got this.name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 955.0,
+      "end": 957.0,
+      "text": " which means"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 957.0,
+      "end": 959.0,
+      "text": " you will get the same thing"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 959.0,
+      "end": 961.0,
+      "text": " which means you will get john"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 961.0,
+      "end": 963.0,
+      "text": " after this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 963.0,
+      "end": 965.0,
+      "text": " whenever we are setting the name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 965.0,
+      "end": 967.0,
+      "text": " when you write user is equal to new user"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 967.0,
+      "end": 969.0,
+      "text": " so whenever we are setting"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 969.0,
+      "end": 971.0,
+      "text": " the property of existing object"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 971.0,
+      "end": 973.0,
+      "text": " or if I just do this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 973.0,
+      "end": 975.0,
+      "text": " user.name is equal to"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 975.0,
+      "end": 977.0,
+      "text": " this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 977.0,
+      "end": 979.0,
+      "text": " then this will run"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 979.0,
+      "end": 981.0,
+      "text": " and it will say name is too short"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 981.0,
+      "end": 983.0,
+      "text": " or if I do something like this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 983.0,
+      "end": 985.0,
+      "text": " and then"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 985.0,
+      "end": 987.0,
+      "text": " console.log user"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 987.0,
+      "end": 989.0,
+      "text": " then this function will run"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 989.0,
+      "end": 991.0,
+      "text": " which will set the name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 991.0,
+      "end": 993.0,
+      "text": " and because it will set the name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 993.0,
+      "end": 995.0,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 995.0,
+      "end": 997.0,
+      "text": " this user is getting a heading"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 997.0,
+      "end": 999.0,
+      "text": " so here I have got user"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 999.0,
+      "end": 1001.0,
+      "text": " or if I just do user.name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1001.0,
+      "end": 1003.0,
+      "text": " then I will get only name of user"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1003.0,
+      "end": 1005.0,
+      "text": " and that's about getters and setters"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1005.0,
+      "end": 1007.0,
+      "text": " one thing you can see in notes"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1007.0,
+      "end": 1009.0,
+      "text": " I have written get name wrong"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1009.0,
+      "end": 1011.0,
+      "text": " but again"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1011.0,
+      "end": 1013.0,
+      "text": " you can see it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1013.0,
+      "end": 1015.0,
+      "text": " you can understand it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1015.0,
+      "end": 1017.0,
+      "text": " that it is wrong"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1017.0,
+      "end": 1019.0,
+      "text": " get name and brackets"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1019.0,
+      "end": 1021.0,
+      "text": " if you want to make projects"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1021.0,
+      "end": 1023.0,
+      "text": " you have less time"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1023.0,
+      "end": 1025.0,
+      "text": " I want to give you an advice"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1025.0,
+      "end": 1027.0,
+      "text": " and this advice will seem controversial"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1027.0,
+      "end": 1029.0,
+      "text": " why are you not telling me to learn everything"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1029.0,
+      "end": 1031.0,
+      "text": " I will say learn prototype"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1031.0,
+      "end": 1033.0,
+      "text": " class constructor"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1033.0,
+      "end": 1035.0,
+      "text": " getter setter code"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1035.0,
+      "end": 1037.0,
+      "text": " learn extent"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1037.0,
+      "end": 1039.0,
+      "text": " and you should know"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1039.0,
+      "end": 1041.0,
+      "text": " what is super keyword"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1041.0,
+      "end": 1043.0,
+      "text": " you have to call constructor"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1043.0,
+      "end": 1045.0,
+      "text": " if you are overwriting"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1045.0,
+      "end": 1047.0,
+      "text": " derived class constructor"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1047.0,
+      "end": 1049.0,
+      "text": " I would say write code"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1049.0,
+      "end": 1051.0,
+      "text": " you will understand everything"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1051.0,
+      "end": 1053.0,
+      "text": " I have given a practice set"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1053.0,
+      "end": 1055.0,
+      "text": " you can solve it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1055.0,
+      "end": 1057.0,
+      "text": " now I want to tell you instance of operator"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1057.0,
+      "end": 1059.0,
+      "text": " what it does"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1059.0,
+      "end": 1061.0,
+      "text": " suppose I made a class user"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1061.0,
+      "end": 1063.0,
+      "text": " then I will plug this script.js"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1063.0,
+      "end": 1065.0,
+      "text": " what I did"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1065.0,
+      "end": 1067.0,
+      "text": " I made a class called lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1067.0,
+      "end": 1069.0,
+      "text": " which I made from animal"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1069.0,
+      "end": 1071.0,
+      "text": " now what I can do"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1071.0,
+      "end": 1073.0,
+      "text": " this is animal object"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1073.0,
+      "end": 1075.0,
+      "text": " this is lion object"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1075.0,
+      "end": 1077.0,
+      "text": " now what I can do"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1077.0,
+      "end": 1079.0,
+      "text": " I can ask"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1079.0,
+      "end": 1081.0,
+      "text": " is l"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1081.0,
+      "end": 1083.0,
+      "text": " instance of"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1083.0,
+      "end": 1085.0,
+      "text": " oops"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1085.0,
+      "end": 1087.0,
+      "text": " instance of"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1087.0,
+      "end": 1089.0,
+      "text": " instance"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1089.0,
+      "end": 1091.0,
+      "text": " and I will press tab"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1091.0,
+      "end": 1093.0,
+      "text": " and use it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1093.0,
+      "end": 1095.0,
+      "text": " now it will tell me"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1095.0,
+      "end": 1097.0,
+      "text": " yes, this is l lion object"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1097.0,
+      "end": 1099.0,
+      "text": " here is object and class name"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1099.0,
+      "end": 1101.0,
+      "text": " is this object made from this class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1101.0,
+      "end": 1103.0,
+      "text": " it will tell me"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1103.0,
+      "end": 1105.0,
+      "text": " now here is an interesting thing"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1105.0,
+      "end": 1107.0,
+      "text": " when you write l instance of animal"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1107.0,
+      "end": 1109.0,
+      "text": " I am asking is it made from animal"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1109.0,
+      "end": 1111.0,
+      "text": " yes, but l is made from lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1111.0,
+      "end": 1113.0,
+      "text": " not from animal but from lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1113.0,
+      "end": 1115.0,
+      "text": " which means lion class is made from animal"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1115.0,
+      "end": 1117.0,
+      "text": " so it tells you true"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1117.0,
+      "end": 1119.0,
+      "text": " you should know this"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1119.0,
+      "end": 1121.0,
+      "text": " and this is cat"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1121.0,
+      "end": 1123.0,
+      "text": " when you write object instance of class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1123.0,
+      "end": 1125.0,
+      "text": " it returns true if object belongs to the class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1125.0,
+      "end": 1127.0,
+      "text": " or any other class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1127.0,
+      "end": 1129.0,
+      "text": " I mean parent class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1129.0,
+      "end": 1131.0,
+      "text": " will also return true"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1131.0,
+      "end": 1133.0,
+      "text": " but here surprisingly"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1133.0,
+      "end": 1135.0,
+      "text": " if I write"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1135.0,
+      "end": 1137.0,
+      "text": " is this instance of lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1137.0,
+      "end": 1139.0,
+      "text": " no, this is not instance of lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1139.0,
+      "end": 1141.0,
+      "text": " lion was made later"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1141.0,
+      "end": 1143.0,
+      "text": " lion class is made from animal"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1143.0,
+      "end": 1145.0,
+      "text": " and lion object is made"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1145.0,
+      "end": 1147.0,
+      "text": " but this is directly"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1147.0,
+      "end": 1149.0,
+      "text": " from animal"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1149.0,
+      "end": 1151.0,
+      "text": " this is an animal object"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1151.0,
+      "end": 1153.0,
+      "text": " and class animal is written here"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1153.0,
+      "end": 1155.0,
+      "text": " and since this is an animal object"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1155.0,
+      "end": 1157.0,
+      "text": " this will return false"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1157.0,
+      "end": 1159.0,
+      "text": " this instance of lion"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1159.0,
+      "end": 1161.0,
+      "text": " so this instance of operator"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1161.0,
+      "end": 1163.0,
+      "text": " is used to find"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1163.0,
+      "end": 1165.0,
+      "text": " whether any class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1165.0,
+      "end": 1167.0,
+      "text": " made an object or not"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1167.0,
+      "end": 1169.0,
+      "text": " so if an object belongs to"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1169.0,
+      "end": 1171.0,
+      "text": " any class or any super class"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1171.0,
+      "end": 1173.0,
+      "text": " then we will know"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1173.0,
+      "end": 1175.0,
+      "text": " that was about object oriented programming"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1175.0,
+      "end": 1177.0,
+      "text": " and I will tell you"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1177.0,
+      "end": 1179.0,
+      "text": " that until you write this code"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1179.0,
+      "end": 1181.0,
+      "text": " of object oriented programming"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1181.0,
+      "end": 1183.0,
+      "text": " you won't understand"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1183.0,
+      "end": 1185.0,
+      "text": " you will have to practice"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1185.0,
+      "end": 1187.0,
+      "text": " you will have to write the code"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1187.0,
+      "end": 1189.0,
+      "text": " you won't understand this only by watching the video"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1189.0,
+      "end": 1191.0,
+      "text": " but the things I have told you"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1191.0,
+      "end": 1193.0,
+      "text": " in this video"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1193.0,
+      "end": 1195.0,
+      "text": " I would say it's the best video to learn"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1195.0,
+      "end": 1197.0,
+      "text": " object oriented programming"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1197.0,
+      "end": 1199.0,
+      "text": " you can watch this video"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1199.0,
+      "end": 1201.0,
+      "text": " to understand object oriented programming"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1201.0,
+      "end": 1203.0,
+      "text": " and I will say that I haven't told you much"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1203.0,
+      "end": 1205.0,
+      "text": " so that you don't get confused"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1205.0,
+      "end": 1207.0,
+      "text": " so with that said, we will do"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1207.0,
+      "end": 1209.0,
+      "text": " many things in the upcoming videos"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1209.0,
+      "end": 1211.0,
+      "text": " a very amazing project is on the way"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1211.0,
+      "end": 1213.0,
+      "text": " let me tell you"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1213.0,
+      "end": 1215.0,
+      "text": " and you can expect it"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1215.0,
+      "end": 1217.0,
+      "text": " that's it for now guys"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1217.0,
+      "end": 1219.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1219.0,
+      "end": 1221.0,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "80",
+      "title": "Classes & Objects - Object Oriented Programming in Js \uff5c Sigma Web Development Course",
+      "start": 1235.0,
+      "end": 1237.0,
+      "text": " BYE"
+    }
+  ],
+  "text": " In this video, I will tell you how you can work with classes and objects in JavaScript. We are going to see the programming of object-oriented programming closely. What are classes? What is constructor? Why and how to use it? I will tell you all this. Like this video. Do write JavaScript in the comment section below. Let's go to the computer screen. Let's roll the intro. So guys, I am here in my computer screen. Today, I will tell you about object-oriented programming. Object-oriented programming will not be used in the beginner level projects of JavaScript. What a great start to object-oriented programming. But when you will move towards complex JavaScript, I will tell you that you will need object-oriented programming. That's why we are reading this topic because we are going to be a Sigma developer. So, here you see what is object-oriented programming. Let's understand this first. Why do we consider object-oriented programming as money? Let me tell you that object-oriented programming is nothing. You can achieve anything with object-oriented programming. You can achieve it with functional programming too. The difference is that whenever you do object-oriented programming, you make real-world objects with real-world templates. What does this mean? Let's say that you go to the bank and fill in the form to open your account. If someone comes, he will write his name, address, phone number, and all that. He will put all his data. If someone else comes, he will give all this information. So, a template is made which is called a form. Let's say that Rohan filled the template and it becomes their form. So, it's the form of Rohan and Ramesh. These are objects. What is a class? Class is a blueprint. It's a template. What is a template? It's a template to make these objects. You can consider it as a class. And you can consider a full form as an object. What is a class? Why is it needed? Let's say that I make an object in JavaScript. Let's say that I write here let obj is equal to and then I write a is 1 and b is my harry. This is a very simple object. I'll call it console.log obj. If I show you its preview, it will look something like this. I'll inspect it and show you the preview. And you can see that this object looks something like this. Now, you can see this prototype. There are some functions which can be called in this. Which are not its own. It has been added additionally. What does it mean? Let's say that I want to run some function on this object. It doesn't have its own property. It's inside its prototype. Why is it made? JavaScript objects have a special property called prototype. That is either null or references another object. So, JavaScript's prototype is another object. If you open it, it's an object. You can see that there are some functions in it. And there are many things which we can use. So, basically, the point is that if you write here obj.a. Let's say that I write obj.a, then it's 1. But if I write obj.c, then it's undefined. Because c wasn't in it. But there is a chance that it could be in the prototype of c. So, why do we make prototypes? We make prototypes so that we can do prototypal inheritance. What is this prototypal inheritance? Now, you guys can see this example here. Here, I have made an object named animal. In which, there is a property called eats true. After this, I have made an object named rabbit. In which, there is a property called jumps true. An animal eats and rabbit jumps. But rabbit is an animal. Because rabbit is an animal, I want to associate it. And I want to make rabbits eat. I don't want to copy and make eats inside the rabbit. Maybe I should write some function of eats. Maybe I should write something specific inside the eats. Which I want to apply on both of them. Or let's say that I want to apply on 10-50 objects. So, to do this, I will have to change all the objects one by one. If I make different eats in all of them. But you guys can set prototypes in JavaScript. When we talk about object oriented programming, Let's put it aside for a moment. Let's assume that we can set a prototype of this object. Then you guys can see that we can set a prototype of this. Rabbit.proto__is equal to animal. And set its prototype. I will introduce you to the rabbit object. If I write rabbit here, you guys can see that jumps true. But if you come to its prototype, see eats true also. Which means that I can say rabbit.eats. And true will come here. It won't come undefined. So, this thing is the result of rabbit.eats. Because of its prototype. What is this? Some additional properties of an object. Objects have its own properties. But there is a prototype. And this prototype helps in adding some additional properties. But it's not enough when we want to make real world objects. Through a template. We need proper object oriented programming. Which is done in JavaScript through class. So, we can write class. We can't just use prototypes. So, what I will do here is I will comment out all of these codes. From here to here. I will make a proper class. Suppose I say that this is a class named animal. And in this, I want to write some code that I can make many animals. So, I will write here first. Constructor. What is this constructor? It will always run whenever I make an object. I will write object is created. Now, if you guys think that we don't understand anything. See, prototype doesn't work. So, if I want to add some more properties then I will add prototype. Ok, you understood this much. But this prototype can't work. If we want to implement proper object oriented programming which is a method of programming. Which is a programming construct. Then we need to use proper classes. Which JavaScript provides. And we are seeing that. That was the prototype. Now, see what class is. I have written this so far. And I will make some functions here. This is a function. And here. Suppose I write like this. And here. Suppose I copy this and make a function called jumps. And here. And I write here. Then I can do like this. I can say that let A is equal to new animal and console.log A. If I do like this. Then you guys see that it is created. See, object is created here. Animal object is created. But it is not enough to create only animal object. We want to have some properties in animal object. So we will set that too. But I want to show you guys that I can run A.run. And A.run is not a function. I didn't make run. I made eats. Ok. So I will do eats. And I will do jumps. So I am jumping. But if I do something else like A.run then it is not a function. So you guys will get an error that I don't know what this is. This is not there. Now what we will do here is I made A is equal to animal. Now I will show you how we can pass some things to constructor. Now if I want to set its name in constructor. I will do something like here name is set. So suppose I want to keep an animal named bunny. So what I will do here is I will take an argument in constructor and I will write this.name is equal to name. What this keyword does is this is a way for us to create properties in an object or that object which is being created. What does this mean? So whenever you write new animal bunny here it will be created as name. And when I write this.name is equal to name then this.name is equal to bunny then this A will be created as a dot name. If I write A.name then bunny is created. So I can set many properties of this class. It is very simple. And I will tell you that this will be of use. Suppose I want to create a new animal class class lion. I want lion to roar and do many other things like eats and jumps. So instead of I have a way to copy this code and put it in lion again and then write some more code in lion. Listen to me again. I have a way to create a lion class like I have created an animal. I will write this and I will write more things that I want to add but I will not do this. I will use extends keyword and I will write extends animal. This will automatically create all the things in lion which will be in animal. But now I can create a fresh method for lion. What can I do here? I can write let L is equal to new lion and I can write shera and I can write soul.log L If I leave this and I see that this is working and its prototype is animal. You can see here that in JavaScript this inheritance is done using prototypes. Now you can see that in prototypes, constructor method is here and here the prototype of lion is animal. So you have seen this. Now what we will do is we will change the constructor in the line. We will say that lion's constructor should be good. One is name should be in lion and object is created and he is a lion. But if I leave it like this I will see an error and that is I have to call super. Now I will show you what it means. It is telling me that you created a new class lion and you said that I extend animal. But you have to call animal constructor using super keyword before using this. So I will write super like this and when I write super then this constructor will work and when this will work then only I can set this.name and I don't need to do it because you can see here that this.name is already set. So if I see here everything is fine. One minute, name is undefined here. Let me see what happened. I called lion, lion as name So I have to call super with name because this name will go here and finally this.name will be here. So if you see here then lion will have name share. So this is object-rodent programming I told you about constructor method I told you about inheritance which is done with extends keyword and you can read notes. What is method overriding? What is method overriding? If you want to change its eats method and I want to write road here and I write road here so if I run lion eats method let me show you if I run l.eats method if I run l.eats method then you can see that I am eating and I am writing road here but if I run a.eats method then I will see that I am eating so why this happened? because I overrided lion method method overriding so you can think of it as we changed this method here it was this, here we did this so this is the whole thing what is super keyword? if you want to run any super class method then you can use super keyword when we override a method we don't want the method of previous class to go in vain we can execute it using super keyword so here what happens is if I run super. then I can run super class method like if I write super and write .eats then I will run super class when I write super keyword unexpected here let me see what's wrong actually super doesn't have to be called like this super is a keyword, so super.eats will write like this as I have written in notes super.run, in the same way super.eats will write now see everything is going well now if I write l.eats then both are running so this is our method, this is run and this is run of super class so in total you will practice object-oriented programming so your work will be done then I have told you the same thing in this overriding constructor then there are static methods what are static methods? they are used to implement functions that belong to a class as a whole and not to any particular object so what will happen is if I create a static method then I can call it from class now again, do you want to use it? do you want to use getters and setters if you want to create javascript projects maybe if you are writing a library you are writing a lot of code then you will see that you need to manage it then yes we will use all these things otherwise if we are creating a website let me tell you in most of the websites that I have delivered to my clients I have not used object-oriented programming this is a fact now many people can say that you don't do it, you should do it I am very happy with the way I write my code and I am damn sure that the code I am writing is at least at par the quality that I want so my work is done the client's work is done the code runs for years there is no problem the project is successful so why should I complicate it that is how I think but sometimes it happens that you need to understand classes so you need to have an understanding and I have made my understanding of all the classes and objects when I started learning javascript but I am just telling you the fact that I will not be able to do anything if I don't do this but let me tell you the fact that it will be of very less use but when it will be, you will have to do use it or else you will be out of the project so all these javascript concepts that I have told you about object-oriented programming you can read them and implement them what is getter and setter in classes include getters and setters to get and set the computed properties so you can use get and set so just to save some time I have a code here getter-setter.js which I am going to plug I am unplugging my javascript and plugging in the json so you can see I have made a class and I have asked the constructor what will it do then I have made it with get I have made a function with the name which I had the property and here I have made a set name I have written it wrong I need to connect these notes I should have put brackets after get name which I have made a mistake now you can see what we have done in this implementation we have said let user is equal to new john I am going to do one thing console.log I don't want to use alert I want everything to be logged on console alerts are a bit annoying sometimes you can see I am going to refresh it so we have got john and name is too short what happened is we have made a new user and we have said user.name so when I try to get user.name then what will happen this function will run why this function will run because we are using it to get the name so here we have got this.name which means you will get the same thing which means you will get john after this whenever we are setting the name when you write user is equal to new user so whenever we are setting the property of existing object or if I just do this user.name is equal to this then this will run and it will say name is too short or if I do something like this and then console.log user then this function will run which will set the name and because it will set the name so you can see this user is getting a heading so here I have got user or if I just do user.name then I will get only name of user and that's about getters and setters one thing you can see in notes I have written get name wrong but again you can see it you can understand it that it is wrong get name and brackets if you want to make projects you have less time I want to give you an advice and this advice will seem controversial why are you not telling me to learn everything I will say learn prototype class constructor getter setter code learn extent and you should know what is super keyword you have to call constructor if you are overwriting derived class constructor I would say write code you will understand everything I have given a practice set you can solve it now I want to tell you instance of operator what it does suppose I made a class user then I will plug this script.js what I did I made a class called lion which I made from animal now what I can do this is animal object this is lion object now what I can do I can ask is l instance of oops instance of instance and I will press tab and use it now it will tell me yes, this is l lion object here is object and class name is this object made from this class it will tell me now here is an interesting thing when you write l instance of animal I am asking is it made from animal yes, but l is made from lion not from animal but from lion which means lion class is made from animal so it tells you true you should know this and this is cat when you write object instance of class it returns true if object belongs to the class or any other class I mean parent class will also return true but here surprisingly if I write is this instance of lion no, this is not instance of lion lion was made later lion class is made from animal and lion object is made but this is directly from animal this is an animal object and class animal is written here and since this is an animal object this will return false this instance of lion so this instance of operator is used to find whether any class made an object or not so if an object belongs to any class or any super class then we will know that was about object oriented programming and I will tell you that until you write this code of object oriented programming you won't understand you will have to practice you will have to write the code you won't understand this only by watching the video but the things I have told you in this video I would say it's the best video to learn object oriented programming you can watch this video to understand object oriented programming and I will say that I haven't told you much so that you don't get confused so with that said, we will do many things in the upcoming videos a very amazing project is on the way let me tell you and you can expect it that's it for now guys thank you so much for watching this video and I will see you next time BYE"
+}

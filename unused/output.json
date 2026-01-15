@@ -1,0 +1,851 @@
+[
+  {
+    "id": 0,
+    "start": 0.0,
+    "end": 2.0,
+    "text": " Dear students, welcome to Gate Smashers."
+  },
+  {
+    "id": 1,
+    "start": 2.02,
+    "end": 5.32,
+    "text": " In today's video, I am going to explain Ensemble Learning"
+  },
+  {
+    "id": 2,
+    "start": 5.34,
+    "end": 8.24,
+    "text": " and I will explain it with real life example."
+  },
+  {
+    "id": 3,
+    "start": 8.26,
+    "end": 12.56,
+    "text": " So here, the first important point you are seeing is Ensemble."
+  },
+  { "id": 4, "start": 12.58, "end": 13.9, "text": " What does this mean?" },
+  {
+    "id": 5,
+    "start": 13.92,
+    "end": 16.52,
+    "text": " Group, group of people as we say."
+  },
+  {
+    "id": 6,
+    "start": 16.54,
+    "end": 20.16,
+    "text": " But in our condition, in our term, we can say this"
+  },
+  {
+    "id": 7,
+    "start": 20.18,
+    "end": 23.98,
+    "text": " group of predictors or group of prediction algorithms."
+  },
+  {
+    "id": 8,
+    "start": 24.0,
+    "end": 27.3,
+    "text": " Now here, what is the concept? It is a very simple concept."
+  },
+  {
+    "id": 9,
+    "start": 27.32,
+    "end": 29.92,
+    "text": " You will understand from just one real life example."
+  },
+  {
+    "id": 10,
+    "start": 30.080000000000002,
+    "end": 33.58,
+    "text": " Like it is election time, so you have to know"
+  },
+  {
+    "id": 11,
+    "start": 33.6,
+    "end": 36.0,
+    "text": " which party will win the election."
+  },
+  {
+    "id": 12,
+    "start": 36.02,
+    "end": 37.36,
+    "text": " Means you have to predict."
+  },
+  {
+    "id": 13,
+    "start": 37.38,
+    "end": 40.660000000000004,
+    "text": " So what can you do? Either you can ask an expert."
+  },
+  {
+    "id": 14,
+    "start": 40.68,
+    "end": 44.86,
+    "text": " You gave all the data to an expert, sample data, you gave him all the things."
+  },
+  {
+    "id": 15,
+    "start": 44.88,
+    "end": 48.620000000000005,
+    "text": " And on the basis of that, he has predicted that how many chances are there to win."
+  },
+  { "id": 16, "start": 48.64, "end": 50.1, "text": " So you got an output." },
+  {
+    "id": 17,
+    "start": 50.120000000000005,
+    "end": 52.660000000000004,
+    "text": " But what can be the second way?"
+  },
+  {
+    "id": 18,
+    "start": 52.68000000000001,
+    "end": 54.94,
+    "text": " Ensembling. What is Ensembling?"
+  },
+  {
+    "id": 19,
+    "start": 54.96,
+    "end": 59.040000000000006,
+    "text": " That you bring multiple experts, give them data"
+  },
+  {
+    "id": 20,
+    "start": 59.04,
+    "end": 61.519999999999996,
+    "text": " and on the basis of that, they will give some output."
+  },
+  {
+    "id": 21,
+    "start": 61.54,
+    "end": 65.24,
+    "text": " And you can assemble that output, group it."
+  },
+  {
+    "id": 22,
+    "start": 65.26,
+    "end": 67.8,
+    "text": " And after that, you can put a voting on it."
+  },
+  {
+    "id": 23,
+    "start": 67.82,
+    "end": 71.82,
+    "text": " And you can check that on the basis of voting, who has the most votes."
+  },
+  {
+    "id": 24,
+    "start": 71.84,
+    "end": 73.84,
+    "text": " So there are more chances of winning."
+  },
+  {
+    "id": 25,
+    "start": 73.86,
+    "end": 75.53999999999999,
+    "text": " So what is the advantage here?"
+  },
+  {
+    "id": 26,
+    "start": 75.56,
+    "end": 80.53999999999999,
+    "text": " That my prediction will be more accurate than before."
+  },
+  {
+    "id": 27,
+    "start": 80.56,
+    "end": 82.58,
+    "text": " But what is the disadvantage?"
+  },
+  { "id": 28, "start": 82.6, "end": 83.98, "text": " Computational cost." },
+  {
+    "id": 29,
+    "start": 84.0,
+    "end": 86.02,
+    "text": " Earlier my computational cost was less."
+  },
+  {
+    "id": 30,
+    "start": 86.03999999999999,
+    "end": 88.9,
+    "text": " There was only one predictor algorithm, you used it."
+  },
+  {
+    "id": 31,
+    "start": 88.9,
+    "end": 92.54,
+    "text": " Now there are multiple predictor algorithm, so computational cost has increased."
+  },
+  { "id": 32, "start": 92.56, "end": 94.06, "text": " But it doesn't matter." },
+  {
+    "id": 33,
+    "start": 94.08000000000001,
+    "end": 97.08000000000001,
+    "text": " Computational cost is not as effective as"
+  },
+  {
+    "id": 34,
+    "start": 97.10000000000001,
+    "end": 100.76,
+    "text": " the accuracy of prediction is more important."
+  },
+  {
+    "id": 35,
+    "start": 100.78,
+    "end": 105.22,
+    "text": " So that's why Ensembler learning is very popular at this time."
+  },
+  {
+    "id": 36,
+    "start": 105.24000000000001,
+    "end": 107.78,
+    "text": " In terms of remote sensing."
+  },
+  {
+    "id": 37,
+    "start": 107.80000000000001,
+    "end": 110.60000000000001,
+    "text": " Like you know Chandrayaan 3, it has gone to Chandrama."
+  },
+  {
+    "id": 38,
+    "start": 110.62,
+    "end": 111.72,
+    "text": " Now what are we doing there?"
+  },
+  {
+    "id": 39,
+    "start": 111.74000000000001,
+    "end": 115.06,
+    "text": " We are gathering things there."
+  },
+  {
+    "id": 40,
+    "start": 115.08000000000001,
+    "end": 117.4,
+    "text": " We are gathering sample data and sample things."
+  },
+  {
+    "id": 41,
+    "start": 117.4,
+    "end": 119.7,
+    "text": " And on the basis of that, prediction is also happening."
+  },
+  {
+    "id": 42,
+    "start": 119.72,
+    "end": 122.22,
+    "text": " We are checking the past and prediction."
+  },
+  {
+    "id": 43,
+    "start": 122.24000000000001,
+    "end": 123.74000000000001,
+    "text": " Talk about medicine."
+  },
+  {
+    "id": 44,
+    "start": 123.76,
+    "end": 125.44000000000001,
+    "text": " Talk about cyber security."
+  },
+  {
+    "id": 45,
+    "start": 125.46000000000001,
+    "end": 127.06,
+    "text": " Talk about fraud detection."
+  },
+  {
+    "id": 46,
+    "start": 127.08000000000001,
+    "end": 130.42000000000002,
+    "text": " Even all the maximum things that are going on at this time."
+  },
+  {
+    "id": 47,
+    "start": 130.44,
+    "end": 132.02,
+    "text": " Talk about image analysis."
+  },
+  {
+    "id": 48,
+    "start": 132.04000000000002,
+    "end": 134.64000000000001,
+    "text": " All the places are used a lot in your machine learning."
+  },
+  {
+    "id": 49,
+    "start": 134.66,
+    "end": 137.16,
+    "text": " Ensembler learning concept is being used a lot."
+  },
+  {
+    "id": 50,
+    "start": 137.18,
+    "end": 138.38,
+    "text": " What is the reason for this?"
+  },
+  {
+    "id": 51,
+    "start": 138.4,
+    "end": 142.18,
+    "text": " The most important reason is that prediction is more accurate."
+  },
+  {
+    "id": 52,
+    "start": 142.20000000000002,
+    "end": 145.38,
+    "text": " As compared to the traditional single methods."
+  },
+  {
+    "id": 53,
+    "start": 145.4,
+    "end": 146.78,
+    "text": " So this is the advantage."
+  },
+  {
+    "id": 54,
+    "start": 146.78,
+    "end": 149.14000000000001,
+    "text": " It uses multiple learning algorithms"
+  },
+  {
+    "id": 55,
+    "start": 149.16,
+    "end": 152.16,
+    "text": " to obtain better predictive performance."
+  },
+  {
+    "id": 56,
+    "start": 152.18,
+    "end": 155.08,
+    "text": " So you can understand this with a very simple example."
+  },
+  {
+    "id": 57,
+    "start": 155.1,
+    "end": 157.24,
+    "text": " Like I want to do classification."
+  },
+  {
+    "id": 58,
+    "start": 157.26,
+    "end": 158.76,
+    "text": " The same concept of yes or no."
+  },
+  {
+    "id": 59,
+    "start": 158.78,
+    "end": 160.54,
+    "text": " If I have a binary classifier."
+  },
+  {
+    "id": 60,
+    "start": 160.56,
+    "end": 164.04,
+    "text": " Then I have to check whether I should do this or not."
+  },
+  { "id": 61, "start": 164.06, "end": 165.72, "text": " So here what I gave." },
+  {
+    "id": 62,
+    "start": 165.74,
+    "end": 167.74,
+    "text": " I had a sample data set."
+  },
+  {
+    "id": 63,
+    "start": 167.76,
+    "end": 169.68,
+    "text": " Training data set which we call."
+  },
+  {
+    "id": 64,
+    "start": 169.7,
+    "end": 172.12,
+    "text": " In which we can say a lot of tuples."
+  },
+  {
+    "id": 65,
+    "start": 172.14,
+    "end": 173.58,
+    "text": " You can say instances."
+  },
+  { "id": 66, "start": 173.6, "end": 175.56, "text": " Whatever we did." },
+  {
+    "id": 67,
+    "start": 175.56,
+    "end": 179.94,
+    "text": " I gave the whole sample data to the KNN classifier."
+  },
+  {
+    "id": 68,
+    "start": 179.96,
+    "end": 181.4,
+    "text": " He gave me some output."
+  },
+  {
+    "id": 69,
+    "start": 181.42000000000002,
+    "end": 183.42000000000002,
+    "text": " I gave some output to the logistic."
+  },
+  {
+    "id": 70,
+    "start": 183.44,
+    "end": 184.94,
+    "text": " I gave some output to the random forest."
+  },
+  {
+    "id": 71,
+    "start": 184.96,
+    "end": 186.16,
+    "text": " I gave some output to the SEM."
+  },
+  {
+    "id": 72,
+    "start": 186.18,
+    "end": 187.68,
+    "text": " I gave some output to others."
+  },
+  {
+    "id": 73,
+    "start": 187.7,
+    "end": 190.14000000000001,
+    "text": " So here the simplest method is."
+  },
+  {
+    "id": 74,
+    "start": 190.16,
+    "end": 192.02,
+    "text": " If I don't do ensemble."
+  },
+  {
+    "id": 75,
+    "start": 192.04,
+    "end": 194.4,
+    "text": " Then okay, you can give it to someone."
+  },
+  {
+    "id": 76,
+    "start": 194.42000000000002,
+    "end": 196.54,
+    "text": " And get your output out."
+  },
+  { "id": 77, "start": 196.56, "end": 197.34, "text": " But." },
+  {
+    "id": 78,
+    "start": 197.36,
+    "end": 199.62,
+    "text": " Accuracy will have some problem."
+  },
+  {
+    "id": 79,
+    "start": 199.64000000000001,
+    "end": 202.16,
+    "text": " Because it is called weak learning."
+  },
+  {
+    "id": 80,
+    "start": 202.18,
+    "end": 204.76,
+    "text": " But if I want to make this thing strong."
+  },
+  { "id": 81, "start": 204.78, "end": 205.78, "text": " So what I can do." },
+  {
+    "id": 82,
+    "start": 205.79999999999998,
+    "end": 209.1,
+    "text": " That I give the same sample data to the multiple."
+  },
+  {
+    "id": 83,
+    "start": 209.12,
+    "end": 210.98,
+    "text": " And the output of them."
+  },
+  {
+    "id": 84,
+    "start": 211.0,
+    "end": 215.44,
+    "text": " After assembling all those outputs."
+  },
+  {
+    "id": 85,
+    "start": 215.45999999999998,
+    "end": 217.45999999999998,
+    "text": " Through voting I can check."
+  },
+  {
+    "id": 86,
+    "start": 217.48,
+    "end": 219.67999999999998,
+    "text": " Whose highest voting came."
+  },
+  { "id": 87, "start": 219.7, "end": 221.56, "text": " Means if he said yes." },
+  {
+    "id": 88,
+    "start": 221.57999999999998,
+    "end": 222.5,
+    "text": " He said no."
+  },
+  {
+    "id": 89,
+    "start": 222.51999999999998,
+    "end": 223.42,
+    "text": " He said yes."
+  },
+  { "id": 90, "start": 223.44, "end": 224.6, "text": " He said yes." },
+  {
+    "id": 91,
+    "start": 224.62,
+    "end": 227.79999999999998,
+    "text": " So here you can say that my yes is 3."
+  },
+  {
+    "id": 92,
+    "start": 227.82,
+    "end": 228.98,
+    "text": " So voting is more than j's."
+  },
+  {
+    "id": 93,
+    "start": 229.0,
+    "end": 231.39999999999998,
+    "text": " So this is the simple concept of the."
+  },
+  { "id": 94, "start": 231.42, "end": 232.38, "text": " Ensembling." },
+  {
+    "id": 95,
+    "start": 232.38,
+    "end": 235.48,
+    "text": " So that's why it is very popular today."
+  },
+  {
+    "id": 96,
+    "start": 235.5,
+    "end": 237.98,
+    "text": " It is being used extensively."
+  },
+  { "id": 97, "start": 238.0, "end": 239.0, "text": " Now here." },
+  {
+    "id": 98,
+    "start": 239.44,
+    "end": 240.85999999999999,
+    "text": " If you see somewhere."
+  },
+  {
+    "id": 99,
+    "start": 240.88,
+    "end": 243.54,
+    "text": " So let's ask about their techniques."
+  },
+  { "id": 100, "start": 243.56, "end": 244.84, "text": " That how are we?" },
+  {
+    "id": 101,
+    "start": 244.85999999999999,
+    "end": 245.85999999999999,
+    "text": " What are the types?"
+  },
+  {
+    "id": 102,
+    "start": 245.88,
+    "end": 248.04,
+    "text": " So I will explain to you one by one."
+  },
+  {
+    "id": 103,
+    "start": 248.06,
+    "end": 249.9,
+    "text": " As an example you can note."
+  },
+  {
+    "id": 104,
+    "start": 249.92,
+    "end": 251.44,
+    "text": " Bootstrap aggregating."
+  },
+  {
+    "id": 105,
+    "start": 251.46,
+    "end": 252.7,
+    "text": " Boosting is a method."
+  },
+  {
+    "id": 106,
+    "start": 252.72,
+    "end": 253.72,
+    "text": " Stacking is a method."
+  },
+  {
+    "id": 107,
+    "start": 253.74,
+    "end": 254.85999999999999,
+    "text": " Voting is a method."
+  },
+  {
+    "id": 108,
+    "start": 254.88,
+    "end": 257.48,
+    "text": " And how is its implementation?"
+  },
+  { "id": 109, "start": 257.5, "end": 258.6, "text": " Random forest." },
+  {
+    "id": 110,
+    "start": 258.62,
+    "end": 260.15999999999997,
+    "text": " Random forest is."
+  },
+  {
+    "id": 111,
+    "start": 260.18,
+    "end": 261.58,
+    "text": " Generally like decision tree."
+  },
+  {
+    "id": 112,
+    "start": 261.58,
+    "end": 263.28,
+    "text": " Decision tree classifications."
+  },
+  { "id": 113, "start": 263.3, "end": 264.3, "text": " Yes or no." },
+  {
+    "id": 114,
+    "start": 264.32,
+    "end": 265.62,
+    "text": " I got some binary output."
+  },
+  {
+    "id": 115,
+    "start": 265.64,
+    "end": 267.14,
+    "text": " That either this work will happen or not."
+  },
+  {
+    "id": 116,
+    "start": 267.15999999999997,
+    "end": 268.15999999999997,
+    "text": " But that is that."
+  },
+  { "id": 117, "start": 268.18, "end": 269.18, "text": " That single method." },
+  {
+    "id": 118,
+    "start": 269.2,
+    "end": 271.2,
+    "text": " That becomes a weak learner."
+  },
+  {
+    "id": 119,
+    "start": 271.21999999999997,
+    "end": 273.21999999999997,
+    "text": " When we have huge amount of data."
+  },
+  {
+    "id": 120,
+    "start": 273.24,
+    "end": 275.64,
+    "text": " And we have to accurate prediction more."
+  },
+  {
+    "id": 121,
+    "start": 275.65999999999997,
+    "end": 278.46,
+    "text": " So we have combined multiple decision tree."
+  },
+  {
+    "id": 122,
+    "start": 278.47999999999996,
+    "end": 279.28,
+    "text": " That has become."
+  },
+  {
+    "id": 123,
+    "start": 279.29999999999995,
+    "end": 280.59999999999997,
+    "text": " Random forest."
+  },
+  {
+    "id": 124,
+    "start": 280.62,
+    "end": 282.21999999999997,
+    "text": " So that random forest."
+  },
+  {
+    "id": 125,
+    "start": 282.24,
+    "end": 283.64,
+    "text": " Is actually implementation."
+  },
+  {
+    "id": 126,
+    "start": 283.65999999999997,
+    "end": 285.26,
+    "text": " Which actually uses."
+  },
+  { "id": 127, "start": 285.28, "end": 287.78, "text": " Ensembling concept." },
+  {
+    "id": 128,
+    "start": 287.79999999999995,
+    "end": 289.09999999999997,
+    "text": " So here data."
+  },
+  {
+    "id": 129,
+    "start": 289.12,
+    "end": 290.62,
+    "text": " As I give the simplest example."
+  },
+  {
+    "id": 130,
+    "start": 290.68,
+    "end": 291.98,
+    "text": " I will explain it separately."
+  },
+  { "id": 131, "start": 292.0, "end": 292.8, "text": " Bootstrap." },
+  { "id": 132, "start": 292.82, "end": 293.92, "text": " So what can you do?" },
+  {
+    "id": 133,
+    "start": 293.94,
+    "end": 296.54,
+    "text": " Like you have a huge amount of data."
+  },
+  {
+    "id": 134,
+    "start": 296.56,
+    "end": 298.16,
+    "text": " Now it has multiple instances."
+  },
+  { "id": 135, "start": 298.18, "end": 300.18, "text": " Like A, B, C, D, E." },
+  { "id": 136, "start": 301.0, "end": 301.7, "text": " F." },
+  { "id": 137, "start": 301.72, "end": 302.92, "text": " So what can you do?" },
+  {
+    "id": 138,
+    "start": 302.94,
+    "end": 306.14,
+    "text": " From that you can choose a random amount of data."
+  },
+  {
+    "id": 139,
+    "start": 306.16,
+    "end": 308.76,
+    "text": " Like you made one random data set."
+  },
+  {
+    "id": 140,
+    "start": 308.78000000000003,
+    "end": 310.28000000000003,
+    "text": " A, A, B, B."
+  },
+  { "id": 141, "start": 310.3, "end": 310.8, "text": " C." },
+  {
+    "id": 142,
+    "start": 310.82,
+    "end": 313.92,
+    "text": " You made one A, B, C, D, E."
+  },
+  {
+    "id": 143,
+    "start": 313.94,
+    "end": 316.54,
+    "text": " You made one A, B, B, C."
+  },
+  {
+    "id": 144,
+    "start": 316.56,
+    "end": 319.56,
+    "text": " You are creating random data set in this way."
+  },
+  {
+    "id": 145,
+    "start": 319.56,
+    "end": 323.46,
+    "text": " And you are giving that data set to multiple predictors."
+  },
+  {
+    "id": 146,
+    "start": 323.48,
+    "end": 324.78000000000003,
+    "text": " And then they will give output."
+  },
+  {
+    "id": 147,
+    "start": 324.8,
+    "end": 327.5,
+    "text": " And based on that output you can vote and check."
+  },
+  { "id": 148, "start": 327.52, "end": 328.82, "text": " So this data." },
+  {
+    "id": 149,
+    "start": 328.84,
+    "end": 332.54,
+    "text": " That you have to give the whole data as it is to multiple people."
+  },
+  { "id": 150, "start": 332.56, "end": 333.96, "text": " Or from that data." },
+  {
+    "id": 151,
+    "start": 333.98,
+    "end": 335.18,
+    "text": " By taking out a subset."
+  },
+  {
+    "id": 152,
+    "start": 335.2,
+    "end": 337.1,
+    "text": " By taking out a random subset."
+  },
+  {
+    "id": 153,
+    "start": 337.12,
+    "end": 338.52,
+    "text": " To give to different people."
+  },
+  {
+    "id": 154,
+    "start": 338.54,
+    "end": 340.54,
+    "text": " So we will do that further."
+  },
+  {
+    "id": 155,
+    "start": 340.56,
+    "end": 342.76,
+    "text": " In boosting, bootstrapping, stacking."
+  },
+  { "id": 156, "start": 342.78, "end": 343.38, "text": " And inside this." },
+  {
+    "id": 157,
+    "start": 343.4,
+    "end": 345.4,
+    "text": " So this is the simplest concept."
+  },
+  {
+    "id": 158,
+    "start": 345.42,
+    "end": 347.32,
+    "text": " Which I am giving you in real life example."
+  },
+  {
+    "id": 159,
+    "start": 347.34000000000003,
+    "end": 348.44,
+    "text": " Note this."
+  },
+  {
+    "id": 160,
+    "start": 348.46,
+    "end": 351.86,
+    "text": " Because all these things are linked to each other."
+  },
+  {
+    "id": 161,
+    "start": 351.88,
+    "end": 352.88,
+    "text": " So by doing this one by one."
+  },
+  {
+    "id": 162,
+    "start": 352.9,
+    "end": 355.6,
+    "text": " You will understand all these videos easily."
+  },
+  { "id": 163, "start": 355.62, "end": 356.12, "text": " Thank you." }
+]

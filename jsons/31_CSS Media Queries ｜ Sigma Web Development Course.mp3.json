@@ -1,0 +1,2280 @@
+{
+  "chunks": [
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.0,
+      "text": " there was a time when you were making a website for a client"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 3.0,
+      "end": 5.0,
+      "text": " and you had to tell the client specifically"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 5.0,
+      "end": 8.0,
+      "text": " that you have to make the website responsive"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 8.0,
+      "end": 11.0,
+      "text": " but today by default if you make a website"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 11.0,
+      "end": 13.0,
+      "text": " you have to make it responsive"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 13.0,
+      "end": 15.0,
+      "text": " this is the default setting"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 15.0,
+      "end": 18.0,
+      "text": " for responsiveness media query is the most important thing"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 18.0,
+      "end": 21.0,
+      "text": " for which you have to write some additional code"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 21.0,
+      "end": 23.0,
+      "text": " and your website which looks good on your desktop"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 23.0,
+      "end": 25.0,
+      "text": " will also adapt for mobile phones"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 25.0,
+      "end": 28.0,
+      "text": " to make your website look good on your mobile"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 28.0,
+      "end": 31.0,
+      "text": " so for this you have to use media queries"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 31.0,
+      "end": 34.0,
+      "text": " which are very simple and straightforward"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 34.0,
+      "end": 37.0,
+      "text": " in the comment section below, like the video"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 37.0,
+      "end": 39.0,
+      "text": " and do write sigma batch"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 39.0,
+      "end": 41.0,
+      "text": " I am always very excited"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 41.0,
+      "end": 43.0,
+      "text": " let's go to the computer stream"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 43.0,
+      "end": 45.0,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 53.0,
+      "end": 56.0,
+      "text": " so guys, to save time I have already opened my VS code"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 56.0,
+      "end": 59.0,
+      "text": " and I have already created a file named index.html"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 59.0,
+      "end": 62.0,
+      "text": " I have given a title to this page called CSS media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 65.0,
+      "text": " and here I will tell you what is media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 65.0,
+      "end": 68.0,
+      "text": " I will put a very strange style here"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 71.0,
+      "text": " and I will ask you to colour the background of the body red"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 71.0,
+      "end": 73.0,
+      "text": " and if you ask me to colour the background of the body red"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 73.0,
+      "end": 75.0,
+      "text": " I will do it"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 75.0,
+      "end": 77.0,
+      "text": " and in the div I will write"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 77.0,
+      "end": 79.0,
+      "text": " hey I am a red body guy"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 79.0,
+      "end": 81.0,
+      "text": " who am I a red body guy"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 81.0,
+      "end": 83.0,
+      "text": " I mean not red body, I mean this body is red"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 83.0,
+      "end": 85.0,
+      "text": " so this is the meaning of this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 85.0,
+      "end": 87.0,
+      "text": " if you have not accessed the sigma web development playlist"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 87.0,
+      "end": 89.0,
+      "text": " then you can also access the playlist"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 89.0,
+      "end": 91.0,
+      "text": " click here and do save"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 93.0,
+      "text": " and also access the github account"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 93.0,
+      "end": 95.0,
+      "text": " now see what we have to do"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 97.0,
+      "text": " we have to preview this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 99.0,
+      "text": " and after previewing it you will say"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 99.0,
+      "end": 101.0,
+      "text": " yes, what a time pass, the body has turned red"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 101.0,
+      "end": 103.0,
+      "text": " very good, applause"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 103.0,
+      "end": 105.0,
+      "text": " but what I have come to tell you today is"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 105.0,
+      "end": 107.0,
+      "text": " that you can change styles"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 107.0,
+      "end": 110.0,
+      "text": " on the basis of which device you are on"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 112.0,
+      "text": " I will tell you a little story"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 112.0,
+      "end": 114.0,
+      "text": " I will tell you a story like"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 114.0,
+      "end": 116.0,
+      "text": " grandfathers tell their grandchildren"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 116.0,
+      "end": 118.0,
+      "text": " that this used to happen in our time"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 120.0,
+      "text": " I don't know about my time but"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 122.0,
+      "text": " when CSS2 came then"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 122.0,
+      "end": 124.0,
+      "text": " a query named media was introduced"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 126.0,
+      "text": " and its purpose was only that"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 126.0,
+      "end": 128.0,
+      "text": " the media query used to tell"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 128.0,
+      "end": 130.0,
+      "text": " that if a person is accessing"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 132.0,
+      "text": " a website on another device"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 134.0,
+      "text": " then styles can be changed"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 134.0,
+      "end": 136.0,
+      "text": " it was only this purpose"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 138.0,
+      "text": " it was called media rule"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 140.0,
+      "text": " which was introduced in CSS2"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 142.0,
+      "text": " and media query was changed"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 144.0,
+      "text": " so in CSS2, how media rule used to work"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 144.0,
+      "end": 146.0,
+      "text": " forget about it"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 146.0,
+      "end": 148.0,
+      "text": " in CSS3, I will tell you how media query works"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 148.0,
+      "end": 150.0,
+      "text": " so in CSS3"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 150.0,
+      "end": 152.0,
+      "text": " what is the syntax of media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 152.0,
+      "end": 154.0,
+      "text": " that you first of all"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 154.0,
+      "end": 156.0,
+      "text": " write at the rate media"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 156.0,
+      "end": 158.0,
+      "text": " it means that"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 158.0,
+      "end": 160.0,
+      "text": " you are writing a media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 162.0,
+      "text": " now after this, which device do you want to write"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 162.0,
+      "end": 164.0,
+      "text": " media query on, you tell me"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 166.0,
+      "text": " and before that, a notia only comes"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 168.0,
+      "text": " that means I can write"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 168.0,
+      "end": 170.0,
+      "text": " screen, that means"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " only screen is applied"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 174.0,
+      "text": " so a typical syntax of media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 174.0,
+      "end": 176.0,
+      "text": " looks like this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 176.0,
+      "end": 178.0,
+      "text": " media, notia only, we write"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 178.0,
+      "end": 180.0,
+      "text": " either don't show this media type"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 180.0,
+      "end": 182.0,
+      "text": " or only if this is the media type"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 182.0,
+      "end": 184.0,
+      "text": " and after that we write some expressions"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 184.0,
+      "end": 186.0,
+      "text": " about which I will tell you"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 188.0,
+      "text": " and we write CSS code in it"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 190.0,
+      "text": " which will be applied when this thing is satisfied"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 190.0,
+      "end": 192.0,
+      "text": " now I will tell you"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " how you can use it"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " so here media is written"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 198.0,
+      "text": " in most of the cases we write only"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 198.0,
+      "end": 200.0,
+      "text": " because we want that media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " matches only when we are on screen"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " when media type is screen"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " and what are the media types"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " you can put all"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " then you can put print"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " which is viewable on the website"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " another media type is screen"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " which is most common in phone, laptop"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 218.0,
+      "text": " or your iPad"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " if you are showing it, it is screen"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 222.0,
+      "text": " another is speech devices"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 222.0,
+      "end": 224.0,
+      "text": " which are used for those who can't see"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 224.0,
+      "end": 226.0,
+      "text": " and here speech is added"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 226.0,
+      "end": 228.0,
+      "text": " if you want this CSS style to be applied"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 228.0,
+      "end": 230.0,
+      "text": " only when there is a speech device"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 230.0,
+      "end": 232.0,
+      "text": " then you write speech"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 232.0,
+      "end": 234.0,
+      "text": " but in most of the cases you write only screen"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 236.0,
+      "text": " and after that you write end"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 236.0,
+      "end": 238.0,
+      "text": " and a condition like this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 238.0,
+      "end": 240.0,
+      "text": " let's say I write max width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 240.0,
+      "end": 242.0,
+      "text": " should be 455 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 242.0,
+      "end": 244.0,
+      "text": " and let's say I want"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 244.0,
+      "end": 246.0,
+      "text": " if this happens, then make background color red"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 246.0,
+      "end": 248.0,
+      "text": " so I will write"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " body and in body"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 252.0,
+      "text": " I will write background color blue"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 254.0,
+      "text": " and make background color blue"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 256.0,
+      "text": " so if max width is 45 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 258.0,
+      "text": " then background color will be blue"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 258.0,
+      "end": 260.0,
+      "text": " so let me show you what it means"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 262.0,
+      "text": " I will make it smaller"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 264.0,
+      "text": " here it is showing width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 264.0,
+      "end": 266.0,
+      "text": " I will make it smaller"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 266.0,
+      "end": 268.0,
+      "text": " now you see"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 270.0,
+      "text": " if max width is 455 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 272.0,
+      "text": " then this CSS style will be applied"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 274.0,
+      "text": " if it is smaller than 455"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 276.0,
+      "text": " then this style will be applied"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 276.0,
+      "end": 278.0,
+      "text": " and if it is bigger than 455"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 278.0,
+      "end": 280.0,
+      "text": " then this style won't be applied"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 280.0,
+      "end": 282.0,
+      "text": " so this is how media query works"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 284.0,
+      "text": " and this is 90% media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 284.0,
+      "end": 286.0,
+      "text": " as I told you"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 288.0,
+      "text": " this is the syntax"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 290.0,
+      "text": " you will get this syntax"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 292.0,
+      "text": " in 90-95% of the cases"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 294.0,
+      "text": " media only, screen and max width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 296.0,
+      "text": " 455 or whatever"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 296.0,
+      "end": 298.0,
+      "text": " I can also give min width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 300.0,
+      "text": " if I give min width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 300.0,
+      "end": 302.0,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 302.0,
+      "end": 304.0,
+      "text": " if I give min width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 306.0,
+      "text": " then it will apply after"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " how many pixels I gave"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 310.0,
+      "text": " now you can see"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 312.0,
+      "text": " media query is enabled"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 312.0,
+      "end": 314.0,
+      "text": " because width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 314.0,
+      "end": 316.0,
+      "text": " is more than 455"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 318.0,
+      "text": " I will make it smaller"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 318.0,
+      "end": 320.0,
+      "text": " so media query is gone"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 320.0,
+      "end": 322.0,
+      "text": " it is not there"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " this CSS style won't be applied"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 326.0,
+      "text": " so media query is not visible"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 328.0,
+      "text": " as I will make it bigger"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 330.0,
+      "text": " it will say media query is activated"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 330.0,
+      "end": 332.0,
+      "text": " so these styles won't work"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 332.0,
+      "end": 334.0,
+      "text": " so to summarize"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 336.0,
+      "text": " media query is used"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 336.0,
+      "end": 338.0,
+      "text": " to make designs"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 338.0,
+      "end": 340.0,
+      "text": " for example, let's say I have two boxes"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 340.0,
+      "end": 342.0,
+      "text": " I will make two boxes here"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 342.0,
+      "end": 344.0,
+      "text": " and I will do div.box"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 344.0,
+      "end": 346.0,
+      "text": " and here I will do div.box"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 346.0,
+      "end": 348.0,
+      "text": " and I will put some more boxes"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 348.0,
+      "end": 350.0,
+      "text": " here in dot box"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 350.0,
+      "end": 352.0,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 352.0,
+      "end": 354.0,
+      "text": " I want to keep its width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 354.0,
+      "end": 356.0,
+      "text": " let us say 344 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 356.0,
+      "end": 358.0,
+      "text": " and I want to keep its height"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 358.0,
+      "end": 360.0,
+      "text": " let us say 344 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 360.0,
+      "end": 362.0,
+      "text": " by the way why did I choose 344"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 364.0,
+      "text": " for this example"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " I will tell you which is my"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 366.0,
+      "end": 368.0,
+      "text": " Isaac Newton's mind"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 368.0,
+      "end": 370.0,
+      "text": " which I used 344 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 370.0,
+      "end": 372.0,
+      "text": " why didn't I use 392"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 372.0,
+      "end": 374.0,
+      "text": " please tell me in the comment section"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 374.0,
+      "end": 376.0,
+      "text": " and you can see"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 376.0,
+      "end": 378.0,
+      "text": " till now I have only given widths"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 378.0,
+      "end": 380.0,
+      "text": " of the box"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 380.0,
+      "end": 382.0,
+      "text": " I will give background color"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 382.0,
+      "end": 384.0,
+      "text": " and I will give background color"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 384.0,
+      "end": 386.0,
+      "text": " let us say steel blue"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 386.0,
+      "end": 388.0,
+      "text": " you will see these boxes"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 388.0,
+      "end": 390.0,
+      "text": " I will also give padding and margin"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 390.0,
+      "end": 392.0,
+      "text": " so padding 2,3 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 392.0,
+      "end": 394.0,
+      "text": " margin 2,3 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 394.0,
+      "end": 396.0,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 396.0,
+      "end": 398.0,
+      "text": " after giving padding margin"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 398.0,
+      "end": 400.0,
+      "text": " it looks like this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 400.0,
+      "end": 402.0,
+      "text": " now let's say these boxes"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 402.0,
+      "end": 404.0,
+      "text": " according to which they look"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 404.0,
+      "end": 406.0,
+      "text": " these boxes on small screens"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 406.0,
+      "end": 408.0,
+      "text": " look like this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 408.0,
+      "end": 410.0,
+      "text": " let us say I want"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 410.0,
+      "end": 412.0,
+      "text": " this is a flexbox"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 412.0,
+      "end": 414.0,
+      "text": " I know I haven't told you flexbox"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 414.0,
+      "end": 416.0,
+      "text": " just I am flexing it"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 416.0,
+      "end": 418.0,
+      "text": " to give you an example"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 418.0,
+      "end": 420.0,
+      "text": " if you don't know what flexbox is"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 420.0,
+      "end": 422.0,
+      "text": " don't worry I will tell you"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 422.0,
+      "end": 424.0,
+      "text": " but just understand"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 424.0,
+      "end": 426.0,
+      "text": " display flex will make it"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 426.0,
+      "end": 428.0,
+      "text": " in this kind of container"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 428.0,
+      "end": 430.0,
+      "text": " now I will make it smaller"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 430.0,
+      "end": 432.0,
+      "text": " look they are getting smaller"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 432.0,
+      "end": 434.0,
+      "text": " so I can say"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 434.0,
+      "end": 436.0,
+      "text": " when I am making it smaller"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 436.0,
+      "end": 438.0,
+      "text": " let us say when this red break point is coming"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 438.0,
+      "end": 440.0,
+      "text": " 388 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 440.0,
+      "end": 442.0,
+      "text": " I will tell you to column the flex direction"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 442.0,
+      "end": 444.0,
+      "text": " this is just an example"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 444.0,
+      "end": 446.0,
+      "text": " this is not the best way to do this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 446.0,
+      "end": 448.0,
+      "text": " I will tell you"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 448.0,
+      "end": 450.0,
+      "text": " flex direction column"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 450.0,
+      "end": 452.0,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 452.0,
+      "end": 454.0,
+      "text": " if I make it smaller"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 454.0,
+      "end": 456.0,
+      "text": " I will make it"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 456.0,
+      "end": 458.0,
+      "text": " oops I have made a mistake"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 458.0,
+      "end": 460.0,
+      "text": " I will make it max width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 460.0,
+      "end": 462.0,
+      "text": " not min width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 462.0,
+      "end": 464.0,
+      "text": " I will not make it min width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 464.0,
+      "end": 466.0,
+      "text": " now you can see"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 466.0,
+      "end": 468.0,
+      "text": " it looks like this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 468.0,
+      "end": 470.0,
+      "text": " now as it is smaller"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 470.0,
+      "end": 472.0,
+      "text": " I can say"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 472.0,
+      "end": 474.0,
+      "text": " that these small devices"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 474.0,
+      "end": 476.0,
+      "text": " which I gave the number"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 476.0,
+      "end": 478.0,
+      "text": " 455 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 478.0,
+      "end": 480.0,
+      "text": " supply this CSS"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 480.0,
+      "end": 482.0,
+      "text": " now when you are"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 482.0,
+      "end": 484.0,
+      "text": " designing responsibly"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 484.0,
+      "end": 486.0,
+      "text": " you should understand the concept of break points"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 486.0,
+      "end": 488.0,
+      "text": " we break our website in 2-3 break points"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 488.0,
+      "end": 490.0,
+      "text": " we say that the phone devices"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 490.0,
+      "end": 492.0,
+      "text": " are below 455 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 492.0,
+      "end": 494.0,
+      "text": " this is an arbitrary number"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 494.0,
+      "end": 496.0,
+      "text": " you can take an approximation of this number"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 496.0,
+      "end": 498.0,
+      "text": " but I will tell you an example"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 498.0,
+      "end": 500.0,
+      "text": " the devices which are bigger than 455 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 500.0,
+      "end": 502.0,
+      "text": " let us say from 455 to 750"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 502.0,
+      "end": 504.0,
+      "text": " we will consider them as tablet"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 504.0,
+      "end": 506.0,
+      "text": " we will apply some other styles"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 506.0,
+      "end": 508.0,
+      "text": " in them"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 508.0,
+      "end": 510.0,
+      "text": " then the devices above"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 510.0,
+      "end": 512.0,
+      "text": " let us say up to 1080 pixels"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 512.0,
+      "end": 514.0,
+      "text": " we will say"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 514.0,
+      "end": 516.0,
+      "text": " 1920 or"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 516.0,
+      "end": 518.0,
+      "text": " whatever pixels are there"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 518.0,
+      "end": 520.0,
+      "text": " our widescreen"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 520.0,
+      "end": 522.0,
+      "text": " then there are some ultra wide monitors"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 522.0,
+      "end": 524.0,
+      "text": " which have a lot of width"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 524.0,
+      "end": 526.0,
+      "text": " in them also"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 526.0,
+      "end": 528.0,
+      "text": " we want to show our website in a different way"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 528.0,
+      "end": 530.0,
+      "text": " so we can decorate our website"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 530.0,
+      "end": 532.0,
+      "text": " through some media queries"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 532.0,
+      "end": 534.0,
+      "text": " we can decorate them through media queries"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 534.0,
+      "end": 536.0,
+      "text": " so I hope everyone understood media queries"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 536.0,
+      "end": 538.0,
+      "text": " now I will use media queries"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 538.0,
+      "end": 540.0,
+      "text": " when we will create projects"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 540.0,
+      "end": 542.0,
+      "text": " and I will use media queries a lot"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 542.0,
+      "end": 544.0,
+      "text": " whenever you are writing raw CSS"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 544.0,
+      "end": 546.0,
+      "text": " you will use media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 546.0,
+      "end": 548.0,
+      "text": " if you are using frameworks"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 548.0,
+      "end": 550.0,
+      "text": " then you will not use media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 550.0,
+      "end": 552.0,
+      "text": " because frameworks"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 552.0,
+      "end": 554.0,
+      "text": " like tailwind CSS"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 554.0,
+      "end": 556.0,
+      "text": " uses media queries behind the hood"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 556.0,
+      "end": 558.0,
+      "text": " bootstrap uses media query behind the hood"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 558.0,
+      "end": 560.0,
+      "text": " but we will write raw CSS"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 560.0,
+      "end": 562.0,
+      "text": " we will create projects in raw CSS"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 562.0,
+      "end": 564.0,
+      "text": " you will see"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 564.0,
+      "end": 566.0,
+      "text": " how I will use media queries"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 566.0,
+      "end": 568.0,
+      "text": " before going I want to show you one more thing"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 568.0,
+      "end": 570.0,
+      "text": " that there is a media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 570.0,
+      "end": 572.0,
+      "text": " which you use"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 572.0,
+      "end": 574.0,
+      "text": " I will write here and"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 574.0,
+      "end": 576.0,
+      "text": " and I will write orientation"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 576.0,
+      "end": 578.0,
+      "text": " orientation"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 578.0,
+      "end": 580.0,
+      "text": " I will say landscape"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 580.0,
+      "end": 582.0,
+      "text": " when orientation is our landscape"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 582.0,
+      "end": 584.0,
+      "text": " then suppose I want to do background color"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 584.0,
+      "end": 586.0,
+      "text": " purple"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 586.0,
+      "end": 588.0,
+      "text": " whose background color I want to do"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 588.0,
+      "end": 590.0,
+      "text": " suppose I want to do"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 590.0,
+      "end": 592.0,
+      "text": " color of body"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 592.0,
+      "end": 594.0,
+      "text": " purple"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 594.0,
+      "end": 596.0,
+      "text": " not background color"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 596.0,
+      "end": 598.0,
+      "text": " so I did purple of body"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 598.0,
+      "end": 600.0,
+      "text": " when I did purple"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 600.0,
+      "end": 602.0,
+      "text": " I didn't write anything"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 602.0,
+      "end": 604.0,
+      "text": " in fact I will add border"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 604.0,
+      "end": 606.0,
+      "text": " in body"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 606.0,
+      "end": 608.0,
+      "text": " 2 pixels solid purple"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 608.0,
+      "end": 610.0,
+      "text": " suppose I did this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 610.0,
+      "end": 612.0,
+      "text": " now you can see 2 pixels solid purple"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 612.0,
+      "end": 614.0,
+      "text": " here"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 614.0,
+      "end": 616.0,
+      "text": " you can see this when my orientation is"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 616.0,
+      "end": 618.0,
+      "text": " landscape but if my orientation is"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 618.0,
+      "end": 620.0,
+      "text": " portrait"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 620.0,
+      "end": 622.0,
+      "text": " portrait means"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 622.0,
+      "end": 624.0,
+      "text": " that"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 624.0,
+      "end": 626.0,
+      "text": " our height"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 626.0,
+      "end": 628.0,
+      "text": " is portrait"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 628.0,
+      "end": 630.0,
+      "text": " and if width is more than height"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 630.0,
+      "end": 632.0,
+      "text": " then it is landscape"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 632.0,
+      "end": 634.0,
+      "text": " so you can see this border"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 634.0,
+      "end": 636.0,
+      "text": " so you can do orientation, landscape or portrait"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 636.0,
+      "end": 638.0,
+      "text": " so I did portrait"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 638.0,
+      "end": 640.0,
+      "text": " so you can see this border"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 640.0,
+      "end": 642.0,
+      "text": " so you can see this border"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 642.0,
+      "end": 644.0,
+      "text": " so if you want your"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 644.0,
+      "end": 646.0,
+      "text": " portrait or landscape"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 646.0,
+      "end": 648.0,
+      "text": " to be enabled then you can use this"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 648.0,
+      "end": 650.0,
+      "text": " this media query is also very popular"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 650.0,
+      "end": 652.0,
+      "text": " but I am telling you again"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 652.0,
+      "end": 654.0,
+      "text": " most of the cases"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 654.0,
+      "end": 656.0,
+      "text": " you will find yourself using this kind of media query"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 656.0,
+      "end": 658.0,
+      "text": " with that said"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 658.0,
+      "end": 660.0,
+      "text": " if you haven't done playlist success yet"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 660.0,
+      "end": 662.0,
+      "text": " then I am coming to your house"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 662.0,
+      "end": 664.0,
+      "text": " so I will update the source code"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 664.0,
+      "end": 666.0,
+      "text": " you can access it, like the video"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 666.0,
+      "end": 668.0,
+      "text": " share the playlist, share the video"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 668.0,
+      "end": 670.0,
+      "text": " and name your village and your land"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 670.0,
+      "end": 672.0,
+      "text": " thank you so much guys for watching this video"
+    },
+    {
+      "tut_num": "31",
+      "title": "CSS Media Queries \uff5c Sigma Web Development Course",
+      "start": 672.0,
+      "end": 674.0,
+      "text": " I will see you next time"
+    }
+  ],
+  "text": " there was a time when you were making a website for a client and you had to tell the client specifically that you have to make the website responsive but today by default if you make a website you have to make it responsive this is the default setting for responsiveness media query is the most important thing for which you have to write some additional code and your website which looks good on your desktop will also adapt for mobile phones to make your website look good on your mobile so for this you have to use media queries which are very simple and straightforward in the comment section below, like the video and do write sigma batch I am always very excited let's go to the computer stream let's roll the intro so guys, to save time I have already opened my VS code and I have already created a file named index.html I have given a title to this page called CSS media query and here I will tell you what is media query I will put a very strange style here and I will ask you to colour the background of the body red and if you ask me to colour the background of the body red I will do it and in the div I will write hey I am a red body guy who am I a red body guy I mean not red body, I mean this body is red so this is the meaning of this if you have not accessed the sigma web development playlist then you can also access the playlist click here and do save and also access the github account now see what we have to do we have to preview this and after previewing it you will say yes, what a time pass, the body has turned red very good, applause but what I have come to tell you today is that you can change styles on the basis of which device you are on I will tell you a little story I will tell you a story like grandfathers tell their grandchildren that this used to happen in our time I don't know about my time but when CSS2 came then a query named media was introduced and its purpose was only that the media query used to tell that if a person is accessing a website on another device then styles can be changed it was only this purpose it was called media rule which was introduced in CSS2 and media query was changed so in CSS2, how media rule used to work forget about it in CSS3, I will tell you how media query works so in CSS3 what is the syntax of media query that you first of all write at the rate media it means that you are writing a media query now after this, which device do you want to write media query on, you tell me and before that, a notia only comes that means I can write screen, that means only screen is applied so a typical syntax of media query looks like this media, notia only, we write either don't show this media type or only if this is the media type and after that we write some expressions about which I will tell you and we write CSS code in it which will be applied when this thing is satisfied now I will tell you how you can use it so here media is written in most of the cases we write only because we want that media query matches only when we are on screen when media type is screen and what are the media types you can put all then you can put print which is viewable on the website another media type is screen which is most common in phone, laptop or your iPad if you are showing it, it is screen another is speech devices which are used for those who can't see and here speech is added if you want this CSS style to be applied only when there is a speech device then you write speech but in most of the cases you write only screen and after that you write end and a condition like this let's say I write max width should be 455 pixels and let's say I want if this happens, then make background color red so I will write body and in body I will write background color blue and make background color blue so if max width is 45 pixels then background color will be blue so let me show you what it means I will make it smaller here it is showing width I will make it smaller now you see if max width is 455 pixels then this CSS style will be applied if it is smaller than 455 then this style will be applied and if it is bigger than 455 then this style won't be applied so this is how media query works and this is 90% media query as I told you this is the syntax you will get this syntax in 90-95% of the cases media only, screen and max width 455 or whatever I can also give min width if I give min width then what will happen if I give min width then it will apply after how many pixels I gave now you can see media query is enabled because width is more than 455 I will make it smaller so media query is gone it is not there this CSS style won't be applied so media query is not visible as I will make it bigger it will say media query is activated so these styles won't work so to summarize media query is used to make designs for example, let's say I have two boxes I will make two boxes here and I will do div.box and here I will do div.box and I will put some more boxes here in dot box I will say I want to keep its width let us say 344 pixels and I want to keep its height let us say 344 pixels by the way why did I choose 344 for this example I will tell you which is my Isaac Newton's mind which I used 344 pixels why didn't I use 392 please tell me in the comment section and you can see till now I have only given widths of the box I will give background color and I will give background color let us say steel blue you will see these boxes I will also give padding and margin so padding 2,3 pixels margin 2,3 pixels so you can see after giving padding margin it looks like this now let's say these boxes according to which they look these boxes on small screens look like this let us say I want this is a flexbox I know I haven't told you flexbox just I am flexing it to give you an example if you don't know what flexbox is don't worry I will tell you but just understand display flex will make it in this kind of container now I will make it smaller look they are getting smaller so I can say when I am making it smaller let us say when this red break point is coming 388 pixels I will tell you to column the flex direction this is just an example this is not the best way to do this I will tell you flex direction column so what will happen if I make it smaller I will make it oops I have made a mistake I will make it max width not min width I will not make it min width now you can see it looks like this now as it is smaller I can say that these small devices which I gave the number 455 pixels supply this CSS now when you are designing responsibly you should understand the concept of break points we break our website in 2-3 break points we say that the phone devices are below 455 pixels this is an arbitrary number you can take an approximation of this number but I will tell you an example the devices which are bigger than 455 pixels let us say from 455 to 750 we will consider them as tablet we will apply some other styles in them then the devices above let us say up to 1080 pixels we will say 1920 or whatever pixels are there our widescreen then there are some ultra wide monitors which have a lot of width in them also we want to show our website in a different way so we can decorate our website through some media queries we can decorate them through media queries so I hope everyone understood media queries now I will use media queries when we will create projects and I will use media queries a lot whenever you are writing raw CSS you will use media query if you are using frameworks then you will not use media query because frameworks like tailwind CSS uses media queries behind the hood bootstrap uses media query behind the hood but we will write raw CSS we will create projects in raw CSS you will see how I will use media queries before going I want to show you one more thing that there is a media query which you use I will write here and and I will write orientation orientation I will say landscape when orientation is our landscape then suppose I want to do background color purple whose background color I want to do suppose I want to do color of body purple not background color so I did purple of body when I did purple I didn't write anything in fact I will add border in body 2 pixels solid purple suppose I did this now you can see 2 pixels solid purple here you can see this when my orientation is landscape but if my orientation is portrait portrait means that our height is portrait and if width is more than height then it is landscape so you can see this border so you can do orientation, landscape or portrait so I did portrait so you can see this border so you can see this border so if you want your portrait or landscape to be enabled then you can use this this media query is also very popular but I am telling you again most of the cases you will find yourself using this kind of media query with that said if you haven't done playlist success yet then I am coming to your house so I will update the source code you can access it, like the video share the playlist, share the video and name your village and your land thank you so much guys for watching this video I will see you next time"
+}

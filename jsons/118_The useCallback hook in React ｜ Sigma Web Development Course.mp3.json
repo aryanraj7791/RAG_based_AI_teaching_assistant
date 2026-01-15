@@ -1,0 +1,2735 @@
+{
+  "chunks": [
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.46,
+      "text": " in today's video we will see why and how to use the use callback hook"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 4.46,
+      "end": 8.3,
+      "text": " do like this video and do write your reactop in the comment section"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 8.3,
+      "end": 9.72,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 9.72,
+      "end": 11.72,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 19.72,
+      "end": 21.72,
+      "text": " so guys, I will create a new vtab"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 21.72,
+      "end": 27.14,
+      "text": " and here I will simply run the npm create read vtab latest command"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 27.14,
+      "end": 30.94,
+      "text": " and here I will create an empty folder named 118"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 30.94,
+      "end": 36.14,
+      "text": " I will write react, javascript and npm i here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 36.14,
+      "end": 38.14,
+      "text": " so that all the packages are installed"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 38.14,
+      "end": 40.14,
+      "text": " and I will run my server after this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 40.14,
+      "end": 44.14,
+      "text": " but before that I want to show you that this is a very simple counter application"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 44.14,
+      "end": 46.14,
+      "text": " if you have worked with wheat then you must know about it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 46.14,
+      "end": 50.14,
+      "text": " and if you are following sigma course then you must know about it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 50.14,
+      "end": 51.14,
+      "text": " we are doing this in every video"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 51.14,
+      "end": 53.14,
+      "text": " but let's start the server"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 53.14,
+      "end": 59.14,
+      "text": " and here we have npm run dev and a very simple counter application"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 59.14,
+      "end": 61.14,
+      "text": " no surprises there"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 61.14,
+      "end": 63.14,
+      "text": " what happens in use callback?"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 63.14,
+      "end": 65.14,
+      "text": " let's say I have created a component"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 65.14,
+      "end": 67.14,
+      "text": " let me show you"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 67.14,
+      "end": 69.14,
+      "text": " let's say I have created a component in src"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 69.14,
+      "end": 71.14,
+      "text": " so I will create a folder"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 71.14,
+      "end": 73.14,
+      "text": " component slash let's say I have created navbar"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 73.14,
+      "end": 77.14,
+      "text": " navbar.jsx"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 77.14,
+      "end": 80.14,
+      "text": " rafce and ima"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 80.14,
+      "end": 82.14,
+      "text": " and here I will write"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 82.14,
+      "end": 84.14,
+      "text": " adjective navbar"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 84.14,
+      "end": 86.14,
+      "text": " here I am saying"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 86.14,
+      "end": 88.14,
+      "text": " I am an adjective navbar"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 88.14,
+      "end": 92.14,
+      "text": " and here I am receiving an adjective as a prop"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 92.14,
+      "end": 96.14,
+      "text": " I will import navbar in my app.jsx first"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 96.14,
+      "end": 98.14,
+      "text": " and then I will use navbar"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 98.14,
+      "end": 100.14,
+      "text": " now see what I am doing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 100.14,
+      "end": 102.14,
+      "text": " I will use navbar"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 102.14,
+      "end": 104.14,
+      "text": " and here I will simply say"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 104.14,
+      "end": 106.14,
+      "text": " adjective is equal to hey"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 106.14,
+      "end": 108.14,
+      "text": " or I will just say good"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 108.14,
+      "end": 110.14,
+      "text": " so now you can see that I am a good navbar"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 110.14,
+      "end": 112.14,
+      "text": " I am doing this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 112.14,
+      "end": 114.14,
+      "text": " it doesn't matter"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 114.14,
+      "end": 116.14,
+      "text": " I am a good navbar"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 116.14,
+      "end": 118.14,
+      "text": " now let's say I want the value of adjective to be a state"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 118.14,
+      "end": 120.14,
+      "text": " so I will say use state snippet"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 120.14,
+      "end": 122.14,
+      "text": " set adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 122.14,
+      "end": 124.14,
+      "text": " is equal to use state"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 124.14,
+      "end": 126.14,
+      "text": " initial value is its good"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 126.14,
+      "end": 128.14,
+      "text": " I gave initial value to good"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 128.14,
+      "end": 130.14,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 130.14,
+      "end": 132.14,
+      "text": " I will create another function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 132.14,
+      "end": 134.14,
+      "text": " and I will write"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 134.14,
+      "end": 136.14,
+      "text": " change adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 136.14,
+      "end": 138.14,
+      "text": " this is a very basic function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 138.14,
+      "end": 140.14,
+      "text": " which will change the adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 140.14,
+      "end": 142.14,
+      "text": " and here it will return"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 142.14,
+      "end": 144.14,
+      "text": " what will it return"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 144.14,
+      "end": 146.14,
+      "text": " suppose it returns another"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 146.14,
+      "end": 148.14,
+      "text": " suppose it returns another"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 148.14,
+      "end": 150.14,
+      "text": " now what I am doing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 150.14,
+      "end": 152.14,
+      "text": " suppose I am giving this function again"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 152.14,
+      "end": 154.14,
+      "text": " I am saying"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 154.14,
+      "end": 156.14,
+      "text": " get adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 156.14,
+      "end": 158.14,
+      "text": " I will do one thing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 158.14,
+      "end": 160.14,
+      "text": " I will keep get adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 160.14,
+      "end": 162.14,
+      "text": " get adjective is equal to"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 162.14,
+      "end": 164.14,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 164.14,
+      "end": 166.14,
+      "text": " get adjective is equal to"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 166.14,
+      "end": 168.14,
+      "text": " get adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 168.14,
+      "end": 170.14,
+      "text": " so what I am doing is"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 170.14,
+      "end": 172.14,
+      "text": " I will put a console lock"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 172.14,
+      "end": 174.14,
+      "text": " and I will say"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 174.14,
+      "end": 176.14,
+      "text": " navbar is rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 176.14,
+      "end": 178.14,
+      "text": " it was very simple"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 178.14,
+      "end": 180.14,
+      "text": " I put a console lock"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 180.14,
+      "end": 182.14,
+      "text": " so as I am reloading this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 182.14,
+      "end": 184.14,
+      "text": " I will reload this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 184.14,
+      "end": 186.14,
+      "text": " navbar is rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 186.14,
+      "end": 188.14,
+      "text": " I am in strict mode"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 188.14,
+      "end": 190.14,
+      "text": " I can remove strict mode if I want"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 190.14,
+      "end": 192.14,
+      "text": " if you are confused you can remove this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 192.14,
+      "end": 194.14,
+      "text": " just sing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 194.14,
+      "end": 196.14,
+      "text": " you can remove it once"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 196.14,
+      "end": 198.14,
+      "text": " but it will only come in development"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 198.14,
+      "end": 200.14,
+      "text": " so this problem will not create for you"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 200.14,
+      "end": 202.14,
+      "text": " so I will show you the console"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 202.14,
+      "end": 204.14,
+      "text": " here navbar is rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 204.14,
+      "end": 206.14,
+      "text": " twice"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 206.14,
+      "end": 208.14,
+      "text": " so I will do one thing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 208.14,
+      "end": 210.14,
+      "text": " why not"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 210.14,
+      "end": 212.14,
+      "text": " I will take this to the side"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 212.14,
+      "end": 214.14,
+      "text": " and how I will do that"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 214.14,
+      "end": 216.14,
+      "text": " so navbar is rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 216.14,
+      "end": 218.14,
+      "text": " I can see it here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 218.14,
+      "end": 220.14,
+      "text": " I will refresh this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 220.14,
+      "end": 222.14,
+      "text": " so now"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 222.14,
+      "end": 224.14,
+      "text": " whenever I am doing this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 224.14,
+      "end": 226.14,
+      "text": " navbar is rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 226.14,
+      "end": 228.14,
+      "text": " because when state changes"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 228.14,
+      "end": 230.14,
+      "text": " component is rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 230.14,
+      "end": 232.14,
+      "text": " so for that you can import"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 232.14,
+      "end": 234.14,
+      "text": " memo from react"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 234.14,
+      "end": 236.14,
+      "text": " if you do this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 236.14,
+      "end": 238.14,
+      "text": " then whenever"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 238.14,
+      "end": 240.14,
+      "text": " your props will change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 240.14,
+      "end": 242.14,
+      "text": " it will render"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 242.14,
+      "end": 244.14,
+      "text": " now for once"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 244.14,
+      "end": 246.14,
+      "text": " I will remove get adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 246.14,
+      "end": 248.14,
+      "text": " I am passing adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 248.14,
+      "end": 250.14,
+      "text": " here navbar is passing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 250.14,
+      "end": 252.14,
+      "text": " if I refresh this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 252.14,
+      "end": 254.14,
+      "text": " if I increase count"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 254.14,
+      "end": 256.14,
+      "text": " navbar is only rendered once"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 256.14,
+      "end": 258.14,
+      "text": " why?"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 258.14,
+      "end": 260.14,
+      "text": " thanks to memo"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 260.14,
+      "end": 262.14,
+      "text": " when props changes"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 262.14,
+      "end": 264.14,
+      "text": " it will be rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 264.14,
+      "end": 266.14,
+      "text": " even if your app.jsx is also rendering"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 266.14,
+      "end": 268.14,
+      "text": " it will be like this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 268.14,
+      "end": 270.14,
+      "text": " it will be like this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 270.14,
+      "end": 272.14,
+      "text": " because it does not need to change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 272.14,
+      "end": 274.14,
+      "text": " when props are not changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 274.14,
+      "end": 276.14,
+      "text": " so this thing will react for you"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 276.14,
+      "end": 278.14,
+      "text": " now suppose I have given get adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 278.14,
+      "end": 280.14,
+      "text": " and I will say"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 280.14,
+      "end": 282.14,
+      "text": " get adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 282.14,
+      "end": 284.14,
+      "text": " and I will say"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 284.14,
+      "end": 286.14,
+      "text": " I will make a button"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 286.14,
+      "end": 288.14,
+      "text": " and on click"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 288.14,
+      "end": 290.14,
+      "text": " what I am doing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 290.14,
+      "end": 292.14,
+      "text": " suppose I am calling get adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 292.14,
+      "end": 294.14,
+      "text": " suppose I am doing something like this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 294.14,
+      "end": 296.14,
+      "text": " so"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 296.14,
+      "end": 298.14,
+      "text": " here you see"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 298.14,
+      "end": 300.14,
+      "text": " if I refresh this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 300.14,
+      "end": 302.14,
+      "text": " and I do this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 302.14,
+      "end": 304.14,
+      "text": " it is rendered again and again"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 304.14,
+      "end": 306.14,
+      "text": " why is it rendering?"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 306.14,
+      "end": 308.14,
+      "text": " it is rendering"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 308.14,
+      "end": 310.14,
+      "text": " because whenever the whole component app"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 310.14,
+      "end": 312.14,
+      "text": " is rendering"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 312.14,
+      "end": 314.14,
+      "text": " then what will happen?"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 314.14,
+      "end": 316.14,
+      "text": " that this function will change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 316.14,
+      "end": 318.14,
+      "text": " now you will say it will change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 318.14,
+      "end": 320.14,
+      "text": " but it is like this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 320.14,
+      "end": 322.14,
+      "text": " why will it change?"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 322.14,
+      "end": 324.14,
+      "text": " it is returning, why will it change?"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 324.14,
+      "end": 326.14,
+      "text": " and if we click on this button"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 326.14,
+      "end": 328.14,
+      "text": " I will give some text in this button"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 328.14,
+      "end": 330.14,
+      "text": " suppose I will give change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 330.14,
+      "end": 332.14,
+      "text": " I will give change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 332.14,
+      "end": 334.14,
+      "text": " so if we click on this button"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 334.14,
+      "end": 336.14,
+      "text": " and we give text"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 336.14,
+      "end": 338.14,
+      "text": " it should have changed"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 338.14,
+      "end": 340.14,
+      "text": " but why it did not change?"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 340.14,
+      "end": 342.14,
+      "text": " because I have done return another"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 342.14,
+      "end": 344.14,
+      "text": " I have not set adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 344.14,
+      "end": 346.14,
+      "text": " but that's fine"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 346.14,
+      "end": 348.14,
+      "text": " why not set adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 348.14,
+      "end": 350.14,
+      "text": " set adjective another"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 350.14,
+      "end": 352.14,
+      "text": " or simply return another"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 352.14,
+      "end": 354.14,
+      "text": " so there is no problem"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 354.14,
+      "end": 356.14,
+      "text": " so if I"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 356.14,
+      "end": 358.14,
+      "text": " pass set adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 358.14,
+      "end": 360.14,
+      "text": " but I am not doing anything with it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 360.14,
+      "end": 362.14,
+      "text": " let's keep it simple"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 362.14,
+      "end": 364.14,
+      "text": " the question is"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 364.14,
+      "end": 366.14,
+      "text": " when the function did not change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 366.14,
+      "end": 368.14,
+      "text": " then"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 368.14,
+      "end": 370.14,
+      "text": " why is it being rendered again and again"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 370.14,
+      "end": 372.14,
+      "text": " is the memo not working?"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 372.14,
+      "end": 374.14,
+      "text": " no it is not"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 374.14,
+      "end": 376.14,
+      "text": " let me tell you what is happening here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 376.14,
+      "end": 378.14,
+      "text": " here the function getAdjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 378.14,
+      "end": 380.14,
+      "text": " when app component is being re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 380.14,
+      "end": 382.14,
+      "text": " then this function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 382.14,
+      "end": 384.14,
+      "text": " changes itself"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 384.14,
+      "end": 386.14,
+      "text": " in JavaScript if you write this function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 386.14,
+      "end": 388.14,
+      "text": " suppose you say getAdjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 388.14,
+      "end": 390.14,
+      "text": " is equal to function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 390.14,
+      "end": 392.14,
+      "text": " let me show you"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 392.14,
+      "end": 394.14,
+      "text": " I said getAdjective is this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 394.14,
+      "end": 396.14,
+      "text": " and getAdjective is 2"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 396.14,
+      "end": 398.14,
+      "text": " so if you say"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 398.14,
+      "end": 400.14,
+      "text": " getAdjective equals to"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 400.14,
+      "end": 402.14,
+      "text": " equals to equals to getAdjective2"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 402.14,
+      "end": 404.14,
+      "text": " oops I said getAdjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 404.14,
+      "end": 406.14,
+      "text": " if you say getAdjective2"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 406.14,
+      "end": 408.14,
+      "text": " then it will give you false"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 408.14,
+      "end": 410.14,
+      "text": " so if you write"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 410.14,
+      "end": 412.14,
+      "text": " same function in JavaScript"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 412.14,
+      "end": 414.14,
+      "text": " then it will not be equal"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 414.14,
+      "end": 416.14,
+      "text": " which means if app.jsx is"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 416.14,
+      "end": 418.14,
+      "text": " running then this function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 418.14,
+      "end": 420.14,
+      "text": " will change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 420.14,
+      "end": 422.14,
+      "text": " which means navbar will think"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 422.14,
+      "end": 424.14,
+      "text": " that the prop has changed"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 424.14,
+      "end": 426.14,
+      "text": " which means it will be re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 426.14,
+      "end": 428.14,
+      "text": " how to stop it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 428.14,
+      "end": 430.14,
+      "text": " can I freeze it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 430.14,
+      "end": 432.14,
+      "text": " can I say something like"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 432.14,
+      "end": 434.14,
+      "text": " my getAdjective function is same"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 434.14,
+      "end": 436.14,
+      "text": " in every re-render"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 436.14,
+      "end": 438.14,
+      "text": " please don't change it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 438.14,
+      "end": 440.14,
+      "text": " so here useCallback is not working"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 440.14,
+      "end": 442.14,
+      "text": " React understands"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 442.14,
+      "end": 444.14,
+      "text": " the useCallback language"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 444.14,
+      "end": 446.14,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 446.14,
+      "end": 448.14,
+      "text": " you can cut this function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 448.14,
+      "end": 450.14,
+      "text": " and write useCallbackSnippet"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 450.14,
+      "end": 452.14,
+      "text": " and here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 452.14,
+      "end": 454.14,
+      "text": " you can leave the dependency array empty"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 454.14,
+      "end": 456.14,
+      "text": " and here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 456.14,
+      "end": 458.14,
+      "text": " you can give function as it is"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 458.14,
+      "end": 460.14,
+      "text": " so what I did"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 460.14,
+      "end": 462.14,
+      "text": " I gave function as it is"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 462.14,
+      "end": 464.14,
+      "text": " and I left the dependency array empty"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 464.14,
+      "end": 466.14,
+      "text": " and now you can see"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 466.14,
+      "end": 468.14,
+      "text": " when I refresh"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 468.14,
+      "end": 470.14,
+      "text": " when I click here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 470.14,
+      "end": 472.14,
+      "text": " it is not re-rendering"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 472.14,
+      "end": 474.14,
+      "text": " and this is happening because"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 474.14,
+      "end": 476.14,
+      "text": " this function has been freeze"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 476.14,
+      "end": 478.14,
+      "text": " what does it mean"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 478.14,
+      "end": 480.14,
+      "text": " when app.jsx is"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 480.14,
+      "end": 482.14,
+      "text": " re-rendering"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 482.14,
+      "end": 484.14,
+      "text": " then this function getAdjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 484.14,
+      "end": 486.14,
+      "text": " has been freeze"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 486.14,
+      "end": 488.14,
+      "text": " which means"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 488.14,
+      "end": 490.14,
+      "text": " this function will not be re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 490.14,
+      "end": 492.14,
+      "text": " ideally if you don't use useCallback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 492.14,
+      "end": 494.14,
+      "text": " then getAdjective is equal to"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 494.14,
+      "end": 496.14,
+      "text": " another function because"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 496.14,
+      "end": 498.14,
+      "text": " the whole function is re-rendering"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 498.14,
+      "end": 500.14,
+      "text": " when everything will be re-initialized"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 500.14,
+      "end": 502.14,
+      "text": " then getAdjective will change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 502.14,
+      "end": 504.14,
+      "text": " which means navbar will think"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 504.14,
+      "end": 506.14,
+      "text": " that getAdjective prop has been changed"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 506.14,
+      "end": 508.14,
+      "text": " and memo will think that"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 508.14,
+      "end": 510.14,
+      "text": " it is a new prop so it will re-render"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 510.14,
+      "end": 512.14,
+      "text": " so what happens here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 512.14,
+      "end": 514.14,
+      "text": " useCallback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 514.14,
+      "end": 516.14,
+      "text": " freezes your function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 516.14,
+      "end": 518.14,
+      "text": " so this will freeze"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 518.14,
+      "end": 520.14,
+      "text": " now should we always"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 520.14,
+      "end": 522.14,
+      "text": " freeze functions"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 522.14,
+      "end": 524.14,
+      "text": " no, if something is constant"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 524.14,
+      "end": 526.14,
+      "text": " then you can freeze it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 526.14,
+      "end": 528.14,
+      "text": " now suppose here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 528.14,
+      "end": 530.14,
+      "text": " I am doing another plus count"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 530.14,
+      "end": 532.14,
+      "text": " and I am saying"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 532.14,
+      "end": 534.14,
+      "text": " return another plus count"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 534.14,
+      "end": 536.14,
+      "text": " so this function is changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 536.14,
+      "end": 538.14,
+      "text": " so what I should do here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 538.14,
+      "end": 540.14,
+      "text": " here I have"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 540.14,
+      "end": 542.14,
+      "text": " getAdjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 542.14,
+      "end": 544.14,
+      "text": " and if I don't do that"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 544.14,
+      "end": 546.14,
+      "text": " then what getAdjective is doing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 546.14,
+      "end": 548.14,
+      "text": " it is returning value"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 548.14,
+      "end": 550.14,
+      "text": " if I put it here instead of change"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 550.14,
+      "end": 552.14,
+      "text": " then obviously it is javascript"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 552.14,
+      "end": 554.14,
+      "text": " so you see"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 554.14,
+      "end": 556.14,
+      "text": " when this component will be re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 556.14,
+      "end": 558.14,
+      "text": " then getAdjective will be another 0"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 558.14,
+      "end": 560.14,
+      "text": " then another 1"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 560.14,
+      "end": 562.14,
+      "text": " then another 2, another 3"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 562.14,
+      "end": 564.14,
+      "text": " but I have used useCallback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 564.14,
+      "end": 566.14,
+      "text": " so it won't be like this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 566.14,
+      "end": 568.14,
+      "text": " so let's see what happens without useCallback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 568.14,
+      "end": 570.14,
+      "text": " so I will comment out this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 570.14,
+      "end": 572.14,
+      "text": " and copy this and show you"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 572.14,
+      "end": 574.14,
+      "text": " what happens without useCallback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 574.14,
+      "end": 576.14,
+      "text": " so I will write above"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 576.14,
+      "end": 578.14,
+      "text": " so what happens without useCallback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 578.14,
+      "end": 580.14,
+      "text": " and this example will explain you"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 580.14,
+      "end": 582.14,
+      "text": " I will remove useCallback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 582.14,
+      "end": 584.14,
+      "text": " I am simply making a function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 584.14,
+      "end": 586.14,
+      "text": " so what happens"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 586.14,
+      "end": 588.14,
+      "text": " when I do this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 588.14,
+      "end": 590.14,
+      "text": " then another 1, another 2, 3, 4"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 590.14,
+      "end": 592.14,
+      "text": " because function is changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 592.14,
+      "end": 594.14,
+      "text": " navbar is being re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 594.14,
+      "end": 596.14,
+      "text": " and because navbar is being re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 596.14,
+      "end": 598.14,
+      "text": " so this function is also changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 598.14,
+      "end": 600.14,
+      "text": " actually function is changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 600.14,
+      "end": 602.14,
+      "text": " that's why navbar is being re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 602.14,
+      "end": 604.14,
+      "text": " so this prop"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 604.14,
+      "end": 606.14,
+      "text": " getAdjective is a prop"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 606.14,
+      "end": 608.14,
+      "text": " in navbar"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 608.14,
+      "end": 610.14,
+      "text": " so it is changing because of count"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 610.14,
+      "end": 612.14,
+      "text": " so what is happening here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 612.14,
+      "end": 614.14,
+      "text": " so if I comment out this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 614.14,
+      "end": 616.14,
+      "text": " and use useCallback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 616.14,
+      "end": 618.14,
+      "text": " then what happens"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 618.14,
+      "end": 620.14,
+      "text": " I am basically saying that"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 620.14,
+      "end": 622.14,
+      "text": " when this app is re-rendered for the first time"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 622.14,
+      "end": 624.14,
+      "text": " then I will say let this function stay like this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 624.14,
+      "end": 626.14,
+      "text": " don't change it on next re-render"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 626.14,
+      "end": 628.14,
+      "text": " what I am saying is don't change it on next re-render"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 628.14,
+      "end": 630.14,
+      "text": " let this function stay like this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 630.14,
+      "end": 632.14,
+      "text": " so react will say let another 0 stay"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 632.14,
+      "end": 634.14,
+      "text": " yes I will say let another 0 stay"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 634.14,
+      "end": 636.14,
+      "text": " react will say count is changing, see"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 636.14,
+      "end": 638.14,
+      "text": " I will say yes, let it stay"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 638.14,
+      "end": 640.14,
+      "text": " so I basically said this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 640.14,
+      "end": 642.14,
+      "text": " so this function is changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 642.14,
+      "end": 644.14,
+      "text": " so I will increase it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 644.14,
+      "end": 646.14,
+      "text": " navbar will not be re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 646.14,
+      "end": 648.14,
+      "text": " because I have freezed this function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 648.14,
+      "end": 650.14,
+      "text": " so like you saw in the video"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 650.14,
+      "end": 652.14,
+      "text": " or you might not have seen"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 652.14,
+      "end": 654.14,
+      "text": " I made a video on useMemo"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 654.14,
+      "end": 656.14,
+      "text": " so like newsMemo memos variables"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 656.14,
+      "end": 658.14,
+      "text": " it memos the function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 658.14,
+      "end": 660.14,
+      "text": " so here"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 660.14,
+      "end": 662.14,
+      "text": " if I do something like this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 662.14,
+      "end": 664.14,
+      "text": " then it is not getting updated"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 664.14,
+      "end": 666.14,
+      "text": " now suppose I want"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 666.14,
+      "end": 668.14,
+      "text": " when count changes"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 668.14,
+      "end": 670.14,
+      "text": " then I will say don't do anything"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 670.14,
+      "end": 672.14,
+      "text": " so you will say"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 672.14,
+      "end": 674.14,
+      "text": " ok there is nothing else in my app"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 674.14,
+      "end": 676.14,
+      "text": " but suppose there are 3-4 more states"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 676.14,
+      "end": 678.14,
+      "text": " in my app"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 678.14,
+      "end": 680.14,
+      "text": " so if I want"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 680.14,
+      "end": 682.14,
+      "text": " see count 2 is changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 682.14,
+      "end": 684.14,
+      "text": " then don't do it but when count is changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 684.14,
+      "end": 686.14,
+      "text": " then please change it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 686.14,
+      "end": 688.14,
+      "text": " so I will put count in dependency"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 688.14,
+      "end": 690.14,
+      "text": " so basically I am saying"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 690.14,
+      "end": 692.14,
+      "text": " freeze this function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 692.14,
+      "end": 694.14,
+      "text": " but only until this count changes"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 694.14,
+      "end": 696.14,
+      "text": " and we can add more values in dependency array"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 696.14,
+      "end": 698.14,
+      "text": " so I am saying"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 698.14,
+      "end": 700.14,
+      "text": " until count changes"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 700.14,
+      "end": 702.14,
+      "text": " you can lock this function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 702.14,
+      "end": 704.14,
+      "text": " and freeze it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 704.14,
+      "end": 706.14,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 706.14,
+      "end": 708.14,
+      "text": " so with that said"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 708.14,
+      "end": 710.14,
+      "text": " let's check it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 710.14,
+      "end": 712.14,
+      "text": " see it is working"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 712.14,
+      "end": 714.14,
+      "text": " see it is working"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 714.14,
+      "end": 716.14,
+      "text": " why? because my count is changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 716.14,
+      "end": 718.14,
+      "text": " so my function is changing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 718.14,
+      "end": 720.14,
+      "text": " so even after use callback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 720.14,
+      "end": 722.14,
+      "text": " my function is changing on every re-render"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 722.14,
+      "end": 724.14,
+      "text": " because I have said"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 724.14,
+      "end": 726.14,
+      "text": " when count changes"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 726.14,
+      "end": 728.14,
+      "text": " then I will give new get adjective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 728.14,
+      "end": 730.14,
+      "text": " and if I am not using use callback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 730.14,
+      "end": 732.14,
+      "text": " then I am getting a new function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 732.14,
+      "end": 734.14,
+      "text": " because of which my app is not getting re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 734.14,
+      "end": 736.14,
+      "text": " because I have used memo in this"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 736.14,
+      "end": 738.14,
+      "text": " memo means"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 738.14,
+      "end": 740.14,
+      "text": " if there are new props then get re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 740.14,
+      "end": 742.14,
+      "text": " and if there are old props then don't do it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 742.14,
+      "end": 744.14,
+      "text": " so basically this is it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 744.14,
+      "end": 746.14,
+      "text": " and if I don't use memo"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 746.14,
+      "end": 748.14,
+      "text": " then whenever this app component gets re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 748.14,
+      "end": 750.14,
+      "text": " it will also get re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 750.14,
+      "end": 752.14,
+      "text": " so I hope you understood"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 752.14,
+      "end": 754.14,
+      "text": " this is not a function"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 754.14,
+      "end": 756.14,
+      "text": " which you will use as much as"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 756.14,
+      "end": 758.14,
+      "text": " use effect or use state"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 758.14,
+      "end": 760.14,
+      "text": " but this is something worth knowing"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 760.14,
+      "end": 762.14,
+      "text": " specially when you want to make your apps"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 762.14,
+      "end": 764.14,
+      "text": " very efficient"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 764.14,
+      "end": 766.14,
+      "text": " you are writing an app"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 766.14,
+      "end": 768.14,
+      "text": " in which you need efficiency"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 768.14,
+      "end": 770.14,
+      "text": " suppose your function is"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 770.14,
+      "end": 772.14,
+      "text": " working very compute intensive"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 772.14,
+      "end": 774.14,
+      "text": " then you won't want your component"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 774.14,
+      "end": 776.14,
+      "text": " to get re-rendered"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 776.14,
+      "end": 778.14,
+      "text": " or you are doing something in this component"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 778.14,
+      "end": 780.14,
+      "text": " which is very compute intensive"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 780.14,
+      "end": 782.14,
+      "text": " so from the efficiency perspective"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 782.14,
+      "end": 784.14,
+      "text": " we use use callback"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 784.14,
+      "end": 786.14,
+      "text": " but this is something"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 786.14,
+      "end": 788.14,
+      "text": " which you will use when you want to"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 788.14,
+      "end": 792.14,
+      "text": " make your apps very compute intensive"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 792.14,
+      "end": 794.14,
+      "text": " so I hope"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 794.14,
+      "end": 796.14,
+      "text": " this video helped you"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 796.14,
+      "end": 798.14,
+      "text": " if you haven't accessed"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 798.14,
+      "end": 800.14,
+      "text": " sigma codes then do it"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 800.14,
+      "end": 802.14,
+      "text": " and if you give me a review"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 802.14,
+      "end": 804.14,
+      "text": " in the first video"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 804.14,
+      "end": 806.14,
+      "text": " and give me a review"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 806.14,
+      "end": 808.14,
+      "text": " of how you like this video"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 808.14,
+      "end": 810.14,
+      "text": " that's it for this video"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 810.14,
+      "end": 812.14,
+      "text": " thank you so much for watching"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 812.14,
+      "end": 814.14,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "118",
+      "title": "The useCallback hook in React \uff5c Sigma Web Development Course",
+      "start": 838.14,
+      "end": 840.14,
+      "text": " bye"
+    }
+  ],
+  "text": " in today's video we will see why and how to use the use callback hook do like this video and do write your reactop in the comment section let's go to the computer screen let's roll the intro so guys, I will create a new vtab and here I will simply run the npm create read vtab latest command and here I will create an empty folder named 118 I will write react, javascript and npm i here so that all the packages are installed and I will run my server after this but before that I want to show you that this is a very simple counter application if you have worked with wheat then you must know about it and if you are following sigma course then you must know about it we are doing this in every video but let's start the server and here we have npm run dev and a very simple counter application no surprises there what happens in use callback? let's say I have created a component let me show you let's say I have created a component in src so I will create a folder component slash let's say I have created navbar navbar.jsx rafce and ima and here I will write adjective navbar here I am saying I am an adjective navbar and here I am receiving an adjective as a prop I will import navbar in my app.jsx first and then I will use navbar now see what I am doing I will use navbar and here I will simply say adjective is equal to hey or I will just say good so now you can see that I am a good navbar I am doing this it doesn't matter I am a good navbar now let's say I want the value of adjective to be a state so I will say use state snippet set adjective is equal to use state initial value is its good I gave initial value to good and along with that I will create another function and I will write change adjective this is a very basic function which will change the adjective and here it will return what will it return suppose it returns another suppose it returns another now what I am doing suppose I am giving this function again I am saying get adjective I will do one thing I will keep get adjective get adjective is equal to I will say get adjective is equal to get adjective so what I am doing is I will put a console lock and I will say navbar is rendered it was very simple I put a console lock so as I am reloading this I will reload this navbar is rendered I am in strict mode I can remove strict mode if I want if you are confused you can remove this just sing you can remove it once but it will only come in development so this problem will not create for you so I will show you the console here navbar is rendered twice so I will do one thing why not I will take this to the side and how I will do that so navbar is rendered I can see it here I will refresh this so now whenever I am doing this navbar is rendered because when state changes component is rendered so for that you can import memo from react if you do this then whenever your props will change it will render now for once I will remove get adjective I am passing adjective here navbar is passing if I refresh this if I increase count navbar is only rendered once why? thanks to memo when props changes it will be rendered even if your app.jsx is also rendering it will be like this it will be like this because it does not need to change when props are not changing so this thing will react for you now suppose I have given get adjective and I will say get adjective and I will say I will make a button and on click what I am doing suppose I am calling get adjective suppose I am doing something like this so here you see if I refresh this and I do this it is rendered again and again why is it rendering? it is rendering because whenever the whole component app is rendering then what will happen? that this function will change now you will say it will change but it is like this why will it change? it is returning, why will it change? and if we click on this button I will give some text in this button suppose I will give change I will give change so if we click on this button and we give text it should have changed but why it did not change? because I have done return another I have not set adjective but that's fine why not set adjective set adjective another or simply return another so there is no problem so if I pass set adjective but I am not doing anything with it let's keep it simple the question is when the function did not change then why is it being rendered again and again is the memo not working? no it is not let me tell you what is happening here here the function getAdjective when app component is being re-rendered then this function changes itself in JavaScript if you write this function suppose you say getAdjective is equal to function let me show you I said getAdjective is this and getAdjective is 2 so if you say getAdjective equals to equals to equals to getAdjective2 oops I said getAdjective if you say getAdjective2 then it will give you false so if you write same function in JavaScript then it will not be equal which means if app.jsx is running then this function will change which means navbar will think that the prop has changed which means it will be re-rendered how to stop it can I freeze it can I say something like my getAdjective function is same in every re-render please don't change it so here useCallback is not working React understands the useCallback language so you can see you can cut this function and write useCallbackSnippet and here you can leave the dependency array empty and here you can give function as it is so what I did I gave function as it is and I left the dependency array empty and now you can see when I refresh when I click here it is not re-rendering and this is happening because this function has been freeze what does it mean when app.jsx is re-rendering then this function getAdjective has been freeze which means this function will not be re-rendered ideally if you don't use useCallback then getAdjective is equal to another function because the whole function is re-rendering when everything will be re-initialized then getAdjective will change which means navbar will think that getAdjective prop has been changed and memo will think that it is a new prop so it will re-render so what happens here useCallback freezes your function so this will freeze now should we always freeze functions no, if something is constant then you can freeze it now suppose here I am doing another plus count and I am saying return another plus count so this function is changing so what I should do here here I have getAdjective and if I don't do that then what getAdjective is doing it is returning value if I put it here instead of change then obviously it is javascript so you see when this component will be re-rendered then getAdjective will be another 0 then another 1 then another 2, another 3 but I have used useCallback so it won't be like this so let's see what happens without useCallback so I will comment out this and copy this and show you what happens without useCallback so I will write above so what happens without useCallback and this example will explain you I will remove useCallback I am simply making a function so what happens when I do this then another 1, another 2, 3, 4 because function is changing navbar is being re-rendered and because navbar is being re-rendered so this function is also changing actually function is changing that's why navbar is being re-rendered so this prop getAdjective is a prop in navbar so it is changing because of count so what is happening here so if I comment out this and use useCallback then what happens I am basically saying that when this app is re-rendered for the first time then I will say let this function stay like this don't change it on next re-render what I am saying is don't change it on next re-render let this function stay like this so react will say let another 0 stay yes I will say let another 0 stay react will say count is changing, see I will say yes, let it stay so I basically said this so this function is changing so I will increase it navbar will not be re-rendered because I have freezed this function so like you saw in the video or you might not have seen I made a video on useMemo so like newsMemo memos variables it memos the function so here if I do something like this then it is not getting updated now suppose I want when count changes then I will say don't do anything so you will say ok there is nothing else in my app but suppose there are 3-4 more states in my app so if I want see count 2 is changing then don't do it but when count is changing then please change it so I will put count in dependency so basically I am saying freeze this function but only until this count changes and we can add more values in dependency array so I am saying until count changes you can lock this function and freeze it I hope you understood so with that said let's check it see it is working see it is working why? because my count is changing so my function is changing so even after use callback my function is changing on every re-render because I have said when count changes then I will give new get adjective and if I am not using use callback then I am getting a new function because of which my app is not getting re-rendered because I have used memo in this memo means if there are new props then get re-rendered and if there are old props then don't do it so basically this is it and if I don't use memo then whenever this app component gets re-rendered it will also get re-rendered so I hope you understood this is not a function which you will use as much as use effect or use state but this is something worth knowing specially when you want to make your apps very efficient you are writing an app in which you need efficiency suppose your function is working very compute intensive then you won't want your component to get re-rendered or you are doing something in this component which is very compute intensive so from the efficiency perspective we use use callback but this is something which you will use when you want to make your apps very compute intensive so I hope this video helped you if you haven't accessed sigma codes then do it and if you give me a review in the first video and give me a review of how you like this video that's it for this video thank you so much for watching and I will see you next time bye"
+}

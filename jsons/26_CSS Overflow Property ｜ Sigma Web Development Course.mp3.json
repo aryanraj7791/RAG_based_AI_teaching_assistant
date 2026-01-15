@@ -1,0 +1,1650 @@
+{
+  "chunks": [
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 2.0,
+      "text": " Guys, you saw the CSS box model"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 2.0,
+      "end": 4.0,
+      "text": " where you saw that if any element has a lower width"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 4.0,
+      "end": 6.0,
+      "text": " and the content is more"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 6.0,
+      "end": 8.0,
+      "text": " then the items inside it overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 8.0,
+      "end": 10.0,
+      "text": " we can manage this kind of overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 10.0,
+      "end": 12.0,
+      "text": " using CSS Overflow property"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 12.0,
+      "end": 14.0,
+      "text": " we can bring a scroll bar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 14.0,
+      "end": 16.0,
+      "text": " inside CSS"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 16.0,
+      "end": 18.0,
+      "text": " horizontally and vertically"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 18.0,
+      "end": 20.0,
+      "text": " we will learn these things in this video"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 20.0,
+      "end": 22.0,
+      "text": " and we will use it practically in the upcoming projects"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 22.0,
+      "end": 24.0,
+      "text": " I want you to keep high energy"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 24.0,
+      "end": 26.0,
+      "text": " in the comment section below, do write sigma batch"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 26.0,
+      "end": 28.0,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 28.0,
+      "end": 30.0,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 38.0,
+      "end": 40.0,
+      "text": " so guys, I am inside my computer screen"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 40.0,
+      "end": 42.0,
+      "text": " as you can see"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 42.0,
+      "end": 44.0,
+      "text": " the first thing I am going to do is"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 44.0,
+      "end": 46.0,
+      "text": " make a new photo and I am going to name it"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 46.0,
+      "end": 48.0,
+      "text": " video 26 and today's video is"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 48.0,
+      "end": 50.0,
+      "text": " about our overflow property"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 50.0,
+      "end": 52.0,
+      "text": " what is this overflow property"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 52.0,
+      "end": 54.0,
+      "text": " you have a box"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 54.0,
+      "end": 56.0,
+      "text": " and you put an item inside it"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 56.0,
+      "end": 58.0,
+      "text": " and it will overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 60.0,
+      "text": " obviously"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 60.0,
+      "end": 62.0,
+      "text": " now how do you want this overflow to be handled"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 64.0,
+      "text": " is up to you"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 64.0,
+      "end": 66.0,
+      "text": " as you know I have this box"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 66.0,
+      "end": 68.0,
+      "text": " inside it is written"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 70.0,
+      "text": " I am a good boy and I love to write"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 70.0,
+      "end": 72.0,
+      "text": " lorem45"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 72.0,
+      "end": 74.0,
+      "text": " ok, you know I wrote this"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 74.0,
+      "end": 76.0,
+      "text": " obviously you wrote something good"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 76.0,
+      "end": 78.0,
+      "text": " your content will be meaningful in the box"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 80.0,
+      "text": " and here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 80.0,
+      "end": 82.0,
+      "text": " and by using a style tag"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 84.0,
+      "text": " I will write a CSS in the dot box"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 84.0,
+      "end": 86.0,
+      "text": " and I will tell you what CSS is"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 86.0,
+      "end": 88.0,
+      "text": " I will give it a width"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 88.0,
+      "end": 90.0,
+      "text": " let's say I give it a width"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 90.0,
+      "end": 92.0,
+      "text": " 40 VW, its viewport width"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 94.0,
+      "text": " 40% width"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 94.0,
+      "end": 96.0,
+      "text": " and I will give it a height of 40 VH"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 96.0,
+      "end": 98.0,
+      "text": " its viewport height"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 98.0,
+      "end": 100.0,
+      "text": " 40% of the viewport height"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 100.0,
+      "end": 102.0,
+      "text": " now I will give it a border"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 102.0,
+      "end": 104.0,
+      "text": " and that will be 2px solid black"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 104.0,
+      "end": 106.0,
+      "text": " and you can see the preview"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 106.0,
+      "end": 108.0,
+      "text": " here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 108.0,
+      "end": 110.0,
+      "text": " obviously I will show you in the browser"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 112.0,
+      "text": " this didn't overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 112.0,
+      "end": 114.0,
+      "text": " and to make it overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 114.0,
+      "end": 116.0,
+      "text": " I will give it 10 VH 10 VW"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 116.0,
+      "end": 118.0,
+      "text": " now I have given it 10 VH"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 120.0,
+      "text": " so obviously it will overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 122.0,
+      "text": " or even if I give it 30 VH"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 122.0,
+      "end": 124.0,
+      "text": " it will overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 126.0,
+      "text": " now since it is overflowing"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 126.0,
+      "end": 128.0,
+      "text": " I will try to fix it"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 128.0,
+      "end": 130.0,
+      "text": " so how can I fix it"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 132.0,
+      "text": " see it can be fixed in 2 ways"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 134.0,
+      "text": " the first way to fix it is"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 134.0,
+      "end": 136.0,
+      "text": " by using the overflow property"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 138.0,
+      "text": " say it like this"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 140.0,
+      "text": " overflow and"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 142.0,
+      "text": " scroll"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 144.0,
+      "text": " so if I make it overflow scroll"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 144.0,
+      "end": 146.0,
+      "text": " then it will have a horizontal scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 146.0,
+      "end": 148.0,
+      "text": " and the things that are overflowing from this box"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 148.0,
+      "end": 150.0,
+      "text": " will not overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 150.0,
+      "end": 152.0,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 152.0,
+      "end": 154.0,
+      "text": " that your work is done"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 154.0,
+      "end": 156.0,
+      "text": " so to put a scrollbar like this"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 156.0,
+      "end": 158.0,
+      "text": " you can use overflow scroll"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 158.0,
+      "end": 160.0,
+      "text": " now there are many other properties related to overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 162.0,
+      "text": " like suppose you have done overflow auto"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 162.0,
+      "end": 164.0,
+      "text": " I can do overflow auto"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 166.0,
+      "text": " and by doing overflow auto"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 168.0,
+      "text": " if it will overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 168.0,
+      "end": 170.0,
+      "text": " then you will get to see this scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " and if it will not overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 174.0,
+      "text": " then you will not get to see the scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 174.0,
+      "end": 176.0,
+      "text": " for example if its viewport width is this"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 176.0,
+      "end": 178.0,
+      "text": " and its viewport height is this"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 178.0,
+      "end": 180.0,
+      "text": " then you will not have any chance of overflowing"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 180.0,
+      "end": 182.0,
+      "text": " so by doing overflow auto"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 182.0,
+      "end": 184.0,
+      "text": " overflow auto says"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 184.0,
+      "end": 186.0,
+      "text": " if it will overflow then show the scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 188.0,
+      "text": " and if it is not overflowing"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 190.0,
+      "text": " then you don't need to show the scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 190.0,
+      "end": 192.0,
+      "text": " let the element be normal"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " this is our overflow auto"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " and if I say overflow scroll"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 198.0,
+      "text": " then even if everything is fine"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 198.0,
+      "end": 200.0,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " you will get to see the scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " see this type of scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " that's why always put a scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " is a good idea"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " so I hope you understood why to put a scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " now here if I had no wrapped"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " its white space"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " let us say"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 218.0,
+      "text": " if I come to my code and write"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " and show you, I will write white space as no wrap"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 222.0,
+      "text": " so by doing no wrap"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 222.0,
+      "end": 224.0,
+      "text": " horizontally"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 224.0,
+      "end": 226.0,
+      "text": " it will take up space"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 226.0,
+      "end": 228.0,
+      "text": " and vertically text will not fall down"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 228.0,
+      "end": 230.0,
+      "text": " and if I do like this"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 230.0,
+      "end": 232.0,
+      "text": " and I will do one more thing"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 232.0,
+      "end": 234.0,
+      "text": " let's say I will do 40"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 236.0,
+      "text": " and you can see the scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 236.0,
+      "end": 238.0,
+      "text": " when I do no wrap to white space"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 238.0,
+      "end": 240.0,
+      "text": " it means"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 240.0,
+      "end": 242.0,
+      "text": " don't drop the text"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 242.0,
+      "end": 244.0,
+      "text": " now if I put ellipsis in overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 244.0,
+      "end": 246.0,
+      "text": " I will show you by putting it here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 246.0,
+      "end": 248.0,
+      "text": " ellipsis"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " then you will see"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 252.0,
+      "text": " I have put ellipsis in overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 254.0,
+      "text": " after that I can set another property"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 256.0,
+      "text": " which is text overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 258.0,
+      "text": " and by doing ellipsis"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 258.0,
+      "end": 260.0,
+      "text": " there is a value"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 262.0,
+      "text": " so you can see here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 264.0,
+      "text": " so by doing white space, no wrap and text"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 264.0,
+      "end": 266.0,
+      "text": " overflow ellipsis"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 266.0,
+      "end": 268.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 270.0,
+      "text": " I will remove it once"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 272.0,
+      "text": " and you will understand"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 274.0,
+      "text": " here one thing to note"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 276.0,
+      "text": " that this is not overflow, this is text overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 276.0,
+      "end": 278.0,
+      "text": " so you have to keep this in mind"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 278.0,
+      "end": 280.0,
+      "text": " text overflow property is different"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 280.0,
+      "end": 282.0,
+      "text": " and this is auto"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 284.0,
+      "text": " so I can see 3 dots"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 284.0,
+      "end": 286.0,
+      "text": " if I hide overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 288.0,
+      "text": " I can see 3 dots"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 290.0,
+      "text": " and if I scroll overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 292.0,
+      "text": " I can see 3 dots"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 294.0,
+      "text": " because I told text overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 296.0,
+      "text": " to do ellipsis here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 296.0,
+      "end": 298.0,
+      "text": " and if I remove ellipsis"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 300.0,
+      "text": " you can see the scrollbar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 300.0,
+      "end": 302.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 302.0,
+      "end": 304.0,
+      "text": " how you can use text overflow property"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 306.0,
+      "text": " after this"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " there is another value which is overflow clip"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 310.0,
+      "text": " this is similar to hidden"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 312.0,
+      "text": " overflow clip and overflow hidden"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 312.0,
+      "end": 314.0,
+      "text": " are almost same"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 314.0,
+      "end": 316.0,
+      "text": " but the difference is"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 318.0,
+      "text": " that clip is programmatically scrolling"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 318.0,
+      "end": 320.0,
+      "text": " so if you have put overflow clip"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 320.0,
+      "end": 322.0,
+      "text": " you can't scroll programmatically"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " now overflow can be"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 326.0,
+      "text": " handled individually"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 328.0,
+      "text": " like I will increase text"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 330.0,
+      "text": " and infact"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 330.0,
+      "end": 332.0,
+      "text": " I will remove"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 332.0,
+      "end": 334.0,
+      "text": " the white space no wrap"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 336.0,
+      "text": " because I want my content"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 336.0,
+      "end": 338.0,
+      "text": " to look like this"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 338.0,
+      "end": 340.0,
+      "text": " and you can see that I have done overflow auto"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 340.0,
+      "end": 342.0,
+      "text": " so it means that it's not overflowing"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 342.0,
+      "end": 344.0,
+      "text": " to do overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 344.0,
+      "end": 346.0,
+      "text": " I will reduce the height and width"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 346.0,
+      "end": 348.0,
+      "text": " or I will reduce it to 30-30"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 348.0,
+      "end": 350.0,
+      "text": " so it will overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 350.0,
+      "end": 352.0,
+      "text": " now I can control"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 352.0,
+      "end": 354.0,
+      "text": " overflow x and overflow y separately"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 354.0,
+      "end": 356.0,
+      "text": " so I can say"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 356.0,
+      "end": 358.0,
+      "text": " that you can do overflow x as hidden"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 358.0,
+      "end": 360.0,
+      "text": " but if you do overflow in y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 360.0,
+      "end": 362.0,
+      "text": " then you can scroll"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 364.0,
+      "text": " so I can individually"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " do overflow in y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 366.0,
+      "end": 368.0,
+      "text": " and you can see that"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 368.0,
+      "end": 370.0,
+      "text": " I am doing overflow x as hidden"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 370.0,
+      "end": 372.0,
+      "text": " and I am scrolling overflow y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 372.0,
+      "end": 374.0,
+      "text": " if I do overflow y as hidden"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 374.0,
+      "end": 376.0,
+      "text": " then it will hide"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 376.0,
+      "end": 378.0,
+      "text": " all the things below"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 378.0,
+      "end": 380.0,
+      "text": " will hide"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 380.0,
+      "end": 382.0,
+      "text": " if I hide overflow y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 382.0,
+      "end": 384.0,
+      "text": " overflow x and overflow y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 384.0,
+      "end": 386.0,
+      "text": " can be written as overflow shorthand"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 386.0,
+      "end": 388.0,
+      "text": " if I don't write all these"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 388.0,
+      "end": 390.0,
+      "text": " and write it like this"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 390.0,
+      "end": 392.0,
+      "text": " that you can hide overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 392.0,
+      "end": 394.0,
+      "text": " do hidden in x"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 394.0,
+      "end": 396.0,
+      "text": " and auto in y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 396.0,
+      "end": 398.0,
+      "text": " so you can see here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 398.0,
+      "end": 400.0,
+      "text": " that it auto in y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 400.0,
+      "end": 402.0,
+      "text": " and hidden in x"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 402.0,
+      "end": 404.0,
+      "text": " but if I do it the other way around"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 404.0,
+      "end": 406.0,
+      "text": " I can say auto in y and hidden in x"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 406.0,
+      "end": 408.0,
+      "text": " sorry auto in x and hidden in y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 408.0,
+      "end": 410.0,
+      "text": " so you can see here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 410.0,
+      "end": 412.0,
+      "text": " that it's hidden in y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 412.0,
+      "end": 414.0,
+      "text": " so auto in x and hidden in y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 414.0,
+      "end": 416.0,
+      "text": " so first one is x and second one is y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 416.0,
+      "end": 418.0,
+      "text": " now many people will ask"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 418.0,
+      "end": 420.0,
+      "text": " how can I remember"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 420.0,
+      "end": 422.0,
+      "text": " which one is x and which one is y"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 422.0,
+      "end": 424.0,
+      "text": " so you can do it by yourself"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 424.0,
+      "end": 426.0,
+      "text": " no need to memorize it"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 426.0,
+      "end": 428.0,
+      "text": " if you scroll it"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 428.0,
+      "end": 430.0,
+      "text": " and then do hidden in here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 430.0,
+      "end": 432.0,
+      "text": " then you can see the overflow x"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 432.0,
+      "end": 434.0,
+      "text": " and you can see the scroll bar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 434.0,
+      "end": 436.0,
+      "text": " and if you scroll here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 436.0,
+      "end": 438.0,
+      "text": " you can see the scroll bar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 438.0,
+      "end": 440.0,
+      "text": " I always recommend auto"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 440.0,
+      "end": 442.0,
+      "text": " because auto is"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 442.0,
+      "end": 444.0,
+      "text": " if you need a scroll bar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 444.0,
+      "end": 446.0,
+      "text": " then it puts it"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 446.0,
+      "end": 448.0,
+      "text": " otherwise it doesn't put a scroll bar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 448.0,
+      "end": 450.0,
+      "text": " otherwise it doesn't put a scroll bar"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 450.0,
+      "end": 452.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 452.0,
+      "end": 454.0,
+      "text": " so that was all about the scrolling"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 454.0,
+      "end": 456.0,
+      "text": " and overflow"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 456.0,
+      "end": 458.0,
+      "text": " I hope you understood how to add scroll bars"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 458.0,
+      "end": 460.0,
+      "text": " we will use it a lot"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 460.0,
+      "end": 462.0,
+      "text": " when we make real world websites"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 462.0,
+      "end": 464.0,
+      "text": " if you haven't yet access the sigma web development course playlist"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 464.0,
+      "end": 466.0,
+      "text": " do it, click here"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 466.0,
+      "end": 468.0,
+      "text": " and click save"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 468.0,
+      "end": 470.0,
+      "text": " and I am regularly updating"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 470.0,
+      "end": 472.0,
+      "text": " the source code on github"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 472.0,
+      "end": 474.0,
+      "text": " I hope you are getting it"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 474.0,
+      "end": 476.0,
+      "text": " thank you so much guys for watching this video"
+    },
+    {
+      "tut_num": "26",
+      "title": "CSS Overflow Property \uff5c Sigma Web Development Course",
+      "start": 476.0,
+      "end": 478.0,
+      "text": " I will see you next time"
+    }
+  ],
+  "text": " Guys, you saw the CSS box model where you saw that if any element has a lower width and the content is more then the items inside it overflow we can manage this kind of overflow using CSS Overflow property we can bring a scroll bar inside CSS horizontally and vertically we will learn these things in this video and we will use it practically in the upcoming projects I want you to keep high energy in the comment section below, do write sigma batch let's go to the computer screen let's roll the intro so guys, I am inside my computer screen as you can see the first thing I am going to do is make a new photo and I am going to name it video 26 and today's video is about our overflow property what is this overflow property you have a box and you put an item inside it and it will overflow obviously now how do you want this overflow to be handled is up to you as you know I have this box inside it is written I am a good boy and I love to write lorem45 ok, you know I wrote this obviously you wrote something good your content will be meaningful in the box and here and by using a style tag I will write a CSS in the dot box and I will tell you what CSS is I will give it a width let's say I give it a width 40 VW, its viewport width 40% width and I will give it a height of 40 VH its viewport height 40% of the viewport height now I will give it a border and that will be 2px solid black and you can see the preview here obviously I will show you in the browser this didn't overflow and to make it overflow I will give it 10 VH 10 VW now I have given it 10 VH so obviously it will overflow or even if I give it 30 VH it will overflow now since it is overflowing I will try to fix it so how can I fix it see it can be fixed in 2 ways the first way to fix it is by using the overflow property say it like this overflow and scroll so if I make it overflow scroll then it will have a horizontal scrollbar and the things that are overflowing from this box will not overflow and you can see here that your work is done so to put a scrollbar like this you can use overflow scroll now there are many other properties related to overflow like suppose you have done overflow auto I can do overflow auto and by doing overflow auto if it will overflow then you will get to see this scrollbar and if it will not overflow then you will not get to see the scrollbar for example if its viewport width is this and its viewport height is this then you will not have any chance of overflowing so by doing overflow auto overflow auto says if it will overflow then show the scrollbar and if it is not overflowing then you don't need to show the scrollbar let the element be normal this is our overflow auto and if I say overflow scroll then even if everything is fine then what will happen you will get to see the scrollbar see this type of scrollbar that's why always put a scrollbar is a good idea so I hope you understood why to put a scrollbar now here if I had no wrapped its white space let us say if I come to my code and write and show you, I will write white space as no wrap so by doing no wrap horizontally it will take up space and vertically text will not fall down and if I do like this and I will do one more thing let's say I will do 40 and you can see the scrollbar when I do no wrap to white space it means don't drop the text now if I put ellipsis in overflow I will show you by putting it here ellipsis then you will see I have put ellipsis in overflow after that I can set another property which is text overflow and by doing ellipsis there is a value so you can see here so by doing white space, no wrap and text overflow ellipsis I hope you understood I will remove it once and you will understand here one thing to note that this is not overflow, this is text overflow so you have to keep this in mind text overflow property is different and this is auto so I can see 3 dots if I hide overflow I can see 3 dots and if I scroll overflow I can see 3 dots because I told text overflow to do ellipsis here and if I remove ellipsis you can see the scrollbar I hope you understood how you can use text overflow property after this there is another value which is overflow clip this is similar to hidden overflow clip and overflow hidden are almost same but the difference is that clip is programmatically scrolling so if you have put overflow clip you can't scroll programmatically now overflow can be handled individually like I will increase text and infact I will remove the white space no wrap because I want my content to look like this and you can see that I have done overflow auto so it means that it's not overflowing to do overflow I will reduce the height and width or I will reduce it to 30-30 so it will overflow now I can control overflow x and overflow y separately so I can say that you can do overflow x as hidden but if you do overflow in y then you can scroll so I can individually do overflow in y and you can see that I am doing overflow x as hidden and I am scrolling overflow y if I do overflow y as hidden then it will hide all the things below will hide if I hide overflow y overflow x and overflow y can be written as overflow shorthand if I don't write all these and write it like this that you can hide overflow do hidden in x and auto in y so you can see here that it auto in y and hidden in x but if I do it the other way around I can say auto in y and hidden in x sorry auto in x and hidden in y so you can see here that it's hidden in y so auto in x and hidden in y so first one is x and second one is y now many people will ask how can I remember which one is x and which one is y so you can do it by yourself no need to memorize it if you scroll it and then do hidden in here then you can see the overflow x and you can see the scroll bar and if you scroll here you can see the scroll bar I always recommend auto because auto is if you need a scroll bar then it puts it otherwise it doesn't put a scroll bar otherwise it doesn't put a scroll bar I hope you understood so that was all about the scrolling and overflow I hope you understood how to add scroll bars we will use it a lot when we make real world websites if you haven't yet access the sigma web development course playlist do it, click here and click save and I am regularly updating the source code on github I hope you are getting it thank you so much guys for watching this video I will see you next time"
+}

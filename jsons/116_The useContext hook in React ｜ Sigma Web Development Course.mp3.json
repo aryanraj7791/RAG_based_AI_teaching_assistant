@@ -1,0 +1,3610 @@
+{
+  "chunks": [
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.2,
+      "text": " In today's video, we'll see how to use use context in React"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 3.2,
+      "end": 4.64,
+      "text": " Why we'll use it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 4.64,
+      "end": 8.040000000000001,
+      "text": " Just like this video and write React in the comment section"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 8.040000000000001,
+      "end": 9.32,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 9.32,
+      "end": 11.32,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 19.32,
+      "end": 22.68,
+      "text": " So first of all, I'll tell you why context API is used in React"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 22.68,
+      "end": 24.68,
+      "text": " You'll see the photos on your screen"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 24.68,
+      "end": 28.0,
+      "text": " You'll see app.js, component1, component2"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 28.0,
+      "end": 32.0,
+      "text": " Let's assume we've added something in app.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 32.0,
+      "end": 34.0,
+      "text": " We've added a lot of components in it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 34.0,
+      "end": 36.0,
+      "text": " Component1, 2, 3, 4, 5, 6"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 36.0,
+      "end": 39.0,
+      "text": " Let's assume there's a state in app.js"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 39.0,
+      "end": 40.0,
+      "text": " Listen carefully"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 40.0,
+      "end": 43.0,
+      "text": " There's a state in app.js and it's name is counter"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 43.0,
+      "end": 47.0,
+      "text": " Now let's assume I want to access this counter in component 14"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 47.0,
+      "end": 50.0,
+      "text": " Basically, there are all these components in app.js"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 50.0,
+      "end": 53.0,
+      "text": " We've added more components which we've used in further components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 53.0,
+      "end": 56.0,
+      "text": " Basically, we've added a lot of components in our app"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 56.0,
+      "end": 58.0,
+      "text": " Like bar, card, side card"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 60.0,
+      "text": " Let's assume there's a button in the footer"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 60.0,
+      "end": 62.0,
+      "text": " We've used that button separately"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 64.0,
+      "text": " So our app will look like this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 64.0,
+      "end": 66.0,
+      "text": " Our app.js is the main page"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 66.0,
+      "end": 68.0,
+      "text": " Then there are all these components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 71.0,
+      "text": " Now let's assume I've used the counter in app.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 71.0,
+      "end": 73.0,
+      "text": " I've to use it in component 17"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 73.0,
+      "end": 75.0,
+      "text": " Or let's assume in component 15"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 75.0,
+      "end": 78.0,
+      "text": " Or let's assume I've to use it in component 11"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 80.0,
+      "text": " So I've to do prop drilling"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 80.0,
+      "end": 82.0,
+      "text": " What does prop drilling mean?"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 84.0,
+      "text": " Prop drilling basically means"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 84.0,
+      "end": 87.0,
+      "text": " I'll first send the counter as a prop to component 2"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 87.0,
+      "end": 90.0,
+      "text": " Then if I want to access component 8"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 90.0,
+      "end": 92.0,
+      "text": " I'll send it from component 2 to component 8"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 95.0,
+      "text": " If there's a lot of nesting in app.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 97.0,
+      "text": " Let's assume there's component 2 in app.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 99.0,
+      "text": " Let's assume there's component 8 in component 8"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 99.0,
+      "end": 101.0,
+      "text": " Let's assume there's a button in component 8"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 101.0,
+      "end": 103.0,
+      "text": " Let's assume there's a button in component 8"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 103.0,
+      "end": 106.0,
+      "text": " Then I've to send it as a prop"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 106.0,
+      "end": 109.0,
+      "text": " It'll come from here, here, here, here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 109.0,
+      "end": 111.0,
+      "text": " It's like a headache"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 111.0,
+      "end": 113.0,
+      "text": " I'm using all these components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 113.0,
+      "end": 115.0,
+      "text": " I don't even need a counter in component 2"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 115.0,
+      "end": 118.0,
+      "text": " But I'm sending component 2 as a prop"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 121.0,
+      "text": " Just because I want to access the nested components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 121.0,
+      "end": 124.0,
+      "text": " To my state"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 127.0,
+      "text": " Is it an easy way? Yes it is"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 130.0,
+      "text": " It would've been so much better if I could've used the counter"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 133.0,
+      "text": " I've made in app.jsx directly in component 17"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 133.0,
+      "end": 136.0,
+      "text": " Or let's assume our nesting has gone ahead"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 138.0,
+      "text": " I could've used it directly in component 17"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 140.0,
+      "text": " I'll show you the practical way if you still don't understand"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 143.0,
+      "text": " But rest assured, I'll explain it to you by the end of this video"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 143.0,
+      "end": 145.0,
+      "text": " This is my guarantee"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 148.0,
+      "text": " Let's open this guarantee and this folder in VS Code"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 148.0,
+      "end": 151.0,
+      "text": " Let's open this guarantee and this folder in VS Code"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 154.0,
+      "text": " I'll do what I've been doing"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 154.0,
+      "end": 156.0,
+      "text": " Which you know how to do"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 156.0,
+      "end": 158.0,
+      "text": " But I'll still show you"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 158.0,
+      "end": 161.0,
+      "text": " NPM create, read, add latest, then dot"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 161.0,
+      "end": 164.0,
+      "text": " Then I'll continue with ignore files"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 166.0,
+      "text": " Basically, it's saying that these are your files"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 168.0,
+      "text": " You want to spread it or not"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 168.0,
+      "end": 170.0,
+      "text": " So I'm saying that there's no problem"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " There's no file that's right"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 175.0,
+      "text": " Go ahead and do NPMI"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 179.0,
+      "text": " After that, you just have to do NPM run dev"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 179.0,
+      "end": 181.0,
+      "text": " And if you get bored in that time"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " You can access the sigma playlist"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 186.0,
+      "text": " And first go to the video and give a review of sigma"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 188.0,
+      "text": " And my computer is fast"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 190.0,
+      "text": " Some people's computers will run slow as well"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 190.0,
+      "end": 192.0,
+      "text": " If you have a slow computer"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " I used to have a slow computer in the past"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " But today I have a fast computer"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 199.0,
+      "text": " You'll know that from the videos that we've been watching"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 200.0,
+      "text": " Yes, it's okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " Don't flaunt it by clicking"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " We know that the counter will increase"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " But what I want to show you now"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " I'll create a component folder"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 211.0,
+      "text": " And I'll write component slash navbar.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 214.0,
+      "text": " Along with that, I'll create a button.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 218.0,
+      "text": " Then along with button.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 224.0,
+      "text": " I'll create a component one.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 224.0,
+      "end": 225.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 228.0,
+      "text": " And now you'll say what did I create with component one"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 228.0,
+      "end": 232.0,
+      "text": " But here I'll simply write component one"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 232.0,
+      "end": 234.0,
+      "text": " And here I'll write RAFCE"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 238.0,
+      "text": " And here I'll write button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 238.0,
+      "end": 242.0,
+      "text": " And here I'll write navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 242.0,
+      "end": 244.0,
+      "text": " I'll write navbar here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 244.0,
+      "end": 245.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 245.0,
+      "end": 246.0,
+      "text": " Let's write navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 246.0,
+      "end": 248.0,
+      "text": " There's no need to be so stylish"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " Now, art.jsx is our entry point"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 253.0,
+      "text": " Now you'll understand what problem we're trying to solve"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " So what we did here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 255.0,
+      "end": 257.0,
+      "text": " Let's say we want to put navbar here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 260.0,
+      "text": " You'll say yes, put navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 261.0,
+      "text": " Okay, put navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 261.0,
+      "end": 262.0,
+      "text": " No problem"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 263.0,
+      "text": " I've put navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " I'll import navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " If you write navbar, it'll be imported automatically"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 270.0,
+      "text": " Now let's say I want to use button in navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 272.0,
+      "text": " I want to use button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 274.0,
+      "text": " So I'll use react fragment here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 277.0,
+      "text": " And I'll use button here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 282.0,
+      "text": " And here I'll say that I've created a component of button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 284.0,
+      "text": " So why not use that component"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 284.0,
+      "end": 286.0,
+      "text": " And import that button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 288.0,
+      "text": " Import button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 289.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 290.0,
+      "text": " And inside that button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 294.0,
+      "text": " Let's say I've written button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 297.0,
+      "text": " And it's written I am a button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " And here let's say"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " I've used a span in this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 304.0,
+      "text": " And in this span, I'll use component one"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 308.0,
+      "text": " I'm using component one like this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 311.0,
+      "text": " And obviously I'll import component one"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 311.0,
+      "end": 315.0,
+      "text": " Okay, import component one"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 319.0,
+      "text": " Okay, now you'll see that our hierarchy is something like this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " That app.jsx is ours"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 322.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " Inside that, what do we have"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 326.0,
+      "text": " Inside that, we have navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 327.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " We have navbar.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 329.0,
+      "end": 333.0,
+      "text": " Now inside navbar.jsx, we have button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 334.0,
+      "text": " This is button component"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 335.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 336.0,
+      "text": " It's button component"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 336.0,
+      "end": 337.0,
+      "text": " It's button.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " And inside button.jsx, we have"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 340.0,
+      "text": " What do we have"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 340.0,
+      "end": 343.0,
+      "text": " Component one.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 344.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 344.0,
+      "end": 345.0,
+      "text": " Now let's say"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " I'll save this file"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 350.0,
+      "text": " And here I'll make our app.md"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 350.0,
+      "end": 351.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " So that you can understand it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 354.0,
+      "text": " I'll keep it here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 354.0,
+      "end": 355.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " I've made a file with our app.md"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 358.0,
+      "text": " You'll get it on GitHub"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 358.0,
+      "end": 360.0,
+      "text": " Whenever you access the source code"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 360.0,
+      "end": 362.0,
+      "text": " So inside the app, we have navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 363.0,
+      "text": " Inside navbar, we have button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 364.0,
+      "text": " And inside button, component one"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " Now let's say that this counter"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 366.0,
+      "end": 367.0,
+      "text": " This counter that's running here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " I want to send it to component one"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " And component one, what it does is"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " It displays the counter value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " It does just that"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 376.0,
+      "text": " It displays the counter value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 376.0,
+      "end": 377.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 378.0,
+      "text": " This won't work now"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 378.0,
+      "end": 379.0,
+      "text": " I'll comment out this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 380.0,
+      "text": " I'll press control Z"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 380.0,
+      "end": 382.0,
+      "text": " Let's see if our app is working"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 382.0,
+      "end": 383.0,
+      "text": " Yes it is"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " It has navbar, component one and I am a button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " Instead of component one, I want"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " That our count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 390.0,
+      "text": " That value of count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 390.0,
+      "end": 391.0,
+      "text": " It should be displayed"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 392.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 392.0,
+      "end": 393.0,
+      "text": " You understood it so far"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 394.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 394.0,
+      "end": 395.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 396.0,
+      "text": " Now what we have to do"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 396.0,
+      "end": 398.0,
+      "text": " We have to pass the counter"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 398.0,
+      "end": 400.0,
+      "text": " To get the counter"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 400.0,
+      "end": 401.0,
+      "text": " To count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " I have to do prop drilling"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " I have to pass the count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " But who got this prop?"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " This prop is only available"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 410.0,
+      "text": " To navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 410.0,
+      "end": 411.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " So I have to accept it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " From navbar to button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " By destructuring it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 418.0,
+      "text": " I'll write props here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 418.0,
+      "end": 420.0,
+      "text": " And here I'll write props.count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 420.0,
+      "end": 421.0,
+      "text": " I'll explain it to you"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 422.0,
+      "text": " After taking some time"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 422.0,
+      "end": 423.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 424.0,
+      "text": " Or I'll do this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 424.0,
+      "end": 426.0,
+      "text": " And here I'll write props.count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 426.0,
+      "end": 428.0,
+      "text": " Or I'll destruct it here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 428.0,
+      "end": 429.0,
+      "text": " By counting"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 430.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 430.0,
+      "end": 432.0,
+      "text": " Both are the same"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 432.0,
+      "end": 434.0,
+      "text": " And you have to think about it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 434.0,
+      "end": 435.0,
+      "text": " Why both are the same"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 436.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 436.0,
+      "end": 437.0,
+      "text": " Either I write props.count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 438.0,
+      "text": " Or I write props"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 438.0,
+      "end": 439.0,
+      "text": " Or I write props.count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 440.0,
+      "text": " And here I'll write props"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 440.0,
+      "end": 441.0,
+      "text": " Completely"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 442.0,
+      "text": " Because as props comes"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 442.0,
+      "end": 443.0,
+      "text": " Props is an object"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 444.0,
+      "text": " Props has a count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 444.0,
+      "end": 445.0,
+      "text": " Here I've taken out a count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 446.0,
+      "text": " From my props object"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 446.0,
+      "end": 448.0,
+      "text": " We have read destructuring"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 448.0,
+      "end": 449.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 450.0,
+      "text": " So here I got a count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 450.0,
+      "end": 451.0,
+      "text": " And I did it again"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 452.0,
+      "text": " Now I'll have to do this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 452.0,
+      "end": 453.0,
+      "text": " Here I'll have to take out a count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 454.0,
+      "text": " Or I'll have to write count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 454.0,
+      "end": 455.0,
+      "text": " Or count is equal to count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 456.0,
+      "text": " I'll have to write count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 456.0,
+      "end": 457.0,
+      "text": " In component 1"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 458.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 458.0,
+      "end": 459.0,
+      "text": " Like this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 460.0,
+      "text": " And after this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 460.0,
+      "end": 461.0,
+      "text": " We'll do the same thing here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 462.0,
+      "text": " So I'll write count here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 462.0,
+      "end": 463.0,
+      "text": " And now I can show the count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 464.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 464.0,
+      "end": 465.0,
+      "text": " So I'll write count here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 466.0,
+      "text": " Instead of saying"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 466.0,
+      "end": 467.0,
+      "text": " In component 1"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 468.0,
+      "text": " I'll write count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 468.0,
+      "end": 469.0,
+      "text": " And this will do the right thing"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 470.0,
+      "text": " Look I'm increasing the count here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 470.0,
+      "end": 471.0,
+      "text": " And here also"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 472.0,
+      "text": " My count is increasing"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 472.0,
+      "end": 473.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 474.0,
+      "text": " No surprises there"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 474.0,
+      "end": 475.0,
+      "text": " What so ever"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 476.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 476.0,
+      "end": 477.0,
+      "text": " But was it necessary to do so much"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 478.0,
+      "text": " You understand"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 478.0,
+      "end": 479.0,
+      "text": " How many components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 480.0,
+      "text": " I've taken out from"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 480.0,
+      "end": 481.0,
+      "text": " Component 1"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 482.0,
+      "text": " You understand"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 482.0,
+      "end": 484.0,
+      "text": " How many components I've taken out from"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 484.0,
+      "end": 485.0,
+      "text": " Component 1"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 486.0,
+      "text": " And then I've entered in navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 486.0,
+      "end": 488.0,
+      "text": " I've put this count in the button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 488.0,
+      "end": 490.0,
+      "text": " And then I've brought it here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 490.0,
+      "end": 491.0,
+      "text": " And I've worked so hard"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 492.0,
+      "text": " To display this count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 492.0,
+      "end": 493.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 497.0,
+      "text": " So this doesn't sound right"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 498.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 498.0,
+      "end": 499.0,
+      "text": " I don't like this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 500.0,
+      "text": " This is not right"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 500.0,
+      "end": 501.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 502.0,
+      "text": " So I'll do one thing"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 502.0,
+      "end": 503.0,
+      "text": " That"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 504.0,
+      "text": " Here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 504.0,
+      "end": 505.0,
+      "text": " Just so that you can do comparison later"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " Just so that you can do comparison later"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 508.0,
+      "text": " What I'll do is"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 508.0,
+      "end": 509.0,
+      "text": " App.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " And the component folder"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " I'll make a copy of it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " And here I'll make a folder"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 516.0,
+      "text": " Without"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 516.0,
+      "end": 518.0,
+      "text": " And it has nothing to do with react app"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 518.0,
+      "end": 519.0,
+      "text": " Just for you guys"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 520.0,
+      "text": " So that you have the code"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 520.0,
+      "end": 521.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 522.0,
+      "text": " So I'll keep this code inside src"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 522.0,
+      "end": 523.0,
+      "text": " What I'll do here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 524.0,
+      "text": " I'll make a folder"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 524.0,
+      "end": 525.0,
+      "text": " And I'll write"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 526.0,
+      "text": " Without"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 526.0,
+      "end": 527.0,
+      "text": " Context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 528.0,
+      "text": " API"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 528.0,
+      "end": 529.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " Just so that you have the code"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " That how was it without context api"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " So I'll change the code"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 536.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 536.0,
+      "end": 537.0,
+      "text": " Now I'll use context api"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 538.0,
+      "text": " So I'll say"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 538.0,
+      "end": 539.0,
+      "text": " That it didn't need it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 540.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 540.0,
+      "end": 541.0,
+      "text": " It didn't need this count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " It didn't need to do asprop"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " It didn't need to do this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 546.0,
+      "text": " So you'll say"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 546.0,
+      "end": 547.0,
+      "text": " So where will I get this count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " It'll get from context api"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 550.0,
+      "text": " I'm taking some time to explain"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 550.0,
+      "end": 551.0,
+      "text": " But I can assure you"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 552.0,
+      "text": " That you'll understand"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 552.0,
+      "end": 553.0,
+      "text": " Context api"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 554.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 554.0,
+      "end": 555.0,
+      "text": " So here I'll remove it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 556.0,
+      "text": " I don't need to give count in navbar"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 556.0,
+      "end": 557.0,
+      "text": " What I'll do here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " I'll make a simple folder"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " And I'll keep its name in context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " What I'll do with this without context folder"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 564.0,
+      "text": " From here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 564.0,
+      "end": 565.0,
+      "text": " I'll do"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 566.0,
+      "text": " Ctrl X"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 566.0,
+      "end": 568.0,
+      "text": " And I'll put it in public"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 568.0,
+      "end": 569.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 570.0,
+      "text": " I'm putting it in public"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 570.0,
+      "end": 571.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 572.0,
+      "text": " What is this new folder doing here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 574.0,
+      "text": " I'll remove it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 574.0,
+      "end": 575.0,
+      "text": " What is this new folder doing here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 576.0,
+      "text": " I'm putting it in public"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 576.0,
+      "end": 577.0,
+      "text": " You can remove it from public"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 578.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 578.0,
+      "end": 580.0,
+      "text": " I don't want you to get confused"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 580.0,
+      "end": 583.0,
+      "text": " And here without context api"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " So here I had to close the vs code"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 586.0,
+      "text": " To move the file"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 586.0,
+      "end": 588.0,
+      "text": " Because the folder was coming in use"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 588.0,
+      "end": 589.0,
+      "text": " No problem"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 590.0,
+      "text": " I'll open the vs code again"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 590.0,
+      "end": 593.0,
+      "text": " And you don't see it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 594.0,
+      "text": " I just put it in public"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 594.0,
+      "end": 595.0,
+      "text": " Because I want to get the code"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 596.0,
+      "text": " So I put it in public without context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 596.0,
+      "end": 598.0,
+      "text": " The one who wants to use it will do it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 598.0,
+      "end": 600.0,
+      "text": " Now see how to use context api"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 600.0,
+      "end": 601.0,
+      "text": " Components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " The way I made the folder"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 604.0,
+      "text": " I'll make a folder"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 604.0,
+      "end": 606.0,
+      "text": " I'll keep its name in context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 606.0,
+      "end": 609.0,
+      "text": " And I'll make it with context.js"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 610.0,
+      "text": " Not JSX"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 610.0,
+      "end": 611.0,
+      "text": " I'll make it with JS"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 612.0,
+      "text": " And you see what I'll do here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 612.0,
+      "end": 614.0,
+      "text": " I'll use context api"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 614.0,
+      "end": 615.0,
+      "text": " So first of all"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " I'll import create context from react"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 618.0,
+      "text": " After this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 618.0,
+      "end": 619.0,
+      "text": " What I'll do"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 620.0,
+      "text": " I'll say const"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 620.0,
+      "end": 623.0,
+      "text": " And suppose I make a context of counter"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 624.0,
+      "text": " I'll say"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 624.0,
+      "end": 630.0,
+      "text": " Counter context is equal to create context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 630.0,
+      "end": 631.0,
+      "text": " And I'll give its initial value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 632.0,
+      "text": " What I'll do is"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 632.0,
+      "end": 633.0,
+      "text": " I'll give its initial value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 634.0,
+      "text": " What will be its initial value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 634.0,
+      "end": 637.0,
+      "text": " You know I want to give its initial value 0"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " And I'll write here export const"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 642.0,
+      "text": " Counter context is equal to create context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 642.0,
+      "end": 644.0,
+      "text": " And I gave it 0 initial value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 644.0,
+      "end": 646.0,
+      "text": " Now what I'll do is"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 646.0,
+      "end": 648.0,
+      "text": " I'll use this context in my app.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 648.0,
+      "end": 649.0,
+      "text": " So what I'll do here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " I'll come to my app.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 652.0,
+      "text": " And now what I'll do"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 652.0,
+      "end": 655.0,
+      "text": " I'll use this in my app.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 656.0,
+      "text": " So what I'll do here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 656.0,
+      "end": 659.0,
+      "text": " I'll import this counter context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 663.0,
+      "text": " Counter context from context.js"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 664.0,
+      "text": " And what I'll do is"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 664.0,
+      "end": 666.0,
+      "text": " I'll use this counter context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 666.0,
+      "end": 667.0,
+      "text": " How I'll use it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " I'll write something like this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 672.0,
+      "text": " Counter context dot provider"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 672.0,
+      "end": 674.0,
+      "text": " Now what have you done"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 674.0,
+      "end": 676.0,
+      "text": " Why did you write provider in counter context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 676.0,
+      "end": 677.0,
+      "text": " So basically what happens is"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 680.0,
+      "text": " If I wrap this counter context dot provider"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 680.0,
+      "end": 682.0,
+      "text": " If I wrap this entire app inside it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 682.0,
+      "end": 684.0,
+      "text": " So whatever is inside it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 684.0,
+      "end": 687.0,
+      "text": " Inside it and all its components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " I'll get my context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " What does it mean"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 694.0,
+      "text": " It means that you can remember this syntax"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 694.0,
+      "end": 695.0,
+      "text": " How I did it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " Basically in context.js"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 700.0,
+      "text": " We have to import a context like this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 700.0,
+      "end": 702.0,
+      "text": " We have to import that context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 702.0,
+      "end": 704.0,
+      "text": " Ideally in app.js"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 704.0,
+      "end": 706.0,
+      "text": " Otherwise you can import it somewhere else"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 706.0,
+      "end": 707.0,
+      "text": " Basically wherever you import"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " You'll wrap your app like this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 712.0,
+      "text": " So in counter context dot provider"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 712.0,
+      "end": 714.0,
+      "text": " Inside it and all its components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 714.0,
+      "end": 716.0,
+      "text": " You'll get a value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 716.0,
+      "end": 717.0,
+      "text": " What will be that value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " Suppose I say value is equal to count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 720.0,
+      "text": " Now count is a state"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 720.0,
+      "end": 722.0,
+      "text": " I've passed the value of state"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 722.0,
+      "end": 723.0,
+      "text": " Remember this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " So value is equal to count here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 728.0,
+      "text": " You'll get navbar, button, component1"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 728.0,
+      "end": 730.0,
+      "text": " If there's a component inside it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 730.0,
+      "end": 731.0,
+      "text": " You'll get it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 732.0,
+      "text": " Why will you get it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 732.0,
+      "end": 734.0,
+      "text": " Because I've wrapped it inside the provider"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 734.0,
+      "end": 736.0,
+      "text": " Because I've wrapped navbar in the provider"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 736.0,
+      "end": 738.0,
+      "text": " Navbar must have a plug"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 738.0,
+      "end": 740.0,
+      "text": " It'll be plugged in navbar's components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 740.0,
+      "end": 742.0,
+      "text": " Now I'll get this value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 742.0,
+      "end": 745.0,
+      "text": " From component1.js"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 746.0,
+      "text": " We're passing prop"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 746.0,
+      "end": 748.0,
+      "text": " So I'll remove this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 748.0,
+      "end": 749.0,
+      "text": " I'll remove this too"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " Here I need a value of count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 754.0,
+      "text": " I'll use use context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 754.0,
+      "end": 756.0,
+      "text": " I'll react to use context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 756.0,
+      "end": 760.0,
+      "text": " Actually I should import this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 760.0,
+      "end": 762.0,
+      "text": " So I'll import use context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 762.0,
+      "end": 764.0,
+      "text": " I'll write const here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 764.0,
+      "end": 765.0,
+      "text": " I'll write"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 770.0,
+      "text": " counter is equal to use context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 770.0,
+      "end": 772.0,
+      "text": " And then I'll write"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 772.0,
+      "end": 775.0,
+      "text": " counter context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " And counter context is also imported"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 778.0,
+      "text": " So I did"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 778.0,
+      "end": 781.0,
+      "text": " const counter is equal to use context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 781.0,
+      "end": 784.0,
+      "text": " and here I'll get counter value directly"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 784.0,
+      "end": 786.0,
+      "text": " And you see here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 786.0,
+      "end": 788.0,
+      "text": " I did this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 788.0,
+      "end": 790.0,
+      "text": " So I didn't get counter value here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 790.0,
+      "end": 792.0,
+      "text": " Actually my app didn't start"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 792.0,
+      "end": 794.0,
+      "text": " I didn't start it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 794.0,
+      "end": 796.0,
+      "text": " So I'll have to restart it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 796.0,
+      "end": 798.0,
+      "text": " I'm confident"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 798.0,
+      "end": 800.0,
+      "text": " I should get it"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 800.0,
+      "end": 801.0,
+      "text": " See here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 801.0,
+      "end": 803.0,
+      "text": " So basically what we did"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 803.0,
+      "end": 806.0,
+      "text": " We used the count in app.jsx"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 806.0,
+      "end": 808.0,
+      "text": " We can use it anywhere"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 808.0,
+      "end": 810.0,
+      "text": " In nested components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 810.0,
+      "end": 812.0,
+      "text": " We can use it anywhere"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 812.0,
+      "end": 814.0,
+      "text": " So this was our context api"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 814.0,
+      "end": 816.0,
+      "text": " It's very simple"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 816.0,
+      "end": 817.0,
+      "text": " Now you'll say"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 817.0,
+      "end": 819.0,
+      "text": " I want to click on this button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 819.0,
+      "end": 821.0,
+      "text": " If we click on this button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 821.0,
+      "end": 823.0,
+      "text": " It will change"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 823.0,
+      "end": 825.0,
+      "text": " This is how we use case"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 825.0,
+      "end": 827.0,
+      "text": " I'm telling you this is how we use case"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 827.0,
+      "end": 829.0,
+      "text": " So we have count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 829.0,
+      "end": 831.0,
+      "text": " But how to change count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 831.0,
+      "end": 833.0,
+      "text": " So the way you have set count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 833.0,
+      "end": 835.0,
+      "text": " You can set count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 835.0,
+      "end": 837.0,
+      "text": " So instead of"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 837.0,
+      "end": 839.0,
+      "text": " Putting count as the value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 839.0,
+      "end": 841.0,
+      "text": " You'll pass an object as value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 841.0,
+      "end": 843.0,
+      "text": " In which you'll pass count and set count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 843.0,
+      "end": 845.0,
+      "text": " So you'll have count and set count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 845.0,
+      "end": 847.0,
+      "text": " So the value will be an object"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 847.0,
+      "end": 849.0,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 849.0,
+      "end": 851.0,
+      "text": " So if it's an object"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 851.0,
+      "end": 853.0,
+      "text": " You'll call it value"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 853.0,
+      "end": 855.0,
+      "text": " Why will you call it counter"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 855.0,
+      "end": 857.0,
+      "text": " It will be value.counter"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 857.0,
+      "end": 859.0,
+      "text": " Sorry value.count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 859.0,
+      "end": 861.0,
+      "text": " And if I want to change"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 861.0,
+      "end": 863.0,
+      "text": " On this button click"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 863.0,
+      "end": 865.0,
+      "text": " I'll do the same thing here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 865.0,
+      "end": 867.0,
+      "text": " And I'll get"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 867.0,
+      "end": 869.0,
+      "text": " My set count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 869.0,
+      "end": 871.0,
+      "text": " Here"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 871.0,
+      "end": 873.0,
+      "text": " So I'll write"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 873.0,
+      "end": 875.0,
+      "text": " Value is equal to this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 875.0,
+      "end": 877.0,
+      "text": " And I'll write onclick is equal to"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 877.0,
+      "end": 879.0,
+      "text": " The way onclick is given in this button"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 879.0,
+      "end": 881.0,
+      "text": " Which changes count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 881.0,
+      "end": 883.0,
+      "text": " What we'll do is"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 883.0,
+      "end": 885.0,
+      "text": " We'll use same onclick"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 885.0,
+      "end": 887.0,
+      "text": " And here onclick is equal to"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 887.0,
+      "end": 889.0,
+      "text": " Set count count count plus one"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 889.0,
+      "end": 891.0,
+      "text": " And here our count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 891.0,
+      "end": 893.0,
+      "text": " Will be"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 893.0,
+      "end": 895.0,
+      "text": " Value.set count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 895.0,
+      "end": 897.0,
+      "text": " Or you can do something like"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 897.0,
+      "end": 899.0,
+      "text": " Destructure and write set count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 899.0,
+      "end": 901.0,
+      "text": " But let's do value.set count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 901.0,
+      "end": 903.0,
+      "text": " So I did value.set count"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 903.0,
+      "end": 905.0,
+      "text": " And you see"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 905.0,
+      "end": 907.0,
+      "text": " I'm refreshing this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 907.0,
+      "end": 909.0,
+      "text": " Something went wrong"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 909.0,
+      "end": 911.0,
+      "text": " Let me check"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 911.0,
+      "end": 913.0,
+      "text": " Use context is not defined"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 913.0,
+      "end": 915.0,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 915.0,
+      "end": 917.0,
+      "text": " And use context"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 917.0,
+      "end": 919.0,
+      "text": " And hopefully app will work"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 919.0,
+      "end": 921.0,
+      "text": " See"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 921.0,
+      "end": 923.0,
+      "text": " It's changing by clicking on this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 923.0,
+      "end": 925.0,
+      "text": " But it's changing by clicking on this"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 925.0,
+      "end": 927.0,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 927.0,
+      "end": 929.0,
+      "text": " So basically what you can do"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 929.0,
+      "end": 931.0,
+      "text": " If you want your nested components"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 931.0,
+      "end": 933.0,
+      "text": " To have your state"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 933.0,
+      "end": 935.0,
+      "text": " And you want your state to change"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 935.0,
+      "end": 937.0,
+      "text": " You can do that"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 937.0,
+      "end": 939.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 939.0,
+      "end": 941.0,
+      "text": " Context API"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 941.0,
+      "end": 943.0,
+      "text": " This was the context API"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 943.0,
+      "end": 945.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 945.0,
+      "end": 947.0,
+      "text": " That's it for this video"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 947.0,
+      "end": 949.0,
+      "text": " If you haven't reviewed sigma code"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 949.0,
+      "end": 951.0,
+      "text": " Please do"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 951.0,
+      "end": 953.0,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 953.0,
+      "end": 955.0,
+      "text": " And I'll see you next time"
+    },
+    {
+      "tut_num": "116",
+      "title": "The useContext hook in React \uff5c Sigma Web Development Course",
+      "start": 963.0,
+      "end": 965.0,
+      "text": " Thank you"
+    }
+  ],
+  "text": " In today's video, we'll see how to use use context in React Why we'll use it Just like this video and write React in the comment section Let's go to the computer screen Let's roll the intro So first of all, I'll tell you why context API is used in React You'll see the photos on your screen You'll see app.js, component1, component2 Let's assume we've added something in app.jsx We've added a lot of components in it Component1, 2, 3, 4, 5, 6 Let's assume there's a state in app.js Listen carefully There's a state in app.js and it's name is counter Now let's assume I want to access this counter in component 14 Basically, there are all these components in app.js We've added more components which we've used in further components Basically, we've added a lot of components in our app Like bar, card, side card Let's assume there's a button in the footer We've used that button separately So our app will look like this Our app.js is the main page Then there are all these components Now let's assume I've used the counter in app.jsx I've to use it in component 17 Or let's assume in component 15 Or let's assume I've to use it in component 11 So I've to do prop drilling What does prop drilling mean? Prop drilling basically means I'll first send the counter as a prop to component 2 Then if I want to access component 8 I'll send it from component 2 to component 8 If there's a lot of nesting in app.jsx Let's assume there's component 2 in app.jsx Let's assume there's component 8 in component 8 Let's assume there's a button in component 8 Let's assume there's a button in component 8 Then I've to send it as a prop It'll come from here, here, here, here It's like a headache I'm using all these components I don't even need a counter in component 2 But I'm sending component 2 as a prop Just because I want to access the nested components To my state Is it an easy way? Yes it is It would've been so much better if I could've used the counter I've made in app.jsx directly in component 17 Or let's assume our nesting has gone ahead I could've used it directly in component 17 I'll show you the practical way if you still don't understand But rest assured, I'll explain it to you by the end of this video This is my guarantee Let's open this guarantee and this folder in VS Code Let's open this guarantee and this folder in VS Code I'll do what I've been doing Which you know how to do But I'll still show you NPM create, read, add latest, then dot Then I'll continue with ignore files Basically, it's saying that these are your files You want to spread it or not So I'm saying that there's no problem There's no file that's right Go ahead and do NPMI After that, you just have to do NPM run dev And if you get bored in that time You can access the sigma playlist And first go to the video and give a review of sigma And my computer is fast Some people's computers will run slow as well If you have a slow computer I used to have a slow computer in the past But today I have a fast computer You'll know that from the videos that we've been watching Yes, it's okay Don't flaunt it by clicking We know that the counter will increase But what I want to show you now I'll create a component folder And I'll write component slash navbar.jsx Along with that, I'll create a button.jsx Okay Then along with button.jsx I'll create a component one.jsx Okay And now you'll say what did I create with component one But here I'll simply write component one And here I'll write RAFCE And here I'll write button And here I'll write navbar I'll write navbar here Okay Let's write navbar There's no need to be so stylish Now, art.jsx is our entry point Now you'll understand what problem we're trying to solve So what we did here Let's say we want to put navbar here You'll say yes, put navbar Okay, put navbar No problem I've put navbar I'll import navbar If you write navbar, it'll be imported automatically Now let's say I want to use button in navbar I want to use button So I'll use react fragment here And I'll use button here And here I'll say that I've created a component of button So why not use that component And import that button Import button Okay And inside that button Let's say I've written button And it's written I am a button And here let's say I've used a span in this And in this span, I'll use component one I'm using component one like this And obviously I'll import component one Okay, import component one Okay, now you'll see that our hierarchy is something like this That app.jsx is ours Okay Inside that, what do we have Inside that, we have navbar Okay We have navbar.jsx Now inside navbar.jsx, we have button This is button component Okay It's button component It's button.jsx And inside button.jsx, we have What do we have Component one.jsx Okay Now let's say I'll save this file And here I'll make our app.md Okay So that you can understand it I'll keep it here Okay I've made a file with our app.md You'll get it on GitHub Whenever you access the source code So inside the app, we have navbar Inside navbar, we have button And inside button, component one Now let's say that this counter This counter that's running here I want to send it to component one And component one, what it does is It displays the counter value It does just that It displays the counter value Okay This won't work now I'll comment out this I'll press control Z Let's see if our app is working Yes it is It has navbar, component one and I am a button Instead of component one, I want That our count That value of count It should be displayed Okay You understood it so far I hope you understood Okay Now what we have to do We have to pass the counter To get the counter To count I have to do prop drilling I have to pass the count But who got this prop? This prop is only available To navbar Okay So I have to accept it From navbar to button By destructuring it I'll write props here And here I'll write props.count I'll explain it to you After taking some time Okay Or I'll do this And here I'll write props.count Or I'll destruct it here By counting Okay Both are the same And you have to think about it Why both are the same Okay Either I write props.count Or I write props Or I write props.count And here I'll write props Completely Because as props comes Props is an object Props has a count Here I've taken out a count From my props object We have read destructuring Okay So here I got a count And I did it again Now I'll have to do this Here I'll have to take out a count Or I'll have to write count Or count is equal to count I'll have to write count In component 1 Okay Like this And after this We'll do the same thing here So I'll write count here And now I can show the count Okay So I'll write count here Instead of saying In component 1 I'll write count And this will do the right thing Look I'm increasing the count here And here also My count is increasing Okay No surprises there What so ever Okay But was it necessary to do so much You understand How many components I've taken out from Component 1 You understand How many components I've taken out from Component 1 And then I've entered in navbar I've put this count in the button And then I've brought it here And I've worked so hard To display this count Okay So this doesn't sound right Okay I don't like this This is not right Okay So I'll do one thing That Here Just so that you can do comparison later Just so that you can do comparison later What I'll do is App.jsx And the component folder I'll make a copy of it And here I'll make a folder Without And it has nothing to do with react app Just for you guys So that you have the code Okay So I'll keep this code inside src What I'll do here I'll make a folder And I'll write Without Context API Okay Just so that you have the code That how was it without context api So I'll change the code Okay Now I'll use context api So I'll say That it didn't need it Okay It didn't need this count It didn't need to do asprop It didn't need to do this So you'll say So where will I get this count It'll get from context api I'm taking some time to explain But I can assure you That you'll understand Context api Okay So here I'll remove it I don't need to give count in navbar What I'll do here I'll make a simple folder And I'll keep its name in context What I'll do with this without context folder From here I'll do Ctrl X And I'll put it in public Okay I'm putting it in public Okay What is this new folder doing here I'll remove it What is this new folder doing here I'm putting it in public You can remove it from public Okay I don't want you to get confused And here without context api So here I had to close the vs code To move the file Because the folder was coming in use No problem I'll open the vs code again And you don't see it I just put it in public Because I want to get the code So I put it in public without context The one who wants to use it will do it Now see how to use context api Components The way I made the folder I'll make a folder I'll keep its name in context And I'll make it with context.js Not JSX I'll make it with JS And you see what I'll do here I'll use context api So first of all I'll import create context from react After this What I'll do I'll say const And suppose I make a context of counter I'll say Counter context is equal to create context And I'll give its initial value What I'll do is I'll give its initial value What will be its initial value You know I want to give its initial value 0 And I'll write here export const Counter context is equal to create context And I gave it 0 initial value Now what I'll do is I'll use this context in my app.jsx So what I'll do here I'll come to my app.jsx And now what I'll do I'll use this in my app.jsx So what I'll do here I'll import this counter context Counter context from context.js And what I'll do is I'll use this counter context How I'll use it I'll write something like this Counter context dot provider Now what have you done Why did you write provider in counter context So basically what happens is If I wrap this counter context dot provider If I wrap this entire app inside it So whatever is inside it Inside it and all its components I'll get my context What does it mean It means that you can remember this syntax How I did it Basically in context.js We have to import a context like this We have to import that context Ideally in app.js Otherwise you can import it somewhere else Basically wherever you import You'll wrap your app like this So in counter context dot provider Inside it and all its components You'll get a value What will be that value Suppose I say value is equal to count Now count is a state I've passed the value of state Remember this So value is equal to count here You'll get navbar, button, component1 If there's a component inside it You'll get it Why will you get it Because I've wrapped it inside the provider Because I've wrapped navbar in the provider Navbar must have a plug It'll be plugged in navbar's components Now I'll get this value From component1.js We're passing prop So I'll remove this I'll remove this too Here I need a value of count I'll use use context I'll react to use context Actually I should import this So I'll import use context I'll write const here I'll write counter is equal to use context And then I'll write counter context And counter context is also imported So I did const counter is equal to use context and here I'll get counter value directly And you see here I did this So I didn't get counter value here Actually my app didn't start I didn't start it So I'll have to restart it I'm confident I should get it See here So basically what we did We used the count in app.jsx We can use it anywhere In nested components We can use it anywhere So this was our context api It's very simple Now you'll say I want to click on this button If we click on this button It will change This is how we use case I'm telling you this is how we use case So we have count But how to change count So the way you have set count You can set count So instead of Putting count as the value You'll pass an object as value In which you'll pass count and set count So you'll have count and set count So the value will be an object Ok So if it's an object You'll call it value Why will you call it counter It will be value.counter Sorry value.count And if I want to change On this button click I'll do the same thing here And I'll get My set count Here So I'll write Value is equal to this And I'll write onclick is equal to The way onclick is given in this button Which changes count What we'll do is We'll use same onclick And here onclick is equal to Set count count count plus one And here our count Will be Value.set count Or you can do something like Destructure and write set count But let's do value.set count So I did value.set count And you see I'm refreshing this Something went wrong Let me check Use context is not defined Ok And use context And hopefully app will work See It's changing by clicking on this But it's changing by clicking on this Ok So basically what you can do If you want your nested components To have your state And you want your state to change You can do that I hope you understood Context API This was the context API I hope you understood That's it for this video If you haven't reviewed sigma code Please do Thank you so much for watching this video And I'll see you next time Thank you"
+}

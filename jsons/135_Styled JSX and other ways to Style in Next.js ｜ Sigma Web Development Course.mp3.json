@@ -1,0 +1,1433 @@
+{
+  "chunks": [
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.34,
+      "text": " In today's video, we will see how you can do styling in optimally nextjs"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 4.34,
+      "end": 6.96,
+      "text": " We have discussed many things about styling"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 6.96,
+      "end": 8.46,
+      "text": " We have discussed tailwind and other things"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 8.46,
+      "end": 10.46,
+      "text": " But today I will tell you some new things"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 10.46,
+      "end": 13.18,
+      "text": " Like CSS module, style.jsx"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 13.18,
+      "end": 16.18,
+      "text": " In nextjs, how you can do styling"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 16.18,
+      "end": 18.18,
+      "text": " Global styling or component level styling"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 18.18,
+      "end": 20.34,
+      "text": " What all these things are there, we will talk about it in this video"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 20.34,
+      "end": 24.68,
+      "text": " You guys just like this video and write nextjsop in the comment section below"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 24.68,
+      "end": 26.34,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 26.34,
+      "end": 28.34,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 36.0,
+      "text": " Music"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 36.0,
+      "end": 38.0,
+      "text": " So, I will start by creating a new nextjs app"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 38.0,
+      "end": 40.0,
+      "text": " And open the terminal"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 40.0,
+      "end": 44.0,
+      "text": " And here I will create a project called styles in nextjs"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 44.0,
+      "end": 46.0,
+      "text": " I will continue with defaults"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 46.0,
+      "end": 48.0,
+      "text": " Which are my personal defaults"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 48.0,
+      "end": 50.0,
+      "text": " And here the app is ready"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 50.0,
+      "end": 52.0,
+      "text": " I will open this app in VS code"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 52.0,
+      "end": 54.0,
+      "text": " Shift right click, open with code"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 54.0,
+      "end": 56.0,
+      "text": " And open page.js and change it a little bit"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 56.0,
+      "end": 59.0,
+      "text": " And I will start my development server"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 59.0,
+      "end": 61.0,
+      "text": " I will run npm run dev"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 61.0,
+      "end": 64.0,
+      "text": " And our website is open"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 64.0,
+      "end": 66.0,
+      "text": " So, you can see here, there is no much"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 66.0,
+      "end": 68.0,
+      "text": " It is written here, create next app"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 70.0,
+      "text": " Now you are seeing globals.css"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 70.0,
+      "end": 72.0,
+      "text": " Here comes our global styles"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 72.0,
+      "end": 74.0,
+      "text": " Which means that whatever styles you are going to put here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 74.0,
+      "end": 78.0,
+      "text": " Those styles are going to be used throughout the app"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 81.0,
+      "text": " And this is because we have imported it in layout.js"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 81.0,
+      "end": 86.0,
+      "text": " Layout.js is our building block of all our pages"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 86.0,
+      "end": 88.0,
+      "text": " So our HTML tag is in this, body is in this"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 88.0,
+      "end": 90.0,
+      "text": " And other components are in our app folder"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 90.0,
+      "end": 92.0,
+      "text": " Or in our component folder"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 96.0,
+      "text": " And because we have imported globals.css"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 96.0,
+      "end": 99.0,
+      "text": " These CSS are applied throughout your app"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 99.0,
+      "end": 101.0,
+      "text": " This is really very simple"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 101.0,
+      "end": 103.0,
+      "text": " And this is our first way to apply styles"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 103.0,
+      "end": 105.0,
+      "text": " So, what we will do here is"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 105.0,
+      "end": 111.0,
+      "text": " I will create a CSS called styles.module.css"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 111.0,
+      "end": 115.0,
+      "text": " I will say, green the background color of the body"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 115.0,
+      "end": 118.0,
+      "text": " And make sure that you capitalized the h of it"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 120.0,
+      "text": " And what we will do here is"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 123.0,
+      "text": " We will import styles from"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 123.0,
+      "end": 129.0,
+      "text": " And I will write styles slash home.module.css"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 134.0,
+      "text": " And if I put class name is equal to styles."
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 134.0,
+      "end": 138.0,
+      "text": " I will write styles."
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 140.0,
+      "text": " And I will write red"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 142.0,
+      "text": " And I will do one more thing"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 145.0,
+      "text": " I will make it red and I will put color here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 147.0,
+      "text": " I have made the color red"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 147.0,
+      "end": 149.0,
+      "text": " Now because we are seeing the styling of specific components"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " We will add classes here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 153.0,
+      "text": " And this class can be used like this"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 155.0,
+      "text": " So the hay will come in red color"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 156.0,
+      "text": " As you can see"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 156.0,
+      "end": 158.0,
+      "text": " And these are CSS modules"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 158.0,
+      "end": 161.0,
+      "text": " If you want to write specific CSS from this module"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 161.0,
+      "end": 163.0,
+      "text": " You can make classes here and use it"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 163.0,
+      "end": 168.0,
+      "text": " So this is another way to use CSS on a module level"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 168.0,
+      "end": 169.0,
+      "text": " Now we will do one thing"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 169.0,
+      "end": 171.0,
+      "text": " We will create an about endpoint"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 171.0,
+      "end": 175.0,
+      "text": " And here we will do RAFCE"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 177.0,
+      "text": " And write about here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 177.0,
+      "end": 179.0,
+      "text": " So now I will show you"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 179.0,
+      "end": 183.0,
+      "text": " If I write here h1 this is about me"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 185.0,
+      "text": " And then I write a paragraph"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 185.0,
+      "end": 187.0,
+      "text": " Hey I am a good boy"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 187.0,
+      "end": 189.0,
+      "text": " And if I go to slash about"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 189.0,
+      "end": 192.0,
+      "text": " You will see slash about"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " And you see this is about me"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 195.0,
+      "text": " Hey I am a good boy"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 195.0,
+      "end": 196.0,
+      "text": " I have written here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 199.0,
+      "text": " Let's say I want to increase the font size of h1"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 201.0,
+      "text": " How can I do that?"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 201.0,
+      "end": 205.0,
+      "text": " So let's say I give class name is equal to container"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 205.0,
+      "end": 209.0,
+      "text": " And with that let's say I want to add a CSS"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 209.0,
+      "end": 211.0,
+      "text": " I can actually do something like this"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 213.0,
+      "text": " So I will put a style tag here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 213.0,
+      "end": 215.0,
+      "text": " I have put a style tag here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 215.0,
+      "end": 218.0,
+      "text": " And after that I will write JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " And this is called style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 223.0,
+      "text": " Now what we are going to do in this style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 226.0,
+      "text": " That we are going to write our CSS"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 226.0,
+      "end": 228.0,
+      "text": " So here we will write our CSS"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 228.0,
+      "end": 231.0,
+      "text": " You see how we use style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 234.0,
+      "text": " So I will tell you a little bit about style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 236.0,
+      "text": " But first I will tell you how to use it"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 236.0,
+      "end": 239.0,
+      "text": " Then I will tell you what is it and where it comes from"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " Next JS is built in"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " So we will talk about all this"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " But now let's see how to use it"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " So I will say container"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " Its background color"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 252.0,
+      "text": " And I will have to use back tags"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 254.0,
+      "text": " Because I have to write it as a string"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 257.0,
+      "text": " And I will write container, dot container"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 260.0,
+      "text": " And here I will write background color"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 262.0,
+      "text": " And I will write red here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 264.0,
+      "text": " So I have written background color as red"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 264.0,
+      "end": 266.0,
+      "text": " And I have put a dot container here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 266.0,
+      "end": 269.0,
+      "text": " So here I have put single back tag"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 269.0,
+      "end": 272.0,
+      "text": " And I want to write color black"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 275.0,
+      "text": " So I can write color black here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 278.0,
+      "text": " Now you see here I will refresh it"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 278.0,
+      "end": 281.0,
+      "text": " So here it says we have to use client"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " Now if you are using style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 286.0,
+      "text": " So you have to make sure that your component is a client component"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 288.0,
+      "text": " So what we will do here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 290.0,
+      "text": " We will write use client"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 292.0,
+      "text": " And now I will show you"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 294.0,
+      "text": " And see here its background color is red"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 296.0,
+      "text": " And here its color is black"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 296.0,
+      "end": 298.0,
+      "text": " So I can also make it green"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 300.0,
+      "text": " It is my wish"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 300.0,
+      "end": 302.0,
+      "text": " So here you see its color is green"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 302.0,
+      "end": 304.0,
+      "text": " Ok, I will show you one more thing"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 307.0,
+      "text": " Suppose I wrap it in a div first"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 312.0,
+      "text": " And we will make another container inside this div"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 312.0,
+      "end": 315.0,
+      "text": " And we will write"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 318.0,
+      "text": " div.container"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 318.0,
+      "end": 321.0,
+      "text": " And here we will write hey I am good"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " So if I am writing hey I am good"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 323.0,
+      "end": 326.0,
+      "text": " You see I have given some classes to this style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 328.0,
+      "text": " dot container"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 330.0,
+      "text": " But you see it didn't apply here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 330.0,
+      "end": 333.0,
+      "text": " So the job of style JSX is"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 336.0,
+      "text": " You want to localize things"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 336.0,
+      "end": 339.0,
+      "text": " You don't want things to go out of this element"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 342.0,
+      "text": " So we use style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 342.0,
+      "end": 344.0,
+      "text": " Now style JSX is a library"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 344.0,
+      "end": 346.0,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 346.0,
+      "end": 348.0,
+      "text": " style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 348.0,
+      "end": 350.0,
+      "text": " If you write here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 350.0,
+      "end": 352.0,
+      "text": " So you will see"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 352.0,
+      "end": 354.0,
+      "text": " The style JSX is built in"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 354.0,
+      "end": 356.0,
+      "text": " In next.js"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 356.0,
+      "end": 359.0,
+      "text": " Now style JSX is a CSS in JS library"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " Which is made by Versel"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 364.0,
+      "text": " And in next.js they give it built in"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " So its not like its a react part"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 366.0,
+      "end": 368.0,
+      "text": " You can use it"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 368.0,
+      "end": 371.0,
+      "text": " But next.js gives it built in"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " And at the same time"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " It is a CSS in JS library"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " Now you can make style JSX global"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 380.0,
+      "text": " If I make style JSX global"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 380.0,
+      "end": 382.0,
+      "text": " Suppose I write global here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 382.0,
+      "end": 384.0,
+      "text": " So what will happen if I write global"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 384.0,
+      "end": 385.0,
+      "text": " I refresh it"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " By doing global"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " The styles written in it"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " Will apply on the whole page"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " Will apply on the whole page"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " So you should understand this"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " So this was"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " If you want to do"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " Component level styling"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " In a particular page"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " You can use style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 408.0,
+      "text": " And style JSX is a good way"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 408.0,
+      "end": 410.0,
+      "text": " If you want to fix something"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 410.0,
+      "end": 413.0,
+      "text": " Which is breaking your component"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " And as a developer"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " You are getting irritated"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " Why this red is not working"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " Why all the other reds are working"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " Or you are not able to do anything easily"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " So you are getting CSS here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " You have to override use style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " I hope that was helpful"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " Now I'll talk about what I personally use"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " And here we'll talk about personal preferences"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " I personally use Tailwind CSS"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " It solves all my problems"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " Related to CSS"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " Whenever I want to add global styles"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " I come here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " And I add global.css"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " And I add them here"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " And I use those classes"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " If they are global for me"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 455.0,
+      "text": " So I use Tailwind CSS utility classes"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " I personally use this"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " I used style JSX in a project"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " And it was very helpful"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " Because a CSS was coming through a library"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " Which was bothering me"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " And I remember that we made things easy with style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " Style JSX and style JSX global"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " We used both of them"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " And it is very helpful"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " So you should know that it is global"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " If you don't add global"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " Then you'll apply it where you have written style JSX"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " If you add global, then it will apply on the whole page"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " So I hope that you guys"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " Learned something new about styling"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " From this video"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " That's it for now"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " And I'll see you next time"
+    },
+    {
+      "tut_num": "135",
+      "title": "Styled JSX and other ways to Style in Next.js \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " Bye"
+    }
+  ],
+  "text": " In today's video, we will see how you can do styling in optimally nextjs We have discussed many things about styling We have discussed tailwind and other things But today I will tell you some new things Like CSS module, style.jsx In nextjs, how you can do styling Global styling or component level styling What all these things are there, we will talk about it in this video You guys just like this video and write nextjsop in the comment section below Let's go to the computer screen Let's roll the intro Music So, I will start by creating a new nextjs app And open the terminal And here I will create a project called styles in nextjs I will continue with defaults Which are my personal defaults And here the app is ready I will open this app in VS code Shift right click, open with code And open page.js and change it a little bit And I will start my development server I will run npm run dev And our website is open So, you can see here, there is no much It is written here, create next app Now you are seeing globals.css Here comes our global styles Which means that whatever styles you are going to put here Those styles are going to be used throughout the app And this is because we have imported it in layout.js Layout.js is our building block of all our pages So our HTML tag is in this, body is in this And other components are in our app folder Or in our component folder And because we have imported globals.css These CSS are applied throughout your app This is really very simple And this is our first way to apply styles So, what we will do here is I will create a CSS called styles.module.css I will say, green the background color of the body And make sure that you capitalized the h of it And what we will do here is We will import styles from And I will write styles slash home.module.css And if I put class name is equal to styles. I will write styles. And I will write red And I will do one more thing I will make it red and I will put color here I have made the color red Now because we are seeing the styling of specific components We will add classes here And this class can be used like this So the hay will come in red color As you can see And these are CSS modules If you want to write specific CSS from this module You can make classes here and use it So this is another way to use CSS on a module level Now we will do one thing We will create an about endpoint And here we will do RAFCE And write about here So now I will show you If I write here h1 this is about me And then I write a paragraph Hey I am a good boy And if I go to slash about You will see slash about And you see this is about me Hey I am a good boy I have written here Let's say I want to increase the font size of h1 How can I do that? So let's say I give class name is equal to container And with that let's say I want to add a CSS I can actually do something like this So I will put a style tag here I have put a style tag here And after that I will write JSX And this is called style JSX Now what we are going to do in this style JSX That we are going to write our CSS So here we will write our CSS You see how we use style JSX So I will tell you a little bit about style JSX But first I will tell you how to use it Then I will tell you what is it and where it comes from Next JS is built in So we will talk about all this But now let's see how to use it So I will say container Its background color And I will have to use back tags Because I have to write it as a string And I will write container, dot container And here I will write background color And I will write red here So I have written background color as red And I have put a dot container here So here I have put single back tag And I want to write color black So I can write color black here Now you see here I will refresh it So here it says we have to use client Now if you are using style JSX So you have to make sure that your component is a client component So what we will do here We will write use client And now I will show you And see here its background color is red And here its color is black So I can also make it green It is my wish So here you see its color is green Ok, I will show you one more thing Suppose I wrap it in a div first And we will make another container inside this div And we will write div.container And here we will write hey I am good So if I am writing hey I am good You see I have given some classes to this style JSX dot container But you see it didn't apply here So the job of style JSX is You want to localize things You don't want things to go out of this element So we use style JSX Now style JSX is a library I will show you style JSX If you write here So you will see The style JSX is built in In next.js Now style JSX is a CSS in JS library Which is made by Versel And in next.js they give it built in So its not like its a react part You can use it But next.js gives it built in And at the same time It is a CSS in JS library Now you can make style JSX global If I make style JSX global Suppose I write global here So what will happen if I write global I refresh it By doing global The styles written in it Will apply on the whole page Will apply on the whole page So you should understand this So this was If you want to do Component level styling In a particular page You can use style JSX And style JSX is a good way If you want to fix something Which is breaking your component And as a developer You are getting irritated Why this red is not working Why all the other reds are working Or you are not able to do anything easily So you are getting CSS here You have to override use style JSX I hope that was helpful Now I'll talk about what I personally use And here we'll talk about personal preferences I personally use Tailwind CSS It solves all my problems Related to CSS Whenever I want to add global styles I come here And I add global.css And I add them here And I use those classes If they are global for me So I use Tailwind CSS utility classes I personally use this I used style JSX in a project And it was very helpful Because a CSS was coming through a library Which was bothering me And I remember that we made things easy with style JSX Style JSX and style JSX global We used both of them And it is very helpful So you should know that it is global If you don't add global Then you'll apply it where you have written style JSX If you add global, then it will apply on the whole page So I hope that you guys Learned something new about styling From this video That's it for now Thank you so much for watching this video And I'll see you next time Bye"
+}

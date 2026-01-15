@@ -1,0 +1,1664 @@
+{
+  "chunks": [
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 8.8,
+      "text": " In today's video, we'll see the benefits of representing things in tree-like structure through a bomb and document object model"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 8.8,
+      "end": 13.52,
+      "text": " Do like this video and do write JavaScript in the comment section below"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 13.52,
+      "end": 14.96,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 14.96,
+      "end": 16.48,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 16.48,
+      "end": 24.88,
+      "text": " Intro"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 24.88,
+      "end": 26.96,
+      "text": " So guys, I'm here in my computer screen"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 26.96,
+      "end": 29.76,
+      "text": " and the first thing I'm going to do here is"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 29.76,
+      "end": 30.96,
+      "text": " I'm going to create a folder"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 30.96,
+      "end": 32.96,
+      "text": " this is going to be a constant thing in this course"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 32.96,
+      "end": 36.24,
+      "text": " no matter how much someone says that don't create a folder and show it"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 36.24,
+      "end": 40.96,
+      "text": " but I'm going to create a folder called video 16 and click on open with code"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 40.96,
+      "end": 46.32,
+      "text": " and here I'm going to add an index.html and a boilerplate code"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 46.32,
+      "end": 48.56,
+      "text": " and I'm going to add my script"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 48.56,
+      "end": 52.0,
+      "text": " and I'm going to write the script here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 52.16,
+      "end": 54.16,
+      "text": " and I'm going to tell you that"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 54.16,
+      "end": 57.36,
+      "text": " the title in this is JavaScript DOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 57.36,
+      "end": 58.32,
+      "text": " now what is DOM?"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 58.32,
+      "end": 60.96,
+      "text": " DOM stands for Document Object Model"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 60.96,
+      "end": 61.76,
+      "text": " now what happens is that"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 61.76,
+      "end": 65.68,
+      "text": " if I have written it in the name of JavaScript DOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 65.68,
+      "end": 67.44,
+      "text": " now you guys see this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 67.44,
+      "end": 68.88,
+      "text": " in this page"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 68.88,
+      "end": 69.76,
+      "text": " there will be a body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 69.76,
+      "end": 72.0,
+      "text": " the content inside the body is visible here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 72.0,
+      "end": 73.28,
+      "text": " the title of this page will be"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 73.28,
+      "end": 75.28,
+      "text": " like this, you see, sigma web development course"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 75.28,
+      "end": 77.44,
+      "text": " this is the title of this course"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 77.44,
+      "end": 78.64,
+      "text": " sorry of this page"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 78.64,
+      "end": 84.72,
+      "text": " so you get title, meta tags, body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 84.72,
+      "end": 86.32,
+      "text": " you get all these"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 86.32,
+      "end": 87.76,
+      "text": " now what I'm going to do here is"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 87.76,
+      "end": 88.8,
+      "text": " I'm going to run this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 88.8,
+      "end": 92.0,
+      "text": " I'm going to click here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 93.6,
+      "text": " and show you its content"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 93.6,
+      "end": 95.6,
+      "text": " and as soon as I write in the script"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 95.6,
+      "end": 97.6,
+      "text": " document.title is equal to"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 97.6,
+      "end": 101.12,
+      "text": " document.title is equal to"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 101.12,
+      "end": 103.12,
+      "text": " I wrote Harry's Good"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 103.12,
+      "end": 105.44,
+      "text": " so you guys will get Harry's Good in the title"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 105.44,
+      "end": 107.2,
+      "text": " so basically as soon as I reload this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 107.36,
+      "end": 110.24000000000001,
+      "text": " so first of all, the title will be this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 110.24000000000001,
+      "end": 111.36,
+      "text": " which I have given"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 111.36,
+      "end": 113.36,
+      "text": " but as soon as this JavaScript is executed"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 113.36,
+      "end": 114.56,
+      "text": " the title will be this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 114.56,
+      "end": 116.88,
+      "text": " document object model is used"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 116.88,
+      "end": 122.56,
+      "text": " so that you guys can map your entire HTML"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 122.56,
+      "end": 124.24000000000001,
+      "text": " as a document tree"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 124.24000000000001,
+      "end": 125.76,
+      "text": " ok, now if I write here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 125.76,
+      "end": 128.8,
+      "text": " console.log document.title"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 128.8,
+      "end": 130.64000000000001,
+      "text": " then you guys will get to see the title"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 130.64000000000001,
+      "end": 132.64000000000001,
+      "text": " and if I write here document.body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 132.64000000000001,
+      "end": 135.2,
+      "text": " then you guys will get to see the body of the page"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 135.2,
+      "end": 136.8,
+      "text": " so if I reload it"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 136.8,
+      "end": 138.8,
+      "text": " and show you guys by inspecting here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 138.8,
+      "end": 140.8,
+      "text": " then you guys will get to see the body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 140.8,
+      "end": 142.8,
+      "text": " now you guys will get to see the things"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 142.8,
+      "end": 144.8,
+      "text": " in this document.body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 144.8,
+      "end": 148.8,
+      "text": " if I put div.container in the body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 148.8,
+      "end": 152.8,
+      "text": " and if I put div.box in it"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 152.8,
+      "end": 154.8,
+      "text": " and put this is a box"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 154.8,
+      "end": 156.8,
+      "text": " then you guys will get to see this thing"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 156.8,
+      "end": 158.8,
+      "text": " so what is this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 158.8,
+      "end": 160.8,
+      "text": " in a tree like structure"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 160.8,
+      "end": 162.8,
+      "text": " you guys get to see your entire HTML"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 162.8,
+      "end": 164.8,
+      "text": " when you write document.body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 164.8,
+      "end": 166.8,
+      "text": " so you can change any element"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 166.8,
+      "end": 168.8,
+      "text": " or if you want to change"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 168.8,
+      "end": 170.8,
+      "text": " any element text"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 170.8,
+      "end": 172.8,
+      "text": " then you can change that"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 172.8,
+      "end": 174.8,
+      "text": " so this is document object model"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 174.8,
+      "end": 176.8,
+      "text": " document.body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 176.8,
+      "end": 178.8,
+      "text": " I can say that"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 178.8,
+      "end": 180.8,
+      "text": " if I want to change a particular element style"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 180.8,
+      "end": 182.8,
+      "text": " then I can say document.body.style.background"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 182.8,
+      "end": 184.8,
+      "text": " is equal to green"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 184.8,
+      "end": 186.8,
+      "text": " so my document will get green color"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 186.8,
+      "end": 188.8,
+      "text": " so if I write here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 188.8,
+      "end": 190.8,
+      "text": " document.body.style."
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 190.8,
+      "end": 192.8,
+      "text": " and I write here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 192.8,
+      "end": 194.8,
+      "text": " background color"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 194.8,
+      "end": 196.8,
+      "text": " now here the CSS properties"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 196.8,
+      "end": 198.8,
+      "text": " have their counterparts"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 198.8,
+      "end": 200.8,
+      "text": " background color will be written like this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 200.8,
+      "end": 202.8,
+      "text": " background dash color will not be written"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 202.8,
+      "end": 204.8,
+      "text": " and if I write here green"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 204.8,
+      "end": 206.8,
+      "text": " then it will put inline CSS"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 206.8,
+      "end": 208.8,
+      "text": " so you guys will get to see this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 208.8,
+      "end": 210.8,
+      "text": " so with the help of inline CSS"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 210.8,
+      "end": 212.8,
+      "text": " this background color is given green"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 212.8,
+      "end": 214.8,
+      "text": " so you can inject inline CSS"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 214.8,
+      "end": 216.8,
+      "text": " so this is our"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 216.8,
+      "end": 218.8,
+      "text": " document object model"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 218.8,
+      "end": 220.8,
+      "text": " now this is the browser object model"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 220.8,
+      "end": 224.8,
+      "text": " so you guys won't get to know about DOM and BOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 224.8,
+      "end": 226.8,
+      "text": " but in interviews"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 226.8,
+      "end": 228.8,
+      "text": " document object model is"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 228.8,
+      "end": 230.8,
+      "text": " mapping the entire document"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 230.8,
+      "end": 232.8,
+      "text": " inner object"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 232.8,
+      "end": 234.8,
+      "text": " so the object you get all the content"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 234.8,
+      "end": 236.8,
+      "text": " and BOM is browser object model"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 236.8,
+      "end": 238.8,
+      "text": " now apart from document"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 238.8,
+      "end": 240.8,
+      "text": " if you want to work with someone"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 240.8,
+      "end": 242.8,
+      "text": " then browser provides you"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 242.8,
+      "end": 244.8,
+      "text": " some additional objects"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 244.8,
+      "end": 246.8,
+      "text": " like location.href"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 246.8,
+      "end": 248.8,
+      "text": " so you can redirect"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 248.8,
+      "end": 250.8,
+      "text": " to another URL"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 250.8,
+      "end": 252.8,
+      "text": " so if I write here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 252.8,
+      "end": 254.8,
+      "text": " window"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 254.8,
+      "end": 256.8,
+      "text": " so it's a window object"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 256.8,
+      "end": 258.8,
+      "text": " which contains your document"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 258.8,
+      "end": 260.8,
+      "text": " and if I write here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 260.8,
+      "end": 262.8,
+      "text": " window.document"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 262.8,
+      "end": 264.8,
+      "text": " window.document"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 264.8,
+      "end": 266.8,
+      "text": " so you get document"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 266.8,
+      "end": 268.8,
+      "text": " if I write window.document.body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 268.8,
+      "end": 270.8,
+      "text": " then you get body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 270.8,
+      "end": 272.8,
+      "text": " now window is a global object"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 272.8,
+      "end": 274.8,
+      "text": " and you don't need to write"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 274.8,
+      "end": 276.8,
+      "text": " window.document.body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 276.8,
+      "end": 278.8,
+      "text": " so you can work with it"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 278.8,
+      "end": 280.8,
+      "text": " so window is a DOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 280.8,
+      "end": 282.8,
+      "text": " and BOM is JavaScript core"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 282.8,
+      "end": 284.8,
+      "text": " so it's a global object"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 284.8,
+      "end": 286.8,
+      "text": " you can write it without window.document.body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 286.8,
+      "end": 288.8,
+      "text": " now why are we reading about these things"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 288.8,
+      "end": 290.8,
+      "text": " I'll tell you that"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 290.8,
+      "end": 292.8,
+      "text": " we are reading about these things"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 292.8,
+      "end": 294.8,
+      "text": " so that we can target"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 294.8,
+      "end": 296.8,
+      "text": " elements from JavaScript"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 296.8,
+      "end": 298.8,
+      "text": " which we'll see in the upcoming videos"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 298.8,
+      "end": 300.8,
+      "text": " so how will we target elements"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 300.8,
+      "end": 302.8,
+      "text": " so let's say"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 302.8,
+      "end": 304.8,
+      "text": " this particular element"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 304.8,
+      "end": 306.8,
+      "text": " which is on this page"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 306.8,
+      "end": 308.8,
+      "text": " if it's color is green"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 308.8,
+      "end": 310.8,
+      "text": " then I can target this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 310.8,
+      "end": 312.8,
+      "text": " I want to tell you that"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 312.8,
+      "end": 314.8,
+      "text": " if you are on any website"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 314.8,
+      "end": 316.8,
+      "text": " then you can right click"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 316.8,
+      "end": 318.8,
+      "text": " and as soon as you click on inspect"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 318.8,
+      "end": 320.8,
+      "text": " then this element is selected"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 320.8,
+      "end": 322.8,
+      "text": " or if I want to select this particular element"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 322.8,
+      "end": 324.8,
+      "text": " or this whole div"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 324.8,
+      "end": 326.8,
+      "text": " then it's written equal to equal to dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 326.8,
+      "end": 328.8,
+      "text": " now listen to this trick"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 328.8,
+      "end": 330.8,
+      "text": " it'll be useful for lifetime"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 330.8,
+      "end": 332.8,
+      "text": " I can use dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 332.8,
+      "end": 334.8,
+      "text": " so if I write dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 334.8,
+      "end": 336.8,
+      "text": " then you can see"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 336.8,
+      "end": 338.8,
+      "text": " that this element is coming"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 338.8,
+      "end": 340.8,
+      "text": " which I selected"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 340.8,
+      "end": 342.8,
+      "text": " so whatever is selected is dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 342.8,
+      "end": 344.8,
+      "text": " now if I write"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 344.8,
+      "end": 346.8,
+      "text": " .style.backgroundColor"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 346.8,
+      "end": 348.8,
+      "text": " and I write equals to green"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 348.8,
+      "end": 350.8,
+      "text": " so I can make its background color"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 350.8,
+      "end": 352.8,
+      "text": " green as you can see"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 352.8,
+      "end": 354.8,
+      "text": " so what is dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 354.8,
+      "end": 356.8,
+      "text": " whichever element you selected is dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 356.8,
+      "end": 358.8,
+      "text": " whatever you clicked on is dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 358.8,
+      "end": 360.8,
+      "text": " now if I want to make this dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 360.8,
+      "end": 362.8,
+      "text": " then I'll click on inspect"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 362.8,
+      "end": 364.8,
+      "text": " and whichever element I click on is dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 364.8,
+      "end": 366.8,
+      "text": " now this thumbnail section is dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 366.8,
+      "end": 368.8,
+      "text": " and this container is dollar zero"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 368.8,
+      "end": 370.8,
+      "text": " so if I run"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 370.8,
+      "end": 372.8,
+      "text": " .style.backgroundColorGreen"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 372.8,
+      "end": 374.8,
+      "text": " then this will be green"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 374.8,
+      "end": 376.8,
+      "text": " so this is dollar zero in the browser"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 376.8,
+      "end": 378.8,
+      "text": " so browser gives you this utility"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 378.8,
+      "end": 380.8,
+      "text": " so that you can select a particular element"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 380.8,
+      "end": 382.8,
+      "text": " and add styles"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 382.8,
+      "end": 384.8,
+      "text": " so this is our document object model"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 384.8,
+      "end": 386.8,
+      "text": " now I want to show you this image"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 386.8,
+      "end": 388.8,
+      "text": " which will represent DOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 388.8,
+      "end": 390.8,
+      "text": " and will explain you what DOM is"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 390.8,
+      "end": 392.8,
+      "text": " so document has HTML"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 392.8,
+      "end": 394.8,
+      "text": " which has head and body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 394.8,
+      "end": 396.8,
+      "text": " so we can see"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 396.8,
+      "end": 398.8,
+      "text": " what is inside the body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 398.8,
+      "end": 400.8,
+      "text": " and here you can see"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 400.8,
+      "end": 402.8,
+      "text": " that every element"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 402.8,
+      "end": 404.8,
+      "text": " has a leaf node"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 404.8,
+      "end": 406.8,
+      "text": " either text or an empty element"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 406.8,
+      "end": 408.8,
+      "text": " so what you have to do here"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 408.8,
+      "end": 410.8,
+      "text": " is to select"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 410.8,
+      "end": 412.8,
+      "text": " any element"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 412.8,
+      "end": 414.8,
+      "text": " you have to go through DOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 414.8,
+      "end": 416.8,
+      "text": " so if you want to search"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 416.8,
+      "end": 418.8,
+      "text": " for example I want to get any div inside the body"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 418.8,
+      "end": 420.8,
+      "text": " so I can get that"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 420.8,
+      "end": 422.8,
+      "text": " so there are functions for that"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 422.8,
+      "end": 424.8,
+      "text": " if you want to select"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 424.8,
+      "end": 426.8,
+      "text": " a given class element"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 426.8,
+      "end": 428.8,
+      "text": " or multiple elements"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 428.8,
+      "end": 430.8,
+      "text": " you can do that"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 430.8,
+      "end": 432.8,
+      "text": " so this facility"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 432.8,
+      "end": 434.8,
+      "text": " provides you with this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 434.8,
+      "end": 436.8,
+      "text": " to select"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 436.8,
+      "end": 438.8,
+      "text": " and to select"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 438.8,
+      "end": 440.8,
+      "text": " different elements"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 440.8,
+      "end": 442.8,
+      "text": " you can use CSS selectors"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 442.8,
+      "end": 444.8,
+      "text": " within JavaScript"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 444.8,
+      "end": 446.8,
+      "text": " so if you want to use multiple nodes"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 446.8,
+      "end": 448.8,
+      "text": " with a particular CSS selector"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 448.8,
+      "end": 450.8,
+      "text": " then ok"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 450.8,
+      "end": 452.8,
+      "text": " so I hope you understood about DOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 452.8,
+      "end": 454.8,
+      "text": " if you want to learn more about DOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 454.8,
+      "end": 456.8,
+      "text": " then this is a page of MDN"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 456.8,
+      "end": 458.8,
+      "text": " in which DOM is"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 458.8,
+      "end": 460.8,
+      "text": " a logical tree"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 460.8,
+      "end": 462.8,
+      "text": " every branch ends in a node"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 462.8,
+      "end": 464.8,
+      "text": " and this is a representation"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 464.8,
+      "end": 466.8,
+      "text": " of an object"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 466.8,
+      "end": 468.8,
+      "text": " now you won't understand this"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 468.8,
+      "end": 470.8,
+      "text": " so what we will do"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 470.8,
+      "end": 472.8,
+      "text": " is I will search"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 472.8,
+      "end": 474.8,
+      "text": " in the videos and I will show you"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 474.8,
+      "end": 476.8,
+      "text": " how to target elements"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 476.8,
+      "end": 478.8,
+      "text": " I have shown you a small example"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 478.8,
+      "end": 480.8,
+      "text": " but in the upcoming videos"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 480.8,
+      "end": 482.8,
+      "text": " we will do more complex things"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 482.8,
+      "end": 484.8,
+      "text": " then you will understand"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 484.8,
+      "end": 486.8,
+      "text": " how to target different elements"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 486.8,
+      "end": 488.8,
+      "text": " using JavaScript"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 488.8,
+      "end": 490.8,
+      "text": " maybe changing their CSS"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 490.8,
+      "end": 492.8,
+      "text": " or taking them out of DOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 492.8,
+      "end": 494.8,
+      "text": " or adding them in DOM"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 494.8,
+      "end": 496.8,
+      "text": " so I hope you liked this video"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 496.8,
+      "end": 498.8,
+      "text": " and you are learning"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 498.8,
+      "end": 500.8,
+      "text": " things"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 500.8,
+      "end": 502.8,
+      "text": " so that's it guys"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 502.8,
+      "end": 504.8,
+      "text": " if you haven't accessed the playlist"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 504.8,
+      "end": 506.8,
+      "text": " then do it"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 506.8,
+      "end": 508.8,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "66",
+      "title": "Document Object Model in JavaScript \uff5c Sigma Web Development Course",
+      "start": 508.8,
+      "end": 510.8,
+      "text": " and I will see you next time"
+    }
+  ],
+  "text": " In today's video, we'll see the benefits of representing things in tree-like structure through a bomb and document object model Do like this video and do write JavaScript in the comment section below Let's go to the computer screen Let's roll the intro Intro So guys, I'm here in my computer screen and the first thing I'm going to do here is I'm going to create a folder this is going to be a constant thing in this course no matter how much someone says that don't create a folder and show it but I'm going to create a folder called video 16 and click on open with code and here I'm going to add an index.html and a boilerplate code and I'm going to add my script and I'm going to write the script here and I'm going to tell you that the title in this is JavaScript DOM now what is DOM? DOM stands for Document Object Model now what happens is that if I have written it in the name of JavaScript DOM now you guys see this in this page there will be a body the content inside the body is visible here the title of this page will be like this, you see, sigma web development course this is the title of this course sorry of this page so you get title, meta tags, body you get all these now what I'm going to do here is I'm going to run this I'm going to click here and show you its content and as soon as I write in the script document.title is equal to document.title is equal to I wrote Harry's Good so you guys will get Harry's Good in the title so basically as soon as I reload this so first of all, the title will be this which I have given but as soon as this JavaScript is executed the title will be this document object model is used so that you guys can map your entire HTML as a document tree ok, now if I write here console.log document.title then you guys will get to see the title and if I write here document.body then you guys will get to see the body of the page so if I reload it and show you guys by inspecting here then you guys will get to see the body now you guys will get to see the things in this document.body if I put div.container in the body and if I put div.box in it and put this is a box then you guys will get to see this thing so what is this in a tree like structure you guys get to see your entire HTML when you write document.body so you can change any element or if you want to change any element text then you can change that so this is document object model document.body I can say that if I want to change a particular element style then I can say document.body.style.background is equal to green so my document will get green color so if I write here document.body.style. and I write here background color now here the CSS properties have their counterparts background color will be written like this background dash color will not be written and if I write here green then it will put inline CSS so you guys will get to see this so with the help of inline CSS this background color is given green so you can inject inline CSS so this is our document object model now this is the browser object model so you guys won't get to know about DOM and BOM but in interviews document object model is mapping the entire document inner object so the object you get all the content and BOM is browser object model now apart from document if you want to work with someone then browser provides you some additional objects like location.href so you can redirect to another URL so if I write here window so it's a window object which contains your document and if I write here window.document window.document so you get document if I write window.document.body then you get body now window is a global object and you don't need to write window.document.body so you can work with it so window is a DOM and BOM is JavaScript core so it's a global object you can write it without window.document.body now why are we reading about these things I'll tell you that we are reading about these things so that we can target elements from JavaScript which we'll see in the upcoming videos so how will we target elements so let's say this particular element which is on this page if it's color is green then I can target this I want to tell you that if you are on any website then you can right click and as soon as you click on inspect then this element is selected or if I want to select this particular element or this whole div then it's written equal to equal to dollar zero now listen to this trick it'll be useful for lifetime I can use dollar zero so if I write dollar zero then you can see that this element is coming which I selected so whatever is selected is dollar zero now if I write .style.backgroundColor and I write equals to green so I can make its background color green as you can see so what is dollar zero whichever element you selected is dollar zero whatever you clicked on is dollar zero now if I want to make this dollar zero then I'll click on inspect and whichever element I click on is dollar zero now this thumbnail section is dollar zero and this container is dollar zero so if I run .style.backgroundColorGreen then this will be green so this is dollar zero in the browser so browser gives you this utility so that you can select a particular element and add styles so this is our document object model now I want to show you this image which will represent DOM and will explain you what DOM is so document has HTML which has head and body so we can see what is inside the body and here you can see that every element has a leaf node either text or an empty element so what you have to do here is to select any element you have to go through DOM so if you want to search for example I want to get any div inside the body so I can get that so there are functions for that if you want to select a given class element or multiple elements you can do that so this facility provides you with this to select and to select different elements you can use CSS selectors within JavaScript so if you want to use multiple nodes with a particular CSS selector then ok so I hope you understood about DOM if you want to learn more about DOM then this is a page of MDN in which DOM is a logical tree every branch ends in a node and this is a representation of an object now you won't understand this so what we will do is I will search in the videos and I will show you how to target elements I have shown you a small example but in the upcoming videos we will do more complex things then you will understand how to target different elements using JavaScript maybe changing their CSS or taking them out of DOM or adding them in DOM so I hope you liked this video and you are learning things so that's it guys if you haven't accessed the playlist then do it thank you so much for watching this video and I will see you next time"
+}

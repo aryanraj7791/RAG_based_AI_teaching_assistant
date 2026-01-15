@@ -1,0 +1,1846 @@
+{
+  "chunks": [
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.12,
+      "text": " In this video, I'll tell you about ID and classes."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 3.12,
+      "end": 7.48,
+      "text": " The concept of ID and classes is very confusing."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 7.48,
+      "end": 12.32,
+      "text": " In fact, when I was learning HTML in my early days, I was very confused about ID and classes."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 12.32,
+      "end": 14.120000000000001,
+      "text": " ID means unique identifier."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 14.120000000000001,
+      "end": 18.84,
+      "text": " If you give an ID to an element, then you won't give that ID to another element."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 18.84,
+      "end": 25.560000000000002,
+      "text": " But class means that if you want to give multiple elements, then you'll give it multiple classes."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 25.560000000000002,
+      "end": 29.8,
+      "text": " For example, you can give a class named red to a div and a form."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 29.8,
+      "end": 35.28,
+      "text": " Similarly, you can give a class named BG red to an article tag and a header tag."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 35.28,
+      "end": 41.760000000000005,
+      "text": " Do like this video because we'll now go to the computer screen and we'll see these things very closely."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 41.760000000000005,
+      "end": 43.16,
+      "text": " Let's roll the intro."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 52.68,
+      "end": 54.480000000000004,
+      "text": " Alright guys, I'm back."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 54.48,
+      "end": 59.239999999999995,
+      "text": " If you haven't accessed the sigma web development codes, then you can access the playlist by clicking here."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 59.239999999999995,
+      "end": 63.959999999999994,
+      "text": " Click here to save and the source code is also being uploaded to github."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 63.959999999999994,
+      "end": 68.44,
+      "text": " Now I'll come to the folder and create a folder named video9."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 68.44,
+      "end": 70.64,
+      "text": " So I'll create a folder named video9."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 70.64,
+      "end": 77.19999999999999,
+      "text": " I'll type video9 and after that I'll right click on shift and open with code."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 77.19999999999999,
+      "end": 79.75999999999999,
+      "text": " And you can see that it's open in BS code."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 79.75999999999999,
+      "end": 84.16,
+      "text": " Now I'll type index.html and I'll enter with an exclamation mark."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 84.16,
+      "end": 89.0,
+      "text": " And I'll tell you guys what ID and classes are."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 89.0,
+      "end": 91.08,
+      "text": " Do you have an Aadhaar card?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 91.08,
+      "end": 93.0,
+      "text": " If you don't have it, then you must have some ID."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 93.0,
+      "end": 95.0,
+      "text": " Now don't write in the comments that you don't have ID."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 101.56,
+      "text": " Whenever you go somewhere, you have to show your ID to prove your identity."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 101.56,
+      "end": 102.92,
+      "text": " That I'm this."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 102.92,
+      "end": 109.56,
+      "text": " Now if you want to understand about ID and classes in HTML, then ID is your identity."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 109.56,
+      "end": 110.19999999999999,
+      "text": " Okay."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 110.19999999999999,
+      "end": 111.75999999999999,
+      "text": " What is that? It's your identity."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 111.75999999999999,
+      "end": 113.88,
+      "text": " So listen to a story here."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 113.92,
+      "end": 117.03999999999999,
+      "text": " This is John and this is Harry."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 117.03999999999999,
+      "end": 118.64,
+      "text": " They are very good friends."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 118.64,
+      "end": 125.03999999999999,
+      "text": " They don't share their lunch and they are very good friends."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 125.03999999999999,
+      "end": 129.48,
+      "text": " They are not in terms of food and they are friends in other things."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 129.48,
+      "end": 134.44,
+      "text": " Now you can see that John and Harry have their Aadhaar cards."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 134.44,
+      "end": 141.0,
+      "text": " So this is my Aadhaar number and John's Aadhaar number looks something like this."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 141.04,
+      "end": 144.64,
+      "text": " So this is John's Aadhaar number and this is my Aadhaar number."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 144.64,
+      "end": 147.12,
+      "text": " Our Aadhaar numbers can never be the same."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 147.12,
+      "end": 150.96,
+      "text": " Or if you consider that we make friends,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 150.96,
+      "end": 156.36,
+      "text": " like my friend Tanya and John's friend Shruti."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 156.36,
+      "end": 158.72,
+      "text": " So their Aadhaar numbers will be different."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 158.72,
+      "end": 163.08,
+      "text": " And this is Tanya's Aadhaar number."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 163.08,
+      "end": 166.4,
+      "text": " Now this Aadhaar number will be different for everyone."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 166.4,
+      "end": 169.48,
+      "text": " So John and Harry were friends, John's friend Shruti,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 169.51999999999998,
+      "end": 171.44,
+      "text": " and this is Tanya's Aadhaar number."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 171.44,
+      "end": 173.44,
+      "text": " None of these four numbers is the same."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 173.44,
+      "end": 176.84,
+      "text": " If I tell you any of these Aadhaar numbers,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 176.84,
+      "end": 180.79999999999998,
+      "text": " then you will understand that I am talking about Harry."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 180.79999999999998,
+      "end": 186.48,
+      "text": " And if I tell you that I am talking about Shruti,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 186.48,
+      "end": 194.0,
+      "text": " and if I tell you that I am talking about Tanya,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 200.44,
+      "text": " then this Aadhaar number will be uniquely identified for Tanya, Harry, Shruti and John."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 200.44,
+      "end": 204.76,
+      "text": " So this is their Aadhaar number, their ID."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 204.76,
+      "end": 206.76,
+      "text": " No one else will get this Aadhaar number."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 206.76,
+      "end": 208.36,
+      "text": " Along with that,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 208.36,
+      "end": 210.96,
+      "text": " let's say John and Harry spent their childhood together,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 210.96,
+      "end": 213.32,
+      "text": " they were both very tall and used to study in the same class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 213.32,
+      "end": 216.92000000000002,
+      "text": " And the name of that class was Class 10."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 216.92000000000002,
+      "end": 218.92000000000002,
+      "text": " Let's say they were in the 10th class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 218.92000000000002,
+      "end": 221.92000000000002,
+      "text": " Let's say, let's say."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 222.11999999999998,
+      "end": 225.11999999999998,
+      "text": " And Shruti is in Class 9."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 225.11999999999998,
+      "end": 227.11999999999998,
+      "text": " And Tanya is in Class 9."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 227.11999999999998,
+      "end": 229.11999999999998,
+      "text": " So both are in Class 9."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 229.11999999999998,
+      "end": 233.11999999999998,
+      "text": " Tanya is in Class 9 and Shruti is in Class 9."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 233.11999999999998,
+      "end": 235.11999999999998,
+      "text": " So what is Shruti's Class?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 235.11999999999998,
+      "end": 237.11999999999998,
+      "text": " Tanya's Class can be 9."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 237.11999999999998,
+      "end": 239.11999999999998,
+      "text": " Shruti can't study alone in this class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 239.11999999999998,
+      "end": 241.11999999999998,
+      "text": " Or Harry can't study alone in the 10th class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 241.11999999999998,
+      "end": 243.11999999999998,
+      "text": " There are other kids in the class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 243.11999999999998,
+      "end": 245.11999999999998,
+      "text": " So the meaning of Class is,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 245.11999999999998,
+      "end": 247.11999999999998,
+      "text": " in one class, there are Harry and John."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 247.11999999999998,
+      "end": 249.11999999999998,
+      "text": " So can a person have multiple classes?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 249.11999999999998,
+      "end": 251.11999999999998,
+      "text": " A person can have multiple classes."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 251.52,
+      "end": 253.52,
+      "text": " For example, Harry is in Class 10."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 253.52,
+      "end": 255.52,
+      "text": " And he goes to a tuition class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 255.52,
+      "end": 257.52,
+      "text": " Where this class is in Class 10A."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 257.52,
+      "end": 259.52,
+      "text": " Let's say there are classes in that class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 259.52,
+      "end": 261.52,
+      "text": " So there can be more than one class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 261.52,
+      "end": 263.52,
+      "text": " One is Class 10."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 263.52,
+      "end": 265.52,
+      "text": " And one is Class 10A."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 265.52,
+      "end": 267.52,
+      "text": " And Harry wears a red T-shirt."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 267.52,
+      "end": 269.52,
+      "text": " So his class is also red."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 269.52,
+      "end": 271.52,
+      "text": " So the class doesn't mean that he's not studying."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 271.52,
+      "end": 273.52,
+      "text": " The class means that he's classified in this class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 273.52,
+      "end": 275.52,
+      "text": " Let's say that."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 275.52,
+      "end": 277.52,
+      "text": " Now let's leave John and Harry and Shruti."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 277.52,
+      "end": 279.52,
+      "text": " Let's delete this."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 279.52,
+      "end": 281.52,
+      "text": " Let's zoom out and delete this."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 281.52,
+      "end": 283.52,
+      "text": " It doesn't mean anything."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 283.52,
+      "end": 285.52,
+      "text": " Now let's go to index.html and understand this."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 285.52,
+      "end": 287.52,
+      "text": " Let's say I made a div."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 287.52,
+      "end": 289.52,
+      "text": " And I gave a class to it."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 289.52,
+      "end": 291.52,
+      "text": " And I made a span."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 291.52,
+      "end": 293.52,
+      "text": " And I gave a class to this too."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 293.52,
+      "end": 295.52,
+      "text": " Can I give different classes to different elements?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 295.52,
+      "end": 297.52,
+      "text": " Or can I give the same class?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 297.52,
+      "end": 299.52,
+      "text": " But if I want to put an id in any element."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 299.52,
+      "end": 301.52,
+      "text": " Let's say I put an id in its first div."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 301.52,
+      "end": 303.52,
+      "text": " I can put anything in the id."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 303.52,
+      "end": 305.52,
+      "text": " So I can't give this id to any other element."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 305.52,
+      "end": 307.52,
+      "text": " Because this is its Aadhaar card."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 307.52,
+      "end": 309.52,
+      "text": " Even if it's a second div, I can't put it in."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 309.52,
+      "end": 311.52,
+      "text": " Even then I have to put something else in the id."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 311.52,
+      "end": 313.52,
+      "text": " I put the second div in the id."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 313.52,
+      "end": 315.52,
+      "text": " And here I write second and here I write first."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 315.52,
+      "end": 317.52,
+      "text": " So this is the concept of id and classes."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 317.52,
+      "end": 319.52,
+      "text": " I personally understood this concept very late."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 319.52,
+      "end": 321.52,
+      "text": " When I was learning Webflow,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 321.52,
+      "end": 323.52,
+      "text": " I didn't know that id"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 323.52,
+      "end": 325.52,
+      "text": " unites an element."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 325.52,
+      "end": 327.52,
+      "text": " And the class can put multiple classes"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 327.52,
+      "end": 329.52,
+      "text": " in one element."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 329.52,
+      "end": 331.52,
+      "text": " And can put one class in multiple elements."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 331.52,
+      "end": 333.52,
+      "text": " Do you understand?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 333.52,
+      "end": 335.52,
+      "text": " So this is the concept of id."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 335.52,
+      "end": 337.52,
+      "text": " And I can put it in multiple elements."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 337.52,
+      "end": 339.52,
+      "text": " If I give it a red class,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 339.52,
+      "end": 341.52,
+      "text": " I can also give it a BGLO class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 341.52,
+      "end": 343.52,
+      "text": " BGLO"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 343.52,
+      "end": 345.52,
+      "text": " I can give it one class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 345.52,
+      "end": 347.52,
+      "text": " And if we give a class to multiple elements,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 347.52,
+      "end": 349.52,
+      "text": " we can put a space."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 349.52,
+      "end": 351.52,
+      "text": " If I want multiple classes in this element,"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 351.52,
+      "end": 353.52,
+      "text": " then what I'll do is"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 353.52,
+      "end": 355.52,
+      "text": " I'll write red here"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 355.52,
+      "end": 357.52,
+      "text": " and then I'll put a space and write BGLO."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 357.52,
+      "end": 359.52,
+      "text": " So I can give multiple classes to the same element."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 359.52,
+      "end": 361.52,
+      "text": " Can I give multiple id to the same element?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 361.52,
+      "end": 363.52,
+      "text": " Have you ever heard of"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 363.52,
+      "end": 365.52,
+      "text": " Aadhar Card?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 365.52,
+      "end": 367.52,
+      "text": " I don't know about it, but"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 367.52,
+      "end": 369.52,
+      "text": " there is no Aadhar Card."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 369.52,
+      "end": 371.52,
+      "text": " Aadhar number is one of one person."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 371.52,
+      "end": 373.52,
+      "text": " And Aadhar number"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 373.52,
+      "end": 375.52,
+      "text": " can't be the same of different people."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 375.52,
+      "end": 377.52,
+      "text": " One person can't have multiple"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 377.52,
+      "end": 379.52,
+      "text": " and different people can't have the same."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 379.52,
+      "end": 381.52,
+      "text": " But the class"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 381.52,
+      "end": 383.52,
+      "text": " I mean if I ask you"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 383.52,
+      "end": 385.52,
+      "text": " which colour of t-shirt you wear"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 385.52,
+      "end": 387.52,
+      "text": " or you can wear a red t-shirt"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 387.52,
+      "end": 389.52,
+      "text": " and you'll get it on the road."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 389.52,
+      "end": 391.52,
+      "text": " And let us say"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 391.52,
+      "end": 393.52,
+      "text": " you'll get multiple people"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 393.52,
+      "end": 395.52,
+      "text": " who like banana, banana or grapes."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 395.52,
+      "end": 397.52,
+      "text": " So let's say they are in banana class"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 397.52,
+      "end": 399.52,
+      "text": " or they are in grapes class"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 399.52,
+      "end": 401.52,
+      "text": " or mango class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 401.52,
+      "end": 403.52,
+      "text": " So we can classify in one class"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 403.52,
+      "end": 405.52,
+      "text": " and we can give different elements to one class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 405.52,
+      "end": 407.52,
+      "text": " So I hope you understood this."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 407.52,
+      "end": 409.52,
+      "text": " Now I'll write some CSS here"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 409.52,
+      "end": 411.52,
+      "text": " and don't say that you are not studying CSS"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 411.52,
+      "end": 413.52,
+      "text": " and you are writing."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 413.52,
+      "end": 415.52,
+      "text": " Now what I'm writing in CSS is"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 415.52,
+      "end": 417.52,
+      "text": " I'm writing some alien language."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 417.52,
+      "end": 419.52,
+      "text": " But I'm trying to make a point."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 419.52,
+      "end": 421.52,
+      "text": " I'll click here."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 421.52,
+      "end": 423.52,
+      "text": " And here you can see the preview"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 423.52,
+      "end": 425.52,
+      "text": " of the first and second."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 425.52,
+      "end": 427.52,
+      "text": " I'll show you one thing."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 427.52,
+      "end": 429.52,
+      "text": " First, how do we target the class in CSS?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 429.52,
+      "end": 431.52,
+      "text": " We use dot."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 431.52,
+      "end": 433.52,
+      "text": " Dot rate means red class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 433.52,
+      "end": 435.52,
+      "text": " And hash first div means"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 435.52,
+      "end": 437.52,
+      "text": " hash means ID and dot means class."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 437.52,
+      "end": 439.52,
+      "text": " If I say that the first div"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 439.52,
+      "end": 441.52,
+      "text": " should be background colour red"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 441.52,
+      "end": 443.52,
+      "text": " then by doing background colour red"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 443.52,
+      "end": 445.52,
+      "text": " it will be red."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 445.52,
+      "end": 447.52,
+      "text": " These are the selectors in CSS."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 447.52,
+      "end": 449.52,
+      "text": " And now I don't want to confuse you"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 449.52,
+      "end": 451.52,
+      "text": " and I can comment in CSS like this."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 451.52,
+      "end": 453.52,
+      "text": " But we'll see all these things later."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 453.52,
+      "end": 455.52,
+      "text": " Now by doing dot rate"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 455.52,
+      "end": 457.52,
+      "text": " I'll write background colour red."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 457.52,
+      "end": 459.52,
+      "text": " And along with that"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 459.52,
+      "end": 461.52,
+      "text": " in dot bglo"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 461.52,
+      "end": 463.52,
+      "text": " I'll put dot"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 463.52,
+      "end": 465.52,
+      "text": " dot means class"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 465.52,
+      "end": 467.52,
+      "text": " and I'll make background colour yellow."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 467.52,
+      "end": 469.52,
+      "text": " Sorry, I'll make it colour red"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 469.52,
+      "end": 471.52,
+      "text": " not background colour red."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 471.52,
+      "end": 473.52,
+      "text": " Dot rate means that its colour will be red."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 473.52,
+      "end": 475.52,
+      "text": " So its colour is red and background colour is yellow."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 475.52,
+      "end": 477.52,
+      "text": " So you can use"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 477.52,
+      "end": 479.52,
+      "text": " ID and classes in CSS like this."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 479.52,
+      "end": 481.52,
+      "text": " I hope you understood this."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 481.52,
+      "end": 483.52,
+      "text": " Now one thing to note here"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 483.52,
+      "end": 485.52,
+      "text": " is that"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 485.52,
+      "end": 487.52,
+      "text": " ID and classes are attributes of elements."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 487.52,
+      "end": 489.52,
+      "text": " This is ID attribute"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 489.52,
+      "end": 491.52,
+      "text": " and this is class attribute."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 491.52,
+      "end": 493.52,
+      "text": " So what are ID classes?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 493.52,
+      "end": 495.52,
+      "text": " Are they elements or not?"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 495.52,
+      "end": 497.52,
+      "text": " Now there is one more use of ID."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 497.52,
+      "end": 499.52,
+      "text": " I'll tell you what is one more use of ID."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 499.52,
+      "end": 501.52,
+      "text": " If I take you to Wikipedia"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 501.52,
+      "end": 503.52,
+      "text": " and write coding"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 503.52,
+      "end": 505.52,
+      "text": " and if I go to a bigger page"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 505.52,
+      "end": 507.52,
+      "text": " like this"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 507.52,
+      "end": 509.52,
+      "text": " then you can see"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 509.52,
+      "end": 511.52,
+      "text": " that on Wikipedia"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 511.52,
+      "end": 513.52,
+      "text": " you can take a link"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 513.52,
+      "end": 515.52,
+      "text": " of that particular place."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 515.52,
+      "end": 517.52,
+      "text": " I'll scroll down"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 517.52,
+      "end": 519.52,
+      "text": " and I'll"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 519.52,
+      "end": 521.52,
+      "text": " inspect its ID."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 521.52,
+      "end": 523.52,
+      "text": " This is its ID."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 523.52,
+      "end": 525.52,
+      "text": " I'll copy it."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 525.52,
+      "end": 527.52,
+      "text": " And if I put a hashtag"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 527.52,
+      "end": 529.52,
+      "text": " and this ID"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 529.52,
+      "end": 531.52,
+      "text": " and I'll enter it"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 531.52,
+      "end": 533.52,
+      "text": " in the ID8."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 533.52,
+      "end": 535.52,
+      "text": " If I put it in incognito"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 535.52,
+      "end": 537.52,
+      "text": " it'll scroll down and show me"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 537.52,
+      "end": 539.52,
+      "text": " that particular ID."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 539.52,
+      "end": 541.52,
+      "text": " Instead of showing me this"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 541.52,
+      "end": 543.52,
+      "text": " it'll scroll down and show me"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 543.52,
+      "end": 545.52,
+      "text": " because it wants to show me this ID."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 545.52,
+      "end": 547.52,
+      "text": " So it works in linking too."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 547.52,
+      "end": 549.52,
+      "text": " Very few people will tell you"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 549.52,
+      "end": 551.52,
+      "text": " that you can generate links"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 551.52,
+      "end": 553.52,
+      "text": " or if you'll write ID by using a hashtag"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 553.52,
+      "end": 555.52,
+      "text": " then when you open that link"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 555.52,
+      "end": 557.52,
+      "text": " it'll show you the same ID"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 557.52,
+      "end": 559.52,
+      "text": " as it's showing in this case."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 559.52,
+      "end": 561.52,
+      "text": " I'm entering it."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 561.52,
+      "end": 563.52,
+      "text": " I might have made a mistake."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 563.52,
+      "end": 565.52,
+      "text": " But you got the point."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 565.52,
+      "end": 567.52,
+      "text": " I'll enter it."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 567.52,
+      "end": 569.52,
+      "text": " I'm down."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 569.52,
+      "end": 571.52,
+      "text": " If I open incognito or reload it"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 571.52,
+      "end": 573.52,
+      "text": " I'm down."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 573.52,
+      "end": 575.52,
+      "text": " I'll scroll up"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 575.52,
+      "end": 577.52,
+      "text": " and open a new tab"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 577.52,
+      "end": 579.52,
+      "text": " and if I do this"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 579.52,
+      "end": 581.52,
+      "text": " it'll show me the same ID"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 581.52,
+      "end": 583.52,
+      "text": " on the same page."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 583.52,
+      "end": 585.52,
+      "text": " I hope you understood the idea"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 585.52,
+      "end": 587.52,
+      "text": " and the classes through this video."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 587.52,
+      "end": 589.52,
+      "text": " You can choose the class you like"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 589.52,
+      "end": 591.52,
+      "text": " or the class you're in."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 591.52,
+      "end": 593.52,
+      "text": " One element can be given multiple classes"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 593.52,
+      "end": 595.52,
+      "text": " one can be red and the background can be yellow"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 595.52,
+      "end": 597.52,
+      "text": " and the other can be red and the background yellow."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 597.52,
+      "end": 599.52,
+      "text": " So you can put red class"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 599.52,
+      "end": 601.52,
+      "text": " in multiple elements"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 601.52,
+      "end": 603.52,
+      "text": " and you can also put red class in one element"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 603.52,
+      "end": 605.52,
+      "text": " and also in the other."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 605.52,
+      "end": 607.52,
+      "text": " So I hope you understood."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 607.52,
+      "end": 609.52,
+      "text": " So that's it for this video."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 609.52,
+      "end": 611.52,
+      "text": " I was reading captions"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 611.52,
+      "end": 613.52,
+      "text": " and I laughed."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 613.52,
+      "end": 615.52,
+      "text": " I told them to name the village"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 615.52,
+      "end": 617.52,
+      "text": " and I laughed 5-10 times."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 617.52,
+      "end": 619.52,
+      "text": " I said, name your village"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 619.52,
+      "end": 621.52,
+      "text": " and my name."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 621.52,
+      "end": 623.52,
+      "text": " So that's it for this video."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 623.52,
+      "end": 625.52,
+      "text": " Please like and subscribe"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 625.52,
+      "end": 627.52,
+      "text": " and comment below"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 627.52,
+      "end": 629.52,
+      "text": " with the hashtag"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 629.52,
+      "end": 631.52,
+      "text": " SIGMABATCHOP"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 631.52,
+      "end": 633.52,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 633.52,
+      "end": 635.52,
+      "text": " and I'll see you next time."
+    },
+    {
+      "tut_num": "9",
+      "title": "Id & Classes in HTML \uff5c Sigma Web Development Course",
+      "start": 645.52,
+      "end": 647.52,
+      "text": " SUBSCRIBE"
+    }
+  ],
+  "text": " In this video, I'll tell you about ID and classes. The concept of ID and classes is very confusing. In fact, when I was learning HTML in my early days, I was very confused about ID and classes. ID means unique identifier. If you give an ID to an element, then you won't give that ID to another element. But class means that if you want to give multiple elements, then you'll give it multiple classes. For example, you can give a class named red to a div and a form. Similarly, you can give a class named BG red to an article tag and a header tag. Do like this video because we'll now go to the computer screen and we'll see these things very closely. Let's roll the intro. Alright guys, I'm back. If you haven't accessed the sigma web development codes, then you can access the playlist by clicking here. Click here to save and the source code is also being uploaded to github. Now I'll come to the folder and create a folder named video9. So I'll create a folder named video9. I'll type video9 and after that I'll right click on shift and open with code. And you can see that it's open in BS code. Now I'll type index.html and I'll enter with an exclamation mark. And I'll tell you guys what ID and classes are. Do you have an Aadhaar card? If you don't have it, then you must have some ID. Now don't write in the comments that you don't have ID. Whenever you go somewhere, you have to show your ID to prove your identity. That I'm this. Now if you want to understand about ID and classes in HTML, then ID is your identity. Okay. What is that? It's your identity. So listen to a story here. This is John and this is Harry. They are very good friends. They don't share their lunch and they are very good friends. They are not in terms of food and they are friends in other things. Now you can see that John and Harry have their Aadhaar cards. So this is my Aadhaar number and John's Aadhaar number looks something like this. So this is John's Aadhaar number and this is my Aadhaar number. Our Aadhaar numbers can never be the same. Or if you consider that we make friends, like my friend Tanya and John's friend Shruti. So their Aadhaar numbers will be different. And this is Tanya's Aadhaar number. Now this Aadhaar number will be different for everyone. So John and Harry were friends, John's friend Shruti, and this is Tanya's Aadhaar number. None of these four numbers is the same. If I tell you any of these Aadhaar numbers, then you will understand that I am talking about Harry. And if I tell you that I am talking about Shruti, and if I tell you that I am talking about Tanya, then this Aadhaar number will be uniquely identified for Tanya, Harry, Shruti and John. So this is their Aadhaar number, their ID. No one else will get this Aadhaar number. Along with that, let's say John and Harry spent their childhood together, they were both very tall and used to study in the same class. And the name of that class was Class 10. Let's say they were in the 10th class. Let's say, let's say. And Shruti is in Class 9. And Tanya is in Class 9. So both are in Class 9. Tanya is in Class 9 and Shruti is in Class 9. So what is Shruti's Class? Tanya's Class can be 9. Shruti can't study alone in this class. Or Harry can't study alone in the 10th class. There are other kids in the class. So the meaning of Class is, in one class, there are Harry and John. So can a person have multiple classes? A person can have multiple classes. For example, Harry is in Class 10. And he goes to a tuition class. Where this class is in Class 10A. Let's say there are classes in that class. So there can be more than one class. One is Class 10. And one is Class 10A. And Harry wears a red T-shirt. So his class is also red. So the class doesn't mean that he's not studying. The class means that he's classified in this class. Let's say that. Now let's leave John and Harry and Shruti. Let's delete this. Let's zoom out and delete this. It doesn't mean anything. Now let's go to index.html and understand this. Let's say I made a div. And I gave a class to it. And I made a span. And I gave a class to this too. Can I give different classes to different elements? Or can I give the same class? But if I want to put an id in any element. Let's say I put an id in its first div. I can put anything in the id. So I can't give this id to any other element. Because this is its Aadhaar card. Even if it's a second div, I can't put it in. Even then I have to put something else in the id. I put the second div in the id. And here I write second and here I write first. So this is the concept of id and classes. I personally understood this concept very late. When I was learning Webflow, I didn't know that id unites an element. And the class can put multiple classes in one element. And can put one class in multiple elements. Do you understand? So this is the concept of id. And I can put it in multiple elements. If I give it a red class, I can also give it a BGLO class. BGLO I can give it one class. And if we give a class to multiple elements, we can put a space. If I want multiple classes in this element, then what I'll do is I'll write red here and then I'll put a space and write BGLO. So I can give multiple classes to the same element. Can I give multiple id to the same element? Have you ever heard of Aadhar Card? I don't know about it, but there is no Aadhar Card. Aadhar number is one of one person. And Aadhar number can't be the same of different people. One person can't have multiple and different people can't have the same. But the class I mean if I ask you which colour of t-shirt you wear or you can wear a red t-shirt and you'll get it on the road. And let us say you'll get multiple people who like banana, banana or grapes. So let's say they are in banana class or they are in grapes class or mango class. So we can classify in one class and we can give different elements to one class. So I hope you understood this. Now I'll write some CSS here and don't say that you are not studying CSS and you are writing. Now what I'm writing in CSS is I'm writing some alien language. But I'm trying to make a point. I'll click here. And here you can see the preview of the first and second. I'll show you one thing. First, how do we target the class in CSS? We use dot. Dot rate means red class. And hash first div means hash means ID and dot means class. If I say that the first div should be background colour red then by doing background colour red it will be red. These are the selectors in CSS. And now I don't want to confuse you and I can comment in CSS like this. But we'll see all these things later. Now by doing dot rate I'll write background colour red. And along with that in dot bglo I'll put dot dot means class and I'll make background colour yellow. Sorry, I'll make it colour red not background colour red. Dot rate means that its colour will be red. So its colour is red and background colour is yellow. So you can use ID and classes in CSS like this. I hope you understood this. Now one thing to note here is that ID and classes are attributes of elements. This is ID attribute and this is class attribute. So what are ID classes? Are they elements or not? Now there is one more use of ID. I'll tell you what is one more use of ID. If I take you to Wikipedia and write coding and if I go to a bigger page like this then you can see that on Wikipedia you can take a link of that particular place. I'll scroll down and I'll inspect its ID. This is its ID. I'll copy it. And if I put a hashtag and this ID and I'll enter it in the ID8. If I put it in incognito it'll scroll down and show me that particular ID. Instead of showing me this it'll scroll down and show me because it wants to show me this ID. So it works in linking too. Very few people will tell you that you can generate links or if you'll write ID by using a hashtag then when you open that link it'll show you the same ID as it's showing in this case. I'm entering it. I might have made a mistake. But you got the point. I'll enter it. I'm down. If I open incognito or reload it I'm down. I'll scroll up and open a new tab and if I do this it'll show me the same ID on the same page. I hope you understood the idea and the classes through this video. You can choose the class you like or the class you're in. One element can be given multiple classes one can be red and the background can be yellow and the other can be red and the background yellow. So you can put red class in multiple elements and you can also put red class in one element and also in the other. So I hope you understood. So that's it for this video. I was reading captions and I laughed. I told them to name the village and I laughed 5-10 times. I said, name your village and my name. So that's it for this video. Please like and subscribe and comment below with the hashtag SIGMABATCHOP Thank you so much for watching this video and I'll see you next time. SUBSCRIBE"
+}

@@ -1,0 +1,4450 @@
+{
+  "chunks": [
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.86,
+      "text": " Guys, in this video, we will start learning ExpressJS"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 3.86,
+      "end": 8.48,
+      "text": " ExpressJS is a framework to develop web using Node.js"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 8.48,
+      "end": 12.200000000000001,
+      "text": " You can make production level web applications using Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 12.200000000000001,
+      "end": 13.76,
+      "text": " In this video, we will see how to make Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 13.76,
+      "end": 15.08,
+      "text": " Please like this video"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 15.08,
+      "end": 17.78,
+      "text": " And write Javascript in the comment section"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 17.78,
+      "end": 19.36,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 19.36,
+      "end": 21.36,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 21.36,
+      "end": 29.36,
+      "text": " Intro"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 29.36,
+      "end": 32.480000000000004,
+      "text": " So guys, I have made a folder named video88"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 32.480000000000004,
+      "end": 35.2,
+      "text": " And I have opened it in Node.js"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 35.2,
+      "end": 38.879999999999995,
+      "text": " First of all, I will tell you the agenda of today"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 38.879999999999995,
+      "end": 41.72,
+      "text": " First of all, we will see what is Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 41.72,
+      "end": 45.08,
+      "text": " And most importantly, we will see why we should use Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 45.08,
+      "end": 48.08,
+      "text": " Because if we are using anything, we should know why we should use it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 48.08,
+      "end": 50.879999999999995,
+      "text": " We have made a basic server of Node.js"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 50.88,
+      "end": 56.400000000000006,
+      "text": " We have seen on nodejs.dev that you can make a server using Node.js"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 56.400000000000006,
+      "end": 57.32,
+      "text": " We have talked about this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 57.32,
+      "end": 59.72,
+      "text": " We have said that there is a package called HTTP"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 59.72,
+      "end": 61.72,
+      "text": " Which helps you in making a server"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 61.72,
+      "end": 62.72,
+      "text": " It's a very good thing"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 62.72,
+      "end": 65.52000000000001,
+      "text": " And I will run it here and click here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 65.52000000000001,
+      "end": 69.4,
+      "text": " So you guys see that I am getting this file from a Hello World"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 69.4,
+      "end": 70.12,
+      "text": " Why am I getting it?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 70.12,
+      "end": 72.72,
+      "text": " Because here in the code, it is written that"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 72.72,
+      "end": 75.52000000000001,
+      "text": " Start a server using the HTTP model"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 75.52000000000001,
+      "end": 76.96000000000001,
+      "text": " And send Hello World"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 76.96000000000001,
+      "end": 79.52000000000001,
+      "text": " Then we said that if I make it Hello World 2"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 79.56,
+      "end": 81.56,
+      "text": " Then it will not be seen here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 81.56,
+      "end": 83.16,
+      "text": " When we reload it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 83.16,
+      "end": 83.96,
+      "text": " See, it's not visible"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 83.96,
+      "end": 84.56,
+      "text": " Why is it not visible?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 84.56,
+      "end": 87.36,
+      "text": " Because our server doesn't automatically restart"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 87.36,
+      "end": 89.92,
+      "text": " Now because our server doesn't automatically restart"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 89.92,
+      "end": 91.72,
+      "text": " We have to do it manually"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 91.72,
+      "end": 94.75999999999999,
+      "text": " Then we talked about why we should do it manually so many times"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 94.75999999999999,
+      "end": 97.36,
+      "text": " If there is a problem then I made it Hello World 23"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 97.36,
+      "end": 99.08,
+      "text": " Then who will restart it again and again?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 99.08,
+      "end": 100.6,
+      "text": " So will we keep restarting?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 100.6,
+      "end": 102.08,
+      "text": " Who solved this problem?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 102.08,
+      "end": 102.88,
+      "text": " NodeMod"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 102.88,
+      "end": 106.88,
+      "text": " So we ran NPMI minus minus global NodeMod"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 106.88,
+      "end": 109.67999999999999,
+      "text": " So that globally, that is, for all projects"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 109.67999999999999,
+      "end": 113.47999999999999,
+      "text": " We get NodeMod in any NPM project we make"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 113.47999999999999,
+      "end": 116.84,
+      "text": " Now I will initialize this directory as an NPM project"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 116.84,
+      "end": 118.64,
+      "text": " I will write NPMInit minus y"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 118.64,
+      "end": 121.44,
+      "text": " By writing NPMInit minus y, it doesn't ask questions"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 121.44,
+      "end": 123.84,
+      "text": " And it quickly fills the default values"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 123.84,
+      "end": 127.36,
+      "text": " And instantly makes a package.json"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 127.36,
+      "end": 128.68,
+      "text": " We also saw this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 128.68,
+      "end": 132.28,
+      "text": " And we saw that if we do NodeMod main.js"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 132.32,
+      "end": 137.84,
+      "text": " So here main.js will automatically restart the server"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 137.84,
+      "end": 138.96,
+      "text": " Where did I go?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 138.96,
+      "end": 140.32,
+      "text": " So I will restart it and get it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 140.32,
+      "end": 141.68,
+      "text": " I will do server 23"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 141.68,
+      "end": 143.28,
+      "text": " I will do it 231"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 143.28,
+      "end": 146.32,
+      "text": " Whatever I do, I will get the server restarted"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 146.32,
+      "end": 147.8,
+      "text": " So this was a very good thing"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 147.8,
+      "end": 149.0,
+      "text": " It's a very good thing"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " Why should we use Express?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 153.2,
+      "text": " Why should we use Express?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 153.2,
+      "end": 154.84,
+      "text": " It's working now, it's happening"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 154.84,
+      "end": 156.48,
+      "text": " Put HTML content here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 156.48,
+      "end": 159.08,
+      "text": " We also saw that we will put HTML content here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 159.12,
+      "end": 162.32000000000002,
+      "text": " So I will write h1 and hey here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 162.32000000000002,
+      "end": 163.08,
+      "text": " And h1 here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 163.08,
+      "end": 165.32000000000002,
+      "text": " You understand, we did it in the last video"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 165.32000000000002,
+      "end": 167.44,
+      "text": " And I will make it text HTML"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 167.44,
+      "end": 169.76000000000002,
+      "text": " So here will be the HTML file"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 169.76000000000002,
+      "end": 171.8,
+      "text": " So what's the problem? Why don't we use this?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 171.8,
+      "end": 175.32000000000002,
+      "text": " Why should I go to Express.js and learn Express.js?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 175.32000000000002,
+      "end": 178.16000000000003,
+      "text": " So Express.js is a web framework"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 178.16000000000003,
+      "end": 180.56,
+      "text": " It's made to make websites"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 180.56,
+      "end": 183.36,
+      "text": " The capabilities of the HTTP package are limited"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 183.36,
+      "end": 185.68,
+      "text": " For example, you can't serve static files"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 185.68,
+      "end": 188.60000000000002,
+      "text": " You will have to implement security from the beginning"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 188.6,
+      "end": 190.23999999999998,
+      "text": " How many times will you write code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 190.23999999999998,
+      "end": 192.88,
+      "text": " How will you manage things after making a server"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 192.88,
+      "end": 195.4,
+      "text": " Get request, post request, all this will have to be handled"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 195.4,
+      "end": 196.6,
+      "text": " You will have to write custom code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 196.6,
+      "end": 197.88,
+      "text": " Who will do so much work"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 197.88,
+      "end": 200.72,
+      "text": " That's why this framework is called Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 200.72,
+      "end": 204.79999999999998,
+      "text": " So now you understand why we have to use Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 204.79999999999998,
+      "end": 207.51999999999998,
+      "text": " So that's why we will install Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 207.51999999999998,
+      "end": 210.04,
+      "text": " So if I want to install Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 210.04,
+      "end": 213.32,
+      "text": " I will simply write npm iexpress.js"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 213.32,
+      "end": 214.51999999999998,
+      "text": " Sorry I will write Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 214.51999999999998,
+      "end": 216.76,
+      "text": " I will write npm iexpress like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 216.76,
+      "end": 219.07999999999998,
+      "text": " And my Express will be installed"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 219.07999999999998,
+      "end": 220.67999999999998,
+      "text": " Now here the thing is"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 220.67999999999998,
+      "end": 223.35999999999999,
+      "text": " Express is updated and it will be updated very soon"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 223.35999999999999,
+      "end": 224.48,
+      "text": " In the fifth version"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 224.48,
+      "end": 225.92,
+      "text": " The changes are very minor"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 225.92,
+      "end": 228.95999999999998,
+      "text": " Let me tell you that there are many minor changes"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 228.95999999999998,
+      "end": 231.72,
+      "text": " Like res.send file has been capitalized"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 231.72,
+      "end": 232.84,
+      "text": " Things have been done well"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 232.84,
+      "end": 235.07999999999998,
+      "text": " And what exactly changes do you want to see"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 235.07999999999998,
+      "end": 236.68,
+      "text": " So you can come here in the guide"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 236.68,
+      "end": 238.32,
+      "text": " And come to Express 5"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 238.32,
+      "end": 240.16,
+      "text": " Very soon, it's in beta"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 240.16,
+      "end": 243.92,
+      "text": " But very soon it will be the default version of Express 5"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 243.92,
+      "end": 245.68,
+      "text": " And there are many small changes"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 245.68,
+      "end": 249.04000000000002,
+      "text": " I am going to use the stable version which is Express 4"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 249.04000000000002,
+      "end": 250.64000000000001,
+      "text": " There won't be much difference"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 250.64000000000001,
+      "end": 251.64000000000001,
+      "text": " Let me tell you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 251.64000000000001,
+      "end": 252.8,
+      "text": " Why there won't be much difference"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 252.8,
+      "end": 253.76000000000002,
+      "text": " Why am I saying this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 253.76000000000002,
+      "end": 254.84,
+      "text": " Because there are many minor changes"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 254.84,
+      "end": 255.84,
+      "text": " I have seen it myself"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 255.84,
+      "end": 257.24,
+      "text": " There are not many major changes"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 257.24,
+      "end": 258.56,
+      "text": " The concept is going to be the same"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 258.56,
+      "end": 260.44,
+      "text": " But suppose you are watching the video"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 260.44,
+      "end": 261.48,
+      "text": " So we have come to Express 5"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 261.48,
+      "end": 262.84000000000003,
+      "text": " 6, 7"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 262.84000000000003,
+      "end": 266.68,
+      "text": " Or suppose your grandchildren are watching this video"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 266.68,
+      "end": 268.0,
+      "text": " And they are watching that"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 269.8,
+      "text": " Grandfather used version 4"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 269.8,
+      "end": 272.08,
+      "text": " We are using version 224"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 272.08,
+      "end": 274.32,
+      "text": " So the concept is going to be the same"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 274.36,
+      "end": 276.15999999999997,
+      "text": " So what you guys do here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 276.15999999999997,
+      "end": 278.88,
+      "text": " Write npm iExpress at the rate 4"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 278.88,
+      "end": 280.28,
+      "text": " And when you write this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 280.28,
+      "end": 282.32,
+      "text": " Then version 4 will be installed"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 282.32,
+      "end": 284.71999999999997,
+      "text": " Suppose I want to install version 3"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 284.71999999999997,
+      "end": 286.15999999999997,
+      "text": " So to install version 3"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 286.15999999999997,
+      "end": 288.0,
+      "text": " I will write npm iExpress at the rate 3"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 291.15999999999997,
+      "text": " And it will automatically find the third version of Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 291.15999999999997,
+      "end": 292.76,
+      "text": " I will make it 4 again"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 292.76,
+      "end": 295.4,
+      "text": " So that it installs version 4 for me"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 295.4,
+      "end": 297.92,
+      "text": " And it has installed version 4.1.8.2"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 297.92,
+      "end": 299.0,
+      "text": " Which is a good thing"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.36,
+      "text": " So my Express is installed"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 301.36,
+      "end": 302.8,
+      "text": " Now I will delete this code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 302.84000000000003,
+      "end": 305.28000000000003,
+      "text": " And I will make an Express minimal application"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 305.28000000000003,
+      "end": 307.04,
+      "text": " First of all I want to tell you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 307.04,
+      "end": 308.48,
+      "text": " That any framework like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 308.48,
+      "end": 309.88,
+      "text": " That we are reading in our life"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 309.88,
+      "end": 311.88,
+      "text": " We have to go to its documentation"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 311.88,
+      "end": 314.08,
+      "text": " We will never remember the code like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 314.08,
+      "end": 317.44,
+      "text": " Or if any person is writing code to you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 317.44,
+      "end": 318.40000000000003,
+      "text": " That is not good"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 318.40000000000003,
+      "end": 320.04,
+      "text": " Because everything has a source"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 320.04,
+      "end": 321.48,
+      "text": " I have also learned from somewhere"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 321.48,
+      "end": 323.12,
+      "text": " And I also refer from somewhere"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 323.12,
+      "end": 324.44,
+      "text": " So if I tell you directly"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 324.44,
+      "end": 325.48,
+      "text": " It will be good for you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 325.48,
+      "end": 327.32,
+      "text": " So I went to getting started or Hello World"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 327.32,
+      "end": 329.2,
+      "text": " So I got this Hello World code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 329.2,
+      "end": 330.28000000000003,
+      "text": " I will copy it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 330.28000000000003,
+      "end": 331.76,
+      "text": " And paste it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 331.8,
+      "end": 333.03999999999996,
+      "text": " And I will run it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 333.03999999999996,
+      "end": 334.03999999999996,
+      "text": " I can't see anything in the code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 334.03999999999996,
+      "end": 335.03999999999996,
+      "text": " I just ran it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 335.59999999999997,
+      "end": 338.03999999999996,
+      "text": " On localhost colon 3000"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 338.03999999999996,
+      "end": 339.76,
+      "text": " I got to see Hello World"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 339.76,
+      "end": 342.03999999999996,
+      "text": " Which means my Express is running now"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 342.03999999999996,
+      "end": 344.15999999999997,
+      "text": " But what exactly is this code doing?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 344.15999999999997,
+      "end": 346.64,
+      "text": " First of all I imported Express here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 346.64,
+      "end": 348.76,
+      "text": " Express is a very big package"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 348.76,
+      "end": 350.03999999999996,
+      "text": " I don't know what is inside it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 350.03999999999996,
+      "end": 351.24,
+      "text": " If you open the Node module"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 351.24,
+      "end": 352.84,
+      "text": " There are so many dependencies"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 352.84,
+      "end": 354.24,
+      "text": " And if you check"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 354.24,
+      "end": 358.03999999999996,
+      "text": " This HTTP is using all these packages"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 358.03999999999996,
+      "end": 360.44,
+      "text": " Behind the Hood is using many packages"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 360.44,
+      "end": 361.44,
+      "text": " You can see here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 361.44,
+      "end": 362.44,
+      "text": " There are many packages"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 362.44,
+      "end": 363.92,
+      "text": " Which it is using behind the hood"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 363.92,
+      "end": 367.12,
+      "text": " So we imported this Express package first"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 367.12,
+      "end": 368.12,
+      "text": " And then we said"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 368.12,
+      "end": 369.71999999999997,
+      "text": " App is equal to Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 369.71999999999997,
+      "end": 372.44,
+      "text": " Which means we defined an app"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 372.44,
+      "end": 373.44,
+      "text": " We chose a port"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 373.44,
+      "end": 375.44,
+      "text": " You can choose 3000 or 5000"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 375.44,
+      "end": 376.44,
+      "text": " Choose 3000 only"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 376.44,
+      "end": 377.44,
+      "text": " Keep things consistent"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 377.44,
+      "end": 379.44,
+      "text": " Use the app I am using"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 379.44,
+      "end": 381.92,
+      "text": " And here after app.get slash"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 381.92,
+      "end": 383.72,
+      "text": " We write handler"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 383.72,
+      "end": 385.12,
+      "text": " So app.get says"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 385.12,
+      "end": 387.92,
+      "text": " Whenever there is a request on this path"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 387.92,
+      "end": 388.92,
+      "text": " Run this handler"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 388.92,
+      "end": 390.92,
+      "text": " So syntax looks like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 390.92,
+      "end": 391.92,
+      "text": " I want to show you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 391.92,
+      "end": 396.92,
+      "text": " app.get or app.post"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 396.92,
+      "end": 398.92,
+      "text": " or app.put"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 398.92,
+      "end": 400.92,
+      "text": " I will tell you what is this in a while"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 400.92,
+      "end": 403.92,
+      "text": " Delete, get, post, put and delete"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 403.92,
+      "end": 404.92,
+      "text": " So I am saying that"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 404.92,
+      "end": 408.92,
+      "text": " The first argument here is path"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 408.92,
+      "end": 410.92,
+      "text": " Second argument is handler"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 410.92,
+      "end": 411.92,
+      "text": " So path and handler"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 411.92,
+      "end": 413.92,
+      "text": " This is an argument"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 413.92,
+      "end": 415.92,
+      "text": " You can make it a function"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 415.92,
+      "end": 416.92,
+      "text": " And give it an argument"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 416.92,
+      "end": 418.92,
+      "text": " You can write directly"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 418.92,
+      "end": 420.92,
+      "text": " So we gave this function"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 420.92,
+      "end": 422.92,
+      "text": " It takes a request and response object"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 422.92,
+      "end": 423.92,
+      "text": " And finally we said"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 423.92,
+      "end": 424.92,
+      "text": " Send Hello World"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 424.92,
+      "end": 427.92,
+      "text": " As I told you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 427.92,
+      "end": 429.92,
+      "text": " I will use NodeMod"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 429.92,
+      "end": 430.92,
+      "text": " So that my server can restart"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 430.92,
+      "end": 432.92,
+      "text": " As soon as I change Hello World 2"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 432.92,
+      "end": 434.92,
+      "text": " Hello World 2 will come"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 434.92,
+      "end": 437.92,
+      "text": " So these are the basics of Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 437.92,
+      "end": 439.92,
+      "text": " You can run the app like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 439.92,
+      "end": 440.92,
+      "text": " What is get request?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 440.92,
+      "end": 441.92,
+      "text": " What is post request?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 441.92,
+      "end": 442.92,
+      "text": " Get request means"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 442.92,
+      "end": 444.92,
+      "text": " Whenever you put anything in the browser"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 444.92,
+      "end": 448.92,
+      "text": " Like I am putting 127.0.0.13000"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 448.92,
+      "end": 449.92,
+      "text": " I will enter"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 449.92,
+      "end": 450.92,
+      "text": " So this is get request"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 450.92,
+      "end": 453.92,
+      "text": " By default, get request is given in the browser"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 453.92,
+      "end": 456.92,
+      "text": " And if you want to give a post request"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 456.92,
+      "end": 458.92,
+      "text": " You can make an HTML file"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 458.92,
+      "end": 459.92,
+      "text": " And give a post request"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 459.92,
+      "end": 461.92,
+      "text": " Or you can use any tool"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 461.92,
+      "end": 462.92,
+      "text": " Like postman"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 462.92,
+      "end": 464.92,
+      "text": " But I will give you a post request"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 464.92,
+      "end": 466.92,
+      "text": " From HTML file"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 466.92,
+      "end": 468.92,
+      "text": " So that you get a good idea"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 468.92,
+      "end": 469.92,
+      "text": " So in the coming videos"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 469.92,
+      "end": 470.92,
+      "text": " We will do all this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 470.92,
+      "end": 472.92,
+      "text": " For now, we will stick to the agenda"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 472.92,
+      "end": 474.92,
+      "text": " Next topic is Wide NodeMod"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 474.92,
+      "end": 475.92,
+      "text": " Which I have covered"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 475.92,
+      "end": 478.92,
+      "text": " We have installed the fourth version of Express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 478.92,
+      "end": 481.92,
+      "text": " Now I will talk about request parameters and queries"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 481.92,
+      "end": 483.92,
+      "text": " So suppose I am making an app"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 483.92,
+      "end": 486.92,
+      "text": " I am making a blog from lettuce"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 486.92,
+      "end": 487.92,
+      "text": " So what will I do?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 487.92,
+      "end": 488.92,
+      "text": " I will make some pages"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 488.92,
+      "end": 489.92,
+      "text": " I will say app.get slash"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 489.92,
+      "end": 490.92,
+      "text": " Something will happen on slash"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 490.92,
+      "end": 492.92,
+      "text": " App.get slash about"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 492.92,
+      "end": 493.92,
+      "text": " About page will be"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 493.92,
+      "end": 495.92,
+      "text": " App.get slash contact"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 495.92,
+      "end": 497.92,
+      "text": " Contact page will be"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 497.92,
+      "end": 498.92,
+      "text": " Okay, contact"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 498.92,
+      "end": 500.92,
+      "text": " And I will write the format document"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 500.92,
+      "end": 501.92,
+      "text": " So that it looks good"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 501.92,
+      "end": 502.92,
+      "text": " So that it looks beautiful"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 502.92,
+      "end": 503.92,
+      "text": " Okay, after this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 503.92,
+      "end": 505.92,
+      "text": " What will I write after app.get"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 505.92,
+      "end": 509.92,
+      "text": " I will write app.get slash blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 509.92,
+      "end": 511.92,
+      "text": " And I will keep updating it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 511.92,
+      "end": 512.9200000000001,
+      "text": " I will write hello blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 512.9200000000001,
+      "end": 514.9200000000001,
+      "text": " Okay, I have written hello blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 514.9200000000001,
+      "end": 517.9200000000001,
+      "text": " I have written hello contact"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 517.9200000000001,
+      "end": 520.9200000000001,
+      "text": " Okay, I will write about us"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 520.9200000000001,
+      "end": 521.9200000000001,
+      "text": " And you see below"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 521.9200000000001,
+      "end": 522.9200000000001,
+      "text": " Look below"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 522.9200000000001,
+      "end": 524.9200000000001,
+      "text": " It is getting restarted"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 524.9200000000001,
+      "end": 525.9200000000001,
+      "text": " Why is it getting restarted?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 525.9200000000001,
+      "end": 526.9200000000001,
+      "text": " It is happening because"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 526.9200000000001,
+      "end": 527.9200000000001,
+      "text": " It is using NodeMod"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 527.9200000000001,
+      "end": 529.9200000000001,
+      "text": " NodeMod has come in this world"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 529.9200000000001,
+      "end": 530.9200000000001,
+      "text": " So that it can restart the server"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 530.92,
+      "end": 532.92,
+      "text": " So that we don't have to do it manually"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 532.92,
+      "end": 534.92,
+      "text": " So I will say hello again"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 534.92,
+      "end": 536.92,
+      "text": " And all these endpoints will work"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 536.92,
+      "end": 537.92,
+      "text": " Let me show you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 537.92,
+      "end": 538.92,
+      "text": " I will go to slash about"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 538.92,
+      "end": 540.92,
+      "text": " And you see these endpoints will work"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 540.92,
+      "end": 543.92,
+      "text": " So localhost slash about"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 543.92,
+      "end": 544.92,
+      "text": " And look about us has come"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 544.92,
+      "end": 546.92,
+      "text": " If I will do slash contact"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 546.92,
+      "end": 547.92,
+      "text": " Hello contact me has come"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 547.92,
+      "end": 548.92,
+      "text": " If I will do slash harry"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 548.92,
+      "end": 549.92,
+      "text": " Cannot get"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 549.92,
+      "end": 550.92,
+      "text": " Means error has come"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 550.92,
+      "end": 551.92,
+      "text": " That what is this?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 551.92,
+      "end": 552.92,
+      "text": " You didn't tell me"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 552.92,
+      "end": 553.92,
+      "text": " What to do on this?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 553.92,
+      "end": 554.92,
+      "text": " Did you tell me?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 554.92,
+      "end": 555.92,
+      "text": " Didn't tell me"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 555.92,
+      "end": 556.92,
+      "text": " So then"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 556.92,
+      "end": 557.92,
+      "text": " Yes, so this is what happens"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 557.92,
+      "end": 559.92,
+      "text": " Okay, so I hope you understood this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 559.92,
+      "end": 560.92,
+      "text": " Now what is this?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 560.92,
+      "end": 561.92,
+      "text": " That"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 561.92,
+      "end": 564.92,
+      "text": " Here we check the rest of the endpoints"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 564.92,
+      "end": 565.92,
+      "text": " Blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 565.92,
+      "end": 568.92,
+      "text": " And here there is nothing in the blogs"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 568.92,
+      "end": 569.92,
+      "text": " I made it in the blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 569.92,
+      "end": 570.92,
+      "text": " Hello blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 570.92,
+      "end": 571.92,
+      "text": " So far everything is fine"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 571.92,
+      "end": 572.92,
+      "text": " Everything is done"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 572.92,
+      "end": 573.92,
+      "text": " Now you will say"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 573.92,
+      "end": 575.92,
+      "text": " Hey, tell me one thing"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 575.92,
+      "end": 576.92,
+      "text": " I will write my blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 576.92,
+      "end": 577.92,
+      "text": " Yes, you will write"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 577.92,
+      "end": 578.92,
+      "text": " I agree with you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 578.92,
+      "end": 579.92,
+      "text": " It is absolutely right"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 579.92,
+      "end": 580.92,
+      "text": " You will write your blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 580.92,
+      "end": 581.92,
+      "text": " So how will I write it?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 581.92,
+      "end": 582.92,
+      "text": " slash blog slash"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 582.92,
+      "end": 584.92,
+      "text": " I write a blog called intro to JS"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 584.92,
+      "end": 586.92,
+      "text": " Intro to JS"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 586.92,
+      "end": 587.92,
+      "text": " And I write here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 587.92,
+      "end": 589.92,
+      "text": " Hello JavaScript"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 589.92,
+      "end": 590.92,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 590.92,
+      "end": 591.92,
+      "text": " Or I write anything"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 591.92,
+      "end": 592.92,
+      "text": " Hello intro to JS"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 592.92,
+      "end": 593.92,
+      "text": " I write it directly here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 593.92,
+      "end": 595.92,
+      "text": " Or suppose I write here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 595.92,
+      "end": 597.92,
+      "text": " Logic"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 597.92,
+      "end": 600.92,
+      "text": " To fetch intro to JS"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 600.92,
+      "end": 601.92,
+      "text": " From the DB"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 601.92,
+      "end": 602.92,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 602.92,
+      "end": 603.92,
+      "text": " Something like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 603.92,
+      "end": 605.92,
+      "text": " Now suppose I write one more blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 605.92,
+      "end": 606.92,
+      "text": " Brother, you will not write one blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 606.92,
+      "end": 607.92,
+      "text": " When you are sitting with the blog open"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 607.92,
+      "end": 608.92,
+      "text": " Then you will not write one blog"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 608.92,
+      "end": 610.92,
+      "text": " You will write intro to python"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 610.92,
+      "end": 611.92,
+      "text": " Come on, write it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 611.92,
+      "end": 612.92,
+      "text": " Write intro to python"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 612.92,
+      "end": 614.92,
+      "text": " And you will say here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 614.92,
+      "end": 615.92,
+      "text": " Hello"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 615.92,
+      "end": 616.92,
+      "text": " Here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 616.92,
+      "end": 618.92,
+      "text": " Either I will show python like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 618.92,
+      "end": 620.92,
+      "text": " Or what will I do?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 620.92,
+      "end": 622.92,
+      "text": " Connect with the database"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 622.92,
+      "end": 623.92,
+      "text": " Python"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 623.92,
+      "end": 625.92,
+      "text": " I will show it like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 625.92,
+      "end": 626.92,
+      "text": " Wait a minute"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 626.92,
+      "end": 627.92,
+      "text": " Do I make such endpoints?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 627.92,
+      "end": 628.92,
+      "text": " In my file"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 628.92,
+      "end": 630.92,
+      "text": " 2000-3000 lines will come"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 630.92,
+      "end": 631.92,
+      "text": " I made such blogs"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 631.92,
+      "end": 632.92,
+      "text": " Plus"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 632.92,
+      "end": 633.92,
+      "text": " Is it maintainable?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 633.92,
+      "end": 634.92,
+      "text": " Absolutely not"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 634.92,
+      "end": 636.92,
+      "text": " Should there be data in the source code?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 636.92,
+      "end": 637.92,
+      "text": " No"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 637.92,
+      "end": 640.92,
+      "text": " Should there be so many endpoints like this?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 640.92,
+      "end": 642.92,
+      "text": " This is the reason to use express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 642.92,
+      "end": 645.92,
+      "text": " Express gives you such great things"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 645.92,
+      "end": 647.92,
+      "text": " Such great utilities"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 647.92,
+      "end": 648.92,
+      "text": " That you will also say that it's fun"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 648.92,
+      "end": 650.92,
+      "text": " You don't need to do so much"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 650.92,
+      "end": 651.92,
+      "text": " Now see this will work"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 651.92,
+      "end": 652.92,
+      "text": " I am not saying that it will not work"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 652.92,
+      "end": 653.92,
+      "text": " You will write here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 653.92,
+      "end": 655.92,
+      "text": " Slash blog slash intro to JS"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 655.92,
+      "end": 657.92,
+      "text": " Here hello intro to JS came"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 657.92,
+      "end": 659.92,
+      "text": " Then after this you will write here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 659.92,
+      "end": 660.92,
+      "text": " Intro to python"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 660.92,
+      "end": 661.92,
+      "text": " Intro to python came"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 661.92,
+      "end": 663.92,
+      "text": " If you write here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 663.92,
+      "end": 665.92,
+      "text": " Suppose you write intro to mongo for some reason"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 665.92,
+      "end": 666.92,
+      "text": " Then it is not"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 666.92,
+      "end": 668.92,
+      "text": " Because I didn't make its endpoints"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 668.92,
+      "end": 669.92,
+      "text": " But I want"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 669.92,
+      "end": 673.92,
+      "text": " When we write logic to fetch intro to python from the DBA"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 673.92,
+      "end": 675.92,
+      "text": " That means we are going to fetch the blog from here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 675.92,
+      "end": 677.92,
+      "text": " And we are putting this after hello"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 677.92,
+      "end": 680.92,
+      "text": " So can't it be that it becomes a variable?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 680.92,
+      "end": 681.92,
+      "text": " Do you understand?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 681.92,
+      "end": 683.92,
+      "text": " It becomes a variable"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 683.92,
+      "end": 684.92,
+      "text": " And after it becomes a variable"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 684.92,
+      "end": 686.92,
+      "text": " I can use it here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 686.92,
+      "end": 687.92,
+      "text": " Can't it be that?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 687.92,
+      "end": 688.92,
+      "text": " It can be"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 688.92,
+      "end": 689.92,
+      "text": " This is the beauty"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 689.92,
+      "end": 691.92,
+      "text": " So say bye bye to these two"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 691.92,
+      "end": 693.92,
+      "text": " Because it has come"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 695.92,
+      "end": 697.92,
+      "text": " Let's present"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 697.92,
+      "end": 699.92,
+      "text": " What do we present?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 699.92,
+      "end": 700.92,
+      "text": " Colan slug"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 700.92,
+      "end": 705.92,
+      "text": " Means you can write parameters"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 705.92,
+      "end": 707.92,
+      "text": " And you can get queries"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 707.92,
+      "end": 709.92,
+      "text": " What does it mean?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 709.92,
+      "end": 710.92,
+      "text": " You can get parameters"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 710.92,
+      "end": 712.92,
+      "text": " You can get queries"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 712.92,
+      "end": 713.92,
+      "text": " What is this?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 713.92,
+      "end": 714.92,
+      "text": " This is parameter"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 714.92,
+      "end": 716.92,
+      "text": " And I will tell you what query is"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 716.92,
+      "end": 718.92,
+      "text": " So what I will do here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 718.92,
+      "end": 719.92,
+      "text": " I will put a back tick"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 719.92,
+      "end": 722.92,
+      "text": " And I will write hello dollar slug"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 722.92,
+      "end": 725.92,
+      "text": " And you know this syntax"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 725.92,
+      "end": 727.92,
+      "text": " JavaScript syntax"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 727.92,
+      "end": 728.92,
+      "text": " You know this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 728.92,
+      "end": 729.92,
+      "text": " Now what I will do here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 729.92,
+      "end": 731.92,
+      "text": " I have put colon slug"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 731.92,
+      "end": 733.92,
+      "text": " Basically I am saying"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 733.92,
+      "end": 735.92,
+      "text": " I will write here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 735.92,
+      "end": 737.92,
+      "text": " Now I am saying"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 737.92,
+      "end": 738.92,
+      "text": " This is a comment"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 738.92,
+      "end": 739.92,
+      "text": " By the way nothing is happening"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 739.92,
+      "end": 741.92,
+      "text": " I am saying that whatever comes here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 741.92,
+      "end": 742.92,
+      "text": " It should come here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 742.92,
+      "end": 743.92,
+      "text": " Very good"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 743.92,
+      "end": 747.92,
+      "text": " Means I can get all the endpoints at once"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 747.92,
+      "end": 749.92,
+      "text": " Means if I write Mongo then Mongo will work"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 749.92,
+      "end": 751.92,
+      "text": " Now slug is not defined"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 751.92,
+      "end": 753.92,
+      "text": " Let me see what the problem is"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 753.92,
+      "end": 756.92,
+      "text": " So I wrote slash block slash slug"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 756.92,
+      "end": 758.92,
+      "text": " And hello dollar slug"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 758.92,
+      "end": 759.92,
+      "text": " It's not defined"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 759.92,
+      "end": 760.92,
+      "text": " He is right"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 760.92,
+      "end": 762.92,
+      "text": " So slug won't come out like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 762.92,
+      "end": 764.92,
+      "text": " I will write request.params.slug"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 764.92,
+      "end": 766.92,
+      "text": " So basically what is this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 766.92,
+      "end": 768.92,
+      "text": " Before I write request.params.slug"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 768.92,
+      "end": 770.92,
+      "text": " I will show you that it works"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 770.92,
+      "end": 771.92,
+      "text": " Hello intro to Mongo is here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 771.92,
+      "end": 772.92,
+      "text": " Intro to Harry"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 772.92,
+      "end": 774.92,
+      "text": " Intro to Rohan"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 774.92,
+      "end": 775.92,
+      "text": " Write anything"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 775.92,
+      "end": 777.92,
+      "text": " Write the name of your neighbor here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 777.92,
+      "end": 779.92,
+      "text": " Whoever is your neighbor will also come here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 779.92,
+      "end": 781.92,
+      "text": " So what is here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 781.92,
+      "end": 783.92,
+      "text": " I have made a slug variable"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 783.92,
+      "end": 785.92,
+      "text": " I can also give multiple values"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 785.92,
+      "end": 788.92,
+      "text": " Let me write second here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 788.92,
+      "end": 789.92,
+      "text": " Hello this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 789.92,
+      "end": 793.92,
+      "text": " And let me write request.params.second"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 793.92,
+      "end": 795.92,
+      "text": " So second will also come here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 795.92,
+      "end": 797.92,
+      "text": " So if I put an end point like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 797.92,
+      "end": 799.92,
+      "text": " Let me write slash intro to neighbor"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 799.92,
+      "end": 801.92,
+      "text": " slash intro to"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 801.92,
+      "end": 802.92,
+      "text": " I have written intro to"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 802.92,
+      "end": 803.92,
+      "text": " So intro to came here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 803.92,
+      "end": 805.92,
+      "text": " Means I can make any number of variables"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 805.92,
+      "end": 807.92,
+      "text": " In a way in the URL"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 807.92,
+      "end": 809.92,
+      "text": " And I can get them by request.params"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 809.92,
+      "end": 811.92,
+      "text": " By request.params we get an object"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 811.92,
+      "end": 813.92,
+      "text": " Which we get"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 813.92,
+      "end": 815.92,
+      "text": " And what happens in that object"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 815.92,
+      "end": 817.92,
+      "text": " All these variables"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 817.92,
+      "end": 819.92,
+      "text": " That you have made in your URL"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 819.92,
+      "end": 821.92,
+      "text": " We call them URL parameters"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 821.92,
+      "end": 823.92,
+      "text": " URL parameters"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 823.92,
+      "end": 825.92,
+      "text": " You get these"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 825.92,
+      "end": 827.92,
+      "text": " So it's a very good thing"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 827.92,
+      "end": 829.92,
+      "text": " And we can make variable urls with this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 829.92,
+      "end": 831.92,
+      "text": " I will remove this second I don't want"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 831.92,
+      "end": 833.92,
+      "text": " I was just showing you that you can make one more"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 833.92,
+      "end": 835.92,
+      "text": " You can make 10 more"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 835.92,
+      "end": 837.92,
+      "text": " You can make as many as you want"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 837.92,
+      "end": 839.92,
+      "text": " Let me lock this dot"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 839.92,
+      "end": 841.92,
+      "text": " And I will tell you request.params"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 841.92,
+      "end": 843.92,
+      "text": " Or I will just request"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 843.92,
+      "end": 845.92,
+      "text": " And I will save this and show you the console"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 845.92,
+      "end": 847.92,
+      "text": " So you guys see"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 847.92,
+      "end": 849.92,
+      "text": " As soon as I hit"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 849.92,
+      "end": 851.92,
+      "text": " And what came here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 851.92,
+      "end": 853.92,
+      "text": " So this is not intro to"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 853.92,
+      "end": 855.92,
+      "text": " I removed this second parameter"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 855.92,
+      "end": 857.92,
+      "text": " As soon as I hit"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 857.92,
+      "end": 859.92,
+      "text": " See what all"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 859.92,
+      "end": 861.92,
+      "text": " The whole thing has come here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 861.92,
+      "end": 863.92,
+      "text": " He has brought the whole thing back"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 863.92,
+      "end": 865.92,
+      "text": " What he brought back is request object"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 865.92,
+      "end": 867.92,
+      "text": " There are many things in this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 867.92,
+      "end": 869.92,
+      "text": " There are raw headers"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 869.92,
+      "end": 871.92,
+      "text": " If you press Ctrl F"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 871.92,
+      "end": 873.92,
+      "text": " And write parameters"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 873.92,
+      "end": 875.92,
+      "text": " You will get this slug"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 875.92,
+      "end": 877.92,
+      "text": " And query object"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 877.92,
+      "end": 879.92,
+      "text": " I can see"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 879.92,
+      "end": 881.92,
+      "text": " And I have seen this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 881.92,
+      "end": 883.92,
+      "text": " What is this query object"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 883.92,
+      "end": 885.92,
+      "text": " See what I told you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 885.92,
+      "end": 887.92,
+      "text": " Where does this come"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 887.92,
+      "end": 889.92,
+      "text": " It comes in your URL"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 889.92,
+      "end": 891.92,
+      "text": " Now if you have seen"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 891.92,
+      "end": 893.92,
+      "text": " A website in which I show you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 893.92,
+      "end": 895.92,
+      "text": " Google search"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 895.92,
+      "end": 897.92,
+      "text": " I show you Google search"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 897.92,
+      "end": 899.92,
+      "text": " And I write hey"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 899.92,
+      "end": 901.92,
+      "text": " So here it is written"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 901.92,
+      "end": 903.92,
+      "text": " Question mark q is equal to hey"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 903.92,
+      "end": 905.92,
+      "text": " And s e a e s v is equal to"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 905.92,
+      "end": 907.92,
+      "text": " And source is equal to h p"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 907.92,
+      "end": 909.92,
+      "text": " And e i is equal to this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 909.92,
+      "end": 911.92,
+      "text": " This is internally used by Google search"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 911.92,
+      "end": 913.92,
+      "text": " Back end Google search"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 913.92,
+      "end": 915.92,
+      "text": " What is this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 915.92,
+      "end": 917.92,
+      "text": " These are query parameters"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 917.92,
+      "end": 919.92,
+      "text": " If I want to send any small data"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 919.92,
+      "end": 921.92,
+      "text": " Like I want to"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 921.92,
+      "end": 923.92,
+      "text": " My website to be rendered in dark mode"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 923.92,
+      "end": 925.92,
+      "text": " Mode is equal to dark"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 925.92,
+      "end": 927.92,
+      "text": " Or mode is equal to light"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 927.92,
+      "end": 929.92,
+      "text": " I want this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 929.92,
+      "end": 931.92,
+      "text": " And region is equal to iron"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 931.92,
+      "end": 933.92,
+      "text": " Things like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 933.92,
+      "end": 935.92,
+      "text": " If I want to pass"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 935.92,
+      "end": 937.92,
+      "text": " In URL"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 937.92,
+      "end": 939.92,
+      "text": " If you see YouTube"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 939.92,
+      "end": 941.92,
+      "text": " YouTube also passes such arguments"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 941.92,
+      "end": 943.92,
+      "text": " Whenever you want to"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 943.92,
+      "end": 945.92,
+      "text": " Like timestamp"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 945.92,
+      "end": 947.92,
+      "text": " QS is equal to 2,3,8 seconds"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 947.92,
+      "end": 949.92,
+      "text": " YouTube also passes such things"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 949.92,
+      "end": 951.92,
+      "text": " So you can do like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 951.92,
+      "end": 953.92,
+      "text": " So I will show you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 953.92,
+      "end": 955.92,
+      "text": " When I hit this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 955.92,
+      "end": 957.92,
+      "text": " And I come back"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 957.92,
+      "end": 959.92,
+      "text": " And I show you param"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 959.92,
+      "end": 961.92,
+      "text": " So in the query below param"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 961.92,
+      "end": 963.92,
+      "text": " This object came"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 963.92,
+      "end": 965.92,
+      "text": " So what I will do"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 965.92,
+      "end": 967.92,
+      "text": " This logic to fetch"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 967.92,
+      "end": 969.92,
+      "text": " I have written request.params"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 969.92,
+      "end": 971.92,
+      "text": " So what will it output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 971.92,
+      "end": 973.92,
+      "text": " Will output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 973.92,
+      "end": 975.92,
+      "text": " What will it output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 975.92,
+      "end": 977.92,
+      "text": " This object will output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 977.92,
+      "end": 979.92,
+      "text": " I am writing for you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 979.92,
+      "end": 981.92,
+      "text": " So you will get this code from github"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 981.92,
+      "end": 983.92,
+      "text": " So I wrote this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 983.92,
+      "end": 985.92,
+      "text": " And I will write"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 985.92,
+      "end": 987.92,
+      "text": " And I will make copy of this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 987.92,
+      "end": 989.92,
+      "text": " And I will tell you what I am doing"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 989.92,
+      "end": 991.92,
+      "text": " And I will write query"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 991.92,
+      "end": 993.92,
+      "text": " So query will output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 993.92,
+      "end": 995.92,
+      "text": " For which URL"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 995.92,
+      "end": 997.92,
+      "text": " I will update this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 997.92,
+      "end": 999.92,
+      "text": " I have pasted"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 999.92,
+      "end": 1001.92,
+      "text": " And I am talking about this URL"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1001.92,
+      "end": 1003.92,
+      "text": " So I will write"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1003.92,
+      "end": 1005.92,
+      "text": " For URL"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1005.92,
+      "end": 1007.92,
+      "text": " And this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1007.92,
+      "end": 1009.92,
+      "text": " Console.log"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1009.92,
+      "end": 1011.92,
+      "text": " Request.params will output this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1011.92,
+      "end": 1013.92,
+      "text": " And this will output this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1013.92,
+      "end": 1015.92,
+      "text": " Let me show you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1015.92,
+      "end": 1017.92,
+      "text": " So I will clear this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1017.92,
+      "end": 1019.92,
+      "text": " Reload"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1019.92,
+      "end": 1021.92,
+      "text": " And see"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1021.92,
+      "end": 1023.92,
+      "text": " Slug intro to parosi"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1023.92,
+      "end": 1025.92,
+      "text": " And mode da"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1025.92,
+      "end": 1027.92,
+      "text": " So I haven't updated this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1027.92,
+      "end": 1029.92,
+      "text": " What I have done"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1029.92,
+      "end": 1031.92,
+      "text": " So this will output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1031.92,
+      "end": 1033.92,
+      "text": " And this will output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1033.92,
+      "end": 1035.92,
+      "text": " So request.query"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1035.92,
+      "end": 1037.92,
+      "text": " Which object will output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1037.92,
+      "end": 1039.92,
+      "text": " After question mark"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1039.92,
+      "end": 1041.92,
+      "text": " And request.params which will output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1041.92,
+      "end": 1043.92,
+      "text": " Like this colon slug"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1043.92,
+      "end": 1045.92,
+      "text": " So this will output"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1045.92,
+      "end": 1047.92,
+      "text": " So I can do processing"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1047.92,
+      "end": 1049.92,
+      "text": " And I can write custom logic"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1049.92,
+      "end": 1051.92,
+      "text": " So this was request parameters"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1051.92,
+      "end": 1053.92,
+      "text": " And query parameters in express"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1053.92,
+      "end": 1055.92,
+      "text": " Now let's talk about static files"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1055.92,
+      "end": 1057.92,
+      "text": " How to serve static files"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1057.92,
+      "end": 1059.92,
+      "text": " So what you have to do"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1059.92,
+      "end": 1061.92,
+      "text": " Is to come here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1061.92,
+      "end": 1063.92,
+      "text": " So let me tell you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1063.92,
+      "end": 1065.92,
+      "text": " What you have to do"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1065.92,
+      "end": 1067.92,
+      "text": " You have to put this code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1067.92,
+      "end": 1069.92,
+      "text": " What is app.use"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1069.92,
+      "end": 1071.92,
+      "text": " If you are in hurry"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1071.92,
+      "end": 1073.92,
+      "text": " It is used to use middleware"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1073.92,
+      "end": 1075.92,
+      "text": " And express.static is a built in middleware"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1075.92,
+      "end": 1077.92,
+      "text": " Which makes public folder public"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1077.92,
+      "end": 1079.92,
+      "text": " If I don't write this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1079.92,
+      "end": 1081.92,
+      "text": " Let me show you"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1081.92,
+      "end": 1083.92,
+      "text": " Let's say I want to give this file"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1083.92,
+      "end": 1085.92,
+      "text": " To everyone"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1085.92,
+      "end": 1087.92,
+      "text": " And I write this is a public file"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1087.92,
+      "end": 1089.92,
+      "text": " And my server is running"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1089.92,
+      "end": 1091.92,
+      "text": " So let me write here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1091.92,
+      "end": 1093.92,
+      "text": " Harry.txt"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1093.92,
+      "end": 1095.92,
+      "text": " Cannot get Harry.txt"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1095.92,
+      "end": 1097.92,
+      "text": " Obviously yes, it cannot get Harry.txt"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1097.92,
+      "end": 1099.92,
+      "text": " Because if express allows"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1099.92,
+      "end": 1101.92,
+      "text": " Then you will get this file"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1101.92,
+      "end": 1103.92,
+      "text": " This file will be available to everyone"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1103.92,
+      "end": 1105.92,
+      "text": " This file will be available to everyone"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1105.92,
+      "end": 1107.92,
+      "text": " Who wants to show backend source code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1107.92,
+      "end": 1109.92,
+      "text": " If you show backend source code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1109.92,
+      "end": 1111.92,
+      "text": " It means it is your fault"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1111.92,
+      "end": 1113.92,
+      "text": " It means it is a blunder"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1113.92,
+      "end": 1115.92,
+      "text": " It means you have made a mistake"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1115.92,
+      "end": 1117.92,
+      "text": " And that's why they say"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1117.92,
+      "end": 1119.92,
+      "text": " Don't write websites by using public"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1119.92,
+      "end": 1121.92,
+      "text": " Express is made for this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1121.92,
+      "end": 1123.92,
+      "text": " Express is made to make your work easier"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1123.92,
+      "end": 1125.92,
+      "text": " And production websites"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1125.92,
+      "end": 1127.92,
+      "text": " So how to distribute your users"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1127.92,
+      "end": 1129.92,
+      "text": " Harry.txt"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1129.92,
+      "end": 1131.92,
+      "text": " Make a public folder"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1131.92,
+      "end": 1133.92,
+      "text": " You can do anything with this name"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1133.92,
+      "end": 1135.92,
+      "text": " But keep it public, it is standard"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1135.92,
+      "end": 1137.92,
+      "text": " And whatever you write here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1137.92,
+      "end": 1139.92,
+      "text": " Write the name of the folder here"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1139.92,
+      "end": 1141.92,
+      "text": " But we will use public"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1141.92,
+      "end": 1143.92,
+      "text": " And put Harry.txt in public"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1143.92,
+      "end": 1145.92,
+      "text": " And see magic"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1145.92,
+      "end": 1147.92,
+      "text": " This is a public file"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1147.92,
+      "end": 1149.92,
+      "text": " Is this file being served"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1149.92,
+      "end": 1151.92,
+      "text": " Is package.json also being served"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1151.92,
+      "end": 1153.92,
+      "text": " Everyone write in the comments"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1153.92,
+      "end": 1155.92,
+      "text": " Will package.json be served"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1155.92,
+      "end": 1157.92,
+      "text": " Write this much"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1157.92,
+      "end": 1159.92,
+      "text": " Two interactions is very important"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1159.92,
+      "end": 1161.92,
+      "text": " Write down"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1161.92,
+      "end": 1163.92,
+      "text": " Will package.json be served"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1163.92,
+      "end": 1165.92,
+      "text": " Write yes or no"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1165.92,
+      "end": 1167.92,
+      "text": " And the answer is no"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1167.92,
+      "end": 1169.92,
+      "text": " Why? It is my source code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1169.92,
+      "end": 1171.92,
+      "text": " I didn't put it in public"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1171.92,
+      "end": 1173.92,
+      "text": " Yes, if I put it in public"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1173.92,
+      "end": 1175.92,
+      "text": " If I put this in public"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1175.92,
+      "end": 1177.92,
+      "text": " It will also be served"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1177.92,
+      "end": 1179.92,
+      "text": " But why? I won't put it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1179.92,
+      "end": 1181.92,
+      "text": " Why should I put it?"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1181.92,
+      "end": 1183.92,
+      "text": " I wouldn't have put it"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1183.92,
+      "end": 1185.92,
+      "text": " Because this is my source code"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1185.92,
+      "end": 1187.92,
+      "text": " If I put it in public, everyone will see"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1187.92,
+      "end": 1189.92,
+      "text": " Yes, great"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1189.92,
+      "end": 1191.92,
+      "text": " Now if you haven't accessed"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1191.92,
+      "end": 1193.92,
+      "text": " Playlist yet"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1193.92,
+      "end": 1195.92,
+      "text": " And how middleware works"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1195.92,
+      "end": 1197.92,
+      "text": " We will see in the upcoming videos"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1197.92,
+      "end": 1199.92,
+      "text": " So don't be afraid"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1199.92,
+      "end": 1201.92,
+      "text": " Now you can use multiple static"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1201.92,
+      "end": 1203.92,
+      "text": " If you want to access"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1203.92,
+      "end": 1205.92,
+      "text": " Public files"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1205.92,
+      "end": 1207.92,
+      "text": " And files in files"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1207.92,
+      "end": 1209.92,
+      "text": " Then do like this"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1209.92,
+      "end": 1211.92,
+      "text": " So it was fun"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1211.92,
+      "end": 1213.92,
+      "text": " Thank you so much for watching"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1213.92,
+      "end": 1215.92,
+      "text": " And I will see you next time"
+    },
+    {
+      "tut_num": "88",
+      "title": "Introduction to Express Js \uff5c Sigma Web Development Course",
+      "start": 1231.92,
+      "end": 1233.92,
+      "text": " Thank you"
+    }
+  ],
+  "text": " Guys, in this video, we will start learning ExpressJS ExpressJS is a framework to develop web using Node.js You can make production level web applications using Express In this video, we will see how to make Express Please like this video And write Javascript in the comment section Let's go to the computer screen Let's roll the intro Intro So guys, I have made a folder named video88 And I have opened it in Node.js First of all, I will tell you the agenda of today First of all, we will see what is Express And most importantly, we will see why we should use Express Because if we are using anything, we should know why we should use it We have made a basic server of Node.js We have seen on nodejs.dev that you can make a server using Node.js We have talked about this We have said that there is a package called HTTP Which helps you in making a server It's a very good thing And I will run it here and click here So you guys see that I am getting this file from a Hello World Why am I getting it? Because here in the code, it is written that Start a server using the HTTP model And send Hello World Then we said that if I make it Hello World 2 Then it will not be seen here When we reload it See, it's not visible Why is it not visible? Because our server doesn't automatically restart Now because our server doesn't automatically restart We have to do it manually Then we talked about why we should do it manually so many times If there is a problem then I made it Hello World 23 Then who will restart it again and again? So will we keep restarting? Who solved this problem? NodeMod So we ran NPMI minus minus global NodeMod So that globally, that is, for all projects We get NodeMod in any NPM project we make Now I will initialize this directory as an NPM project I will write NPMInit minus y By writing NPMInit minus y, it doesn't ask questions And it quickly fills the default values And instantly makes a package.json We also saw this And we saw that if we do NodeMod main.js So here main.js will automatically restart the server Where did I go? So I will restart it and get it I will do server 23 I will do it 231 Whatever I do, I will get the server restarted So this was a very good thing It's a very good thing Why should we use Express? Why should we use Express? It's working now, it's happening Put HTML content here We also saw that we will put HTML content here So I will write h1 and hey here And h1 here You understand, we did it in the last video And I will make it text HTML So here will be the HTML file So what's the problem? Why don't we use this? Why should I go to Express.js and learn Express.js? So Express.js is a web framework It's made to make websites The capabilities of the HTTP package are limited For example, you can't serve static files You will have to implement security from the beginning How many times will you write code How will you manage things after making a server Get request, post request, all this will have to be handled You will have to write custom code Who will do so much work That's why this framework is called Express So now you understand why we have to use Express So that's why we will install Express So if I want to install Express I will simply write npm iexpress.js Sorry I will write Express I will write npm iexpress like this And my Express will be installed Now here the thing is Express is updated and it will be updated very soon In the fifth version The changes are very minor Let me tell you that there are many minor changes Like res.send file has been capitalized Things have been done well And what exactly changes do you want to see So you can come here in the guide And come to Express 5 Very soon, it's in beta But very soon it will be the default version of Express 5 And there are many small changes I am going to use the stable version which is Express 4 There won't be much difference Let me tell you Why there won't be much difference Why am I saying this Because there are many minor changes I have seen it myself There are not many major changes The concept is going to be the same But suppose you are watching the video So we have come to Express 5 6, 7 Or suppose your grandchildren are watching this video And they are watching that Grandfather used version 4 We are using version 224 So the concept is going to be the same So what you guys do here Write npm iExpress at the rate 4 And when you write this Then version 4 will be installed Suppose I want to install version 3 So to install version 3 I will write npm iExpress at the rate 3 And it will automatically find the third version of Express I will make it 4 again So that it installs version 4 for me And it has installed version 4.1.8.2 Which is a good thing So my Express is installed Now I will delete this code And I will make an Express minimal application First of all I want to tell you That any framework like this That we are reading in our life We have to go to its documentation We will never remember the code like this Or if any person is writing code to you That is not good Because everything has a source I have also learned from somewhere And I also refer from somewhere So if I tell you directly It will be good for you So I went to getting started or Hello World So I got this Hello World code I will copy it And paste it And I will run it I can't see anything in the code I just ran it On localhost colon 3000 I got to see Hello World Which means my Express is running now But what exactly is this code doing? First of all I imported Express here Express is a very big package I don't know what is inside it If you open the Node module There are so many dependencies And if you check This HTTP is using all these packages Behind the Hood is using many packages You can see here There are many packages Which it is using behind the hood So we imported this Express package first And then we said App is equal to Express Which means we defined an app We chose a port You can choose 3000 or 5000 Choose 3000 only Keep things consistent Use the app I am using And here after app.get slash We write handler So app.get says Whenever there is a request on this path Run this handler So syntax looks like this I want to show you app.get or app.post or app.put I will tell you what is this in a while Delete, get, post, put and delete So I am saying that The first argument here is path Second argument is handler So path and handler This is an argument You can make it a function And give it an argument You can write directly So we gave this function It takes a request and response object And finally we said Send Hello World As I told you I will use NodeMod So that my server can restart As soon as I change Hello World 2 Hello World 2 will come So these are the basics of Express You can run the app like this What is get request? What is post request? Get request means Whenever you put anything in the browser Like I am putting 127.0.0.13000 I will enter So this is get request By default, get request is given in the browser And if you want to give a post request You can make an HTML file And give a post request Or you can use any tool Like postman But I will give you a post request From HTML file So that you get a good idea So in the coming videos We will do all this For now, we will stick to the agenda Next topic is Wide NodeMod Which I have covered We have installed the fourth version of Express Now I will talk about request parameters and queries So suppose I am making an app I am making a blog from lettuce So what will I do? I will make some pages I will say app.get slash Something will happen on slash App.get slash about About page will be App.get slash contact Contact page will be Okay, contact And I will write the format document So that it looks good So that it looks beautiful Okay, after this What will I write after app.get I will write app.get slash blog And I will keep updating it I will write hello blog Okay, I have written hello blog I have written hello contact Okay, I will write about us And you see below Look below It is getting restarted Why is it getting restarted? It is happening because It is using NodeMod NodeMod has come in this world So that it can restart the server So that we don't have to do it manually So I will say hello again And all these endpoints will work Let me show you I will go to slash about And you see these endpoints will work So localhost slash about And look about us has come If I will do slash contact Hello contact me has come If I will do slash harry Cannot get Means error has come That what is this? You didn't tell me What to do on this? Did you tell me? Didn't tell me So then Yes, so this is what happens Okay, so I hope you understood this Now what is this? That Here we check the rest of the endpoints Blog And here there is nothing in the blogs I made it in the blog Hello blog So far everything is fine Everything is done Now you will say Hey, tell me one thing I will write my blog Yes, you will write I agree with you It is absolutely right You will write your blog So how will I write it? slash blog slash I write a blog called intro to JS Intro to JS And I write here Hello JavaScript Okay Or I write anything Hello intro to JS I write it directly here Or suppose I write here Logic To fetch intro to JS From the DB Okay Something like this Now suppose I write one more blog Brother, you will not write one blog When you are sitting with the blog open Then you will not write one blog You will write intro to python Come on, write it Write intro to python And you will say here Hello Here Either I will show python like this Or what will I do? Connect with the database Python I will show it like this Wait a minute Do I make such endpoints? In my file 2000-3000 lines will come I made such blogs Plus Is it maintainable? Absolutely not Should there be data in the source code? No Should there be so many endpoints like this? This is the reason to use express Express gives you such great things Such great utilities That you will also say that it's fun You don't need to do so much Now see this will work I am not saying that it will not work You will write here Slash blog slash intro to JS Here hello intro to JS came Then after this you will write here Intro to python Intro to python came If you write here Suppose you write intro to mongo for some reason Then it is not Because I didn't make its endpoints But I want When we write logic to fetch intro to python from the DBA That means we are going to fetch the blog from here And we are putting this after hello So can't it be that it becomes a variable? Do you understand? It becomes a variable And after it becomes a variable I can use it here Can't it be that? It can be This is the beauty So say bye bye to these two Because it has come Let's present What do we present? Colan slug Means you can write parameters And you can get queries What does it mean? You can get parameters You can get queries What is this? This is parameter And I will tell you what query is So what I will do here I will put a back tick And I will write hello dollar slug And you know this syntax JavaScript syntax You know this Now what I will do here I have put colon slug Basically I am saying I will write here Now I am saying This is a comment By the way nothing is happening I am saying that whatever comes here It should come here Very good Means I can get all the endpoints at once Means if I write Mongo then Mongo will work Now slug is not defined Let me see what the problem is So I wrote slash block slash slug And hello dollar slug It's not defined He is right So slug won't come out like this I will write request.params.slug So basically what is this Before I write request.params.slug I will show you that it works Hello intro to Mongo is here Intro to Harry Intro to Rohan Write anything Write the name of your neighbor here Whoever is your neighbor will also come here So what is here I have made a slug variable I can also give multiple values Let me write second here Hello this And let me write request.params.second So second will also come here So if I put an end point like this Let me write slash intro to neighbor slash intro to I have written intro to So intro to came here Means I can make any number of variables In a way in the URL And I can get them by request.params By request.params we get an object Which we get And what happens in that object All these variables That you have made in your URL We call them URL parameters URL parameters You get these So it's a very good thing And we can make variable urls with this I will remove this second I don't want I was just showing you that you can make one more You can make 10 more You can make as many as you want Let me lock this dot And I will tell you request.params Or I will just request And I will save this and show you the console So you guys see As soon as I hit And what came here So this is not intro to I removed this second parameter As soon as I hit See what all The whole thing has come here He has brought the whole thing back What he brought back is request object There are many things in this There are raw headers If you press Ctrl F And write parameters You will get this slug And query object I can see And I have seen this What is this query object See what I told you Where does this come It comes in your URL Now if you have seen A website in which I show you Google search I show you Google search And I write hey So here it is written Question mark q is equal to hey And s e a e s v is equal to And source is equal to h p And e i is equal to this This is internally used by Google search Back end Google search What is this These are query parameters If I want to send any small data Like I want to My website to be rendered in dark mode Mode is equal to dark Or mode is equal to light I want this And region is equal to iron Things like this If I want to pass In URL If you see YouTube YouTube also passes such arguments Whenever you want to Like timestamp QS is equal to 2,3,8 seconds YouTube also passes such things So you can do like this So I will show you When I hit this And I come back And I show you param So in the query below param This object came So what I will do This logic to fetch I have written request.params So what will it output Will output What will it output This object will output I am writing for you So you will get this code from github So I wrote this And I will write And I will make copy of this And I will tell you what I am doing And I will write query So query will output For which URL I will update this I have pasted And I am talking about this URL So I will write For URL And this Console.log Request.params will output this And this will output this Let me show you So I will clear this Reload And see Slug intro to parosi And mode da So I haven't updated this What I have done So this will output And this will output So request.query Which object will output After question mark And request.params which will output Like this colon slug So this will output So I can do processing And I can write custom logic So this was request parameters And query parameters in express Now let's talk about static files How to serve static files So what you have to do Is to come here So let me tell you What you have to do You have to put this code What is app.use If you are in hurry It is used to use middleware And express.static is a built in middleware Which makes public folder public If I don't write this Let me show you Let's say I want to give this file To everyone And I write this is a public file And my server is running So let me write here Harry.txt Cannot get Harry.txt Obviously yes, it cannot get Harry.txt Because if express allows Then you will get this file This file will be available to everyone This file will be available to everyone Who wants to show backend source code If you show backend source code It means it is your fault It means it is a blunder It means you have made a mistake And that's why they say Don't write websites by using public Express is made for this Express is made to make your work easier And production websites So how to distribute your users Harry.txt Make a public folder You can do anything with this name But keep it public, it is standard And whatever you write here Write the name of the folder here But we will use public And put Harry.txt in public And see magic This is a public file Is this file being served Is package.json also being served Everyone write in the comments Will package.json be served Write this much Two interactions is very important Write down Will package.json be served Write yes or no And the answer is no Why? It is my source code I didn't put it in public Yes, if I put it in public If I put this in public It will also be served But why? I won't put it Why should I put it? I wouldn't have put it Because this is my source code If I put it in public, everyone will see Yes, great Now if you haven't accessed Playlist yet And how middleware works We will see in the upcoming videos So don't be afraid Now you can use multiple static If you want to access Public files And files in files Then do like this So it was fun Thank you so much for watching And I will see you next time Thank you"
+}

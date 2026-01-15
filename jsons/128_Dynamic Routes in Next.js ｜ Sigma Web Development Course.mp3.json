@@ -1,0 +1,1755 @@
+{
+  "chunks": [
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.62,
+      "text": " Today we will talk about how to make dynamic routes in netjs"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 3.62,
+      "end": 8.56,
+      "text": " and also we will see how to customize the 404 page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 8.56,
+      "end": 12.16,
+      "text": " Do like this video and write LexJSOP in the comment section"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 12.16,
+      "end": 13.66,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 13.66,
+      "end": 15.66,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 23.66,
+      "end": 26.16,
+      "text": " Alright guys now we will see about dynamic routes"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 26.16,
+      "end": 29.16,
+      "text": " I will click on the shift right and create a new app"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 29.16,
+      "end": 31.16,
+      "text": " and I will run the same command"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 31.16,
+      "end": 34.16,
+      "text": " and I will name my project as dynamic routes"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 34.16,
+      "end": 37.16,
+      "text": " and I will create my project by choosing default"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 37.16,
+      "end": 40.16,
+      "text": " So let me tell you about dynamic routes"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 40.16,
+      "end": 44.16,
+      "text": " If you want to do anything related to dynamic routes"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 44.16,
+      "end": 46.16,
+      "text": " I will suggest you to come to documentation"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 46.16,
+      "end": 48.16,
+      "text": " because netjs keeps changing things"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 48.16,
+      "end": 52.16,
+      "text": " I am telling you netjs is running 14, 15, 21"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 52.16,
+      "end": 55.16,
+      "text": " concept will be same, syntax will be slightly different"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 55.16,
+      "end": 57.16,
+      "text": " So I have created a javascript"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 57.16,
+      "end": 59.16,
+      "text": " and what I will do is"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 59.16,
+      "end": 61.16,
+      "text": " I will create a page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 61.16,
+      "end": 63.16,
+      "text": " let's assume I am creating a blog"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 63.16,
+      "end": 67.16,
+      "text": " I will create a CD and I will create dynamic routes"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 67.16,
+      "end": 71.16,
+      "text": " and I will use code. so that it will open in VS code"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 71.16,
+      "end": 74.16,
+      "text": " and I will run my server by using npm run dev"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 74.16,
+      "end": 76.16,
+      "text": " and after running my server"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 76.16,
+      "end": 78.16,
+      "text": " my app will look like this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 78.16,
+      "end": 81.16,
+      "text": " you can see our home page of netjs 14"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 81.16,
+      "end": 83.16,
+      "text": " nothing new in that"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 83.16,
+      "end": 85.16,
+      "text": " let's assume I am creating a blog"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 85.16,
+      "end": 87.16,
+      "text": " I will have a blog page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 87.16,
+      "end": 90.16,
+      "text": " blog.json"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 90.16,
+      "end": 95.16,
+      "text": " and I will write all my blogs here"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 95.16,
+      "end": 100.16,
+      "text": " and if I want to show any particular blog"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 100.16,
+      "end": 103.16,
+      "text": " I will say blog post slash"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 103.16,
+      "end": 107.16,
+      "text": " and I will make slug like this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 107.16,
+      "end": 109.16,
+      "text": " and slash page.js"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 109.16,
+      "end": 111.16,
+      "text": " and what I did here is"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 111.16,
+      "end": 113.16,
+      "text": " slash blog post slash slug"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 113.16,
+      "end": 115.16,
+      "text": " this slug is a variable"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 115.16,
+      "end": 117.16,
+      "text": " I have written it in square bracket"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 117.16,
+      "end": 119.16,
+      "text": " so what I will do is"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 119.16,
+      "end": 122.16,
+      "text": " I will export this page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 122.16,
+      "end": 125.16,
+      "text": " this is a react functional component"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 125.16,
+      "end": 128.16,
+      "text": " and here I will write params.slug"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 128.16,
+      "end": 130.16,
+      "text": " so let's assume I come here"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 130.16,
+      "end": 134.16,
+      "text": " and I say slash blog post slash harry"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 134.16,
+      "end": 136.16,
+      "text": " so this will give me my post harry"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 136.16,
+      "end": 138.16,
+      "text": " and if I say js"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 138.16,
+      "end": 140.16,
+      "text": " this will give me js"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 140.16,
+      "end": 142.16,
+      "text": " and if I say python"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 142.16,
+      "end": 144.16,
+      "text": " this will give me python"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 144.16,
+      "end": 147.16,
+      "text": " which means I can access a variable from my url"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 147.16,
+      "end": 149.16,
+      "text": " in my page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 149.16,
+      "end": 151.16,
+      "text": " and what I can do here is"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 151.16,
+      "end": 153.16,
+      "text": " I can fetch it from database"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 153.16,
+      "end": 155.16,
+      "text": " fetch your blog by slug"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 155.16,
+      "end": 157.16,
+      "text": " I can fetch it"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 157.16,
+      "end": 159.16,
+      "text": " so I can do this kind of work"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 159.16,
+      "end": 161.16,
+      "text": " if I am using dynamic routes"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 161.16,
+      "end": 164.16,
+      "text": " let's assume I want to create 50 blog posts"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 164.16,
+      "end": 166.16,
+      "text": " in my database"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 166.16,
+      "end": 168.16,
+      "text": " one on python, one on java, one on javascript"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 168.16,
+      "end": 170.16,
+      "text": " and so on"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 170.16,
+      "end": 172.16,
+      "text": " so I will create dynamic routes"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 172.16,
+      "end": 174.16,
+      "text": " I will say after blog post"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 174.16,
+      "end": 176.16,
+      "text": " there will be a variable"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 176.16,
+      "end": 178.16,
+      "text": " what will be that variable"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 178.16,
+      "end": 181.16,
+      "text": " I will write slash blog post slash python"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 181.16,
+      "end": 184.16,
+      "text": " and python will be available in my page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 184.16,
+      "end": 186.16,
+      "text": " I can say"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 186.16,
+      "end": 188.16,
+      "text": " if python is not there"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 188.16,
+      "end": 190.16,
+      "text": " or not in 5-6 languages"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 190.16,
+      "end": 192.16,
+      "text": " let's say I have an array"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 192.16,
+      "end": 197.16,
+      "text": " let languages is equal to python"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 197.16,
+      "end": 201.16,
+      "text": " and javascript is there"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 201.16,
+      "end": 203.16,
+      "text": " c is there, c sharp is there"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 203.16,
+      "end": 205.16,
+      "text": " all languages are there"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 205.16,
+      "end": 207.16,
+      "text": " I will say if"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 207.16,
+      "end": 209.16,
+      "text": " if"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 209.16,
+      "end": 213.16,
+      "text": " languages.includes params.slug"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 213.16,
+      "end": 215.16,
+      "text": " then what should I do"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 215.16,
+      "end": 217.16,
+      "text": " then return it"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 217.16,
+      "end": 219.16,
+      "text": " or else you will return"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 219.16,
+      "end": 221.16,
+      "text": " post not found"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 221.16,
+      "end": 227.16,
+      "text": " so python, javascript, java, cpp or c sharp"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 227.16,
+      "end": 229.16,
+      "text": " I will say cpp and css"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 229.16,
+      "end": 231.16,
+      "text": " if I write css"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 231.16,
+      "end": 233.16,
+      "text": " in my route"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 233.16,
+      "end": 235.16,
+      "text": " let's assume this is available in database"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 235.16,
+      "end": 237.16,
+      "text": " then my post will be css"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 237.16,
+      "end": 239.16,
+      "text": " if I write harry"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 239.16,
+      "end": 241.16,
+      "text": " then post not found"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 241.16,
+      "end": 243.16,
+      "text": " so this kind of logic can be used"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 243.16,
+      "end": 245.16,
+      "text": " if we use dynamic routes"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 245.16,
+      "end": 249.16,
+      "text": " now in next.js you can create custom 404 pages"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 249.16,
+      "end": 253.16,
+      "text": " for that you have to create a page called not found.js"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 253.16,
+      "end": 255.16,
+      "text": " so when you create this page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 255.16,
+      "end": 257.15999999999997,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 257.15999999999997,
+      "end": 260.15999999999997,
+      "text": " you will not be able to see 404 pages"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 260.15999999999997,
+      "end": 262.15999999999997,
+      "text": " let's say I do something like this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 262.15999999999997,
+      "end": 264.15999999999997,
+      "text": " let's say I say something random"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 264.15999999999997,
+      "end": 266.15999999999997,
+      "text": " then this page is showing me"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 266.15999999999997,
+      "end": 268.15999999999997,
+      "text": " but I want to see a custom design page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 268.15999999999997,
+      "end": 271.15999999999997,
+      "text": " what will I do if I want to see a custom design page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 271.15999999999997,
+      "end": 274.15999999999997,
+      "text": " I will come here and create a file in my app"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 274.15999999999997,
+      "end": 276.15999999999997,
+      "text": " and I will name it"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 276.16,
+      "end": 278.16,
+      "text": " not found.js"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 278.16,
+      "end": 282.16,
+      "text": " and I will create a custom page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 282.16,
+      "end": 284.16,
+      "text": " I will refresh it"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 284.16,
+      "end": 286.16,
+      "text": " there is an error"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 286.16,
+      "end": 288.16,
+      "text": " let me see what's wrong"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 288.16,
+      "end": 290.16,
+      "text": " let's restart the server"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 290.16,
+      "end": 292.16,
+      "text": " and yes our page is coming"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 292.16,
+      "end": 294.16,
+      "text": " you can see this page is coming"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 294.16,
+      "end": 296.16,
+      "text": " I have styled it with tailwind css"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 296.16,
+      "end": 298.16,
+      "text": " and you can see it looks like this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 298.16,
+      "end": 300.16,
+      "text": " earlier our page was looking like this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 300.16,
+      "end": 302.16,
+      "text": " now it looks like this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 302.16,
+      "end": 304.16,
+      "text": " so let's say I write anything"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 304.16,
+      "end": 308.16,
+      "text": " slash blog post slash haddy slash one slash two"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 308.16,
+      "end": 310.16,
+      "text": " so here you can see my not found page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 310.16,
+      "end": 312.16,
+      "text": " in a very similar way"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 312.16,
+      "end": 314.16,
+      "text": " you can create an error.js"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 314.16,
+      "end": 316.16,
+      "text": " so let me show you"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 316.16,
+      "end": 320.16,
+      "text": " if you create an error.js file in your app directory"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 320.16,
+      "end": 322.16,
+      "text": " and you want to write error"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 322.16,
+      "end": 324.16,
+      "text": " so if you ever see an error"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 324.16,
+      "end": 326.16,
+      "text": " then you will see that error page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 326.16,
+      "end": 328.16,
+      "text": " now the issue here is"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 328.16,
+      "end": 330.16,
+      "text": " we have to use client mark"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 330.16,
+      "end": 332.16,
+      "text": " because our error page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 332.16,
+      "end": 334.16,
+      "text": " should be a client component"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 334.16,
+      "end": 336.16,
+      "text": " I will copy the code"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 336.16,
+      "end": 338.16,
+      "text": " and replace it"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 338.16,
+      "end": 340.16,
+      "text": " and you will see"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 340.16,
+      "end": 342.16,
+      "text": " whenever there will be an error"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 342.16,
+      "end": 344.16,
+      "text": " your error will be displayed in the console"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 344.16,
+      "end": 346.16,
+      "text": " so let me do one thing"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 346.16,
+      "end": 348.16,
+      "text": " let's try to create an error"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 348.16,
+      "end": 350.16,
+      "text": " so let's do one thing"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 350.16,
+      "end": 352.16,
+      "text": " in our slug"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 352.16,
+      "end": 354.16,
+      "text": " let's create an error"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 354.16,
+      "end": 356.16,
+      "text": " let's write let a is equal to"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 356.16,
+      "end": 358.16,
+      "text": " or let's simply"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 358.16,
+      "end": 360.16,
+      "text": " create a new error"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 360.16,
+      "end": 362.16,
+      "text": " so let's write"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 362.16,
+      "end": 364.16,
+      "text": " throw new error error hae"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 364.16,
+      "end": 366.16,
+      "text": " so I have written it like this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 366.16,
+      "end": 368.16,
+      "text": " and now if I try to execute"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 368.16,
+      "end": 370.16,
+      "text": " blog post slash haddy"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 370.16,
+      "end": 372.16,
+      "text": " so here something went wrong"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 372.16,
+      "end": 374.16,
+      "text": " try again"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 374.16,
+      "end": 376.16,
+      "text": " and here error hae"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 376.16,
+      "end": 378.16,
+      "text": " and if I show you my console"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 378.16,
+      "end": 380.16,
+      "text": " so here console.log"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 380.16,
+      "end": 382.16,
+      "text": " because we have made an error"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 382.16,
+      "end": 384.16,
+      "text": " here uncaught error error hae"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 384.16,
+      "end": 386.16,
+      "text": " and it has shown me"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 386.16,
+      "end": 388.16,
+      "text": " something went wrong page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 388.16,
+      "end": 390.16,
+      "text": " so this is the page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 390.16,
+      "end": 392.16,
+      "text": " now you can use"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 392.16,
+      "end": 394.16,
+      "text": " reset function to recover"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 394.16,
+      "end": 396.16,
+      "text": " so that it will try to re-render"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 396.16,
+      "end": 398.16,
+      "text": " if this error goes away"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 398.16,
+      "end": 400.16,
+      "text": " then it's good"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 400.16,
+      "end": 402.16,
+      "text": " your user can try to recover"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 402.16,
+      "end": 404.16,
+      "text": " by clicking on this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 404.16,
+      "end": 406.16,
+      "text": " so that was about"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 406.16,
+      "end": 408.16,
+      "text": " dynamic routing"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 408.16,
+      "end": 410.16,
+      "text": " and error handling"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 410.16,
+      "end": 412.16,
+      "text": " how you can create error pages"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 412.16,
+      "end": 414.16,
+      "text": " before going I want to tell you one more thing"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 414.16,
+      "end": 416.16,
+      "text": " suppose I create"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 416.16,
+      "end": 418.16,
+      "text": " an end point about"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 418.16,
+      "end": 420.16,
+      "text": " and I do something like this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 420.16,
+      "end": 422.16,
+      "text": " and I write"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 422.16,
+      "end": 424.16,
+      "text": " anything"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 424.16,
+      "end": 426.16,
+      "text": " anything can happen"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 426.16,
+      "end": 428.16,
+      "text": " here slash page.js"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 428.16,
+      "end": 430.16,
+      "text": " so I want to show you"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 430.16,
+      "end": 432.16,
+      "text": " the way we have"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 432.16,
+      "end": 434.16,
+      "text": " removed this slug"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 434.16,
+      "end": 436.16,
+      "text": " the way we have written slug"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 436.16,
+      "end": 438.16,
+      "text": " here if I print params"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 438.16,
+      "end": 440.16,
+      "text": " here console.log"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 440.16,
+      "end": 442.16,
+      "text": " params"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 442.16,
+      "end": 444.16,
+      "text": " and my server is here"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 444.16,
+      "end": 446.16,
+      "text": " if I come to slash about slash"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 446.16,
+      "end": 448.16,
+      "text": " something"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 448.16,
+      "end": 450.16,
+      "text": " slash about slash harry"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 450.16,
+      "end": 452.16,
+      "text": " slash about slash harry"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 452.16,
+      "end": 454.16,
+      "text": " so what you have to see here"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 454.16,
+      "end": 456.16,
+      "text": " is why page not found"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 456.16,
+      "end": 458.16,
+      "text": " is showing"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 458.16,
+      "end": 460.16,
+      "text": " ok so here"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 460.16,
+      "end": 462.16,
+      "text": " page not found post not found"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 462.16,
+      "end": 464.16,
+      "text": " but here harry has shown me"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 464.16,
+      "end": 466.16,
+      "text": " ok I will remove all this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 466.16,
+      "end": 468.16,
+      "text": " I will remove all this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 468.16,
+      "end": 470.16,
+      "text": " I will remove all this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 470.16,
+      "end": 472.16,
+      "text": " and I will return"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 472.16,
+      "end": 474.16,
+      "text": " I will do a div"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 474.16,
+      "end": 476.16,
+      "text": " and I will write"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 476.16,
+      "end": 478.16,
+      "text": " I am about page check console"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 478.16,
+      "end": 480.16,
+      "text": " ok now I will write this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 480.16,
+      "end": 482.16,
+      "text": " and see what comes in params"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 482.16,
+      "end": 484.16,
+      "text": " well harry is there"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 484.16,
+      "end": 486.16,
+      "text": " what about if I write slash about slash harry"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 486.16,
+      "end": 488.16,
+      "text": " slash one slash python"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 488.16,
+      "end": 490.16,
+      "text": " ok python spelling is wrong"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 490.16,
+      "end": 492.16,
+      "text": " please pardon that"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 492.16,
+      "end": 494.16,
+      "text": " here harry is there one is there"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 494.16,
+      "end": 496.16,
+      "text": " python is there too"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 496.16,
+      "end": 498.16,
+      "text": " so if you want to do something like this"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 498.16,
+      "end": 500.16,
+      "text": " that your url"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 500.16,
+      "end": 502.16,
+      "text": " there will be multiple parameters"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 502.16,
+      "end": 504.16,
+      "text": " like you want slash block post"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 504.16,
+      "end": 506.16,
+      "text": " slash one slash two slash three"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 506.16,
+      "end": 508.16,
+      "text": " and you want to take one two and three"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 508.16,
+      "end": 510.16,
+      "text": " so you will make"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 510.16,
+      "end": 512.1600000000001,
+      "text": " this kind of dynamic route"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 512.1600000000001,
+      "end": 514.1600000000001,
+      "text": " and if you do dot dot dot val"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 514.1600000000001,
+      "end": 516.1600000000001,
+      "text": " you will see an array in val"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 516.1600000000001,
+      "end": 518.1600000000001,
+      "text": " in which you will have three values"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 518.1600000000001,
+      "end": 520.1600000000001,
+      "text": " in this case your harry one and python"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 520.1600000000001,
+      "end": 522.1600000000001,
+      "text": " will be three"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 522.1600000000001,
+      "end": 524.1600000000001,
+      "text": " I hope you understood how"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 524.1600000000001,
+      "end": 526.1600000000001,
+      "text": " to use dynamic route in advance"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 526.1600000000001,
+      "end": 528.1600000000001,
+      "text": " and how to give full control"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 528.16,
+      "end": 530.16,
+      "text": " to your endpoints"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 530.16,
+      "end": 532.16,
+      "text": " I can put many endpoints"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 532.16,
+      "end": 534.16,
+      "text": " in slash"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 534.16,
+      "end": 536.16,
+      "text": " I can access from this page"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 536.16,
+      "end": 538.16,
+      "text": " and I can control from here"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 538.16,
+      "end": 540.16,
+      "text": " and I can write logic here"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 540.16,
+      "end": 542.16,
+      "text": " what will happen when slash about slash harry"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 542.16,
+      "end": 544.16,
+      "text": " what will happen when slash about slash harry"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 544.16,
+      "end": 546.16,
+      "text": " slash about"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 546.16,
+      "end": 548.16,
+      "text": " what will happen if I put many urls"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 548.16,
+      "end": 550.16,
+      "text": " after slash about"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 550.16,
+      "end": 552.16,
+      "text": " then params dot val will come"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 552.16,
+      "end": 554.16,
+      "text": " and I will be able to handle it"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 554.16,
+      "end": 556.16,
+      "text": " if you haven't yet"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 556.16,
+      "end": 558.16,
+      "text": " and if you haven't yet access sigma playlist"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 558.16,
+      "end": 560.16,
+      "text": " then do it because there will be many"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 560.16,
+      "end": 562.16,
+      "text": " good projects in it"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 562.16,
+      "end": 564.16,
+      "text": " and I hope you will enjoy watching those projects"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 564.16,
+      "end": 566.16,
+      "text": " that's it for this video"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 566.16,
+      "end": 568.16,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 568.16,
+      "end": 570.16,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "128",
+      "title": "Dynamic Routes in Next.js \uff5c Sigma Web Development Course",
+      "start": 586.16,
+      "end": 588.16,
+      "text": " bye"
+    }
+  ],
+  "text": " Today we will talk about how to make dynamic routes in netjs and also we will see how to customize the 404 page Do like this video and write LexJSOP in the comment section Let's go to the computer screen Let's roll the intro Alright guys now we will see about dynamic routes I will click on the shift right and create a new app and I will run the same command and I will name my project as dynamic routes and I will create my project by choosing default So let me tell you about dynamic routes If you want to do anything related to dynamic routes I will suggest you to come to documentation because netjs keeps changing things I am telling you netjs is running 14, 15, 21 concept will be same, syntax will be slightly different So I have created a javascript and what I will do is I will create a page let's assume I am creating a blog I will create a CD and I will create dynamic routes and I will use code. so that it will open in VS code and I will run my server by using npm run dev and after running my server my app will look like this you can see our home page of netjs 14 nothing new in that let's assume I am creating a blog I will have a blog page blog.json and I will write all my blogs here and if I want to show any particular blog I will say blog post slash and I will make slug like this and slash page.js and what I did here is slash blog post slash slug this slug is a variable I have written it in square bracket so what I will do is I will export this page this is a react functional component and here I will write params.slug so let's assume I come here and I say slash blog post slash harry so this will give me my post harry and if I say js this will give me js and if I say python this will give me python which means I can access a variable from my url in my page and what I can do here is I can fetch it from database fetch your blog by slug I can fetch it so I can do this kind of work if I am using dynamic routes let's assume I want to create 50 blog posts in my database one on python, one on java, one on javascript and so on so I will create dynamic routes I will say after blog post there will be a variable what will be that variable I will write slash blog post slash python and python will be available in my page I can say if python is not there or not in 5-6 languages let's say I have an array let languages is equal to python and javascript is there c is there, c sharp is there all languages are there I will say if if languages.includes params.slug then what should I do then return it or else you will return post not found so python, javascript, java, cpp or c sharp I will say cpp and css if I write css in my route let's assume this is available in database then my post will be css if I write harry then post not found so this kind of logic can be used if we use dynamic routes now in next.js you can create custom 404 pages for that you have to create a page called not found.js so when you create this page then what will happen you will not be able to see 404 pages let's say I do something like this let's say I say something random then this page is showing me but I want to see a custom design page what will I do if I want to see a custom design page I will come here and create a file in my app and I will name it not found.js and I will create a custom page I will refresh it there is an error let me see what's wrong let's restart the server and yes our page is coming you can see this page is coming I have styled it with tailwind css and you can see it looks like this earlier our page was looking like this now it looks like this so let's say I write anything slash blog post slash haddy slash one slash two so here you can see my not found page in a very similar way you can create an error.js so let me show you if you create an error.js file in your app directory and you want to write error so if you ever see an error then you will see that error page now the issue here is we have to use client mark because our error page should be a client component I will copy the code and replace it and you will see whenever there will be an error your error will be displayed in the console so let me do one thing let's try to create an error so let's do one thing in our slug let's create an error let's write let a is equal to or let's simply create a new error so let's write throw new error error hae so I have written it like this and now if I try to execute blog post slash haddy so here something went wrong try again and here error hae and if I show you my console so here console.log because we have made an error here uncaught error error hae and it has shown me something went wrong page so this is the page now you can use reset function to recover so that it will try to re-render if this error goes away then it's good your user can try to recover by clicking on this so that was about dynamic routing and error handling how you can create error pages before going I want to tell you one more thing suppose I create an end point about and I do something like this and I write anything anything can happen here slash page.js so I want to show you the way we have removed this slug the way we have written slug here if I print params here console.log params and my server is here if I come to slash about slash something slash about slash harry slash about slash harry so what you have to see here is why page not found is showing ok so here page not found post not found but here harry has shown me ok I will remove all this I will remove all this I will remove all this and I will return I will do a div and I will write I am about page check console ok now I will write this and see what comes in params well harry is there what about if I write slash about slash harry slash one slash python ok python spelling is wrong please pardon that here harry is there one is there python is there too so if you want to do something like this that your url there will be multiple parameters like you want slash block post slash one slash two slash three and you want to take one two and three so you will make this kind of dynamic route and if you do dot dot dot val you will see an array in val in which you will have three values in this case your harry one and python will be three I hope you understood how to use dynamic route in advance and how to give full control to your endpoints I can put many endpoints in slash I can access from this page and I can control from here and I can write logic here what will happen when slash about slash harry what will happen when slash about slash harry slash about what will happen if I put many urls after slash about then params dot val will come and I will be able to handle it if you haven't yet and if you haven't yet access sigma playlist then do it because there will be many good projects in it and I hope you will enjoy watching those projects that's it for this video thank you so much for watching this video and I will see you next time bye"
+}

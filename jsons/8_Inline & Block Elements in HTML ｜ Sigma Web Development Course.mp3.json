@@ -1,0 +1,2252 @@
+{
+  "chunks": [
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.8000000000000003,
+      "text": " It is very important to learn the concept of inline and block elements in HTML"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 3.8000000000000003,
+      "end": 6.6000000000000005,
+      "text": " Inline elements are those which take only the required width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 6.6000000000000005,
+      "end": 9.96,
+      "text": " and block elements are those which take the entire width of the screen"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 9.96,
+      "end": 13.4,
+      "text": " This is also called display property which can be set through CSS"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 13.4,
+      "end": 16.76,
+      "text": " If you are enjoying this video then please like this video"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 16.76,
+      "end": 20.04,
+      "text": " So let's go to the computer screen and see inline and block elements closely"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 20.04,
+      "end": 21.92,
+      "text": " Through some very good examples"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 21.92,
+      "end": 23.28,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 31.0,
+      "end": 35.0,
+      "text": " So guys, it's time to see inline and block elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 35.0,
+      "end": 39.0,
+      "text": " If you haven't accessed the playlist and code then you can access both"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 39.0,
+      "end": 45.0,
+      "text": " Because as the videos are being made, the code of the videos is being added to the playlist"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 45.0,
+      "end": 51.0,
+      "text": " Now what I will do here is I will create a folder called video8"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 51.0,
+      "end": 55.0,
+      "text": " I have already added 7 videos here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 55.0,
+      "end": 58.0,
+      "text": " I will create a video8 and open it in VS Code"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 63.0,
+      "text": " After opening the VS Code, I will get you guys to create an index.html"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 63.0,
+      "end": 66.0,
+      "text": " And I will tell you about index and block elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 66.0,
+      "end": 69.0,
+      "text": " So I typed in an exclamation mark and I could have typed this too"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 69.0,
+      "end": 72.0,
+      "text": " But I won't because I can't type this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 72.0,
+      "end": 75.0,
+      "text": " And I will write here inline and block elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 75.0,
+      "end": 77.0,
+      "text": " I have told you guys a little bit about this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 77.0,
+      "end": 82.0,
+      "text": " But I will tell you guys in detail about inline elements and why I want to use them"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 87.0,
+      "text": " So inline elements are those which take only the required width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 87.0,
+      "end": 89.0,
+      "text": " Don't block elements take the same width as inline elements?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 89.0,
+      "end": 92.0,
+      "text": " No, they say that they need the full width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 95.0,
+      "text": " Some people are like that, they just spread and spread"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 98.0,
+      "text": " I will tell you guys the difference"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 98.0,
+      "end": 102.0,
+      "text": " And to explain this difference, I will cheat a little bit"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 102.0,
+      "end": 104.0,
+      "text": " And the cheating is that I will add CSS"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 104.0,
+      "end": 107.0,
+      "text": " You might think that I haven't studied CSS, why am I adding CSS?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 107.0,
+      "end": 110.0,
+      "text": " I am adding CSS as much as it is necessary"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 112.0,
+      "text": " And here I will just do one thing"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 112.0,
+      "end": 116.0,
+      "text": " I will write here P and enter"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 116.0,
+      "end": 120.0,
+      "text": " And I will write here let us say hey I am a para"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 124.0,
+      "text": " And I will tell here to give background color to P"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 125.0,
+      "text": " Let us say blue"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 125.0,
+      "end": 127.0,
+      "text": " I will give a nice color here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 129.0,
+      "text": " You guys can choose a good color"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 132.0,
+      "text": " Now you can see here I have given a color to paragraph"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 135.0,
+      "text": " And along with that I will add an anchor tag"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 135.0,
+      "end": 138.0,
+      "text": " href is equal to Google.com let us say"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 140.0,
+      "text": " And I will have to add HTTPS"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 143.0,
+      "text": " Then it will go to Google.com"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 143.0,
+      "end": 146.0,
+      "text": " And I will write here Google"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 146.0,
+      "end": 149.0,
+      "text": " And I will give the background color of anchor tag"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " I will give background color red"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 153.0,
+      "text": " But not red, I will do hover"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 157.0,
+      "text": " And this way I can choose any color in the spectrum"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 158.0,
+      "text": " How did you like Ninja Tagging?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 158.0,
+      "end": 159.0,
+      "text": " Let me know in the comment section below"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 159.0,
+      "end": 162.0,
+      "text": " If you already knew about Ninja Tagging, then comment"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 162.0,
+      "end": 164.0,
+      "text": " I am already a ninja"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 167.0,
+      "text": " So you must comment here, it is very important"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 167.0,
+      "end": 170.0,
+      "text": " Now you can see here I have given the background color of anchor tag"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " And I have made it very similar"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 174.0,
+      "text": " I will change it a little bit, I will make it reddish"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 174.0,
+      "end": 176.0,
+      "text": " I have made it a little red orange"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 176.0,
+      "end": 177.0,
+      "text": " And this is blue"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 177.0,
+      "end": 179.0,
+      "text": " Now you see the difference"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 179.0,
+      "end": 181.0,
+      "text": " I will click here and as soon as I click here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " You see that the background color that he got"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 184.0,
+      "text": " He got it all the way"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 184.0,
+      "end": 187.0,
+      "text": " But he got only as much as this element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 187.0,
+      "end": 188.0,
+      "text": " Why did this happen?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 191.0,
+      "text": " This is because this is the paragraph block element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 191.0,
+      "end": 193.0,
+      "text": " And our anchor tag is the inline element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 196.0,
+      "text": " Inline elements only take the same place as they want"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 198.0,
+      "text": " Block elements take the full width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 198.0,
+      "end": 200.0,
+      "text": " And the next content that comes is below them"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 203.0,
+      "text": " When we take the full width, the next content will come below them"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 203.0,
+      "end": 205.0,
+      "text": " Along with that, if I talk about div"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 205.0,
+      "end": 206.0,
+      "text": " What is that?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " A block element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " I am a block element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 211.0,
+      "text": " And span is there"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 213.0,
+      "text": " Which is exactly like div"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 213.0,
+      "end": 215.0,
+      "text": " But it is an inline element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 215.0,
+      "end": 218.0,
+      "text": " I am span and I am inline"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " And after this, if I put an anchor tag"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 223.0,
+      "text": " And write yes he is inline"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 224.0,
+      "text": " So you see here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 224.0,
+      "end": 225.0,
+      "text": " See what happened"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " Let me show you the code by zooming out"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " So if I write it in a new line"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " By the way, let me tell you how many spaces I give here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 233.0,
+      "text": " This will not be added in my content"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 233.0,
+      "end": 236.0,
+      "text": " Because HTML is more than one space"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 236.0,
+      "end": 237.0,
+      "text": " It does not include it anyway"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " If you want to give spaces"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 242.0,
+      "text": " Then you can either write ampersand nbsp"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 242.0,
+      "end": 243.0,
+      "text": " I will tell you about it"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 246.0,
+      "text": " But now I want to show you how it works"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 246.0,
+      "end": 247.0,
+      "text": " So see what happened"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " I wrote here that I am a paragraph"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 250.0,
+      "text": " What is paragraph?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 251.0,
+      "text": " A block element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 251.0,
+      "end": 252.0,
+      "text": " So he took the full width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 253.0,
+      "text": " The next content will come below"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 254.0,
+      "text": " Ahref is equal to this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 257.0,
+      "text": " So he took only the width as much as it is necessary"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 259.0,
+      "text": " And he took only this much width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 259.0,
+      "end": 262.0,
+      "text": " But the next content was saying that I need the full width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 263.0,
+      "text": " So it will not come here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 264.0,
+      "text": " It will come in the next line"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 264.0,
+      "end": 266.0,
+      "text": " Because it says that I need the full width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 266.0,
+      "end": 267.0,
+      "text": " So it will come in the next line"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 268.0,
+      "text": " It cannot come in this line"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 270.0,
+      "text": " Because if it comes in this line, how will it take the full width?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 271.0,
+      "text": " Google is also taking the width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 272.0,
+      "text": " So it will take the full width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 274.0,
+      "text": " If I give it a background color"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 275.0,
+      "text": " Then I will have to see it in full width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " Let me give it a yellow color"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " Give it a background color"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 282.0,
+      "text": " And I give the background color yellow"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 283.0,
+      "text": " And you see here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " This yellow took the full width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 285.0,
+      "end": 290.0,
+      "text": " Along with that, I can keep the span and anchor tag in one line"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 292.0,
+      "text": " Because it is an inline element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 294.0,
+      "text": " So it takes the same width as it is necessary"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 298.0,
+      "text": " And gives the opportunity to come to other elements in its own width"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 299.0,
+      "text": " As you have seen here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 302.0,
+      "text": " This span also gave the opportunity to come to anchor tag"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 302.0,
+      "end": 304.0,
+      "text": " Now will the anchor tag always be inline?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 306.0,
+      "text": " Will the paragraph track always be blocked?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " Will this always happen?"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 309.0,
+      "text": " The answer is no"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 309.0,
+      "end": 310.0,
+      "text": " You can change"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 315.0,
+      "text": " You can set the display property of any particular element from CSS"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " And if you have set the display property"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " Then it is not necessary that it will be inline"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 320.0,
+      "text": " It can also be blocked"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 320.0,
+      "end": 322.0,
+      "text": " And the block element will be blocked"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " It can also be inline"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 325.0,
+      "text": " We will see this in CSS later"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " Now I would like to pinpoint something quickly"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 330.0,
+      "text": " That the forms video was video 7"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 330.0,
+      "end": 332.0,
+      "text": " But I have put it in the folder named video 6"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 332.0,
+      "end": 334.0,
+      "text": " So I will make it video 7"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 336.0,
+      "text": " And now it is video 8"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 336.0,
+      "end": 338.0,
+      "text": " What we are doing now is video 8"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 338.0,
+      "end": 340.0,
+      "text": " And there is nothing in video 7"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 340.0,
+      "end": 343.0,
+      "text": " So I will quickly structure it here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 344.0,
+      "text": " Don't worry about it"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 344.0,
+      "end": 347.0,
+      "text": " I hope you are getting good learnings"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " Many people have pointed this in the comments"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 350.0,
+      "text": " I will fix it"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 350.0,
+      "end": 352.0,
+      "text": " But I think that doesn't affect us in any way"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 352.0,
+      "end": 353.0,
+      "text": " Because you are understanding it"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 356.0,
+      "text": " And now the folder of source code that you will get"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 356.0,
+      "end": 358.0,
+      "text": " You will get it right"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 358.0,
+      "end": 359.0,
+      "text": " Along with that"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " Go to codewitharri.com and click on notes"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 362.0,
+      "text": " And download the notes"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 365.0,
+      "text": " And it will become a complimentary source for you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " But I am explaining everything to you step by step"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " So don't worry about it"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " So this is our inline and block elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " Now which elements are inline and which are blocked"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " How will you know that"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " How will you know that div is block and span is inline"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " So this comes with practice"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " But I have made a comprehensive list for you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " Of inline and block elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " Here is the list of block elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 388.0,
+      "text": " In which I have written the most commonly used elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 388.0,
+      "end": 390.0,
+      "text": " Like div is used the most"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 390.0,
+      "end": 391.0,
+      "text": " Then there is paragraph"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 392.0,
+      "text": " And if you come to the end"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 392.0,
+      "end": 393.0,
+      "text": " You will get such elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 394.0,
+      "text": " Which are not very useful"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 394.0,
+      "end": 395.0,
+      "text": " Maybe you don't know about them"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " But you will know about them later"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 400.0,
+      "text": " And it is not possible for me to tell you all the elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 400.0,
+      "end": 402.0,
+      "text": " So you guys do some self-learning"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 402.0,
+      "end": 404.0,
+      "text": " Definitely there are many elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 404.0,
+      "end": 407.0,
+      "text": " Which will be of very little use to you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " But you will see the most commonly used"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " Then I have made a list of inline elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " So you can refer to this comprehensive list"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 418.0,
+      "text": " Here I have made a file called comprehensive list.txt"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 418.0,
+      "end": 420.0,
+      "text": " So you can refer to this file"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 420.0,
+      "end": 423.0,
+      "text": " Along with that, you should not have any unnecessary space in your code"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " I was telling you that this space is not parsed"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 428.0,
+      "text": " In fact, if you right click and do format document"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 428.0,
+      "end": 430.0,
+      "text": " Then your document will be formatted"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 430.0,
+      "end": 431.0,
+      "text": " Write the code well"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 435.0,
+      "text": " Write the code so that when your grandchild opens your laptop"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " And sees this code"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " Then he will say that grandfather used to write good code"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 442.0,
+      "text": " Don't say that grandfather used to put such spaces"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 442.0,
+      "end": 444.0,
+      "text": " Then grandfather used to do this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 444.0,
+      "end": 445.0,
+      "text": " Then grandfather used to do this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 449.0,
+      "text": " So you will want to remember your code in good words"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " So write your code well"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 454.0,
+      "text": " So that your grandchild hears good things from you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 454.0,
+      "end": 456.0,
+      "text": " Now here through html comments"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 456.0,
+      "end": 458.0,
+      "text": " I want to give you a quiz"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 458.0,
+      "end": 459.0,
+      "text": " What is this quiz"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " Without using brtag write a vertically aligned form"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " Asking for name city"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " And I have added one more thing here"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 466.0,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 466.0,
+      "end": 467.0,
+      "text": " I will turn on the word wrap"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " Now here you see the name city and pin code of a user"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 470.0,
+      "text": " So write a form"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 470.0,
+      "end": 472.0,
+      "text": " Which we read about in the last video"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 472.0,
+      "end": 474.0,
+      "text": " You have to write this form"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 474.0,
+      "end": 476.0,
+      "text": " How will you make it"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 476.0,
+      "end": 477.0,
+      "text": " You should know"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 478.0,
+      "text": " And along with that"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 478.0,
+      "end": 480.0,
+      "text": " I want everyone in the comment section"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 480.0,
+      "end": 482.0,
+      "text": " To give an answer to this quiz"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 482.0,
+      "end": 483.0,
+      "text": " This is our first quiz"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 486.0,
+      "text": " So I want you to make a two-way interaction"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 486.0,
+      "end": 488.0,
+      "text": " Write your code in the comment section"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 488.0,
+      "end": 489.0,
+      "text": " And do comment"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 492.0,
+      "text": " And tell me which element you used"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 492.0,
+      "end": 494.0,
+      "text": " If yes, which inline element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 494.0,
+      "end": 496.0,
+      "text": " Which block element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 496.0,
+      "end": 497.0,
+      "text": " If yes, which block element"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " You can tell me your explanation in the comment section"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " In the coming videos we will see"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 505.0,
+      "text": " How you can set inline blocks and flex"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " By using CSS"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " And what is the difference"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " We will see in the upcoming videos"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 512.0,
+      "text": " I want to tell you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 512.0,
+      "end": 514.0,
+      "text": " If you are following this course"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 514.0,
+      "end": 516.0,
+      "text": " You will become a great web developer"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 516.0,
+      "end": 517.0,
+      "text": " And don't think that"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " Our videos are long"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " And our hustle is going on for a long time"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " I want you to be beginner friendly"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " Whatever I am making"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 526.0,
+      "text": " Along with that"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 526.0,
+      "end": 527.0,
+      "text": " I want to tell you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 528.0,
+      "text": " People will tell you in life"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 528.0,
+      "end": 529.0,
+      "text": " That you are doing this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 530.0,
+      "text": " We are doing fun"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 530.0,
+      "end": 531.0,
+      "text": " You are studying"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 532.0,
+      "text": " You are doing this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 532.0,
+      "end": 533.0,
+      "text": " You know what"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " People will never tell you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 536.0,
+      "text": " That you are blessed"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 536.0,
+      "end": 537.0,
+      "text": " No one will tell you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " That you got a sigma web development course"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " You are living in a time"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " In which you are getting a comprehensive course"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 544.0,
+      "text": " In Hindi and free"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 544.0,
+      "end": 545.0,
+      "text": " No one will tell you that you are blessed"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 546.0,
+      "text": " People will tell you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 546.0,
+      "end": 548.0,
+      "text": " That I am going to watch a movie"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 548.0,
+      "end": 549.0,
+      "text": " You are studying"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 550.0,
+      "text": " What is this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 550.0,
+      "end": 551.0,
+      "text": " You are so boring"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 552.0,
+      "text": " People will tell you this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 552.0,
+      "end": 554.0,
+      "text": " But no one will tell you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 554.0,
+      "end": 555.0,
+      "text": " That you are blessed"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 556.0,
+      "text": " To find this course"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 556.0,
+      "end": 557.0,
+      "text": " And you are blessed"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 558.0,
+      "text": " That you are watching"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 558.0,
+      "end": 559.0,
+      "text": " You are blessed"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 560.0,
+      "text": " That you are not getting distracted"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 560.0,
+      "end": 561.0,
+      "text": " And in the coming time"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 562.0,
+      "text": " When you will look back"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 562.0,
+      "end": 563.0,
+      "text": " You will realize"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " That how blessed I am"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 566.0,
+      "text": " I tell myself"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 566.0,
+      "end": 567.0,
+      "text": " That how blessed I am"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 568.0,
+      "text": " That I studied in IIT JEE time"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 568.0,
+      "end": 569.0,
+      "text": " I took out IIT JEE"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 570.0,
+      "text": " So much happened"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 570.0,
+      "end": 571.0,
+      "text": " All things changed"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " So no one will tell you this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 574.0,
+      "text": " No one will tell you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 574.0,
+      "end": 576.0,
+      "text": " That it's worth the sacrifice"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 576.0,
+      "end": 577.0,
+      "text": " That you are doing"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 578.0,
+      "text": " I am telling you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 578.0,
+      "end": 579.0,
+      "text": " That all the people who got success"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 580.0,
+      "text": " They have sacrificed their life"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 580.0,
+      "end": 581.0,
+      "text": " Any name of anyone"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " They have sacrificed somewhere"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 584.0,
+      "text": " They have made a big sacrifice"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 584.0,
+      "end": 585.0,
+      "text": " And people will never tell you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " That this sacrifice is worth it"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 588.0,
+      "text": " So keep working hard"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 588.0,
+      "end": 589.0,
+      "text": " You are going right"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 590.0,
+      "text": " Don't think that"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 590.0,
+      "end": 591.0,
+      "text": " You are missing out"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 592.0,
+      "text": " Everything happens"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 592.0,
+      "end": 593.0,
+      "text": " I should have got this advice"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 594.0,
+      "text": " 4 points"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 594.0,
+      "end": 595.0,
+      "text": " I should have got this advice"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " 4-500 rupees note"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 598.0,
+      "text": " Which I didn't get"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 598.0,
+      "end": 599.0,
+      "text": " But no problem"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 600.0,
+      "text": " Let's move ahead"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 600.0,
+      "end": 601.0,
+      "text": " Here I will do one thing"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " I will add a color in the span"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 604.0,
+      "text": " So I will write span"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 604.0,
+      "end": 606.0,
+      "text": " And I will add background color"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 606.0,
+      "end": 607.0,
+      "text": " I will add any color"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 608.0,
+      "text": " I will add blue-violet"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 608.0,
+      "end": 609.0,
+      "text": " I will reduce it a little"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 610.0,
+      "text": " By clicking"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 610.0,
+      "end": 611.0,
+      "text": " Or by hovering"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 612.0,
+      "text": " Like this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 612.0,
+      "end": 613.0,
+      "text": " And if you will see"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " It has highlighted it like this"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " So that's it for this video"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 618.0,
+      "text": " I hope you have understood"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 618.0,
+      "end": 619.0,
+      "text": " What is the difference"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 620.0,
+      "text": " On Inline and Block Elements"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 620.0,
+      "end": 621.0,
+      "text": " Access the playlist"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 622.0,
+      "text": " Like the video"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 622.0,
+      "end": 624.0,
+      "text": " Please also access the code"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 624.0,
+      "end": 626.0,
+      "text": " Name your village"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 626.0,
+      "end": 627.0,
+      "text": " Thank you so much guys"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 628.0,
+      "text": " For watching this video"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 628.0,
+      "end": 629.0,
+      "text": " And I will see you"
+    },
+    {
+      "tut_num": "8",
+      "title": "Inline & Block Elements in HTML \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 630.0,
+      "text": " Next time"
+    }
+  ],
+  "text": " It is very important to learn the concept of inline and block elements in HTML Inline elements are those which take only the required width and block elements are those which take the entire width of the screen This is also called display property which can be set through CSS If you are enjoying this video then please like this video So let's go to the computer screen and see inline and block elements closely Through some very good examples Let's roll the intro So guys, it's time to see inline and block elements If you haven't accessed the playlist and code then you can access both Because as the videos are being made, the code of the videos is being added to the playlist Now what I will do here is I will create a folder called video8 I have already added 7 videos here I will create a video8 and open it in VS Code After opening the VS Code, I will get you guys to create an index.html And I will tell you about index and block elements So I typed in an exclamation mark and I could have typed this too But I won't because I can't type this And I will write here inline and block elements I have told you guys a little bit about this But I will tell you guys in detail about inline elements and why I want to use them So inline elements are those which take only the required width Don't block elements take the same width as inline elements? No, they say that they need the full width Some people are like that, they just spread and spread I will tell you guys the difference And to explain this difference, I will cheat a little bit And the cheating is that I will add CSS You might think that I haven't studied CSS, why am I adding CSS? I am adding CSS as much as it is necessary And here I will just do one thing I will write here P and enter And I will write here let us say hey I am a para And I will tell here to give background color to P Let us say blue I will give a nice color here You guys can choose a good color Now you can see here I have given a color to paragraph And along with that I will add an anchor tag href is equal to Google.com let us say And I will have to add HTTPS Then it will go to Google.com And I will write here Google And I will give the background color of anchor tag I will give background color red But not red, I will do hover And this way I can choose any color in the spectrum How did you like Ninja Tagging? Let me know in the comment section below If you already knew about Ninja Tagging, then comment I am already a ninja So you must comment here, it is very important Now you can see here I have given the background color of anchor tag And I have made it very similar I will change it a little bit, I will make it reddish I have made it a little red orange And this is blue Now you see the difference I will click here and as soon as I click here You see that the background color that he got He got it all the way But he got only as much as this element Why did this happen? This is because this is the paragraph block element And our anchor tag is the inline element Inline elements only take the same place as they want Block elements take the full width And the next content that comes is below them When we take the full width, the next content will come below them Along with that, if I talk about div What is that? A block element I am a block element And span is there Which is exactly like div But it is an inline element I am span and I am inline And after this, if I put an anchor tag And write yes he is inline So you see here See what happened Let me show you the code by zooming out So if I write it in a new line By the way, let me tell you how many spaces I give here This will not be added in my content Because HTML is more than one space It does not include it anyway If you want to give spaces Then you can either write ampersand nbsp I will tell you about it But now I want to show you how it works So see what happened I wrote here that I am a paragraph What is paragraph? A block element So he took the full width The next content will come below Ahref is equal to this So he took only the width as much as it is necessary And he took only this much width But the next content was saying that I need the full width So it will not come here It will come in the next line Because it says that I need the full width So it will come in the next line It cannot come in this line Because if it comes in this line, how will it take the full width? Google is also taking the width So it will take the full width If I give it a background color Then I will have to see it in full width Let me give it a yellow color Give it a background color And I give the background color yellow And you see here This yellow took the full width Along with that, I can keep the span and anchor tag in one line Because it is an inline element So it takes the same width as it is necessary And gives the opportunity to come to other elements in its own width As you have seen here This span also gave the opportunity to come to anchor tag Now will the anchor tag always be inline? Will the paragraph track always be blocked? Will this always happen? The answer is no You can change You can set the display property of any particular element from CSS And if you have set the display property Then it is not necessary that it will be inline It can also be blocked And the block element will be blocked It can also be inline We will see this in CSS later Now I would like to pinpoint something quickly That the forms video was video 7 But I have put it in the folder named video 6 So I will make it video 7 And now it is video 8 What we are doing now is video 8 And there is nothing in video 7 So I will quickly structure it here Don't worry about it I hope you are getting good learnings Many people have pointed this in the comments I will fix it But I think that doesn't affect us in any way Because you are understanding it And now the folder of source code that you will get You will get it right Along with that Go to codewitharri.com and click on notes And download the notes And it will become a complimentary source for you But I am explaining everything to you step by step So don't worry about it So this is our inline and block elements Now which elements are inline and which are blocked How will you know that How will you know that div is block and span is inline So this comes with practice But I have made a comprehensive list for you Of inline and block elements Here is the list of block elements In which I have written the most commonly used elements Like div is used the most Then there is paragraph And if you come to the end You will get such elements Which are not very useful Maybe you don't know about them But you will know about them later And it is not possible for me to tell you all the elements So you guys do some self-learning Definitely there are many elements Which will be of very little use to you But you will see the most commonly used Then I have made a list of inline elements So you can refer to this comprehensive list Here I have made a file called comprehensive list.txt So you can refer to this file Along with that, you should not have any unnecessary space in your code I was telling you that this space is not parsed In fact, if you right click and do format document Then your document will be formatted Write the code well Write the code so that when your grandchild opens your laptop And sees this code Then he will say that grandfather used to write good code Don't say that grandfather used to put such spaces Then grandfather used to do this Then grandfather used to do this So you will want to remember your code in good words So write your code well So that your grandchild hears good things from you Now here through html comments I want to give you a quiz What is this quiz Without using brtag write a vertically aligned form Asking for name city And I have added one more thing here I will show you I will turn on the word wrap Now here you see the name city and pin code of a user So write a form Which we read about in the last video You have to write this form How will you make it You should know And along with that I want everyone in the comment section To give an answer to this quiz This is our first quiz So I want you to make a two-way interaction Write your code in the comment section And do comment And tell me which element you used If yes, which inline element Which block element If yes, which block element You can tell me your explanation in the comment section In the coming videos we will see How you can set inline blocks and flex By using CSS And what is the difference We will see in the upcoming videos I want to tell you If you are following this course You will become a great web developer And don't think that Our videos are long And our hustle is going on for a long time I want you to be beginner friendly Whatever I am making Along with that I want to tell you People will tell you in life That you are doing this We are doing fun You are studying You are doing this You know what People will never tell you That you are blessed No one will tell you That you got a sigma web development course You are living in a time In which you are getting a comprehensive course In Hindi and free No one will tell you that you are blessed People will tell you That I am going to watch a movie You are studying What is this You are so boring People will tell you this But no one will tell you That you are blessed To find this course And you are blessed That you are watching You are blessed That you are not getting distracted And in the coming time When you will look back You will realize That how blessed I am I tell myself That how blessed I am That I studied in IIT JEE time I took out IIT JEE So much happened All things changed So no one will tell you this No one will tell you That it's worth the sacrifice That you are doing I am telling you That all the people who got success They have sacrificed their life Any name of anyone They have sacrificed somewhere They have made a big sacrifice And people will never tell you That this sacrifice is worth it So keep working hard You are going right Don't think that You are missing out Everything happens I should have got this advice 4 points I should have got this advice 4-500 rupees note Which I didn't get But no problem Let's move ahead Here I will do one thing I will add a color in the span So I will write span And I will add background color I will add any color I will add blue-violet I will reduce it a little By clicking Or by hovering Like this And if you will see It has highlighted it like this So that's it for this video I hope you have understood What is the difference On Inline and Block Elements Access the playlist Like the video Please also access the code Name your village Thank you so much guys For watching this video And I will see you Next time"
+}

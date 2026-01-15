@@ -1,0 +1,2063 @@
+{
+  "chunks": [
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 5.0,
+      "text": " In this video, we'll see how to add CSS to an HTML page"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 5.0,
+      "end": 8.0,
+      "text": " There are 3 ways to add CSS to an HTML page"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 8.0,
+      "end": 10.0,
+      "text": " The first way is inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 10.0,
+      "end": 14.0,
+      "text": " which is added to HTML pages using the style attribute"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 14.0,
+      "end": 17.0,
+      "text": " The second way is internal CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 17.0,
+      "end": 20.0,
+      "text": " Internal CSS means to add a style tag"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 20.0,
+      "end": 23.0,
+      "text": " and add the CSS to the style tag of the HTML page"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 23.0,
+      "end": 26.0,
+      "text": " and the most used one is external CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 26.0,
+      "end": 31.0,
+      "text": " so make a .css file and add all your styles to it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 31.0,
+      "end": 34.0,
+      "text": " In this video, I'll tell you the difference between the 3 styles"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 34.0,
+      "end": 38.0,
+      "text": " which one should be used and which one should be avoided"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 38.0,
+      "end": 40.0,
+      "text": " I'm very excited"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 40.0,
+      "end": 42.0,
+      "text": " Do like this video"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 42.0,
+      "end": 44.0,
+      "text": " and don't forget to write sigma batch op in the comment section below"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 44.0,
+      "end": 46.0,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 46.0,
+      "end": 48.0,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 56.0,
+      "end": 61.0,
+      "text": " So, I've told you 3 ways to add CSS to an HTML page"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 61.0,
+      "end": 67.0,
+      "text": " The first way is to create a folder named video15"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 67.0,
+      "end": 69.0,
+      "text": " and open it by right clicking on the folder"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 69.0,
+      "end": 75.0,
+      "text": " and create an index.html and add a boilerplate template"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 75.0,
+      "end": 78.0,
+      "text": " If you haven't access the playlist yet, then do it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 80.0,
+      "text": " it's very important to access the playlist"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 80.0,
+      "end": 84.0,
+      "text": " Now, I'll come back to the video15 HTML code"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 84.0,
+      "end": 86.0,
+      "text": " Here, I've added a basic HTML"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 86.0,
+      "end": 88.0,
+      "text": " I've added the word I am a good boy"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 88.0,
+      "end": 91.0,
+      "text": " and after that I've added a h1 and I've added"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 94.0,
+      "text": " the word about me"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 94.0,
+      "end": 97.0,
+      "text": " and inside the div I've added a paragraph"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 99.0,
+      "text": " I've added a paragraph"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 99.0,
+      "end": 104.0,
+      "text": " Everyone is good in some way or the other"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 104.0,
+      "end": 107.0,
+      "text": " Does this even make any sense?"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 107.0,
+      "end": 109.0,
+      "text": " I've added this paragraph"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 109.0,
+      "end": 111.0,
+      "text": " I'll click on the view and add a toggle word rap"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 111.0,
+      "end": 113.0,
+      "text": " I'll not right click the shift button"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 113.0,
+      "end": 116.0,
+      "text": " and I'll go to command palette and toggle screencast mode"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 116.0,
+      "end": 118.0,
+      "text": " Please listen to me carefully"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 123.0,
+      "text": " If I want to style this, then I've to add a shortcut"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 123.0,
+      "end": 125.0,
+      "text": " which I call Desi style"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 125.0,
+      "end": 127.0,
+      "text": " I mean I have a quick and dirty style"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 129.0,
+      "text": " I'll add a style tag"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 131.0,
+      "text": " Let's preview this first"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 131.0,
+      "end": 134.0,
+      "text": " I've zoomed it to show you"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 134.0,
+      "end": 136.0,
+      "text": " but you can see it like this"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 138.0,
+      "text": " which is fine"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 140.0,
+      "text": " but I'm zooming it to show you"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 142.0,
+      "text": " Now, let's see the about me"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 144.0,
+      "text": " I want to make the background yellow"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 144.0,
+      "end": 146.0,
+      "text": " and the font red for some weird reason"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 146.0,
+      "end": 148.0,
+      "text": " Let's do it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 148.0,
+      "end": 150.0,
+      "text": " I've a quick and dirty style"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 150.0,
+      "end": 152.0,
+      "text": " I'll add a style attribute"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 152.0,
+      "end": 155.0,
+      "text": " and I'll add a color"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 157.0,
+      "text": " and I'll write yellow"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 159.0,
+      "text": " and you can see that VS code is helping me"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 159.0,
+      "end": 161.0,
+      "text": " and supporting me in writing"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 161.0,
+      "end": 164.0,
+      "text": " whatever I'm thinking, it's giving me the auto-complete"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 167.0,
+      "text": " and that's one of the reasons we're using VS code"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 167.0,
+      "end": 170.0,
+      "text": " and if you're in a replet or any other web site"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " you'll get this kind of support"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 174.0,
+      "text": " and that's the reason we don't use notepad"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 174.0,
+      "end": 176.0,
+      "text": " in the beginning, many people asked me"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 176.0,
+      "end": 178.0,
+      "text": " why we don't use notepad"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 178.0,
+      "end": 180.0,
+      "text": " and what's missing in it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 180.0,
+      "end": 182.0,
+      "text": " so that's it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 182.0,
+      "end": 184.0,
+      "text": " now let's add another property"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 184.0,
+      "end": 186.0,
+      "text": " let me show you that this property is applied"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 188.0,
+      "text": " now let's see the background color"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 190.0,
+      "text": " I want to make it red"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 190.0,
+      "end": 192.0,
+      "text": " background color red"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " and here it'll be red"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " I can do whatever I want to do"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 198.0,
+      "text": " with the help of CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 198.0,
+      "end": 200.0,
+      "text": " I can add individual elements"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " I can do that"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " now this is not considered a good practice"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " it's not considered a good practice"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " why it's not considered"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " I'll tell you in a while"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " but I'll tell you two more ways"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " to add CSS to a web page"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " let me do one thing"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 218.0,
+      "text": " I'll write the title of this web page"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 223.0,
+      "text": " 3 ways to add CSS to HTML"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " so the first way"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " I'll use div"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " and I'll use the ordered list"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " I'll write ol"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 233.0,
+      "text": " and I'll write a list item"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " and I'll write inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " so I told you about inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " this is called inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " that is to add CSS to any element"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " and then add it to the style attribute"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " what will happen"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " CSS will be applied to that element"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " that's it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " so we've talked about inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " so far we've talked about inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " the first way"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 255.0,
+      "end": 257.0,
+      "text": " now I'll tell you the second way"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 259.0,
+      "text": " I'll write li"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " the second way is internal CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " the second way is"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " don't do it like this"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " I'll replicate it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " and remove the style attribute"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " don't do it like this"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 273.0,
+      "text": " write a style tag"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " listen carefully"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " don't get confused"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " write a style tag in the title"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " and write your selector and declaration"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " here"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " so our selector is h1"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " I'll tell you what to do with all the h1s"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " of this page"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " background it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " yellow"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " and color it red"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " I think I've done"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " color yellow first"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " so I'll do color yellow background red"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " ok, color yellow background red"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " so I've done color yellow"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " background red"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " so this is what happened before"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " but how is this different from"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " inline CSS I'll have to add style"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " on every element"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " if I have 100 h1s on my page"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " then I can do it automatically"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " but here individually"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " I'll have to add style"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " on every element"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " so I don't want to do it again and again"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " let's say I've done it again and again"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " I've added style in every element"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " now let's say I want to change"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " for some reason my boss told me"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " that in our production website"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " background color should not be red"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " background color should be maroon"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " so I'll take all the elements"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " and maroon them all"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " instead of red"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " I'll want to do bulk edit"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " and if I'm using"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " internal CSS and not inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " then I can do bulk edit"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " what I'll have to do is"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " maroon them all in one place"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " and all the h1s of my page will be marooned"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " I've written style is equal to style"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " in every element individually"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " so I'll have to find all the elements"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " and then I'll have to do it individually"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " in all the elements"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " so that's why inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " is not used that much"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " but inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " you should know why it is used"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " how you can use it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " whether you'll do it in"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " internal or the most used"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " external CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " I'll tell you about that"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " now the idea of external CSS is"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " if you're writing internal CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " then your style tag will keep growing"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " suppose I'm writing CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " and writing and writing"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " then your HTML file will keep growing"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " so why not"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " the CSS we're writing here"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " why not we write that CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " in a file"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " that's the idea of external CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " that whatever you're writing here"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " don't write here, write it in a file"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " so we'll use a link tag"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " if I write colon CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " then this shortcut will look like this"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " so I'm saying that"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " I've written my CSS in style.css"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " what I'm doing is"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " I've written my CSS in style.css"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " go there and see"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " I've done something like this"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " so here I'll show you"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " that I can write style.css"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " like this"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " and as soon as I write style.css"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " I'll add these styles"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " I'll show you that the styles are removed"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " from my page, by the way"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " there's no background red or yellow"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " but as soon as I add"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " I've linked this style.css"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " so what does link tag do"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " link says that as a style sheet"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " link style.css"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " CSS will be added to my page"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " it's as simple as that"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " I hope you've understood all this"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " and you've understood this very clearly"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " that what's the difference between"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " inline CSS, internal CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " and external CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " now I'll tell you"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " when and which CSS you should use"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " inline CSS you should"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " never use it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " try not to use it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " I'm saying try not to use it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " in ideal scenarios"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " but if inline CSS is automatically generated"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " which I'll tell you about later"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " don't get confused"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " as a beginner, you should understand"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " that you should use inline CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " at least, in fact you should avoid it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " you'll use internal CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " when your web page is small"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " and you just want to write"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " a little CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " I'll tell you a useful case"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " when I used to write in bootstrap"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " all my styling"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " was done in bootstrap"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " but sometimes I had to"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " tweak it a little"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " so I used to use internal CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " you'll use external CSS"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " when you're creating"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " a big production website"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " in case if you're working on a serious project"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " you're creating"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " a production grade website"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " and if you're creating a production grade"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " website, you'll want to"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " use best practices"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " and using external style sheet"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " is considered a good practice"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " why?"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " because you can detach a style sheet"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " from an HTML"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " and attach it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " you can tell your colleagues"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " to work on style sheet"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " and you can tell them"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " that you work on HTML"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " you can work on style sheet"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " in parallel"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " you can do this easily"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " if you use external style sheet"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " and in most of the cases"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " in any production grade project"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " you can go to big websites"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " like Netflix, YouTube"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " or Quora"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " or Facebook"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " Instagram"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " WhatsApp, web"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " and in most of the cases"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " in all these websites"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " you'll get external style sheets"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " so let me get you guys to do a revision"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " inline CSS means you've written"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 599.0,
+      "text": " style tag in element"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 601.0,
+      "text": " internal CSS means you've written"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " style tag"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " and external CSS means"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " you've created a style.css file"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " or any name.css"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " and linked a CSS file"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " I hope you guys have understood"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " the difference"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " because many of you are beginners"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " in this course"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " I'll tell you again"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " we'll create great production grade"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " websites"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " so if you're excited"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " please let me know in the comment section"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " if you haven't access this playlist"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " please do it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " I'll update it in source code"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " don't worry about it"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " that's it for this video"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " and I'll see you next time"
+    },
+    {
+      "tut_num": "15",
+      "title": "Inline, Internal & External CSS \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " BYE"
+    }
+  ],
+  "text": " In this video, we'll see how to add CSS to an HTML page There are 3 ways to add CSS to an HTML page The first way is inline CSS which is added to HTML pages using the style attribute The second way is internal CSS Internal CSS means to add a style tag and add the CSS to the style tag of the HTML page and the most used one is external CSS so make a .css file and add all your styles to it In this video, I'll tell you the difference between the 3 styles which one should be used and which one should be avoided I'm very excited Do like this video and don't forget to write sigma batch op in the comment section below Let's go to the computer screen Let's roll the intro So, I've told you 3 ways to add CSS to an HTML page The first way is to create a folder named video15 and open it by right clicking on the folder and create an index.html and add a boilerplate template If you haven't access the playlist yet, then do it it's very important to access the playlist Now, I'll come back to the video15 HTML code Here, I've added a basic HTML I've added the word I am a good boy and after that I've added a h1 and I've added the word about me and inside the div I've added a paragraph I've added a paragraph Everyone is good in some way or the other Does this even make any sense? I've added this paragraph I'll click on the view and add a toggle word rap I'll not right click the shift button and I'll go to command palette and toggle screencast mode Please listen to me carefully If I want to style this, then I've to add a shortcut which I call Desi style I mean I have a quick and dirty style I'll add a style tag Let's preview this first I've zoomed it to show you but you can see it like this which is fine but I'm zooming it to show you Now, let's see the about me I want to make the background yellow and the font red for some weird reason Let's do it I've a quick and dirty style I'll add a style attribute and I'll add a color and I'll write yellow and you can see that VS code is helping me and supporting me in writing whatever I'm thinking, it's giving me the auto-complete and that's one of the reasons we're using VS code and if you're in a replet or any other web site you'll get this kind of support and that's the reason we don't use notepad in the beginning, many people asked me why we don't use notepad and what's missing in it so that's it now let's add another property let me show you that this property is applied now let's see the background color I want to make it red background color red and here it'll be red I can do whatever I want to do with the help of CSS I can add individual elements I can do that now this is not considered a good practice it's not considered a good practice why it's not considered I'll tell you in a while but I'll tell you two more ways to add CSS to a web page let me do one thing I'll write the title of this web page 3 ways to add CSS to HTML so the first way I'll use div and I'll use the ordered list I'll write ol and I'll write a list item and I'll write inline CSS so I told you about inline CSS this is called inline CSS that is to add CSS to any element and then add it to the style attribute what will happen CSS will be applied to that element that's it so we've talked about inline CSS so far we've talked about inline CSS the first way now I'll tell you the second way I'll write li the second way is internal CSS the second way is don't do it like this I'll replicate it and remove the style attribute don't do it like this write a style tag listen carefully don't get confused write a style tag in the title and write your selector and declaration here so our selector is h1 I'll tell you what to do with all the h1s of this page background it yellow and color it red I think I've done color yellow first so I'll do color yellow background red ok, color yellow background red so I've done color yellow background red so this is what happened before but how is this different from inline CSS inline CSS I'll have to add style on every element if I have 100 h1s on my page then I can do it automatically but here individually I'll have to add style on every element so I don't want to do it again and again let's say I've done it again and again I've added style in every element now let's say I want to change for some reason my boss told me that in our production website background color should not be red background color should be maroon so I'll take all the elements and maroon them all instead of red I'll want to do bulk edit and if I'm using internal CSS and not inline CSS then I can do bulk edit what I'll have to do is maroon them all in one place and all the h1s of my page will be marooned I've written style is equal to style in every element individually so I'll have to find all the elements and then I'll have to do it individually in all the elements so that's why inline CSS is not used that much but inline CSS you should know why it is used how you can use it whether you'll do it in internal or the most used external CSS I'll tell you about that now the idea of external CSS is if you're writing internal CSS then your style tag will keep growing suppose I'm writing CSS and writing and writing then your HTML file will keep growing so why not the CSS we're writing here why not we write that CSS in a file that's the idea of external CSS that whatever you're writing here don't write here, write it in a file so we'll use a link tag if I write colon CSS then this shortcut will look like this so I'm saying that I've written my CSS in style.css what I'm doing is I've written my CSS in style.css go there and see I've done something like this so here I'll show you that I can write style.css like this and as soon as I write style.css I'll add these styles I'll show you that the styles are removed from my page, by the way there's no background red or yellow but as soon as I add I've linked this style.css so what does link tag do link says that as a style sheet link style.css so what will happen CSS will be added to my page it's as simple as that I hope you've understood all this and you've understood this very clearly that what's the difference between inline CSS, internal CSS and external CSS now I'll tell you when and which CSS you should use inline CSS you should never use it try not to use it I'm saying try not to use it in ideal scenarios but if inline CSS is automatically generated which I'll tell you about later don't get confused as a beginner, you should understand that you should use inline CSS at least, in fact you should avoid it you'll use internal CSS when your web page is small and you just want to write a little CSS I'll tell you a useful case when I used to write in bootstrap all my styling was done in bootstrap but sometimes I had to tweak it a little so I used to use internal CSS you'll use external CSS when you're creating a big production website in case if you're working on a serious project you're creating a production grade website and if you're creating a production grade website, you'll want to use best practices and using external style sheet is considered a good practice why? because you can detach a style sheet from an HTML and attach it you can tell your colleagues to work on style sheet and you can tell them that you work on HTML you can work on style sheet in parallel you can do this easily if you use external style sheet and in most of the cases in any production grade project you can go to big websites like Netflix, YouTube or Quora or Facebook Instagram WhatsApp, web and in most of the cases in all these websites you'll get external style sheets so let me get you guys to do a revision inline CSS means you've written style tag in element internal CSS means you've written style tag and external CSS means you've created a style.css file or any name.css and linked a CSS file I hope you guys have understood the difference because many of you are beginners in this course I'll tell you again we'll create great production grade websites so if you're excited please let me know in the comment section if you haven't access this playlist please do it I'll update it in source code don't worry about it that's it for this video thank you so much for watching this video and I'll see you next time BYE"
+}

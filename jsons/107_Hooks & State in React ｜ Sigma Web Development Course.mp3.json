@@ -1,0 +1,2280 @@
+{
+  "chunks": [
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 2.0,
+      "text": " in react, hooks are a concept"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 2.0,
+      "end": 4.0,
+      "text": " hooks are basically some functions"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 4.0,
+      "end": 7.0,
+      "text": " which enhance the capabilities of react functional components"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 7.0,
+      "end": 9.0,
+      "text": " and add some features to it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 9.0,
+      "end": 11.0,
+      "text": " like use state hook provides you with a state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 11.0,
+      "end": 14.0,
+      "text": " we will see such hooks in the upcoming videos"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 14.0,
+      "end": 16.0,
+      "text": " but in today's video we will understand what hooks are"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 16.0,
+      "end": 18.0,
+      "text": " and how states can be made in react"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 18.0,
+      "end": 20.0,
+      "text": " you guys just like this video"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 20.0,
+      "end": 22.0,
+      "text": " and write react op in the comment section below"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 22.0,
+      "end": 24.0,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 24.0,
+      "end": 26.0,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 34.0,
+      "text": " music"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 34.0,
+      "end": 36.0,
+      "text": " alright guys, so we will start"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 36.0,
+      "end": 38.0,
+      "text": " with creating a new wheat app"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 38.0,
+      "end": 40.0,
+      "text": " in video no. 107"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 40.0,
+      "end": 42.0,
+      "text": " I will create a new wheat app"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 42.0,
+      "end": 44.0,
+      "text": " and what will I write here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 44.0,
+      "end": 46.0,
+      "text": " simply I will go to the website of wheat"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 46.0,
+      "end": 48.0,
+      "text": " and after writing wheat"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 48.0,
+      "end": 50.0,
+      "text": " I will click on get started"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 50.0,
+      "end": 52.0,
+      "text": " because I want to create a react app"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 52.0,
+      "end": 54.0,
+      "text": " I will click on react"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 54.0,
+      "end": 56.0,
+      "text": " and I will copy and paste the commands"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 56.0,
+      "end": 58.0,
+      "text": " this is the standard method"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 60.0,
+      "text": " just to npm create wheat at the latest rate"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 60.0,
+      "end": 62.0,
+      "text": " and by doing this"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 64.0,
+      "text": " a new app will be created"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 64.0,
+      "end": 66.0,
+      "text": " so I will name this project"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 66.0,
+      "end": 68.0,
+      "text": " state intro"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 70.0,
+      "text": " because I will tell you about states"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 70.0,
+      "end": 72.0,
+      "text": " using arrow keys"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 72.0,
+      "end": 74.0,
+      "text": " I will select react"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 74.0,
+      "end": 76.0,
+      "text": " and after that I will select javascript"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 76.0,
+      "end": 78.0,
+      "text": " and what will I do here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 80.0,
+      "text": " I will go to state intro"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 80.0,
+      "end": 82.0,
+      "text": " this is an app which I have created"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 84.0,
+      "text": " so I will shift right click and open"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 84.0,
+      "end": 86.0,
+      "text": " the vscode and write npm install"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 86.0,
+      "end": 88.0,
+      "text": " and here I will tell you about"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 88.0,
+      "end": 90.0,
+      "text": " states and hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 90.0,
+      "end": 92.0,
+      "text": " so what happens is"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 94.0,
+      "text": " this app is"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 94.0,
+      "end": 96.0,
+      "text": " a basic react app"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 96.0,
+      "end": 98.0,
+      "text": " if I will do npm run dev"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 98.0,
+      "end": 100.0,
+      "text": " a dev server will open"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 100.0,
+      "end": 102.0,
+      "text": " in which we have a wheat plus react app"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 102.0,
+      "end": 104.0,
+      "text": " so if you see here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 104.0,
+      "end": 106.0,
+      "text": " there is a counter"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 106.0,
+      "end": 108.0,
+      "text": " and the most important thing is"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 108.0,
+      "end": 110.0,
+      "text": " whenever we work in react"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 112.0,
+      "text": " our page doesn't get deloaded"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 112.0,
+      "end": 114.0,
+      "text": " which is amazing because"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 114.0,
+      "end": 116.0,
+      "text": " if you say count is 29"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 116.0,
+      "end": 118.0,
+      "text": " then I can also do"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 120.0,
+      "text": " count is equal to 29"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 122.0,
+      "text": " but here without reloading"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 122.0,
+      "end": 124.0,
+      "text": " the page, everything is happening"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 126.0,
+      "text": " react has a big usb-a"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 126.0,
+      "end": 128.0,
+      "text": " that you can switch from one page"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 128.0,
+      "end": 130.0,
+      "text": " to the other without reloading"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 132.0,
+      "text": " see youtube example"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 134.0,
+      "text": " if you click on youtube"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 134.0,
+      "end": 136.0,
+      "text": " page is not getting reloaded"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 138.0,
+      "text": " simply you are going to the page"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 140.0,
+      "text": " which is smoothly changing"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 142.0,
+      "text": " which should actually change"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 144.0,
+      "text": " for example if you navigate in youtube"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 144.0,
+      "end": 146.0,
+      "text": " then navbar is the same"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 146.0,
+      "end": 148.0,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 148.0,
+      "end": 150.0,
+      "text": " this thing is the same"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 150.0,
+      "end": 152.0,
+      "text": " so what is react hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 152.0,
+      "end": 154.0,
+      "text": " let's know about this"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 154.0,
+      "end": 156.0,
+      "text": " react hooks are some functions"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 156.0,
+      "end": 158.0,
+      "text": " which help us to access"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 158.0,
+      "end": 160.0,
+      "text": " react features"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 162.0,
+      "text": " in functional component"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 162.0,
+      "end": 164.0,
+      "text": " what did I say"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 166.0,
+      "text": " let me explain"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 168.0,
+      "text": " what happens is"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 168.0,
+      "end": 170.0,
+      "text": " when we make react app"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " we have to make a state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 174.0,
+      "text": " which is the concept of react"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 174.0,
+      "end": 176.0,
+      "text": " but before that"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 176.0,
+      "end": 178.0,
+      "text": " I want to let you know"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 178.0,
+      "end": 180.0,
+      "text": " what are hooks in general"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 180.0,
+      "end": 182.0,
+      "text": " so hooks in general are"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 182.0,
+      "end": 184.0,
+      "text": " some functions like useState"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 184.0,
+      "end": 186.0,
+      "text": " it provides us"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 188.0,
+      "text": " a state and a function"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 190.0,
+      "text": " which updates the state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 190.0,
+      "end": 192.0,
+      "text": " so if I write count set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " and I write useState 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " it means to make a state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 198.0,
+      "text": " named count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 198.0,
+      "end": 200.0,
+      "text": " and"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " to make the initial value of"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " count 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " so the initial value of"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " useState is 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " and also"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " to make a function"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " which helps us to update the count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " so what I did here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 218.0,
+      "text": " I wrote count set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " which means to make a state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 222.0,
+      "text": " named count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 222.0,
+      "end": 224.0,
+      "text": " which has initial value 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 224.0,
+      "end": 226.0,
+      "text": " and a function set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 226.0,
+      "end": 228.0,
+      "text": " which can update the count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 228.0,
+      "end": 230.0,
+      "text": " so I understood"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 230.0,
+      "end": 232.0,
+      "text": " count is a state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 232.0,
+      "end": 234.0,
+      "text": " and it has initial value"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 236.0,
+      "text": " and it is a function which I can run"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 236.0,
+      "end": 238.0,
+      "text": " and change the state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 238.0,
+      "end": 240.0,
+      "text": " and whenever I run set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 240.0,
+      "end": 242.0,
+      "text": " then it will update"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 242.0,
+      "end": 244.0,
+      "text": " the count value"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 244.0,
+      "end": 246.0,
+      "text": " which I have set"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 246.0,
+      "end": 248.0,
+      "text": " now how to use it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " so we made a button"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 252.0,
+      "text": " count is count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 254.0,
+      "text": " and I do one thing"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 256.0,
+      "text": " how about we code it from scratch"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 258.0,
+      "text": " so we will code it from scratch"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 258.0,
+      "end": 260.0,
+      "text": " so what we can do here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 262.0,
+      "text": " we can say"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 264.0,
+      "text": " that there is a count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 264.0,
+      "end": 266.0,
+      "text": " I will write here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 266.0,
+      "end": 268.0,
+      "text": " and I will write the count is"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 270.0,
+      "text": " and I will put curly brackets here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 272.0,
+      "text": " because I am writing a value of javascript"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 274.0,
+      "text": " so I told you in the last video"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 276.0,
+      "text": " that we can use curly brackets"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 276.0,
+      "end": 278.0,
+      "text": " so what you can do is"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 278.0,
+      "end": 280.0,
+      "text": " the count is 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 280.0,
+      "end": 282.0,
+      "text": " and I will refresh it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 284.0,
+      "text": " so it is 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 284.0,
+      "end": 286.0,
+      "text": " how about"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 288.0,
+      "text": " if I refresh the initial value"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 290.0,
+      "text": " of count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 292.0,
+      "text": " so here count is 10"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 294.0,
+      "text": " because count has initial value 10"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 296.0,
+      "text": " now I am saying"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 296.0,
+      "end": 298.0,
+      "text": " whenever I make a button"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 300.0,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 300.0,
+      "end": 302.0,
+      "text": " whenever I click on this button"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 302.0,
+      "end": 304.0,
+      "text": " count value will update"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 306.0,
+      "text": " so I will make a function"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " called onclick"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 310.0,
+      "text": " and we will talk about it later"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 312.0,
+      "text": " so we have to handle the events"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 312.0,
+      "end": 314.0,
+      "text": " but bear with me"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 314.0,
+      "end": 316.0,
+      "text": " I have given a function"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 318.0,
+      "text": " called onclick"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 318.0,
+      "end": 320.0,
+      "text": " and I have put curly brackets"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 320.0,
+      "end": 322.0,
+      "text": " which means I am writing javascript"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " and I will say"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 326.0,
+      "text": " I am writing a function"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 328.0,
+      "text": " and I will make it here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 330.0,
+      "text": " and I will say set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 330.0,
+      "end": 332.0,
+      "text": " and I will do count plus 1"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 332.0,
+      "end": 334.0,
+      "text": " so count's initial value is plus 1"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 336.0,
+      "text": " so here I have updated count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 336.0,
+      "end": 338.0,
+      "text": " so it will keep updating"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 338.0,
+      "end": 340.0,
+      "text": " so I will refresh it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 340.0,
+      "end": 342.0,
+      "text": " and initial value will be 10"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 342.0,
+      "end": 344.0,
+      "text": " so what will this button do"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 344.0,
+      "end": 346.0,
+      "text": " so here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 346.0,
+      "end": 348.0,
+      "text": " count value was 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 348.0,
+      "end": 350.0,
+      "text": " so because count value was 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 350.0,
+      "end": 352.0,
+      "text": " so what happened"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 352.0,
+      "end": 354.0,
+      "text": " here count is 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 354.0,
+      "end": 356.0,
+      "text": " so whenever I click on this button"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 356.0,
+      "end": 358.0,
+      "text": " count value will be"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 358.0,
+      "end": 360.0,
+      "text": " count plus 1"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 360.0,
+      "end": 362.0,
+      "text": " so whatever I will give in set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 364.0,
+      "text": " count value will update"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " so as soon as I do set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 366.0,
+      "end": 368.0,
+      "text": " count value will be 0 to 1"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 368.0,
+      "end": 370.0,
+      "text": " 1 to 2, 2 to 3"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 370.0,
+      "end": 372.0,
+      "text": " I can also do it minus 1"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 372.0,
+      "end": 374.0,
+      "text": " it is not necessary"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 374.0,
+      "end": 376.0,
+      "text": " so I will set initial value as 100"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 376.0,
+      "end": 378.0,
+      "text": " and count as minus 1"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 378.0,
+      "end": 380.0,
+      "text": " so it will become a decrement counter"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 380.0,
+      "end": 382.0,
+      "text": " so it will not increase"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 382.0,
+      "end": 384.0,
+      "text": " so whatever value I will put"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 384.0,
+      "end": 386.0,
+      "text": " count multiply by"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 386.0,
+      "end": 388.0,
+      "text": " count star star 2"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 388.0,
+      "end": 390.0,
+      "text": " so here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 390.0,
+      "end": 392.0,
+      "text": " if I have written 100"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 392.0,
+      "end": 394.0,
+      "text": " it will increase"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 394.0,
+      "end": 396.0,
+      "text": " so I am doing count is equal to count square"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 396.0,
+      "end": 398.0,
+      "text": " suppose I have taken initial value as 2"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 398.0,
+      "end": 400.0,
+      "text": " and I refresh it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 400.0,
+      "end": 402.0,
+      "text": " so initial value is 2"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 402.0,
+      "end": 404.0,
+      "text": " then 4, then 16"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 404.0,
+      "end": 406.0,
+      "text": " 256 and it is getting square"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 406.0,
+      "end": 408.0,
+      "text": " so I can do anything"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 408.0,
+      "end": 410.0,
+      "text": " if I give constant in set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 410.0,
+      "end": 412.0,
+      "text": " for example 455"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 412.0,
+      "end": 414.0,
+      "text": " so whenever we click update count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 414.0,
+      "end": 416.0,
+      "text": " it will be 455"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 416.0,
+      "end": 418.0,
+      "text": " so as simple as that"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 418.0,
+      "end": 420.0,
+      "text": " whatever you put in it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 420.0,
+      "end": 422.0,
+      "text": " state will update"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 422.0,
+      "end": 424.0,
+      "text": " so here I am confused"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 424.0,
+      "end": 426.0,
+      "text": " why I can't do this"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 426.0,
+      "end": 428.0,
+      "text": " let a is equal to 5"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 428.0,
+      "end": 430.0,
+      "text": " I will say a"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 430.0,
+      "end": 432.0,
+      "text": " and after doing a"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 432.0,
+      "end": 434.0,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 434.0,
+      "end": 436.0,
+      "text": " this function has doubt"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 436.0,
+      "end": 438.0,
+      "text": " and I will give answer"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 438.0,
+      "end": 440.0,
+      "text": " and I will say update a"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 440.0,
+      "end": 442.0,
+      "text": " a is equal to a plus 1"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 442.0,
+      "end": 444.0,
+      "text": " so why we can't do this"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 444.0,
+      "end": 446.0,
+      "text": " we can't do this because"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 446.0,
+      "end": 448.0,
+      "text": " this is a normal javascript variable"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 448.0,
+      "end": 450.0,
+      "text": " we said the count is a"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 450.0,
+      "end": 452.0,
+      "text": " so the count is 5 and the count is 5"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 452.0,
+      "end": 454.0,
+      "text": " and that's it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 454.0,
+      "end": 456.0,
+      "text": " now when we click on button"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 456.0,
+      "end": 458.0,
+      "text": " it will update one value"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 458.0,
+      "end": 460.0,
+      "text": " but the value that is rendered"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 460.0,
+      "end": 462.0,
+      "text": " is done"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 462.0,
+      "end": 464.0,
+      "text": " use state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 464.0,
+      "end": 466.0,
+      "text": " whatever value is getting updated"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 466.0,
+      "end": 468.0,
+      "text": " it is also getting updated"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 468.0,
+      "end": 470.0,
+      "text": " so the work of this hook is"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 470.0,
+      "end": 472.0,
+      "text": " if we update count value from set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 472.0,
+      "end": 474.0,
+      "text": " so it will update count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 474.0,
+      "end": 476.0,
+      "text": " wherever count is used"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 476.0,
+      "end": 478.0,
+      "text": " you can't do this because"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 478.0,
+      "end": 480.0,
+      "text": " if you think that you have a javascript program"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 480.0,
+      "end": 482.0,
+      "text": " and you have printed one value"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 482.0,
+      "end": 484.0,
+      "text": " and once you have printed one value"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 484.0,
+      "end": 486.0,
+      "text": " it is done"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 486.0,
+      "end": 488.0,
+      "text": " and if you have changed one value"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 488.0,
+      "end": 490.0,
+      "text": " it won't change"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 490.0,
+      "end": 492.0,
+      "text": " because if it was like this then you don't need to react"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 492.0,
+      "end": 494.0,
+      "text": " we could have done this in our normal javascript application"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 494.0,
+      "end": 496.0,
+      "text": " but no, it doesn't happen"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 496.0,
+      "end": 498.0,
+      "text": " once something is rendered it happens"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 498.0,
+      "end": 500.0,
+      "text": " but use state makes this thing possible"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 500.0,
+      "end": 502.0,
+      "text": " whenever we run this function"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 502.0,
+      "end": 504.0,
+      "text": " I will revert it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 504.0,
+      "end": 506.0,
+      "text": " whenever we run this function"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 506.0,
+      "end": 508.0,
+      "text": " count value will be updated"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 508.0,
+      "end": 510.0,
+      "text": " so if I write use state 0"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 510.0,
+      "end": 512.0,
+      "text": " and set count count plus 1"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 512.0,
+      "end": 514.0,
+      "text": " I will normalize it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 514.0,
+      "end": 516.0,
+      "text": " so if I refresh it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 516.0,
+      "end": 518.0,
+      "text": " count value will be updated"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 518.0,
+      "end": 520.0,
+      "text": " so this was our use state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 520.0,
+      "end": 522.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 522.0,
+      "end": 524.0,
+      "text": " now along with use state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 524.0,
+      "end": 526.0,
+      "text": " there are many other hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 526.0,
+      "end": 528.0,
+      "text": " which help us to use react's additional features"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 528.0,
+      "end": 530.0,
+      "text": " like use ref is a hook"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 530.0,
+      "end": 532.0,
+      "text": " use context is a hook"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 532.0,
+      "end": 534.0,
+      "text": " there are many other hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 534.0,
+      "end": 536.0,
+      "text": " hooks in react"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 536.0,
+      "end": 538.0,
+      "text": " and if I talk about react hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 538.0,
+      "end": 540.0,
+      "text": " then I will get a comprehensive list"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 540.0,
+      "end": 542.0,
+      "text": " we will see in react's documentation"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 542.0,
+      "end": 544.0,
+      "text": " now you can write your own react hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 544.0,
+      "end": 546.0,
+      "text": " but I will not talk about that"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 546.0,
+      "end": 548.0,
+      "text": " we will talk about built-in hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 548.0,
+      "end": 550.0,
+      "text": " use state is a hook"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 550.0,
+      "end": 552.0,
+      "text": " which is written here"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 552.0,
+      "end": 554.0,
+      "text": " hooks let you use"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 554.0,
+      "end": 556.0,
+      "text": " different react features from your components"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 556.0,
+      "end": 558.0,
+      "text": " you can either use the built-in hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 558.0,
+      "end": 560.0,
+      "text": " or combine them to build your own"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 560.0,
+      "end": 562.0,
+      "text": " now here you can see"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 562.0,
+      "end": 564.0,
+      "text": " set lets a component remember"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 564.0,
+      "end": 566.0,
+      "text": " information like user input"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 566.0,
+      "end": 568.0,
+      "text": " we saw count value"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 568.0,
+      "end": 570.0,
+      "text": " when we updated set count"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 570.0,
+      "end": 572.0,
+      "text": " then count was updated"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 572.0,
+      "end": 574.0,
+      "text": " along with that"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 574.0,
+      "end": 576.0,
+      "text": " there are many other hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 576.0,
+      "end": 578.0,
+      "text": " like use reducer, use context, use ref"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 578.0,
+      "end": 580.0,
+      "text": " there are many hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 580.0,
+      "end": 582.0,
+      "text": " the most important one is use state and use effect"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 582.0,
+      "end": 584.0,
+      "text": " if I choose my favorite hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 584.0,
+      "end": 586.0,
+      "text": " because they are"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 586.0,
+      "end": 588.0,
+      "text": " in most of the applications"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 588.0,
+      "end": 590.0,
+      "text": " used"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 590.0,
+      "end": 592.0,
+      "text": " so our hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 592.0,
+      "end": 594.0,
+      "text": " use effect and use state"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 594.0,
+      "end": 596.0,
+      "text": " are among the most used hooks"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 596.0,
+      "end": 598.0,
+      "text": " and we will see use effect in the next video"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 598.0,
+      "end": 600.0,
+      "text": " but in this video"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 600.0,
+      "end": 602.0,
+      "text": " I just want to tell you"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 602.0,
+      "end": 604.0,
+      "text": " that you have to change the title of this page"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 604.0,
+      "end": 606.0,
+      "text": " so what you can do is"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 606.0,
+      "end": 608.0,
+      "text": " go to index.html"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 608.0,
+      "end": 610.0,
+      "text": " and change the title"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 610.0,
+      "end": 612.0,
+      "text": " if you are making a to do app"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 612.0,
+      "end": 614.0,
+      "text": " then you can write to do list"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 614.0,
+      "end": 616.0,
+      "text": " and if you want to put anything global"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 616.0,
+      "end": 618.0,
+      "text": " like javascript or css"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 618.0,
+      "end": 620.0,
+      "text": " which you want to use on every page"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 620.0,
+      "end": 622.0,
+      "text": " then if you want to change"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 622.0,
+      "end": 624.0,
+      "text": " title page by page"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 624.0,
+      "end": 626.0,
+      "text": " then you can do document.titled"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 626.0,
+      "end": 628.0,
+      "text": " I will tell you all that later"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 628.0,
+      "end": 630.0,
+      "text": " how to make multiple pages"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 630.0,
+      "end": 632.0,
+      "text": " how to link them with each other"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 632.0,
+      "end": 634.0,
+      "text": " so does react help in making"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 634.0,
+      "end": 636.0,
+      "text": " only one page application"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 636.0,
+      "end": 638.0,
+      "text": " no, you can make different pages"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 638.0,
+      "end": 640.0,
+      "text": " you can navigate from one page to another"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 640.0,
+      "end": 642.0,
+      "text": " so we will talk about all that in the next video"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 642.0,
+      "end": 644.0,
+      "text": " now you can access this playlist"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 644.0,
+      "end": 646.0,
+      "text": " and if you have not"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 646.0,
+      "end": 648.0,
+      "text": " reviewed this video"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 648.0,
+      "end": 650.0,
+      "text": " then please review this video"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 650.0,
+      "end": 652.0,
+      "text": " for now that's it"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 652.0,
+      "end": 654.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 654.0,
+      "end": 656.0,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "107",
+      "title": "Hooks & State in React \uff5c Sigma Web Development Course",
+      "start": 676.0,
+      "end": 678.0,
+      "text": " bye"
+    }
+  ],
+  "text": " in react, hooks are a concept hooks are basically some functions which enhance the capabilities of react functional components and add some features to it like use state hook provides you with a state we will see such hooks in the upcoming videos but in today's video we will understand what hooks are and how states can be made in react you guys just like this video and write react op in the comment section below let's go to the computer screen let's roll the intro music alright guys, so we will start with creating a new wheat app in video no. 107 I will create a new wheat app and what will I write here simply I will go to the website of wheat and after writing wheat I will click on get started because I want to create a react app I will click on react and I will copy and paste the commands this is the standard method just to npm create wheat at the latest rate and by doing this a new app will be created so I will name this project state intro because I will tell you about states using arrow keys I will select react and after that I will select javascript and what will I do here I will go to state intro this is an app which I have created so I will shift right click and open the vscode and write npm install and here I will tell you about states and hooks so what happens is this app is a basic react app if I will do npm run dev a dev server will open in which we have a wheat plus react app so if you see here there is a counter and the most important thing is whenever we work in react our page doesn't get deloaded which is amazing because if you say count is 29 then I can also do count is equal to 29 but here without reloading the page, everything is happening react has a big usb-a that you can switch from one page to the other without reloading see youtube example if you click on youtube page is not getting reloaded simply you are going to the page which is smoothly changing which should actually change for example if you navigate in youtube then navbar is the same and after that this thing is the same so what is react hooks let's know about this react hooks are some functions which help us to access react features in functional component what did I say let me explain what happens is when we make react app we have to make a state which is the concept of react but before that I want to let you know what are hooks in general so hooks in general are some functions like useState it provides us a state and a function which updates the state so if I write count set count and I write useState 0 it means to make a state named count and to make the initial value of count 0 so the initial value of useState is 0 and also to make a function which helps us to update the count so what I did here I wrote count set count which means to make a state named count which has initial value 0 and a function set count which can update the count so I understood count is a state and it has initial value and it is a function which I can run and change the state and whenever I run set count then it will update the count value which I have set now how to use it so we made a button count is count and I do one thing how about we code it from scratch so we will code it from scratch so what we can do here we can say that there is a count I will write here and I will write the count is and I will put curly brackets here because I am writing a value of javascript so I told you in the last video that we can use curly brackets so what you can do is the count is 0 and I will refresh it so it is 0 how about if I refresh the initial value of count so here count is 10 because count has initial value 10 now I am saying whenever I make a button I will say whenever I click on this button count value will update so I will make a function called onclick and we will talk about it later so we have to handle the events but bear with me I have given a function called onclick and I have put curly brackets which means I am writing javascript and I will say I am writing a function and I will make it here and I will say set count and I will do count plus 1 so count's initial value is plus 1 so here I have updated count so it will keep updating so I will refresh it and initial value will be 10 so what will this button do so here count value was 0 so because count value was 0 so what happened here count is 0 so whenever I click on this button count value will be count plus 1 so whatever I will give in set count count value will update so as soon as I do set count count value will be 0 to 1 1 to 2, 2 to 3 I can also do it minus 1 it is not necessary so I will set initial value as 100 and count as minus 1 so it will become a decrement counter so it will not increase so whatever value I will put count multiply by count star star 2 so here if I have written 100 it will increase so I am doing count is equal to count square suppose I have taken initial value as 2 and I refresh it so initial value is 2 then 4, then 16 256 and it is getting square so I can do anything if I give constant in set count for example 455 so whenever we click update count it will be 455 so as simple as that whatever you put in it state will update so here I am confused why I can't do this let a is equal to 5 I will say a and after doing a I will say this function has doubt and I will give answer and I will say update a a is equal to a plus 1 so why we can't do this we can't do this because this is a normal javascript variable we said the count is a so the count is 5 and the count is 5 and that's it now when we click on button it will update one value but the value that is rendered is done use state whatever value is getting updated it is also getting updated so the work of this hook is if we update count value from set count so it will update count wherever count is used you can't do this because if you think that you have a javascript program and you have printed one value and once you have printed one value it is done and if you have changed one value it won't change because if it was like this then you don't need to react we could have done this in our normal javascript application but no, it doesn't happen once something is rendered it happens but use state makes this thing possible whenever we run this function I will revert it whenever we run this function count value will be updated so if I write use state 0 and set count count plus 1 I will normalize it so if I refresh it count value will be updated so this was our use state I hope you understood now along with use state there are many other hooks which help us to use react's additional features like use ref is a hook use context is a hook there are many other hooks hooks in react and if I talk about react hooks then I will get a comprehensive list we will see in react's documentation now you can write your own react hooks but I will not talk about that we will talk about built-in hooks use state is a hook which is written here hooks let you use different react features from your components you can either use the built-in hooks or combine them to build your own now here you can see set lets a component remember information like user input we saw count value when we updated set count then count was updated along with that there are many other hooks like use reducer, use context, use ref there are many hooks the most important one is use state and use effect if I choose my favorite hooks because they are in most of the applications used so our hooks use effect and use state are among the most used hooks and we will see use effect in the next video but in this video I just want to tell you that you have to change the title of this page so what you can do is go to index.html and change the title if you are making a to do app then you can write to do list and if you want to put anything global like javascript or css which you want to use on every page then if you want to change title page by page then you can do document.titled I will tell you all that later how to make multiple pages how to link them with each other so does react help in making only one page application no, you can make different pages you can navigate from one page to another so we will talk about all that in the next video now you can access this playlist and if you have not reviewed this video then please review this video for now that's it thank you so much for watching this video and I will see you next time bye"
+}

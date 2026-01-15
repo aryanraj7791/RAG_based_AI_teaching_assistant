@@ -1,0 +1,2973 @@
+{
+  "chunks": [
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.38,
+      "text": " In today's video, we'll see the Closet of the user app hook and what it does"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 4.38,
+      "end": 7.9,
+      "text": " Just like this video and write the React Topic in the comment section"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 7.9,
+      "end": 9.18,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 9.18,
+      "end": 11.18,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 19.18,
+      "end": 21.18,
+      "text": " So today we'll talk about the user app hook"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 21.18,
+      "end": 22.68,
+      "text": " It's a very important hook"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 22.68,
+      "end": 25.18,
+      "text": " and for that, I'll make a React app"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 25.18,
+      "end": 27.18,
+      "text": " and what I'll do here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 27.86,
+      "end": 30.86,
+      "text": " I'll write npm create-v-latest"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 30.86,
+      "end": 33.36,
+      "text": " and after that, if it asks me, I'll write a dot here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 33.36,
+      "end": 35.36,
+      "text": " and here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 35.36,
+      "end": 37.36,
+      "text": " oops, I messed up here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 37.36,
+      "end": 39.36,
+      "text": " I had to choose"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 39.36,
+      "end": 41.36,
+      "text": " what I had to choose"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 41.36,
+      "end": 43.36,
+      "text": " I had to choose React"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 43.36,
+      "end": 45.36,
+      "text": " not vanilla"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 45.36,
+      "end": 47.36,
+      "text": " and I had to choose JavaScript"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 47.36,
+      "end": 49.36,
+      "text": " and I'll start this app"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 49.36,
+      "end": 51.36,
+      "text": " by running npm-dev"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 51.36,
+      "end": 53.36,
+      "text": " Now, what is useRef?"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 53.36,
+      "end": 55.36,
+      "text": " I'll talk about this first"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 55.54,
+      "end": 57.54,
+      "text": " So, what we want is"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 57.54,
+      "end": 59.54,
+      "text": " we want to create a variable"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 59.54,
+      "end": 61.54,
+      "text": " and a variable that persists"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 61.54,
+      "end": 63.54,
+      "text": " during the re-render"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 63.54,
+      "end": 65.53999999999999,
+      "text": " Now, you have to understand this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 65.53999999999999,
+      "end": 67.53999999999999,
+      "text": " I'll explain it to you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 67.53999999999999,
+      "end": 69.53999999999999,
+      "text": " Now, if you have a state"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 69.53999999999999,
+      "end": 71.53999999999999,
+      "text": " whenever we change the state"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 71.53999999999999,
+      "end": 73.53999999999999,
+      "text": " it triggers a re-render"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 73.53999999999999,
+      "end": 75.53999999999999,
+      "text": " and I'll show you this by running npm-dev"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 75.53999999999999,
+      "end": 77.53999999999999,
+      "text": " So, whenever the count value changes"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 77.53999999999999,
+      "end": 79.53999999999999,
+      "text": " then"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 79.53999999999999,
+      "end": 81.53999999999999,
+      "text": " this is our basic app"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 81.53999999999999,
+      "end": 83.53999999999999,
+      "text": " whenever the count value changes"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 83.72000000000001,
+      "end": 85.72000000000001,
+      "text": " so, as I'm doing this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 85.72000000000001,
+      "end": 87.72,
+      "text": " the component is getting re-rendered"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 87.72,
+      "end": 89.72,
+      "text": " and I'll show you the proof"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 89.72,
+      "end": 91.72,
+      "text": " I'll show you the proof"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 91.72,
+      "end": 93.72,
+      "text": " by using the useEffect snippet"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 93.72,
+      "end": 95.72,
+      "text": " and I told you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 95.72,
+      "end": 97.72,
+      "text": " that this useEffect"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 97.72,
+      "end": 99.72,
+      "text": " if we write something like this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 99.72,
+      "end": 101.72,
+      "text": " console.log"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 101.72,
+      "end": 103.72,
+      "text": " re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 103.72,
+      "end": 105.72,
+      "text": " and this useEffect"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 105.72,
+      "end": 107.72,
+      "text": " will work as much as the component is re-rendered"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 107.72,
+      "end": 109.72,
+      "text": " so, if I right click"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 109.72,
+      "end": 111.72,
+      "text": " and inspect it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 111.9,
+      "end": 113.9,
+      "text": " and refresh it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 113.9,
+      "end": 115.9,
+      "text": " and I'll also import the userf"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 115.9,
+      "end": 117.9,
+      "text": " and I'll also import the userf"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 117.9,
+      "end": 119.9,
+      "text": " and I'll also import the userf"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 119.9,
+      "end": 121.9,
+      "text": " and I'll also import the userf"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 121.9,
+      "end": 123.9,
+      "text": " so, here you can see"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 123.9,
+      "end": 125.9,
+      "text": " that our app is basic"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 125.9,
+      "end": 127.9,
+      "text": " and whenever I change the count value"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 127.9,
+      "end": 129.9,
+      "text": " it will re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 129.9,
+      "end": 131.9,
+      "text": " it's re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 131.9,
+      "end": 133.9,
+      "text": " and if you can't see it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 133.9,
+      "end": 135.9,
+      "text": " I'll show you again"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 135.9,
+      "end": 137.9,
+      "text": " and now you can see it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 137.9,
+      "end": 139.9,
+      "text": " that it's re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 139.9,
+      "end": 141.9,
+      "text": " and if I right click on it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 141.9,
+      "end": 143.9,
+      "text": " it's re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 143.9,
+      "end": 145.9,
+      "text": " and the reason for this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 145.9,
+      "end": 147.9,
+      "text": " is that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 147.9,
+      "end": 149.9,
+      "text": " whenever the state variable changes"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 149.9,
+      "end": 151.9,
+      "text": " it's re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 151.9,
+      "end": 153.9,
+      "text": " and if I don't want it to re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 153.9,
+      "end": 155.9,
+      "text": " so, what can I do"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 155.9,
+      "end": 157.9,
+      "text": " I can say"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 157.9,
+      "end": 159.9,
+      "text": " let a is equal to"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 159.9,
+      "end": 161.9,
+      "text": " 0"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 161.9,
+      "end": 163.9,
+      "text": " and let's make a variable like this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 163.9,
+      "end": 165.9,
+      "text": " and the value of a is"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 165.9,
+      "end": 167.9,
+      "text": " and the value of a is"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 167.9,
+      "end": 169.9,
+      "text": " I'll say here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 169.9,
+      "end": 171.9,
+      "text": " let's use template literal"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 171.9,
+      "end": 173.9,
+      "text": " I've already taught you all this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 173.9,
+      "end": 175.9,
+      "text": " so you don't have to worry"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 175.9,
+      "end": 177.9,
+      "text": " and here I'll use"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 177.9,
+      "end": 179.9,
+      "text": " template literal syntax"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 179.9,
+      "end": 181.9,
+      "text": " and print a"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 181.9,
+      "end": 183.9,
+      "text": " so, the value of a is 0"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 183.9,
+      "end": 185.9,
+      "text": " as you can see"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 185.9,
+      "end": 187.9,
+      "text": " it's very simple"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 187.9,
+      "end": 189.9,
+      "text": " I've made a variable"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 189.9,
+      "end": 191.9,
+      "text": " and I've shown it here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 191.9,
+      "end": 193.9,
+      "text": " now listen carefully"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 193.9,
+      "end": 195.9,
+      "text": " I'm not saying this just to say"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 195.9,
+      "end": 197.9,
+      "text": " it's a normal variable"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 197.9,
+      "end": 199.9,
+      "text": " I'm saying"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 199.9,
+      "end": 201.9,
+      "text": " whenever it's re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 201.9,
+      "end": 203.9,
+      "text": " I want to make a is equal to a plus 1"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 203.9,
+      "end": 205.9,
+      "text": " so that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 205.9,
+      "end": 207.9,
+      "text": " the value keeps increasing"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 207.9,
+      "end": 209.9,
+      "text": " so, I'll refresh it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 209.9,
+      "end": 211.9,
+      "text": " and I'll show you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 211.9,
+      "end": 213.9,
+      "text": " the value of a is 2"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 213.9,
+      "end": 215.9,
+      "text": " what's happening"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 215.9,
+      "end": 217.9,
+      "text": " the value of a is 1 again"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 217.9,
+      "end": 219.9,
+      "text": " so, I'll tell you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 219.9,
+      "end": 221.9,
+      "text": " when this component is re-rendered"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 221.9,
+      "end": 223.9,
+      "text": " the code is re-runned"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 223.9,
+      "end": 225.9,
+      "text": " so, the value of a is 0 again"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 225.9,
+      "end": 227.9,
+      "text": " and 1 again"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 227.9,
+      "end": 229.9,
+      "text": " and when the value of count changes"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 229.9,
+      "end": 231.9,
+      "text": " the whole component is re-rendered"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 231.9,
+      "end": 233.9,
+      "text": " and because of this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 233.9,
+      "end": 235.9,
+      "text": " we are not able to use this normal variable"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 235.9,
+      "end": 237.9,
+      "text": " the value of this is not persisting"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 237.9,
+      "end": 239.9,
+      "text": " because the component is re-rendered"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 239.9,
+      "end": 241.9,
+      "text": " and it's again 0"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 241.9,
+      "end": 243.9,
+      "text": " so, this is a problem"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 243.9,
+      "end": 245.9,
+      "text": " so, to solve this problem"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 245.9,
+      "end": 247.9,
+      "text": " React gives a use ref hook"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 247.9,
+      "end": 249.9,
+      "text": " React says, do one thing"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 249.9,
+      "end": 251.9,
+      "text": " why don't you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 251.9,
+      "end": 253.9,
+      "text": " do a is equal to use ref 0"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 253.9,
+      "end": 255.9,
+      "text": " here, put initial value"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 255.9,
+      "end": 257.9,
+      "text": " and here, put a"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 257.9,
+      "end": 259.9,
+      "text": " I'll say, ok, that's good"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 259.9,
+      "end": 261.9,
+      "text": " but what's the use of this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 261.9,
+      "end": 263.9,
+      "text": " React says"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 263.9,
+      "end": 265.9,
+      "text": " this is the use of this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 265.9,
+      "end": 267.9,
+      "text": " when you do a.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 267.9,
+      "end": 269.9,
+      "text": " you'll get the same value"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 269.9,
+      "end": 271.9,
+      "text": " yes, you'll have to do a.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 271.9,
+      "end": 273.9,
+      "text": " and you'll have to"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 273.9,
+      "end": 275.9,
+      "text": " correct the spelling"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 275.9,
+      "end": 277.9,
+      "text": " a.current is equal to a.current plus 1"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 277.9,
+      "end": 279.9,
+      "text": " so, across re-render"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 279.9,
+      "end": 281.9,
+      "text": " the value will persist"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 281.9,
+      "end": 283.9,
+      "text": " this is a use ref hook magic"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 283.9,
+      "end": 285.9,
+      "text": " what this magic does"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 285.9,
+      "end": 287.9,
+      "text": " is that the problem we were using"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 287.9,
+      "end": 289.9,
+      "text": " let a while ago, won't come"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 289.9,
+      "end": 291.9,
+      "text": " let's try"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 291.9,
+      "end": 293.9,
+      "text": " if it's like this, it's good"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 293.9,
+      "end": 295.9,
+      "text": " and here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 295.9,
+      "end": 297.9,
+      "text": " the value of a is a.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 297.9,
+      "end": 299.9,
+      "text": " to reference this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 299.9,
+      "end": 301.9,
+      "text": " we have to do a.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 301.9,
+      "end": 303.9,
+      "text": " let's see"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 303.9,
+      "end": 305.9,
+      "text": " is it working or not"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 305.9,
+      "end": 307.9,
+      "text": " and the more I run this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 307.9,
+      "end": 309.9,
+      "text": " the more it increases"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 309.9,
+      "end": 311.9,
+      "text": " I'll say again"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 311.9,
+      "end": 313.9,
+      "text": " we are in strict mode of React"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 313.9,
+      "end": 315.9,
+      "text": " because of which"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 315.9,
+      "end": 317.9,
+      "text": " you can remove this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 317.9,
+      "end": 319.9,
+      "text": " if you want the production behavior"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 319.9,
+      "end": 321.9,
+      "text": " but you shouldn't remove strict mode"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 321.9,
+      "end": 323.9,
+      "text": " when you are developing"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 323.9,
+      "end": 325.9,
+      "text": " put the strict mode ready"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 325.9,
+      "end": 327.9,
+      "text": " and you see, here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 327.9,
+      "end": 329.9,
+      "text": " the component is re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 329.9,
+      "end": 331.9,
+      "text": " but the use ref is doing a magic"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 331.9,
+      "end": 333.9,
+      "text": " that across re-renders"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 333.9,
+      "end": 335.9,
+      "text": " the value of this reference is not changing"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 335.9,
+      "end": 337.9,
+      "text": " now, there is one more thing"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 337.9,
+      "end": 339.9,
+      "text": " whenever we"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 339.9,
+      "end": 341.9,
+      "text": " change the value of this ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 341.9,
+      "end": 343.9,
+      "text": " the use effect doesn't trigger"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 343.9,
+      "end": 345.9,
+      "text": " it doesn't re-render"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 345.9,
+      "end": 347.9,
+      "text": " if we change the state"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 347.9,
+      "end": 349.9,
+      "text": " the component is re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 349.9,
+      "end": 351.9,
+      "text": " but if we change the ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 351.9,
+      "end": 353.9,
+      "text": " the component is not re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 353.9,
+      "end": 355.9,
+      "text": " this might be confusing for some people"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 355.9,
+      "end": 357.9,
+      "text": " but it happens"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 357.9,
+      "end": 359.9,
+      "text": " let me tell you again"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 359.9,
+      "end": 361.9,
+      "text": " first of all, let a is equal to"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 361.9,
+      "end": 363.9,
+      "text": " a normal variable"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 363.9,
+      "end": 365.9,
+      "text": " but after that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 365.9,
+      "end": 367.9,
+      "text": " we saw that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 367.9,
+      "end": 369.9,
+      "text": " whenever we are changing the count"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 369.9,
+      "end": 371.9,
+      "text": " the component is re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 371.9,
+      "end": 373.9,
+      "text": " and if the component is re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 373.9,
+      "end": 375.9,
+      "text": " then the a variable is re-initialized"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 375.9,
+      "end": 377.9,
+      "text": " because the function is re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 377.9,
+      "end": 379.9,
+      "text": " so if this code runs again"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 379.9,
+      "end": 381.9,
+      "text": " it will reset the same value"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 381.9,
+      "end": 383.9,
+      "text": " so, React gave us"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 383.9,
+      "end": 385.9,
+      "text": " a use ref hook"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 385.9,
+      "end": 387.9,
+      "text": " with which"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 387.9,
+      "end": 389.9,
+      "text": " we persisted the same value"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 389.9,
+      "end": 391.9,
+      "text": " so, use ref hook"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 391.9,
+      "end": 393.9,
+      "text": " and if you give an initial value"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 393.9,
+      "end": 395.9,
+      "text": " and use a.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 395.9,
+      "end": 397.9,
+      "text": " and update it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 397.9,
+      "end": 399.9,
+      "text": " and if you update it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 399.9,
+      "end": 401.9,
+      "text": " then your value persists across re-renders"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 401.9,
+      "end": 403.9,
+      "text": " so, if you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 403.9,
+      "end": 405.9,
+      "text": " have changed the value of a.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 405.9,
+      "end": 407.9,
+      "text": " and your component is re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 407.9,
+      "end": 409.9,
+      "text": " then it will remain 4"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 409.9,
+      "end": 411.9,
+      "text": " so, this is what use ref means"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 411.9,
+      "end": 413.9,
+      "text": " so, this is one use case"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 413.9,
+      "end": 415.9,
+      "text": " of use ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 415.9,
+      "end": 417.9,
+      "text": " so, what I will do to this app.jsx"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 417.9,
+      "end": 419.9,
+      "text": " in fact, I will copy it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 419.9,
+      "end": 421.9,
+      "text": " and paste it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 421.9,
+      "end": 423.9,
+      "text": " app"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 423.9,
+      "end": 425.9,
+      "text": " app-underscore-1.jsx"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 425.9,
+      "end": 427.9,
+      "text": " ok"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 427.9,
+      "end": 429.9,
+      "text": " I am doing this for you guys"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 429.9,
+      "end": 431.9,
+      "text": " so, you get this code"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 431.9,
+      "end": 433.9,
+      "text": " so, this is use case 1"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 433.9,
+      "end": 435.9,
+      "text": " now, let me show you use case 2"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 435.9,
+      "end": 437.9,
+      "text": " what is use case 2 of ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 437.9,
+      "end": 439.9,
+      "text": " now, you must know this use effect"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 439.9,
+      "end": 441.9,
+      "text": " which runs only once on first re-render"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 441.9,
+      "end": 443.9,
+      "text": " what we will do here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 443.9,
+      "end": 445.9,
+      "text": " we will say a is equal to use ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 445.9,
+      "end": 447.9,
+      "text": " ok, we said a is equal to"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 447.9,
+      "end": 449.9,
+      "text": " use ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 449.9,
+      "end": 451.9,
+      "text": " and I will remove this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 451.9,
+      "end": 453.9,
+      "text": " and this too"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 453.9,
+      "end": 455.9,
+      "text": " and re-rendering it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 455.9,
+      "end": 457.9,
+      "text": " or let me do one thing"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 457.9,
+      "end": 459.9,
+      "text": " first"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 459.9,
+      "end": 461.9,
+      "text": " I will render it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 461.9,
+      "end": 463.9,
+      "text": " and here what I will do"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 463.9,
+      "end": 465.9,
+      "text": " the ref is equal to ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 465.9,
+      "end": 467.9,
+      "text": " I will say dev"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 467.9,
+      "end": 469.9,
+      "text": " or let me call this button"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 469.9,
+      "end": 471.9,
+      "text": " ref is equal to ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 471.9,
+      "end": 473.9,
+      "text": " so, I can ref this button like this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 473.9,
+      "end": 475.9,
+      "text": " now, listen what I did"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 475.9,
+      "end": 477.9,
+      "text": " I made a ref here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 477.9,
+      "end": 479.9,
+      "text": " and I said here ref is equal to ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 479.9,
+      "end": 481.9,
+      "text": " so, whenever I have to reference this button"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 481.9,
+      "end": 483.9,
+      "text": " I don't have to do dom manipulation"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 483.9,
+      "end": 485.9,
+      "text": " I can reference it directly with ref name"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 485.9,
+      "end": 487.9,
+      "text": " so, if I do something like this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 487.9,
+      "end": 489.9,
+      "text": " in use effect"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 489.9,
+      "end": 493.9,
+      "text": " ref.current.style.background"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 493.9,
+      "end": 495.9,
+      "text": " color is equal to red"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 495.9,
+      "end": 497.9,
+      "text": " so, what will happen"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 497.9,
+      "end": 499.9,
+      "text": " its background color will be red"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 499.9,
+      "end": 501.9,
+      "text": " so, I will refresh it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 501.9,
+      "end": 503.9,
+      "text": " its background color will be red"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 503.9,
+      "end": 505.9,
+      "text": " so, you understood"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 505.9,
+      "end": 507.9,
+      "text": " what is happening"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 507.9,
+      "end": 509.9,
+      "text": " and how it is happening"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 509.9,
+      "end": 511.9,
+      "text": " you understood everything"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 511.9,
+      "end": 513.9,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 513.9,
+      "end": 515.9,
+      "text": " so, this is what happens"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 515.9,
+      "end": 517.9,
+      "text": " nothing more happens"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 517.9,
+      "end": 519.9,
+      "text": " so, what can you do"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 519.9,
+      "end": 521.9,
+      "text": " you can make multiple refs"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 521.9,
+      "end": 523.9,
+      "text": " so, I can call it btn ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 523.9,
+      "end": 525.9,
+      "text": " so, I remember this is a button ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 525.9,
+      "end": 527.9,
+      "text": " let me call it btn ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 527.9,
+      "end": 529.9,
+      "text": " and here I will say ref is equal to btn ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 529.9,
+      "end": 531.9,
+      "text": " so, I will call it by its name"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 531.9,
+      "end": 533.9,
+      "text": " I can call it by its name"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 533.9,
+      "end": 535.9,
+      "text": " so, whenever I want to"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 535.9,
+      "end": 537.9,
+      "text": " I can use this reference"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 537.9,
+      "end": 539.9,
+      "text": " so, this is our ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 539.9,
+      "end": 541.9,
+      "text": " so, I will call it btn ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 541.9,
+      "end": 543.9,
+      "text": " for it to work correctly"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 543.9,
+      "end": 545.9,
+      "text": " and here I will refresh"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 545.9,
+      "end": 547.9,
+      "text": " its background color is red"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 547.9,
+      "end": 549.9,
+      "text": " otherwise, I would have to do dom manipulation"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 549.9,
+      "end": 551.9,
+      "text": " we don't do that in most of the cases"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 551.9,
+      "end": 553.9,
+      "text": " we don't do dom manipulation"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 553.9,
+      "end": 555.9,
+      "text": " in most of the cases"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 555.9,
+      "end": 557.9,
+      "text": " we use refs like this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 557.9,
+      "end": 559.9,
+      "text": " so, this is the second use case of ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 559.9,
+      "end": 561.9,
+      "text": " so, I have told you one use case"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 561.9,
+      "end": 563.9,
+      "text": " why we use ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 563.9,
+      "end": 565.9,
+      "text": " because across re-renders"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 565.9,
+      "end": 567.9,
+      "text": " its value persists"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 567.9,
+      "end": 569.9,
+      "text": " and second use case"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 569.9,
+      "end": 571.9,
+      "text": " that we can access any dom element"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 571.9,
+      "end": 573.9,
+      "text": " by using ref.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 573.9,
+      "end": 575.9,
+      "text": " anywhere"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 575.9,
+      "end": 577.9,
+      "text": " in any code"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 577.9,
+      "end": 579.9,
+      "text": " suppose, I want to create a new button"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 579.9,
+      "end": 581.9,
+      "text": " I am just showing you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 581.9,
+      "end": 583.9,
+      "text": " and I will also change its name"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 583.9,
+      "end": 585.9,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 585.9,
+      "end": 587.9,
+      "text": " onClick is equal to"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 587.9,
+      "end": 589.9,
+      "text": " this arrow function should run"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 589.9,
+      "end": 591.9,
+      "text": " and in this arrow function"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 591.9,
+      "end": 593.9,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 593.9,
+      "end": 595.9,
+      "text": " btn ref.current.style.display"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 595.9,
+      "end": 597.9,
+      "text": " is equal to"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 597.9,
+      "end": 599.9,
+      "text": " none"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 599.9,
+      "end": 601.9,
+      "text": " so, I can do this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 601.9,
+      "end": 603.9,
+      "text": " so, if I click on change me"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 603.9,
+      "end": 605.9,
+      "text": " this button will disappear"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 605.9,
+      "end": 607.9,
+      "text": " I will refresh"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 607.9,
+      "end": 609.9,
+      "text": " and click on change me"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 609.9,
+      "end": 611.9,
+      "text": " so, we can do this kind of work"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 611.9,
+      "end": 613.9,
+      "text": " ref is used in this kind of work"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 613.9,
+      "end": 615.9,
+      "text": " when we write react code"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 615.9,
+      "end": 617.9,
+      "text": " we can say"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 617.9,
+      "end": 619.9,
+      "text": " I have to access one element"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 619.9,
+      "end": 621.9,
+      "text": " again and again"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 621.9,
+      "end": 623.9,
+      "text": " and I can create a ref for that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 623.9,
+      "end": 625.9,
+      "text": " and I can reference that element"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 625.9,
+      "end": 627.9,
+      "text": " by using ref.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 627.9,
+      "end": 629.9,
+      "text": " now, I want to bring you to react use ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 629.9,
+      "end": 631.9,
+      "text": " documentation"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 631.9,
+      "end": 633.9,
+      "text": " because there are some things"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 633.9,
+      "end": 635.9,
+      "text": " which are very important"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 635.9,
+      "end": 637.9,
+      "text": " and I want to show you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 637.9,
+      "end": 639.9,
+      "text": " how these things are written"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 639.9,
+      "end": 641.9,
+      "text": " first of all, some caveats are told"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 641.9,
+      "end": 643.9,
+      "text": " they said that you can change ref.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 643.9,
+      "end": 645.9,
+      "text": " but by changing it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 645.9,
+      "end": 647.9,
+      "text": " your component won't be re-rendered"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 647.9,
+      "end": 649.9,
+      "text": " if it holds an object that is used for rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 649.9,
+      "end": 651.9,
+      "text": " then you shouldn't mutate that object"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 651.9,
+      "end": 653.9,
+      "text": " so, what is it saying"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 653.9,
+      "end": 655.9,
+      "text": " it is saying that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 655.9,
+      "end": 657.9,
+      "text": " if you have created a ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 657.9,
+      "end": 659.9,
+      "text": " like we saw in the first example"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 659.9,
+      "end": 661.9,
+      "text": " we have created a ref named a"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 661.9,
+      "end": 663.9,
+      "text": " it is saying that don't use a here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 663.9,
+      "end": 665.9,
+      "text": " to display"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 665.9,
+      "end": 667.9,
+      "text": " like we have displayed count"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 667.9,
+      "end": 669.9,
+      "text": " like this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 669.9,
+      "end": 671.9,
+      "text": " it is saying that you can't display ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 671.9,
+      "end": 673.9,
+      "text": " because whenever ref changes"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 673.9,
+      "end": 675.9,
+      "text": " your component won't be re-rendered"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 675.9,
+      "end": 677.9,
+      "text": " so, your value won't be updated"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 677.9,
+      "end": 679.9,
+      "text": " so, use state for that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 679.9,
+      "end": 681.9,
+      "text": " you will use ref when"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 681.9,
+      "end": 683.9,
+      "text": " your value is not being used in DOM"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 683.9,
+      "end": 685.9,
+      "text": " and"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 685.9,
+      "end": 687.9,
+      "text": " you want to change it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 687.9,
+      "end": 689.9,
+      "text": " and at the same time"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 689.9,
+      "end": 691.9,
+      "text": " you want to persist its value across re-renders"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 691.9,
+      "end": 693.9,
+      "text": " then you will use ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 693.9,
+      "end": 695.9,
+      "text": " so, I hope this thing is clear to you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 695.9,
+      "end": 697.9,
+      "text": " then here it is written that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 697.9,
+      "end": 699.9,
+      "text": " by changing ref.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 699.9,
+      "end": 701.9,
+      "text": " don't manipulate ref.current"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 701.9,
+      "end": 703.9,
+      "text": " while rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 703.9,
+      "end": 705.9,
+      "text": " and I told you that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 705.9,
+      "end": 707.9,
+      "text": " in strict mode, your component function works twice"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 707.9,
+      "end": 709.9,
+      "text": " and I told you that"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 709.9,
+      "end": 711.9,
+      "text": " you can remove strict mode once"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 711.9,
+      "end": 713.9,
+      "text": " but strict mode works only in development"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 713.9,
+      "end": 715.9,
+      "text": " not production"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 715.9,
+      "end": 717.9,
+      "text": " you need to use strict mode"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 717.9,
+      "end": 719.9,
+      "text": " here are some examples"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 719.9,
+      "end": 721.9,
+      "text": " so, examples of"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 721.9,
+      "end": 723.9,
+      "text": " re-referencing a value using use ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 723.9,
+      "end": 725.9,
+      "text": " here is an example of click counter"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 725.9,
+      "end": 727.9,
+      "text": " you click here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 727.9,
+      "end": 729.9,
+      "text": " then it will be 2 times"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 729.9,
+      "end": 731.9,
+      "text": " then it will be 3 times"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 731.9,
+      "end": 733.9,
+      "text": " so, what is happening is"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 733.9,
+      "end": 735.9,
+      "text": " we are running a function"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 735.9,
+      "end": 737.9,
+      "text": " and even if the component is re-rendering"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 737.9,
+      "end": 739.9,
+      "text": " then the value of ref persists"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 739.9,
+      "end": 741.9,
+      "text": " here ref.current is equal to ref.current plus 1"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 741.9,
+      "end": 743.9,
+      "text": " but the value of ref.current is not used here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 743.9,
+      "end": 745.9,
+      "text": " because if we use here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 745.9,
+      "end": 747.9,
+      "text": " then the component won't be re-rendered"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 747.9,
+      "end": 749.9,
+      "text": " this is another example of stopwatch"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 749.9,
+      "end": 751.9,
+      "text": " in which you can start"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 751.9,
+      "end": 753.9,
+      "text": " and stop the stopwatch"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 753.9,
+      "end": 755.9,
+      "text": " here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 755.9,
+      "end": 757.9,
+      "text": " we have used use ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 757.9,
+      "end": 759.9,
+      "text": " to store time"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 759.9,
+      "end": 761.9,
+      "text": " and then"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 761.9,
+      "end": 763.9,
+      "text": " we have created a ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 763.9,
+      "end": 765.9,
+      "text": " in which we have initialized"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 765.9,
+      "end": 767.9,
+      "text": " interval ref from a set interval"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 767.9,
+      "end": 769.9,
+      "text": " so, you can see this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 769.9,
+      "end": 771.9,
+      "text": " you can also run this example closely"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 771.9,
+      "end": 773.9,
+      "text": " or you can practice"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 773.9,
+      "end": 775.9,
+      "text": " by clicking on the fork"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 775.9,
+      "end": 777.9,
+      "text": " here are 4 more examples"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 777.9,
+      "end": 779.9,
+      "text": " I want you to see these 4 examples"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 779.9,
+      "end": 781.9,
+      "text": " here is an example"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 781.9,
+      "end": 783.9,
+      "text": " if you click here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 783.9,
+      "end": 785.9,
+      "text": " so, what they did is"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 785.9,
+      "end": 787.9,
+      "text": " they created a ref is equal to input ref"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 787.9,
+      "end": 789.9,
+      "text": " and they said"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 789.9,
+      "end": 791.9,
+      "text": " whenever you click on this, ref.current.focus"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 791.9,
+      "end": 793.9,
+      "text": " so, they did the dam manipulation"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 793.9,
+      "end": 795.9,
+      "text": " without doing the dom manipulation"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 795.9,
+      "end": 797.9,
+      "text": " it was an example of reference"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 797.9,
+      "end": 799.9,
+      "text": " as I showed you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 799.9,
+      "end": 801.9,
+      "text": " then scrolling and image into view"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 801.9,
+      "end": 803.9,
+      "text": " this is a very good example"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 803.9,
+      "end": 805.9,
+      "text": " if you click here, the middle one"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 805.9,
+      "end": 807.9,
+      "text": " comes in view, if you click here"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 807.9,
+      "end": 809.9,
+      "text": " this one comes in view"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 809.9,
+      "end": 811.9,
+      "text": " so, you can see this example by clicking on the fork"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 811.9,
+      "end": 813.9,
+      "text": " this is how an image note is brought into view"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 813.9,
+      "end": 815.9,
+      "text": " so, through react"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 815.9,
+      "end": 817.9,
+      "text": " you can create very good apps"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 817.9,
+      "end": 819.9,
+      "text": " because of these things"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 819.9,
+      "end": 821.9,
+      "text": " so, you must see these examples"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 821.9,
+      "end": 823.9,
+      "text": " and the rest of the use ref is this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 823.9,
+      "end": 825.9,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 825.9,
+      "end": 827.9,
+      "text": " if you haven't accessed sigma playlist"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 827.9,
+      "end": 829.9,
+      "text": " then do it"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 829.9,
+      "end": 831.9,
+      "text": " once again, I am getting a lot of love from sigma course"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 831.9,
+      "end": 833.9,
+      "text": " and let me tell you"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 833.9,
+      "end": 835.9,
+      "text": " if you do sigma course"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 835.9,
+      "end": 837.9,
+      "text": " then you don't need to go anywhere else"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 837.9,
+      "end": 839.9,
+      "text": " this is not my claim, this is my guarantee"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 839.9,
+      "end": 841.9,
+      "text": " I used to hesitate to say this"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 841.9,
+      "end": 843.9,
+      "text": " but now, I have made more than 100 videos"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 843.9,
+      "end": 845.9,
+      "text": " and those videos are very good"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 845.9,
+      "end": 847.9,
+      "text": " I am pretty confident"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 847.9,
+      "end": 849.9,
+      "text": " that after doing sigma course"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 849.9,
+      "end": 851.9,
+      "text": " you can create any kind of website"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 851.9,
+      "end": 853.9,
+      "text": " because I have cleared the concepts"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 853.9,
+      "end": 855.9,
+      "text": " of BCA"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 855.9,
+      "end": 857.9,
+      "text": " so, do access this playlist"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 857.9,
+      "end": 859.9,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 859.9,
+      "end": 861.9,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "109",
+      "title": "The useRef Hook in React \uff5c Sigma Web Development Course",
+      "start": 869.9,
+      "end": 871.9,
+      "text": " Thank you"
+    }
+  ],
+  "text": " In today's video, we'll see the Closet of the user app hook and what it does Just like this video and write the React Topic in the comment section Let's go to the computer screen Let's roll the intro So today we'll talk about the user app hook It's a very important hook and for that, I'll make a React app and what I'll do here I'll write npm create-v-latest and after that, if it asks me, I'll write a dot here and here oops, I messed up here I had to choose what I had to choose I had to choose React not vanilla and I had to choose JavaScript and I'll start this app by running npm-dev Now, what is useRef? I'll talk about this first So, what we want is we want to create a variable and a variable that persists during the re-render Now, you have to understand this I'll explain it to you Now, if you have a state whenever we change the state it triggers a re-render and I'll show you this by running npm-dev So, whenever the count value changes then this is our basic app whenever the count value changes so, as I'm doing this the component is getting re-rendered and I'll show you the proof I'll show you the proof by using the useEffect snippet and I told you that this useEffect if we write something like this console.log re-rendering and this useEffect will work as much as the component is re-rendered so, if I right click and inspect it and refresh it and I'll also import the userf and I'll also import the userf and I'll also import the userf and I'll also import the userf so, here you can see that our app is basic and whenever I change the count value it will re-rendering it's re-rendering and if you can't see it I'll show you again and now you can see it that it's re-rendering and if I right click on it it's re-rendering and the reason for this is that whenever the state variable changes it's re-rendering and if I don't want it to re-rendering so, what can I do I can say let a is equal to 0 and let's make a variable like this and the value of a is and the value of a is I'll say here let's use template literal I've already taught you all this so you don't have to worry and here I'll use template literal syntax and print a so, the value of a is 0 as you can see it's very simple I've made a variable and I've shown it here now listen carefully I'm not saying this just to say it's a normal variable I'm saying whenever it's re-rendering I want to make a is equal to a plus 1 so that the value keeps increasing so, I'll refresh it and I'll show you the value of a is 2 what's happening the value of a is 1 again so, I'll tell you when this component is re-rendered the code is re-runned so, the value of a is 0 again and 1 again and when the value of count changes the whole component is re-rendered and because of this we are not able to use this normal variable the value of this is not persisting because the component is re-rendered and it's again 0 so, this is a problem so, to solve this problem React gives a use ref hook React says, do one thing why don't you do a is equal to use ref 0 here, put initial value and here, put a I'll say, ok, that's good but what's the use of this React says this is the use of this when you do a.current you'll get the same value yes, you'll have to do a.current and you'll have to correct the spelling a.current is equal to a.current plus 1 so, across re-render the value will persist this is a use ref hook magic what this magic does is that the problem we were using let a while ago, won't come let's try if it's like this, it's good and here the value of a is a.current to reference this we have to do a.current let's see is it working or not and the more I run this the more it increases I'll say again we are in strict mode of React because of which you can remove this if you want the production behavior but you shouldn't remove strict mode when you are developing put the strict mode ready and you see, here the component is re-rendering but the use ref is doing a magic that across re-renders the value of this reference is not changing now, there is one more thing whenever we change the value of this ref the use effect doesn't trigger it doesn't re-render if we change the state the component is re-rendering but if we change the ref the component is not re-rendering this might be confusing for some people but it happens let me tell you again first of all, let a is equal to a normal variable but after that we saw that whenever we are changing the count the component is re-rendering and if the component is re-rendering then the a variable is re-initialized because the function is re-rendering so if this code runs again it will reset the same value so, React gave us a use ref hook with which we persisted the same value so, use ref hook and if you give an initial value and use a.current and update it and if you update it then your value persists across re-renders so, if you have changed the value of a.current and your component is re-rendering then it will remain 4 so, this is what use ref means so, this is one use case of use ref so, what I will do to this app.jsx in fact, I will copy it and paste it app app-underscore-1.jsx ok I am doing this for you guys so, you get this code so, this is use case 1 now, let me show you use case 2 what is use case 2 of ref now, you must know this use effect which runs only once on first re-render what we will do here we will say a is equal to use ref ok, we said a is equal to use ref and I will remove this and this too and re-rendering it or let me do one thing first I will render it and here what I will do the ref is equal to ref I will say dev or let me call this button ref is equal to ref so, I can ref this button like this now, listen what I did I made a ref here and I said here ref is equal to ref so, whenever I have to reference this button I don't have to do dom manipulation I can reference it directly with ref name so, if I do something like this in use effect ref.current.style.background color is equal to red so, what will happen its background color will be red so, I will refresh it its background color will be red so, you understood what is happening and how it is happening you understood everything I hope you understood so, this is what happens nothing more happens so, what can you do you can make multiple refs so, I can call it btn ref so, I remember this is a button ref let me call it btn ref and here I will say ref is equal to btn ref so, I will call it by its name I can call it by its name so, whenever I want to I can use this reference so, this is our ref so, I will call it btn ref for it to work correctly and here I will refresh its background color is red otherwise, I would have to do dom manipulation we don't do that in most of the cases we don't do dom manipulation in most of the cases we use refs like this so, this is the second use case of ref so, I have told you one use case why we use ref because across re-renders its value persists and second use case that we can access any dom element by using ref.current anywhere in any code suppose, I want to create a new button I am just showing you and I will also change its name I will say onClick is equal to this arrow function should run and in this arrow function I will say btn ref.current.style.display is equal to none so, I can do this so, if I click on change me this button will disappear I will refresh and click on change me so, we can do this kind of work ref is used in this kind of work when we write react code we can say I have to access one element again and again and I can create a ref for that and I can reference that element by using ref.current now, I want to bring you to react use ref documentation because there are some things which are very important and I want to show you how these things are written first of all, some caveats are told they said that you can change ref.current but by changing it your component won't be re-rendered if it holds an object that is used for rendering then you shouldn't mutate that object so, what is it saying it is saying that if you have created a ref like we saw in the first example we have created a ref named a it is saying that don't use a here to display like we have displayed count like this it is saying that you can't display ref because whenever ref changes your component won't be re-rendered so, your value won't be updated so, use state for that you will use ref when your value is not being used in DOM and you want to change it and at the same time you want to persist its value across re-renders then you will use ref so, I hope this thing is clear to you then here it is written that by changing ref.current don't manipulate ref.current while rendering and I told you that in strict mode, your component function works twice and I told you that you can remove strict mode once but strict mode works only in development not production you need to use strict mode here are some examples so, examples of re-referencing a value using use ref here is an example of click counter you click here then it will be 2 times then it will be 3 times so, what is happening is we are running a function and even if the component is re-rendering then the value of ref persists here ref.current is equal to ref.current plus 1 but the value of ref.current is not used here because if we use here then the component won't be re-rendered this is another example of stopwatch in which you can start and stop the stopwatch here we have used use ref to store time and then we have created a ref in which we have initialized interval ref from a set interval so, you can see this you can also run this example closely or you can practice by clicking on the fork here are 4 more examples I want you to see these 4 examples here is an example if you click here so, what they did is they created a ref is equal to input ref and they said whenever you click on this, ref.current.focus so, they did the dam manipulation without doing the dom manipulation it was an example of reference as I showed you then scrolling and image into view this is a very good example if you click here, the middle one comes in view, if you click here this one comes in view so, you can see this example by clicking on the fork this is how an image note is brought into view so, through react you can create very good apps because of these things so, you must see these examples and the rest of the use ref is this I hope you understood if you haven't accessed sigma playlist then do it once again, I am getting a lot of love from sigma course and let me tell you if you do sigma course then you don't need to go anywhere else this is not my claim, this is my guarantee I used to hesitate to say this but now, I have made more than 100 videos and those videos are very good I am pretty confident that after doing sigma course you can create any kind of website because I have cleared the concepts of BCA so, do access this playlist thank you so much for watching this video and I will see you next time Thank you"
+}

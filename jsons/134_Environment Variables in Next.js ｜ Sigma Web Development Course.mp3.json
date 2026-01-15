@@ -1,0 +1,2154 @@
+{
+  "chunks": [
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 2.0,
+      "text": " Today we will talk about environment variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 2.0,
+      "end": 5.6000000000000005,
+      "text": " How you can use environment variables in Next.js"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 5.6000000000000005,
+      "end": 9.4,
+      "text": " We will talk about some important details related to environment variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 9.4,
+      "end": 13.6,
+      "text": " Just like the video and write your next.js op in the comment section"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 13.6,
+      "end": 15.200000000000001,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 15.200000000000001,
+      "end": 17.2,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 25.0,
+      "end": 28.2,
+      "text": " Alright, so I will make a Next.js app here quickly"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 28.2,
+      "end": 31.599999999999998,
+      "text": " I will name it environment variables and it's started"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 31.599999999999998,
+      "end": 33.6,
+      "text": " I will continue with my default options"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 33.6,
+      "end": 36.2,
+      "text": " And you can see that this app is ready"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 36.2,
+      "end": 40.8,
+      "text": " So I will open with code in the environment variables folder"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 40.8,
+      "end": 46.6,
+      "text": " And I will run my app here by using npm run dev"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 46.6,
+      "end": 48.6,
+      "text": " And you can see that my app will start here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 48.6,
+      "end": 50.6,
+      "text": " No surprises whatsoever"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 50.6,
+      "end": 52.6,
+      "text": " So now this app is started"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 52.6,
+      "end": 54.6,
+      "text": " Now let's talk about environment variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 54.6,
+      "end": 56.2,
+      "text": " What are environment variables?"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 56.2,
+      "end": 60.0,
+      "text": " So if I make a file named .env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 60.0,
+      "end": 62.0,
+      "text": " And I write here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 64.0,
+      "text": " Let's say secret"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 64.0,
+      "end": 66.0,
+      "text": " secret"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 66.0,
+      "end": 68.0,
+      "text": " secret is equal to"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 70.0,
+      "text": " and I write here harry123456"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 70.0,
+      "end": 73.0,
+      "text": " and suppose this is our email id"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 73.0,
+      "end": 76.60000000000001,
+      "text": " I write here id is equal to harry"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 76.60000000000001,
+      "end": 79.4,
+      "text": " So I have stored some credentials here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 79.4,
+      "end": 82.0,
+      "text": " Now why haven't we directly hardcoded this in the app"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 84.4,
+      "text": " Why are we storing it separately here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 84.4,
+      "end": 88.80000000000001,
+      "text": " The reason is that these credentials can be changed"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 88.80000000000001,
+      "end": 90.80000000000001,
+      "text": " or they can be configurable variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 90.80000000000001,
+      "end": 92.80000000000001,
+      "text": " or they can be so secret that"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 92.80000000000001,
+      "end": 94.80000000000001,
+      "text": " I will push my code on github"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 94.80000000000001,
+      "end": 97.60000000000001,
+      "text": " So I don't want to push these credentials on github"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 97.60000000000001,
+      "end": 99.60000000000001,
+      "text": " For example when we make AI projects"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 99.60000000000001,
+      "end": 101.60000000000001,
+      "text": " then openai key is used"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 101.60000000000001,
+      "end": 104.60000000000001,
+      "text": " So I don't want my openai key to be pushed here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 104.60000000000001,
+      "end": 106.60000000000001,
+      "text": " So we separate things"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 106.60000000000001,
+      "end": 108.60000000000001,
+      "text": " There are two reasons"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 108.60000000000001,
+      "end": 110.60000000000001,
+      "text": " One is that we want to change it again and again"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 110.60000000000001,
+      "end": 112.60000000000001,
+      "text": " Where we will keep searching in the code"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 112.6,
+      "end": 114.6,
+      "text": " Where is the ID, where is the secret"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 114.6,
+      "end": 116.6,
+      "text": " Where we will find and replace"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 116.6,
+      "end": 118.6,
+      "text": " We have written it here and we can use it in our code"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 118.6,
+      "end": 121.6,
+      "text": " Now let's see how to use these id and secret"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 121.6,
+      "end": 123.6,
+      "text": " So if I want to use id and secret"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 123.6,
+      "end": 125.6,
+      "text": " I can do console.log"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 125.6,
+      "end": 127.6,
+      "text": " Note that this is a server component"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 127.6,
+      "end": 130.6,
+      "text": " And I write it in a simpler way"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 130.6,
+      "end": 132.6,
+      "text": " dev"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 132.6,
+      "end": 134.6,
+      "text": " I write home"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 134.6,
+      "end": 136.6,
+      "text": " I write in console.log"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 136.6,
+      "end": 138.6,
+      "text": " key the id is"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 138.6,
+      "end": 140.6,
+      "text": " and colon"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 140.6,
+      "end": 145.6,
+      "text": " process.n.id"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 145.6,
+      "end": 147.6,
+      "text": " and you can see that"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 147.6,
+      "end": 149.6,
+      "text": " as it will compile, the id is here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 149.6,
+      "end": 151.6,
+      "text": " So this page is refreshed"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 151.6,
+      "end": 153.6,
+      "text": " and the id is here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 153.6,
+      "end": 155.6,
+      "text": " You can see that the id is here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 155.6,
+      "end": 158.6,
+      "text": " Can we do this for secret?"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 158.6,
+      "end": 160.6,
+      "text": " Yes we can"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 160.6,
+      "end": 162.6,
+      "text": " So this is on our server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 162.6,
+      "end": 164.6,
+      "text": " We have printed id on server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 164.6,
+      "end": 166.6,
+      "text": " We have printed secret on server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 166.6,
+      "end": 168.6,
+      "text": " We will send it anywhere"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 168.6,
+      "end": 170.6,
+      "text": " So this is the id"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 170.6,
+      "end": 172.6,
+      "text": " and I will say secret is"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 172.6,
+      "end": 174.6,
+      "text": " and it will be refreshed"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 174.6,
+      "end": 176.6,
+      "text": " and see this is the id"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 176.6,
+      "end": 178.6,
+      "text": " Why is it being refreshed?"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 178.6,
+      "end": 180.6,
+      "text": " Because this page is loading live"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 180.6,
+      "end": 182.6,
+      "text": " as you change it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 182.6,
+      "end": 184.6,
+      "text": " So this is our development server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 184.6,
+      "end": 186.6,
+      "text": " As we change it, it takes effect"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 186.6,
+      "end": 188.6,
+      "text": " Now we have seen that id and secret are printed"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 188.6,
+      "end": 190.6,
+      "text": " Let's do one thing"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 190.6,
+      "end": 192.6,
+      "text": " Why don't we show this id on the page"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 192.6,
+      "end": 194.6,
+      "text": " I say hey this is home"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 194.6,
+      "end": 196.6,
+      "text": " the id is"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 196.6,
+      "end": 198.6,
+      "text": " and I try to write it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 198.6,
+      "end": 200.6,
+      "text": " So you will think that"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 200.6,
+      "end": 202.6,
+      "text": " id and secret will be here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 202.6,
+      "end": 204.6,
+      "text": " and if I write here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 204.6,
+      "end": 206.6,
+      "text": " and secret is"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 206.6,
+      "end": 208.6,
+      "text": " and I print secret like this"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 208.6,
+      "end": 210.6,
+      "text": " So what will happen"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 210.6,
+      "end": 212.6,
+      "text": " that"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 212.6,
+      "end": 214.6,
+      "text": " it should be printed"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 214.6,
+      "end": 216.6,
+      "text": " here the id is harry and here the secret is harry"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 216.6,
+      "end": 218.6,
+      "text": " 1,2,3,4,5,6"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 218.6,
+      "end": 220.6,
+      "text": " it will be printed"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 220.6,
+      "end": 222.6,
+      "text": " But let me show you something"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 222.6,
+      "end": 224.6,
+      "text": " I will make it a client component"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 224.6,
+      "end": 226.6,
+      "text": " Now"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 226.6,
+      "end": 228.6,
+      "text": " I will comment this line"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 228.6,
+      "end": 230.6,
+      "text": " as there is nothing working on the server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 230.6,
+      "end": 232.6,
+      "text": " Now I write"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 232.6,
+      "end": 234.6,
+      "text": " Hey this is home"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 234.6,
+      "end": 236.6,
+      "text": " the id is process.env.id"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 236.6,
+      "end": 238.6,
+      "text": " and secret is process.env.secret"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 238.6,
+      "end": 240.6,
+      "text": " Now when we were on the server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 240.6,
+      "end": 242.6,
+      "text": " process.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 242.6,
+      "end": 244.6,
+      "text": " was loaded"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 244.6,
+      "end": 246.6,
+      "text": " and all these variables were loaded"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 246.6,
+      "end": 248.6,
+      "text": " on the server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 248.6,
+      "end": 250.6,
+      "text": " because it is a server component"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 250.6,
+      "end": 252.6,
+      "text": " So this page is being made on the server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 252.6,
+      "end": 254.6,
+      "text": " So we have the variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 254.6,
+      "end": 256.6,
+      "text": " and the hydrate is done"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 256.6,
+      "end": 258.6,
+      "text": " but when we are on the client"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 258.6,
+      "end": 260.6,
+      "text": " when we write here use client"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 260.6,
+      "end": 262.6,
+      "text": " and because we are on the client side"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 262.6,
+      "end": 264.6,
+      "text": " so the process.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 264.6,
+      "end": 266.6,
+      "text": " will be the client's"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 266.6,
+      "end": 268.6,
+      "text": " process.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 268.6,
+      "end": 270.6,
+      "text": " and as a result"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 270.6,
+      "end": 272.6,
+      "text": " the id is nothing and the secret is nothing"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 272.6,
+      "end": 274.6,
+      "text": " So what happened"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 274.6,
+      "end": 276.6,
+      "text": " why it didn't come"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 276.6,
+      "end": 278.6,
+      "text": " we made it a client component"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 278.6,
+      "end": 280.6,
+      "text": " so it didn't come"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 280.6,
+      "end": 282.6,
+      "text": " so the process.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 282.6,
+      "end": 284.6,
+      "text": " is loaded on the server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 284.6,
+      "end": 286.6,
+      "text": " not on the client"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 286.6,
+      "end": 288.6,
+      "text": " in next.js the server side environment"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 288.6,
+      "end": 290.6,
+      "text": " and the client side environment are different"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 290.6,
+      "end": 292.6,
+      "text": " so this process.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 292.6,
+      "end": 294.6,
+      "text": " will be the client's process.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 294.6,
+      "end": 296.6,
+      "text": " which means the browser's process.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 296.6,
+      "end": 298.6,
+      "text": " which will not get this"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 298.6,
+      "end": 300.6,
+      "text": " neither id nor secret"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 300.6,
+      "end": 302.6,
+      "text": " because it is on the server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 302.6,
+      "end": 304.6,
+      "text": " so is there no way"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 304.6,
+      "end": 306.6,
+      "text": " to put our id here and show it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 306.6,
+      "end": 308.6,
+      "text": " suppose I want the id"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 308.6,
+      "end": 310.6,
+      "text": " so that it is visible on the browser"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 310.6,
+      "end": 312.6,
+      "text": " and do you know why"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 312.6,
+      "end": 314.6,
+      "text": " your environment variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 314.6,
+      "end": 316.6,
+      "text": " are not exposed by mistake"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 316.6,
+      "end": 318.6,
+      "text": " not all environment variables are exposed"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 318.6,
+      "end": 320.6,
+      "text": " you have to do next"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 320.6,
+      "end": 322.6,
+      "text": " public"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 322.6,
+      "end": 324.6,
+      "text": " and as soon as you write"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 324.6,
+      "end": 326.6,
+      "text": " next public id is equal to harry"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 326.6,
+      "end": 328.6,
+      "text": " so now you can access it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 328.6,
+      "end": 330.6,
+      "text": " and I will tell you"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 330.6,
+      "end": 332.6,
+      "text": " why this happens"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 332.6,
+      "end": 334.6,
+      "text": " so here id is harry"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 334.6,
+      "end": 336.6,
+      "text": " when we write next public id"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 336.6,
+      "end": 338.6,
+      "text": " we write process.env.id"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 338.6,
+      "end": 340.6,
+      "text": " so next.js automatically"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 340.6,
+      "end": 342.6,
+      "text": " sends all environment variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 342.6,
+      "end": 344.6,
+      "text": " which are starting"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 344.6,
+      "end": 346.6,
+      "text": " with next public"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 346.6,
+      "end": 348.6,
+      "text": " in the browser"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 348.6,
+      "end": 350.6,
+      "text": " which means"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 350.6,
+      "end": 352.6,
+      "text": " if I remove"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 352.6,
+      "end": 354.6,
+      "text": " this use line"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 354.6,
+      "end": 356.6,
+      "text": " then my server side will also"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 356.6,
+      "end": 358.6,
+      "text": " work properly"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 358.6,
+      "end": 360.6,
+      "text": " and you saw that the client side"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 360.6,
+      "end": 362.6,
+      "text": " was doing it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 362.6,
+      "end": 364.6,
+      "text": " so if you want these environment variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 364.6,
+      "end": 366.6,
+      "text": " you can also make a part of JavaScript bundle"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 366.6,
+      "end": 368.6,
+      "text": " which goes to client side"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 368.6,
+      "end": 370.6,
+      "text": " if your client side is a client component"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 370.6,
+      "end": 372.6,
+      "text": " then through JavaScript bundle"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 372.6,
+      "end": 374.6,
+      "text": " process.env.is environment variable"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 374.6,
+      "end": 376.6,
+      "text": " if you want to access it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 376.6,
+      "end": 378.6,
+      "text": " through client and server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 378.6,
+      "end": 380.6,
+      "text": " then put next public"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 380.6,
+      "end": 382.6,
+      "text": " so by doing this"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 382.6,
+      "end": 384.6,
+      "text": " it will become a public environment variable"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 384.6,
+      "end": 386.6,
+      "text": " which means it will be a part of JavaScript bundle"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 386.6,
+      "end": 388.6,
+      "text": " but note that"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 388.6,
+      "end": 390.6,
+      "text": " don't do this for sensitive variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 390.6,
+      "end": 392.6,
+      "text": " it is your database password"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 392.6,
+      "end": 394.6,
+      "text": " so don't make it a password"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 394.6,
+      "end": 396.6,
+      "text": " because attackers will remove it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 396.6,
+      "end": 398.6,
+      "text": " from JavaScript bundle"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 398.6,
+      "end": 400.6,
+      "text": " if you feel that you are not displaying"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 400.6,
+      "end": 402.6,
+      "text": " then it will become a part of JavaScript bundle"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 402.6,
+      "end": 404.6,
+      "text": " and you will be vulnerable to attack"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 404.6,
+      "end": 406.6,
+      "text": " so I don't want you to be vulnerable"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 406.6,
+      "end": 408.6,
+      "text": " to attack"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 408.6,
+      "end": 410.6,
+      "text": " now we talked about.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 410.6,
+      "end": 412.6,
+      "text": " so environment variables was pretty much it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 412.6,
+      "end": 414.6,
+      "text": " but now we'll talk about"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 414.6,
+      "end": 416.6,
+      "text": " a little more advanced"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 416.6,
+      "end": 418.6,
+      "text": " it is simple"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 418.6,
+      "end": 420.6,
+      "text": " so if I make a file"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 420.6,
+      "end": 422.6,
+      "text": " and I write"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 422.6,
+      "end": 424.6,
+      "text": " next public id is equal to"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 424.6,
+      "end": 426.6,
+      "text": " rohan"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 426.6,
+      "end": 428.6,
+      "text": " and I write rohan123456"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 428.6,
+      "end": 430.6,
+      "text": " or rohan3456"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 430.6,
+      "end": 432.6,
+      "text": " so I make it a server component"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 432.6,
+      "end": 434.6,
+      "text": " and after making server component"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 434.6,
+      "end": 436.6,
+      "text": " you can see that rohan and rohan3456"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 436.6,
+      "end": 438.6,
+      "text": " are both being printed"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 438.6,
+      "end": 440.6,
+      "text": " so what is the priority of .env.local"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 440.6,
+      "end": 442.6,
+      "text": " if there is a variable"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 442.6,
+      "end": 444.6,
+      "text": " then will it load"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 444.6,
+      "end": 446.6,
+      "text": " yes, so I'll tell you how"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 446.6,
+      "end": 448.6,
+      "text": " it is loaded and why this file is made"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 448.6,
+      "end": 450.6,
+      "text": " so whenever you are making an app"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 450.6,
+      "end": 452.6,
+      "text": " you will be working on a local environment"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 452.6,
+      "end": 454.6,
+      "text": " and along with that you will be working"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 454.6,
+      "end": 456.6,
+      "text": " in a production environment"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 456.6,
+      "end": 458.6,
+      "text": " where you push your code"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 458.6,
+      "end": 460.6,
+      "text": " so in this case your local environment variables are different"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 460.6,
+      "end": 462.6,
+      "text": " and your production environment variables are different"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 462.6,
+      "end": 464.6,
+      "text": " for example if you are using mongodb"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 464.6,
+      "end": 466.6,
+      "text": " then in production your mongodb"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 466.6,
+      "end": 468.6,
+      "text": " credential is different"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 468.6,
+      "end": 470.6,
+      "text": " your uri is different and local is different"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 470.6,
+      "end": 472.6,
+      "text": " so in local"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 472.6,
+      "end": 474.6,
+      "text": " if you want to put something different"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 474.6,
+      "end": 476.6,
+      "text": " in production"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 476.6,
+      "end": 478.6,
+      "text": " then you can make .env.local"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 478.6,
+      "end": 480.6,
+      "text": " and it will load first"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 480.6,
+      "end": 482.6,
+      "text": " so .env.local is added first"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 482.6,
+      "end": 484.6,
+      "text": " and then"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 484.6,
+      "end": 486.6,
+      "text": " .env is given priority"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 486.6,
+      "end": 488.6,
+      "text": " if .env.local is not available"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 488.6,
+      "end": 490.6,
+      "text": " then .env environment variables are loaded"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 490.6,
+      "end": 492.6,
+      "text": " now what we will do"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 492.6,
+      "end": 494.6,
+      "text": " we will go to nextjs documentation"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 494.6,
+      "end": 496.6,
+      "text": " and we will see the priority"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 496.6,
+      "end": 498.6,
+      "text": " how it is loaded"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 498.6,
+      "end": 500.6,
+      "text": " so I will search"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 500.6,
+      "end": 502.6,
+      "text": " nextjs environment variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 502.6,
+      "end": 504.6,
+      "text": " and here is an environment variables page"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 504.6,
+      "end": 506.6,
+      "text": " so here is a lot of information"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 506.6,
+      "end": 508.6,
+      "text": " including the next public information"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 508.6,
+      "end": 510.6,
+      "text": " that we already talked about"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 510.6,
+      "end": 512.6,
+      "text": " but what I want is"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 512.6,
+      "end": 514.6,
+      "text": " that we read only"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 514.6,
+      "end": 516.6,
+      "text": " the important things"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 516.6,
+      "end": 518.6,
+      "text": " now see this line"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 518.6,
+      "end": 520.6,
+      "text": " what is the load order"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 520.6,
+      "end": 522.6,
+      "text": " in which order environment variables are loaded"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 522.6,
+      "end": 524.6,
+      "text": " first of all your process.env is loaded"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 524.6,
+      "end": 526.6,
+      "text": " means the environment variables of operating system"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 526.6,
+      "end": 528.6,
+      "text": " are not loaded"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 528.6,
+      "end": 530.6,
+      "text": " so .env."
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 530.6,
+      "end": 532.6,
+      "text": " suppose your development server"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 532.6,
+      "end": 534.6,
+      "text": " so development.local is production"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 534.6,
+      "end": 536.6,
+      "text": " so production.local"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 536.6,
+      "end": 538.6,
+      "text": " then .env.local will be loaded"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 538.6,
+      "end": 540.6,
+      "text": " and then .env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 540.6,
+      "end": 542.6,
+      "text": " your node.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 542.6,
+      "end": 544.6,
+      "text": " which can be development or production"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 544.6,
+      "end": 546.6,
+      "text": " and .env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 546.6,
+      "end": 548.6,
+      "text": " after that priority is given"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 548.6,
+      "end": 550.6,
+      "text": " now here node.env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 550.6,
+      "end": 552.6,
+      "text": " values are production, development and test"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 552.6,
+      "end": 554.6,
+      "text": " this is good to know"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 554.6,
+      "end": 556.6,
+      "text": " at the same time let me tell you"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 556.6,
+      "end": 558.6,
+      "text": " that you don't need to remember all this"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 558.6,
+      "end": 560.6,
+      "text": " I will be very honest with you"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 560.6,
+      "end": 562.6,
+      "text": " and the reason is"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 562.6,
+      "end": 564.6,
+      "text": " that 95% of the time"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 564.6,
+      "end": 566.6,
+      "text": " you are going to use .env.local"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 566.6,
+      "end": 568.6,
+      "text": " and .env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 568.6,
+      "end": 570.6,
+      "text": " so you should know that"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 570.6,
+      "end": 572.6,
+      "text": " .env.local will be prioritized"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 572.6,
+      "end": 574.6,
+      "text": " and if there is no variable"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 574.6,
+      "end": 576.6,
+      "text": " then .env will be loaded"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 576.6,
+      "end": 578.6,
+      "text": " suppose"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 578.6,
+      "end": 580.6,
+      "text": " I make a name"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 580.6,
+      "end": 582.6,
+      "text": " environment variable"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 582.6,
+      "end": 584.6,
+      "text": " and suppose I put name"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 584.6,
+      "end": 586.6,
+      "text": " shubham"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 586.6,
+      "end": 588.6,
+      "text": " and if I try to access the name"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 588.6,
+      "end": 590.6,
+      "text": " and name is"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 590.6,
+      "end": 592.6,
+      "text": " process.env."
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 592.6,
+      "end": 594.6,
+      "text": " and I write the name"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 594.6,
+      "end": 596.6,
+      "text": " so what if I do this"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 596.6,
+      "end": 598.6,
+      "text": " then shubham will come here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 598.6,
+      "end": 600.6,
+      "text": " and this one is loaded from .env.local"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 600.6,
+      "end": 602.6,
+      "text": " and this one is loaded from .env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 602.6,
+      "end": 604.6,
+      "text": " because it was not present here"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 604.6,
+      "end": 606.6,
+      "text": " so you need to know this"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 606.6,
+      "end": 608.6,
+      "text": " that .env.local will be read"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 608.6,
+      "end": 610.6,
+      "text": " first"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 610.6,
+      "end": 612.6,
+      "text": " whatever you get, you get"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 612.6,
+      "end": 614.6,
+      "text": " and whatever you don't get, you will be loaded from .env"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 614.6,
+      "end": 616.6,
+      "text": " so that was about environment variables"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 616.6,
+      "end": 618.6,
+      "text": " so that's all you need to know"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 618.6,
+      "end": 620.6,
+      "text": " there is a lot of advanced stuff"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 620.6,
+      "end": 622.6,
+      "text": " but this was pretty much"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 622.6,
+      "end": 624.6,
+      "text": " gist of this page"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 624.6,
+      "end": 626.6,
+      "text": " which I told you in this video"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 626.6,
+      "end": 628.6,
+      "text": " next underscore public is really very important"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 628.6,
+      "end": 630.6,
+      "text": " you should understand it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 630.6,
+      "end": 632.6,
+      "text": " for the rest, when we make"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 632.6,
+      "end": 634.6,
+      "text": " projects and stuff"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 634.6,
+      "end": 636.6,
+      "text": " you will get to see a lot of things"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 636.6,
+      "end": 638.6,
+      "text": " which will be the basics"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 638.6,
+      "end": 640.6,
+      "text": " but how to deal with it"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 640.6,
+      "end": 642.6,
+      "text": " when to make .env.local"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 642.6,
+      "end": 644.6,
+      "text": " when to make .env file"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 644.6,
+      "end": 646.6,
+      "text": " you will get to know all this"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 646.6,
+      "end": 648.6,
+      "text": " so I hope you like this video"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 648.6,
+      "end": 650.6,
+      "text": " thank you so much guys for watching this video"
+    },
+    {
+      "tut_num": "134",
+      "title": "Environment Variables in Next.js \uff5c Sigma Web Development Course",
+      "start": 650.6,
+      "end": 652.6,
+      "text": " and I will see you next time"
+    }
+  ],
+  "text": " Today we will talk about environment variables How you can use environment variables in Next.js We will talk about some important details related to environment variables Just like the video and write your next.js op in the comment section Let's go to the computer screen Let's roll the intro Alright, so I will make a Next.js app here quickly I will name it environment variables and it's started I will continue with my default options And you can see that this app is ready So I will open with code in the environment variables folder And I will run my app here by using npm run dev And you can see that my app will start here No surprises whatsoever So now this app is started Now let's talk about environment variables What are environment variables? So if I make a file named .env And I write here Let's say secret secret secret is equal to and I write here harry123456 and suppose this is our email id I write here id is equal to harry So I have stored some credentials here Now why haven't we directly hardcoded this in the app Why are we storing it separately here The reason is that these credentials can be changed or they can be configurable variables or they can be so secret that I will push my code on github So I don't want to push these credentials on github For example when we make AI projects then openai key is used So I don't want my openai key to be pushed here So we separate things There are two reasons One is that we want to change it again and again Where we will keep searching in the code Where is the ID, where is the secret Where we will find and replace We have written it here and we can use it in our code Now let's see how to use these id and secret So if I want to use id and secret I can do console.log Note that this is a server component And I write it in a simpler way dev I write home I write in console.log key the id is and colon process.n.id and you can see that as it will compile, the id is here So this page is refreshed and the id is here You can see that the id is here Can we do this for secret? Yes we can So this is on our server We have printed id on server We have printed secret on server We will send it anywhere So this is the id and I will say secret is and it will be refreshed and see this is the id Why is it being refreshed? Because this page is loading live as you change it So this is our development server As we change it, it takes effect Now we have seen that id and secret are printed Let's do one thing Why don't we show this id on the page I say hey this is home the id is and I try to write it So you will think that id and secret will be here and if I write here and secret is and I print secret like this So what will happen that it should be printed here the id is harry and here the secret is harry 1,2,3,4,5,6 it will be printed But let me show you something I will make it a client component Now I will comment this line as there is nothing working on the server Now I write Hey this is home the id is process.env.id and secret is process.env.secret Now when we were on the server process.env was loaded and all these variables were loaded on the server because it is a server component So this page is being made on the server So we have the variables and the hydrate is done but when we are on the client when we write here use client and because we are on the client side so the process.env will be the client's process.env and as a result the id is nothing and the secret is nothing So what happened why it didn't come we made it a client component so it didn't come so the process.env is loaded on the server not on the client in next.js the server side environment and the client side environment are different so this process.env will be the client's process.env which means the browser's process.env which will not get this neither id nor secret because it is on the server so is there no way to put our id here and show it suppose I want the id so that it is visible on the browser and do you know why your environment variables are not exposed by mistake not all environment variables are exposed you have to do next public and as soon as you write next public id is equal to harry so now you can access it and I will tell you why this happens so here id is harry when we write next public id we write process.env.id so next.js automatically sends all environment variables which are starting with next public in the browser which means if I remove this use line then my server side will also work properly and you saw that the client side was doing it so if you want these environment variables you can also make a part of JavaScript bundle which goes to client side if your client side is a client component then through JavaScript bundle process.env.is environment variable if you want to access it through client and server then put next public so by doing this it will become a public environment variable which means it will be a part of JavaScript bundle but note that don't do this for sensitive variables it is your database password so don't make it a password because attackers will remove it from JavaScript bundle if you feel that you are not displaying then it will become a part of JavaScript bundle and you will be vulnerable to attack so I don't want you to be vulnerable to attack now we talked about.env so environment variables was pretty much it but now we'll talk about a little more advanced it is simple so if I make a file and I write next public id is equal to rohan and I write rohan123456 or rohan3456 so I make it a server component and after making server component you can see that rohan and rohan3456 are both being printed so what is the priority of .env.local if there is a variable then will it load yes, so I'll tell you how it is loaded and why this file is made so whenever you are making an app you will be working on a local environment and along with that you will be working in a production environment where you push your code so in this case your local environment variables are different and your production environment variables are different for example if you are using mongodb then in production your mongodb credential is different your uri is different and local is different so in local if you want to put something different in production then you can make .env.local and it will load first so .env.local is added first and then .env is given priority if .env.local is not available then .env environment variables are loaded now what we will do we will go to nextjs documentation and we will see the priority how it is loaded so I will search nextjs environment variables and here is an environment variables page so here is a lot of information including the next public information that we already talked about but what I want is that we read only the important things now see this line what is the load order in which order environment variables are loaded first of all your process.env is loaded means the environment variables of operating system are not loaded so .env. suppose your development server so development.local is production so production.local then .env.local will be loaded and then .env your node.env which can be development or production and .env after that priority is given now here node.env values are production, development and test this is good to know at the same time let me tell you that you don't need to remember all this I will be very honest with you and the reason is that 95% of the time you are going to use .env.local and .env so you should know that .env.local will be prioritized and if there is no variable then .env will be loaded suppose I make a name environment variable and suppose I put name shubham and if I try to access the name and name is process.env. and I write the name so what if I do this then shubham will come here and this one is loaded from .env.local and this one is loaded from .env because it was not present here so you need to know this that .env.local will be read first whatever you get, you get and whatever you don't get, you will be loaded from .env so that was about environment variables so that's all you need to know there is a lot of advanced stuff but this was pretty much gist of this page which I told you in this video next underscore public is really very important you should understand it for the rest, when we make projects and stuff you will get to see a lot of things which will be the basics but how to deal with it when to make .env.local when to make .env file you will get to know all this so I hope you like this video thank you so much guys for watching this video and I will see you next time"
+}

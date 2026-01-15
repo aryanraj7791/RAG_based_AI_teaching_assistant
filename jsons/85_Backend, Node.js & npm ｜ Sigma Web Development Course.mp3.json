@@ -1,0 +1,3386 @@
+{
+  "chunks": [
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.66,
+      "text": " We have seen HTML, CSS, JavaScript for the client side"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 4.66,
+      "end": 8.56,
+      "text": " Now we will see how to use JavaScript in the backend"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 8.56,
+      "end": 12.88,
+      "text": " And along with that I will tell you the basics of Node.js and NPM"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 12.88,
+      "end": 16.56,
+      "text": " How a new project is set up, how to use Node.js and NPM"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 16.56,
+      "end": 18.56,
+      "text": " You will know all these things"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 18.56,
+      "end": 22.56,
+      "text": " Like this video and write JavaScript in the comment section below"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 22.56,
+      "end": 24.060000000000002,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 24.060000000000002,
+      "end": 26.060000000000002,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 39.04,
+      "text": " So guys this project 2 Spotify clone was video84"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 39.04,
+      "end": 42.04,
+      "text": " So I will rename it to video84"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 42.04,
+      "end": 47.04,
+      "text": " And now we will make a video85 folder"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 47.04,
+      "end": 50.04,
+      "text": " And today's video is on Node.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 50.04,
+      "end": 52.54,
+      "text": " And we will understand it very easily"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 52.54,
+      "end": 55.54,
+      "text": " And there will be many new things"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 55.54,
+      "end": 57.54,
+      "text": " I will tell you what are they"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 57.58,
+      "end": 61.58,
+      "text": " So far we have learned front-end JavaScript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 61.58,
+      "end": 63.58,
+      "text": " Means we have used script tag"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 63.58,
+      "end": 66.58,
+      "text": " Now I am going to tell you JavaScript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 66.58,
+      "end": 69.58,
+      "text": " We will use backend JavaScript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 69.58,
+      "end": 71.58,
+      "text": " Means JavaScript for the backend"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 71.58,
+      "end": 74.58,
+      "text": " And for that we will install Node.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 74.58,
+      "end": 76.58,
+      "text": " If you haven't installed Node.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 76.58,
+      "end": 79.58,
+      "text": " Because I had done it in the beginning of this course"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 79.58,
+      "end": 81.58,
+      "text": " So click on download"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 81.58,
+      "end": 84.58,
+      "text": " I am on Windows so I will download Windows installer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 84.62,
+      "end": 86.62,
+      "text": " But remember one thing"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 86.62,
+      "end": 88.62,
+      "text": " If you are in a 32-bit system"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 88.62,
+      "end": 90.62,
+      "text": " And you have installed 64-bit"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 90.62,
+      "end": 92.62,
+      "text": " And you have installed 32-bit in a 64-bit system"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 92.62,
+      "end": 94.62,
+      "text": " It will be a problem"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 94.62,
+      "end": 96.62,
+      "text": " So if you are in a 64-bit system"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 96.62,
+      "end": 99.62,
+      "text": " You simply write about PC"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 99.62,
+      "end": 102.62,
+      "text": " Here you write system information"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 102.62,
+      "end": 104.62,
+      "text": " And when you write system information"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 104.62,
+      "end": 106.62,
+      "text": " It tells you everything about your computer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 106.62,
+      "end": 108.62,
+      "text": " And it also tells you that this is 64-bit"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 108.62,
+      "end": 109.62,
+      "text": " And this is 32-bit"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 109.62,
+      "end": 112.62,
+      "text": " So here system type is showing x64-based PC"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 112.66000000000001,
+      "end": 115.66000000000001,
+      "text": " So this is showing 64-bit"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 115.66000000000001,
+      "end": 118.66000000000001,
+      "text": " So I will download 64-bit Node.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 118.66000000000001,
+      "end": 120.66000000000001,
+      "text": " It will look very small"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 120.66000000000001,
+      "end": 122.66000000000001,
+      "text": " But it is very important"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 122.66000000000001,
+      "end": 124.66000000000001,
+      "text": " After this run the installer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 124.66000000000001,
+      "end": 126.66000000000001,
+      "text": " If you have installed it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 126.66000000000001,
+      "end": 128.66,
+      "text": " I have already installed it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 128.66,
+      "end": 130.66,
+      "text": " You can also change it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 130.66,
+      "end": 132.66,
+      "text": " You can click on next and it will be updated"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 132.66,
+      "end": 134.66,
+      "text": " So install the updated version"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 134.66,
+      "end": 136.66,
+      "text": " Because I am also in the updated version"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 136.66,
+      "end": 138.66,
+      "text": " Now you can go to terminal"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 138.66,
+      "end": 141.66,
+      "text": " Or you can also remove terminal from here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 141.7,
+      "end": 144.7,
+      "text": " You can also click on shift and open with code"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 144.7,
+      "end": 147.7,
+      "text": " You can also remove terminal from here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 147.7,
+      "end": 149.7,
+      "text": " And you can write here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 149.7,
+      "end": 151.7,
+      "text": " Node minus minus version"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 151.7,
+      "end": 153.7,
+      "text": " And see 20.10 is coming"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 153.7,
+      "end": 156.7,
+      "text": " If you write NPM minus minus version"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 156.7,
+      "end": 158.7,
+      "text": " NPM version is coming"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 158.7,
+      "end": 160.7,
+      "text": " In the coming time, these versions will change"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 160.7,
+      "end": 162.7,
+      "text": " Versions change very fast"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 162.7,
+      "end": 163.7,
+      "text": " No problem"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 163.7,
+      "end": 166.7,
+      "text": " The concept I am going to tell you in this video"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 166.7,
+      "end": 168.7,
+      "text": " There is a good chance that it will not change in the near future"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 168.7,
+      "end": 170.7,
+      "text": " So listen very carefully"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 170.73999999999998,
+      "end": 173.73999999999998,
+      "text": " Whenever we make a back-end project"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 173.73999999999998,
+      "end": 175.73999999999998,
+      "text": " We use Node.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 175.73999999999998,
+      "end": 177.73999999999998,
+      "text": " Suppose I make a file here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 177.73999999999998,
+      "end": 179.73999999999998,
+      "text": " server.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 179.73999999999998,
+      "end": 181.73999999999998,
+      "text": " And here I write console.log"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 181.73999999999998,
+      "end": 183.73999999999998,
+      "text": " Hey hello world"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 183.73999999999998,
+      "end": 185.73999999999998,
+      "text": " And after doing this"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 185.73999999999998,
+      "end": 187.73999999999998,
+      "text": " I run it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 187.73999999999998,
+      "end": 189.73999999999998,
+      "text": " Or I simply write here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 189.73999999999998,
+      "end": 191.73999999999998,
+      "text": " Node server.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 191.73999999999998,
+      "end": 193.73999999999998,
+      "text": " And I will press S and then press tab"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 193.73999999999998,
+      "end": 195.73999999999998,
+      "text": " It will complete automatically"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 195.73999999999998,
+      "end": 197.73999999999998,
+      "text": " After entering"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 197.73999999999998,
+      "end": 199.73999999999998,
+      "text": " Now see here hello world is coming"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 199.78,
+      "end": 201.78,
+      "text": " And now I will run a JS file in my computer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 201.78,
+      "end": 203.78,
+      "text": " Now what is the difference here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 203.78,
+      "end": 205.78,
+      "text": " Earlier we used to do HTML CSS with JavaScript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 205.78,
+      "end": 207.78,
+      "text": " And there we used script tag"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 207.78,
+      "end": 209.78,
+      "text": " And used JavaScript in the browser"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 209.78,
+      "end": 211.78,
+      "text": " Things have changed here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 211.78,
+      "end": 213.78,
+      "text": " We are using JavaScript in the back-end"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 213.78,
+      "end": 217.78,
+      "text": " That's why here we are running server.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 217.78,
+      "end": 219.78,
+      "text": " In the computer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 219.78,
+      "end": 222.78,
+      "text": " Now you understand how the backend works"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 222.78,
+      "end": 225.78,
+      "text": " Your backend server will not be visible to your clients"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 225.78,
+      "end": 227.78,
+      "text": " This is the code that your clients will not see"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 227.82,
+      "end": 230.82,
+      "text": " And this is the code where I will connect from the database"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 230.82,
+      "end": 232.82,
+      "text": " I will do password authentication"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 232.82,
+      "end": 234.82,
+      "text": " And along with that"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 234.82,
+      "end": 236.82,
+      "text": " I will do some things"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 236.82,
+      "end": 238.82,
+      "text": " Which I want to integrate like business logic"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 238.82,
+      "end": 240.82,
+      "text": " In my application"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 240.82,
+      "end": 242.82,
+      "text": " For example"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 242.82,
+      "end": 244.82,
+      "text": " Suppose the code of this website is written in Node.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 244.82,
+      "end": 246.82,
+      "text": " What will happen when I click on LTS"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 246.82,
+      "end": 248.82,
+      "text": " The server will request that the user clicked on LTS"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 248.82,
+      "end": 250.82,
+      "text": " And"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 250.82,
+      "end": 252.82,
+      "text": " We can do this through fetch API"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 252.82,
+      "end": 254.82,
+      "text": " We can say that click is equal to LTS"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 254.82,
+      "end": 256.82,
+      "text": " Endpoint is equal to slash LTS"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 256.82,
+      "end": 258.82,
+      "text": " Now what will the server do"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 258.82,
+      "end": 260.82,
+      "text": " And send it to the server"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 260.82,
+      "end": 262.82,
+      "text": " That's the logic of the server"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 262.82,
+      "end": 264.82,
+      "text": " So I just want to tell you"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 264.82,
+      "end": 266.82,
+      "text": " That whatever code you are writing here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 266.82,
+      "end": 268.82,
+      "text": " Your client will not be visible"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 268.82,
+      "end": 270.82,
+      "text": " Now this is a very good way"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 270.82,
+      "end": 272.82,
+      "text": " To run the file through Node"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 272.82,
+      "end": 274.82,
+      "text": " But whenever we talk about a backend"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 274.82,
+      "end": 276.82,
+      "text": " A code that we want to maintain"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 276.82,
+      "end": 280.82,
+      "text": " A code with which we want to work in the long term"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 280.82,
+      "end": 282.82,
+      "text": " We initialize it as an NPM project"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 282.82,
+      "end": 284.82,
+      "text": " And for that we write"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 284.82,
+      "end": 286.82,
+      "text": " NPM init"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 286.82,
+      "end": 288.82,
+      "text": " And we will write only NPM init"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 288.82,
+      "end": 290.82,
+      "text": " And if it will enter"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 290.82,
+      "end": 292.82,
+      "text": " It will ask me a question"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 292.82,
+      "end": 294.82,
+      "text": " It will ask me to tell me the name of the project"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 294.82,
+      "end": 296.82,
+      "text": " Suppose I am making a spotify clone"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 296.82,
+      "end": 298.82,
+      "text": " Let's assume I am making a spotify clone"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 298.82,
+      "end": 300.82,
+      "text": " I will say spotify"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 300.82,
+      "end": 302.82,
+      "text": " I will want to make it 1.0.0"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 302.82,
+      "end": 306.82,
+      "text": " This is a spotify clone"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 306.82,
+      "end": 308.82,
+      "text": " For my app"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 308.82,
+      "end": 310.82,
+      "text": " I will write here and enter"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 310.82,
+      "end": 312.82,
+      "text": " Entry point is server.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 312.82,
+      "end": 314.82,
+      "text": " I will skip the test command"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 314.82,
+      "end": 316.82,
+      "text": " I will skip git repository"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 316.82,
+      "end": 318.82,
+      "text": " What are the keywords"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 318.82,
+      "end": 320.82,
+      "text": " Maybe spotify"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 320.82,
+      "end": 322.82,
+      "text": " Music"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 322.82,
+      "end": 324.82,
+      "text": " Who is the author? Harry"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 324.82,
+      "end": 326.82,
+      "text": " What is the license? I will leave blank"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 326.82,
+      "end": 328.82,
+      "text": " All this information is fine"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 328.82,
+      "end": 330.82,
+      "text": " You can see it once"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 330.82,
+      "end": 332.82,
+      "text": " And what will happen?"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 332.82,
+      "end": 334.82,
+      "text": " A package.json will be made"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 334.82,
+      "end": 336.82,
+      "text": " Now what happens is"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 336.82,
+      "end": 338.82,
+      "text": " We get the benefit of this"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 338.82,
+      "end": 340.82,
+      "text": " That we have this folder as an NPM project"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 340.82,
+      "end": 342.82,
+      "text": " What will we do with this NPM project?"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 342.82,
+      "end": 344.82,
+      "text": " We can install some packages"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 344.82,
+      "end": 346.82,
+      "text": " We have initialized it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 346.82,
+      "end": 348.82,
+      "text": " As a single entity"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 348.82,
+      "end": 350.82,
+      "text": " Now I will tell you what it means"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 350.82,
+      "end": 352.82,
+      "text": " Don't get confused"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 352.82,
+      "end": 354.82,
+      "text": " Now I can say"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 354.82,
+      "end": 356.82,
+      "text": " NPM install"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 356.82,
+      "end": 358.82,
+      "text": " I can install anything"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 358.82,
+      "end": 360.82,
+      "text": " For example I can install a package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 360.82,
+      "end": 362.82,
+      "text": " Which name is"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 362.82,
+      "end": 364.82,
+      "text": " I google it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 364.82,
+      "end": 366.82,
+      "text": " NPM package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 366.82,
+      "end": 368.82,
+      "text": " For time"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 368.82,
+      "end": 370.82,
+      "text": " For example"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 370.82,
+      "end": 372.82,
+      "text": " It is a package named date and time"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 372.82,
+      "end": 374.82,
+      "text": " I want to install it in time.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 374.82,
+      "end": 376.82,
+      "text": " Or I want to install date and time"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 376.82,
+      "end": 378.82,
+      "text": " Or"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 378.82,
+      "end": 380.82,
+      "text": " I want to install a package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 380.82,
+      "end": 382.82,
+      "text": " I will write"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 382.82,
+      "end": 384.82,
+      "text": " Slugify"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 384.82,
+      "end": 386.82,
+      "text": " It is a package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 386.82,
+      "end": 388.82,
+      "text": " Which tells you about slugs"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 388.82,
+      "end": 390.82,
+      "text": " So what I will do"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 390.82,
+      "end": 392.82,
+      "text": " I will write NPM install"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 392.82,
+      "end": 394.82,
+      "text": " And NPM I"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 394.82,
+      "end": 396.82,
+      "text": " NPM I is a shortcut"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 396.82,
+      "end": 398.82,
+      "text": " So I will write NPM install slugify"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 398.82,
+      "end": 400.82,
+      "text": " I will type slugify"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 400.82,
+      "end": 402.82,
+      "text": " And you can see a folder will be made"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 402.82,
+      "end": 404.82,
+      "text": " With the name node.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 404.82,
+      "end": 406.82,
+      "text": " Node.modules folder"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 406.82,
+      "end": 408.82,
+      "text": " Will hold all my packages"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 408.82,
+      "end": 410.82,
+      "text": " Sometimes packages are more"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 410.82,
+      "end": 412.82,
+      "text": " Dependent"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 412.82,
+      "end": 414.82,
+      "text": " So I hope you understood"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 414.82,
+      "end": 416.82,
+      "text": " We installed NPM"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 416.82,
+      "end": 418.82,
+      "text": " So that we can manage"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 418.82,
+      "end": 420.82,
+      "text": " Packages"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 420.82,
+      "end": 422.82,
+      "text": " All the code written by"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 422.82,
+      "end": 424.82,
+      "text": " Another entity"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 424.82,
+      "end": 426.82,
+      "text": " And we can use it in this app"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 426.82,
+      "end": 428.82,
+      "text": " What is node.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 428.82,
+      "end": 430.82,
+      "text": " Node.js is basically"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 430.82,
+      "end": 432.82,
+      "text": " JavaScript v8 engine"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 432.82,
+      "end": 434.82,
+      "text": " Chrome v8 engine"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 434.82,
+      "end": 436.82,
+      "text": " Which was available on google chrome"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 436.82,
+      "end": 438.82,
+      "text": " Which was available in browsers"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 438.82,
+      "end": 440.82,
+      "text": " We took it and put it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 440.82,
+      "end": 442.82,
+      "text": " In C++ program"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 442.82,
+      "end": 444.82,
+      "text": " Randal"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 444.82,
+      "end": 446.82,
+      "text": " And we basically"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 446.82,
+      "end": 448.82,
+      "text": " Made it so that"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 448.82,
+      "end": 450.82,
+      "text": " We can use browser"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 450.82,
+      "end": 452.82,
+      "text": " To process javascript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 452.82,
+      "end": 454.82,
+      "text": " And we have the power to process it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 454.82,
+      "end": 456.82,
+      "text": " We can use it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 456.82,
+      "end": 458.82,
+      "text": " To write"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 458.82,
+      "end": 460.82,
+      "text": " Backend programs"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 460.82,
+      "end": 462.82,
+      "text": " And write stand alone programs"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 462.82,
+      "end": 464.82,
+      "text": " In JS"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 464.82,
+      "end": 466.82,
+      "text": " So when JS became so popular"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 466.82,
+      "end": 468.82,
+      "text": " People said why JavaScript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 468.82,
+      "end": 470.82,
+      "text": " Is used only for these things"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 470.82,
+      "end": 472.82,
+      "text": " Why JavaScript is used for the web"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 472.82,
+      "end": 474.82,
+      "text": " When JavaScript can actually be used"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 474.82,
+      "end": 476.82,
+      "text": " For even more functions"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 476.82,
+      "end": 478.82,
+      "text": " For example"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 478.82,
+      "end": 480.82,
+      "text": " We can use JavaScript to list folders"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 480.82,
+      "end": 482.82,
+      "text": " We can use it to list files"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 482.82,
+      "end": 484.82,
+      "text": " We can use it to copy files"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 484.82,
+      "end": 486.82,
+      "text": " We can do many things in a server"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 486.82,
+      "end": 488.82,
+      "text": " So when we want to use JavaScript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 488.82,
+      "end": 490.82,
+      "text": " In a backend language"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 490.82,
+      "end": 492.82,
+      "text": " In a server"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 492.82,
+      "end": 494.82,
+      "text": " We will use node.js and NPM"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 494.82,
+      "end": 496.82,
+      "text": " Why we will use NPM"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 496.82,
+      "end": 498.82,
+      "text": " Whenever we have made a node.js package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 498.82,
+      "end": 500.82,
+      "text": " Then we will install NPM"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 500.82,
+      "end": 502.82,
+      "text": " And some packages"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 502.82,
+      "end": 504.82,
+      "text": " In node modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 504.82,
+      "end": 506.82,
+      "text": " And when we want to do this"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 506.82,
+      "end": 508.82,
+      "text": " We will be able to do it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 508.82,
+      "end": 510.82,
+      "text": " So we have installed node modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 510.82,
+      "end": 512.8199999999999,
+      "text": " In our computer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 512.8199999999999,
+      "end": 514.8199999999999,
+      "text": " In this project"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 514.8199999999999,
+      "end": 516.8199999999999,
+      "text": " In our NPM project"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 516.8199999999999,
+      "end": 518.8199999999999,
+      "text": " We will get node modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 518.8199999999999,
+      "end": 520.8199999999999,
+      "text": " And its information will go to package.json"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 520.8199999999999,
+      "end": 522.8199999999999,
+      "text": " So if you double click on package.json"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 522.8199999999999,
+      "end": 524.8199999999999,
+      "text": " You will see"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 524.8199999999999,
+      "end": 526.8199999999999,
+      "text": " What are the dependencies"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 526.8199999999999,
+      "end": 528.8199999999999,
+      "text": " Dependencies are slugify"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 528.8199999999999,
+      "end": 530.8199999999999,
+      "text": " So suppose someone deleted node modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 530.8199999999999,
+      "end": 532.8199999999999,
+      "text": " Now what happens when I push"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 532.8199999999999,
+      "end": 534.8199999999999,
+      "text": " This code to someone"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 534.8199999999999,
+      "end": 536.8199999999999,
+      "text": " Then I won't give node modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 536.82,
+      "end": 538.82,
+      "text": " I will call it delete"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 538.82,
+      "end": 540.82,
+      "text": " I have deleted it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 540.82,
+      "end": 542.82,
+      "text": " And you can see"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 542.82,
+      "end": 544.82,
+      "text": " Node modules have gone"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 544.82,
+      "end": 546.82,
+      "text": " I can recreate node modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 546.82,
+      "end": 548.82,
+      "text": " With NPM install"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 548.82,
+      "end": 550.82,
+      "text": " Just NPM install"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 550.82,
+      "end": 552.82,
+      "text": " So what will it do"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 552.82,
+      "end": 554.82,
+      "text": " It will go to package.json"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 554.82,
+      "end": 556.82,
+      "text": " And will see what packages it has"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 556.82,
+      "end": 558.82,
+      "text": " So node modules have many codes"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 558.82,
+      "end": 560.82,
+      "text": " In complex projects"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 560.82,
+      "end": 562.82,
+      "text": " Node modules are very big"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 562.82,
+      "end": 564.82,
+      "text": " Node modules can be used as memes"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 564.82,
+      "end": 566.82,
+      "text": " Let me show you some"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 566.82,
+      "end": 568.82,
+      "text": " Because it has so many codes"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 568.82,
+      "end": 570.82,
+      "text": " That it has many files"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 570.82,
+      "end": 572.82,
+      "text": " If I show you memes of node modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 572.82,
+      "end": 574.82,
+      "text": " Heavyest object in the universe"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 574.82,
+      "end": 576.82,
+      "text": " Neuron, neutron star"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 576.82,
+      "end": 578.82,
+      "text": " Black hole node modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 578.82,
+      "end": 580.82,
+      "text": " Node modules have gone"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 580.82,
+      "end": 582.82,
+      "text": " So here are many things"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 582.82,
+      "end": 584.82,
+      "text": " Which you can see on the net"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 584.82,
+      "end": 586.82,
+      "text": " Actually you should learn from memes"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 586.82,
+      "end": 588.82,
+      "text": " I like memes coding"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 588.82,
+      "end": 590.82,
+      "text": " So in total"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 590.82,
+      "end": 592.82,
+      "text": " You can use"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 592.82,
+      "end": 594.82,
+      "text": " Node.js to"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 594.82,
+      "end": 596.82,
+      "text": " Backend JavaScript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 596.82,
+      "end": 598.82,
+      "text": " How did you like it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 598.82,
+      "end": 600.82,
+      "text": " Please tell me in the comment section"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 600.82,
+      "end": 602.82,
+      "text": " If you have not understood it yet"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 602.82,
+      "end": 604.82,
+      "text": " I won't go to complex"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 604.82,
+      "end": 606.82,
+      "text": " And you can use it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 606.82,
+      "end": 608.82,
+      "text": " I will copy this code"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 608.82,
+      "end": 610.82,
+      "text": " And will come back to server.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 610.82,
+      "end": 612.82,
+      "text": " And slugify is equal to"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 612.82,
+      "end": 614.82,
+      "text": " Require slugify"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 614.82,
+      "end": 616.82,
+      "text": " I am using slugify as package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 616.82,
+      "end": 618.82,
+      "text": " Then I will write"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 618.82,
+      "end": 620.82,
+      "text": " slugify some string"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 620.82,
+      "end": 622.82,
+      "text": " If you prefer something other than"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 622.82,
+      "end": 624.82,
+      "text": " Dash as separator"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 624.82,
+      "end": 626.82,
+      "text": " You can do it by underscoring"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 626.82,
+      "end": 628.82,
+      "text": " So what does slugify do"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 628.82,
+      "end": 630.82,
+      "text": " It converts a string into a slug"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 630.82,
+      "end": 632.82,
+      "text": " Let's take it as a variable"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 632.82,
+      "end": 634.82,
+      "text": " Let a be equal to"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 634.82,
+      "end": 636.82,
+      "text": " And I will make console.log a"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 636.82,
+      "end": 638.82,
+      "text": " And here I will make b equal to"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 638.82,
+      "end": 640.82,
+      "text": " const b equal to"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 640.82,
+      "end": 642.82,
+      "text": " So slugify is a package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 642.82,
+      "end": 644.82,
+      "text": " Which makes a string as a slug"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 644.82,
+      "end": 646.82,
+      "text": " If you don't know slug"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 646.82,
+      "end": 648.82,
+      "text": " Then this slug is in url"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 648.82,
+      "end": 650.82,
+      "text": " So what will it do"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 650.82,
+      "end": 652.82,
+      "text": " It will remove spaces"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 652.82,
+      "end": 654.82,
+      "text": " It will remove characters which are not allowed in url"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 654.82,
+      "end": 656.82,
+      "text": " So I will run it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 656.82,
+      "end": 658.82,
+      "text": " It has called some-string"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 658.82,
+      "end": 660.82,
+      "text": " If you want to underscore it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 660.82,
+      "end": 662.82,
+      "text": " Then you can do it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 662.82,
+      "end": 664.82,
+      "text": " If I put some special characters"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 664.82,
+      "end": 666.82,
+      "text": " Then it is not allowed in url"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 666.82,
+      "end": 668.82,
+      "text": " So what will it do"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 668.82,
+      "end": 670.82,
+      "text": " It made it like this"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 670.82,
+      "end": 672.82,
+      "text": " Such that it is a valid slug"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 672.82,
+      "end": 674.82,
+      "text": " Whenever we make blog"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 674.82,
+      "end": 676.82,
+      "text": " Then we use packages like this"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 676.82,
+      "end": 678.82,
+      "text": " So we didn't have to write this code"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 678.82,
+      "end": 680.82,
+      "text": " This is a logic written in slugify"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 680.82,
+      "end": 682.82,
+      "text": " In fact if you go to its files"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 682.82,
+      "end": 684.82,
+      "text": " You will see this logic"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 684.82,
+      "end": 686.82,
+      "text": " But we didn't have to write this logic"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 686.82,
+      "end": 688.82,
+      "text": " Because in slugify package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 688.82,
+      "end": 690.82,
+      "text": " Someone has already made a function"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 690.82,
+      "end": 692.82,
+      "text": " And given us to use slugify"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 692.82,
+      "end": 694.82,
+      "text": " So we used this package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 694.82,
+      "end": 696.82,
+      "text": " And our work is done"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 696.82,
+      "end": 698.82,
+      "text": " So I hope you know what is note"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 698.82,
+      "end": 700.82,
+      "text": " I hope you know what is npm"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 700.82,
+      "end": 702.82,
+      "text": " Note package manager"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 702.82,
+      "end": 704.82,
+      "text": " Through which you can use note modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 704.82,
+      "end": 706.82,
+      "text": " And install your packages"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 706.82,
+      "end": 708.82,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 708.82,
+      "end": 710.82,
+      "text": " One thing is done"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 710.82,
+      "end": 712.82,
+      "text": " And another thing is"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 712.82,
+      "end": 714.82,
+      "text": " You are not writing JavaScript on front end"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 714.82,
+      "end": 716.82,
+      "text": " Remember there is no need of script tag"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 716.82,
+      "end": 718.82,
+      "text": " This is standalone JavaScript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 718.82,
+      "end": 720.82,
+      "text": " Which we will run on our computer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 720.82,
+      "end": 722.82,
+      "text": " And in the coming time we will run on our server"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 722.82,
+      "end": 724.82,
+      "text": " So I want to introduce you to a resource"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 724.82,
+      "end": 726.82,
+      "text": " And that is"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 726.82,
+      "end": 728.82,
+      "text": " Nodejs.org"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 728.82,
+      "end": 730.82,
+      "text": " Tutorials"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 730.82,
+      "end": 732.82,
+      "text": " Nodejs.org"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 732.82,
+      "end": 734.82,
+      "text": " So note.js has given us"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 734.82,
+      "end": 736.82,
+      "text": " A lot of good tutorials"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 736.82,
+      "end": 738.82,
+      "text": " And here is an example"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 738.82,
+      "end": 740.82,
+      "text": " When you copy a node application"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 740.82,
+      "end": 742.82,
+      "text": " And I will do one thing"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 742.82,
+      "end": 744.82,
+      "text": " I will let this file"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 744.82,
+      "end": 746.82,
+      "text": " To be a function"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 746.82,
+      "end": 748.82,
+      "text": " Server.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 748.82,
+      "end": 750.82,
+      "text": " I will make another one"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 750.82,
+      "end": 752.82,
+      "text": " And I will make it myserver.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 752.82,
+      "end": 754.82,
+      "text": " So if I write"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 754.82,
+      "end": 756.82,
+      "text": " Node myserver.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 756.82,
+      "end": 758.82,
+      "text": " So a server is running"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 758.82,
+      "end": 760.82,
+      "text": " And if I open this server"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 760.82,
+      "end": 762.82,
+      "text": " And click on it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 762.82,
+      "end": 764.82,
+      "text": " Hello world is showing"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 764.82,
+      "end": 766.82,
+      "text": " Now how it works"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 766.82,
+      "end": 768.82,
+      "text": " It works like this"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 768.82,
+      "end": 770.82,
+      "text": " Here is a code written"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 770.82,
+      "end": 772.82,
+      "text": " We imported node.http"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 772.82,
+      "end": 774.82,
+      "text": " We said hostname is this"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 774.82,
+      "end": 776.82,
+      "text": " Server is equal to"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 776.82,
+      "end": 778.82,
+      "text": " http.createServer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 778.82,
+      "end": 780.82,
+      "text": " Who made this method"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 780.82,
+      "end": 782.82,
+      "text": " I don't know"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 782.82,
+      "end": 784.82,
+      "text": " I just came to use"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 784.82,
+      "end": 786.82,
+      "text": " So I can use it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 786.82,
+      "end": 788.82,
+      "text": " That's why I imported package"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 788.82,
+      "end": 790.82,
+      "text": " Like when you use computer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 790.82,
+      "end": 792.82,
+      "text": " You know what is happening inside"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 792.82,
+      "end": 794.82,
+      "text": " Don't tell most of the people"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 794.82,
+      "end": 796.82,
+      "text": " Don't write comments"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 796.82,
+      "end": 798.82,
+      "text": " Most people don't know what is happening inside"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 798.82,
+      "end": 800.82,
+      "text": " How the display is working"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 800.82,
+      "end": 802.82,
+      "text": " How the circuits are working"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 802.82,
+      "end": 804.82,
+      "text": " Most people don't know"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 804.82,
+      "end": 806.82,
+      "text": " Similarly here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 806.82,
+      "end": 808.82,
+      "text": " We don't know what is happening inside"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 808.82,
+      "end": 810.82,
+      "text": " We don't know how the createServer is working"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 810.82,
+      "end": 812.82,
+      "text": " We just know that createServer"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 812.82,
+      "end": 814.82,
+      "text": " Will give us a function"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 814.82,
+      "end": 816.82,
+      "text": " Will give a request,response"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 816.82,
+      "end": 818.82,
+      "text": " Will give address.status code"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 818.82,
+      "end": 820.82,
+      "text": " Will set header"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 820.82,
+      "end": 822.82,
+      "text": " Will give what content we want to put"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 822.82,
+      "end": 824.82,
+      "text": " And finally we can close it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 824.82,
+      "end": 826.82,
+      "text": " And start server"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 826.82,
+      "end": 828.82,
+      "text": " Server is listening on port 3000"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 828.82,
+      "end": 830.82,
+      "text": " And hostname is this"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 830.82,
+      "end": 832.82,
+      "text": " It is running on localhost"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 832.82,
+      "end": 834.82,
+      "text": " And it is writing on console for our information"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 834.82,
+      "end": 836.82,
+      "text": " And when we go to this website"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 836.82,
+      "end": 838.82,
+      "text": " We are getting this server"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 838.82,
+      "end": 840.82,
+      "text": " So we can serve files"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 840.82,
+      "end": 842.82,
+      "text": " There can be many things"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 842.82,
+      "end": 844.82,
+      "text": " In fact there is a package called express"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 844.82,
+      "end": 846.82,
+      "text": " You can install it by using"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 846.82,
+      "end": 848.82,
+      "text": " NPM install express"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 848.82,
+      "end": 850.82,
+      "text": " If you write"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 850.82,
+      "end": 852.82,
+      "text": " Node.js express"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 852.82,
+      "end": 854.82,
+      "text": " So when you"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 854.82,
+      "end": 856.82,
+      "text": " Do NPM install express"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 856.82,
+      "end": 858.82,
+      "text": " Like this"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 858.82,
+      "end": 860.82,
+      "text": " I will do ctrl c"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 860.82,
+      "end": 862.82,
+      "text": " Press minus minus save"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 862.82,
+      "end": 864.82,
+      "text": " And as soon as you do NPM install express"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 864.82,
+      "end": 866.82,
+      "text": " You can see that express is installed"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 866.82,
+      "end": 868.82,
+      "text": " And see what is installed"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 868.82,
+      "end": 870.82,
+      "text": " Express actually needs many things"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 870.82,
+      "end": 872.82,
+      "text": " That's why express"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 872.82,
+      "end": 874.82,
+      "text": " Has installed all dependencies"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 874.82,
+      "end": 876.82,
+      "text": " If you see package.json"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 876.82,
+      "end": 878.82,
+      "text": " You can see that express has come"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 878.82,
+      "end": 880.82,
+      "text": " In dependencies"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 880.82,
+      "end": 882.82,
+      "text": " And express has come here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 882.82,
+      "end": 884.82,
+      "text": " So if I delete node modules"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 884.82,
+      "end": 886.82,
+      "text": " And write NPM install"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 886.82,
+      "end": 888.82,
+      "text": " I can write"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 888.82,
+      "end": 890.82,
+      "text": " NPM install"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 890.82,
+      "end": 892.82,
+      "text": " And as soon as I write"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 892.82,
+      "end": 894.82,
+      "text": " NPM I"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 894.82,
+      "end": 896.82,
+      "text": " It is writing folder access denied"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 896.82,
+      "end": 898.82,
+      "text": " Wait a minute"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 898.82,
+      "end": 900.82,
+      "text": " I will give it access"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 900.82,
+      "end": 902.82,
+      "text": " And I will write only NPM I"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 902.82,
+      "end": 904.82,
+      "text": " And it will become folder"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 904.82,
+      "end": 906.82,
+      "text": " And all the packages will come"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 906.82,
+      "end": 908.82,
+      "text": " That express and slugify need"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 908.82,
+      "end": 910.82,
+      "text": " So this is how"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 910.82,
+      "end": 912.82,
+      "text": " Basic Node.js project is set up"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 912.82,
+      "end": 914.82,
+      "text": " I don't want to go into"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 914.82,
+      "end": 916.82,
+      "text": " Details in this video"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 916.82,
+      "end": 918.82,
+      "text": " Because we will do all this in the coming videos"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 918.82,
+      "end": 920.82,
+      "text": " But express is used"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 920.82,
+      "end": 922.82,
+      "text": " Majorly"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 922.82,
+      "end": 924.82,
+      "text": " To make back end applications"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 924.82,
+      "end": 926.82,
+      "text": " In the coming time"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 926.82,
+      "end": 928.82,
+      "text": " React, next.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 928.82,
+      "end": 930.82,
+      "text": " Then you will know that"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 930.82,
+      "end": 932.82,
+      "text": " React, next.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 932.82,
+      "end": 934.82,
+      "text": " In frameworks"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 934.82,
+      "end": 936.82,
+      "text": " You can take back end"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 936.82,
+      "end": 938.82,
+      "text": " Like you can use Django back end"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 938.82,
+      "end": 940.82,
+      "text": " With React"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 940.82,
+      "end": 942.82,
+      "text": " So you will learn"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 942.82,
+      "end": 944.82,
+      "text": " Express and next.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 944.82,
+      "end": 946.82,
+      "text": " And make it easy for you"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 946.82,
+      "end": 948.82,
+      "text": " Because back end of JavaScript"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 948.82,
+      "end": 950.82,
+      "text": " Let me tell you"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 950.82,
+      "end": 952.82,
+      "text": " The code you will write in next.js"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 952.82,
+      "end": 954.82,
+      "text": " Will be very similar"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 954.82,
+      "end": 956.82,
+      "text": " Many things will be same"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 956.82,
+      "end": 958.82,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 958.82,
+      "end": 960.82,
+      "text": " And I will give you source code"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 960.82,
+      "end": 962.82,
+      "text": " I didn't write much"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 962.82,
+      "end": 964.82,
+      "text": " But I will give you"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 964.82,
+      "end": 966.82,
+      "text": " As much as you need"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 966.82,
+      "end": 968.82,
+      "text": " To learn express"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 968.82,
+      "end": 970.82,
+      "text": " To make back end applications"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 970.82,
+      "end": 972.82,
+      "text": " And I won't go into details"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 972.82,
+      "end": 974.82,
+      "text": " Like this tutorial"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 974.82,
+      "end": 976.82,
+      "text": " This tutorial goes into details"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 976.82,
+      "end": 978.82,
+      "text": " And it tells you many things"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 978.82,
+      "end": 980.82,
+      "text": " We set header, status code"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 980.82,
+      "end": 982.82,
+      "text": " And what content we want to give"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 982.82,
+      "end": 984.82,
+      "text": " We set that"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 984.82,
+      "end": 986.82,
+      "text": " And that's it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 986.82,
+      "end": 988.82,
+      "text": " Many things are told here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 988.82,
+      "end": 990.82,
+      "text": " But you can read it"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 990.82,
+      "end": 992.82,
+      "text": " I will give you its link"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 992.82,
+      "end": 994.82,
+      "text": " I will put its link here"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 994.82,
+      "end": 996.82,
+      "text": " And I will write"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 996.82,
+      "end": 998.82,
+      "text": " Further reading"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 998.82,
+      "end": 1000.82,
+      "text": " But how is the course"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 1000.82,
+      "end": 1002.82,
+      "text": " Tell me in comment section"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 1002.82,
+      "end": 1004.82,
+      "text": " And with that"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 1004.82,
+      "end": 1006.82,
+      "text": " By accessing the playlist"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 1006.82,
+      "end": 1008.82,
+      "text": " And giving me a review"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 1008.82,
+      "end": 1010.82,
+      "text": " How was the course"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 1010.82,
+      "end": 1012.82,
+      "text": " If you give review"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 1012.82,
+      "end": 1014.82,
+      "text": " That's it for this video"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 1014.82,
+      "end": 1016.82,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "tut_num": "85",
+      "title": "Backend, Node.js & npm \uff5c Sigma Web Development Course",
+      "start": 1016.82,
+      "end": 1018.82,
+      "text": " And I will see you next time"
+    }
+  ],
+  "text": " We have seen HTML, CSS, JavaScript for the client side Now we will see how to use JavaScript in the backend And along with that I will tell you the basics of Node.js and NPM How a new project is set up, how to use Node.js and NPM You will know all these things Like this video and write JavaScript in the comment section below Let's go to the computer screen Let's roll the intro So guys this project 2 Spotify clone was video84 So I will rename it to video84 And now we will make a video85 folder And today's video is on Node.js And we will understand it very easily And there will be many new things I will tell you what are they So far we have learned front-end JavaScript Means we have used script tag Now I am going to tell you JavaScript We will use backend JavaScript Means JavaScript for the backend And for that we will install Node.js If you haven't installed Node.js Because I had done it in the beginning of this course So click on download I am on Windows so I will download Windows installer But remember one thing If you are in a 32-bit system And you have installed 64-bit And you have installed 32-bit in a 64-bit system It will be a problem So if you are in a 64-bit system You simply write about PC Here you write system information And when you write system information It tells you everything about your computer And it also tells you that this is 64-bit And this is 32-bit So here system type is showing x64-based PC So this is showing 64-bit So I will download 64-bit Node.js It will look very small But it is very important After this run the installer If you have installed it I have already installed it You can also change it You can click on next and it will be updated So install the updated version Because I am also in the updated version Now you can go to terminal Or you can also remove terminal from here You can also click on shift and open with code You can also remove terminal from here And you can write here Node minus minus version And see 20.10 is coming If you write NPM minus minus version NPM version is coming In the coming time, these versions will change Versions change very fast No problem The concept I am going to tell you in this video There is a good chance that it will not change in the near future So listen very carefully Whenever we make a back-end project We use Node.js Suppose I make a file here server.js And here I write console.log Hey hello world And after doing this I run it Or I simply write here Node server.js And I will press S and then press tab It will complete automatically After entering Now see here hello world is coming And now I will run a JS file in my computer Now what is the difference here Earlier we used to do HTML CSS with JavaScript And there we used script tag And used JavaScript in the browser Things have changed here We are using JavaScript in the back-end That's why here we are running server.js In the computer Now you understand how the backend works Your backend server will not be visible to your clients This is the code that your clients will not see And this is the code where I will connect from the database I will do password authentication And along with that I will do some things Which I want to integrate like business logic In my application For example Suppose the code of this website is written in Node.js What will happen when I click on LTS The server will request that the user clicked on LTS And We can do this through fetch API We can say that click is equal to LTS Endpoint is equal to slash LTS Now what will the server do And send it to the server That's the logic of the server So I just want to tell you That whatever code you are writing here Your client will not be visible Now this is a very good way To run the file through Node But whenever we talk about a backend A code that we want to maintain A code with which we want to work in the long term We initialize it as an NPM project And for that we write NPM init And we will write only NPM init And if it will enter It will ask me a question It will ask me to tell me the name of the project Suppose I am making a spotify clone Let's assume I am making a spotify clone I will say spotify I will want to make it 1.0.0 This is a spotify clone For my app I will write here and enter Entry point is server.js I will skip the test command I will skip git repository What are the keywords Maybe spotify Music Who is the author? Harry What is the license? I will leave blank All this information is fine You can see it once And what will happen? A package.json will be made Now what happens is We get the benefit of this That we have this folder as an NPM project What will we do with this NPM project? We can install some packages We have initialized it As a single entity Now I will tell you what it means Don't get confused Now I can say NPM install I can install anything For example I can install a package Which name is I google it NPM package For time For example It is a package named date and time I want to install it in time.js Or I want to install date and time Or I want to install a package I will write Slugify It is a package Which tells you about slugs So what I will do I will write NPM install And NPM I NPM I is a shortcut So I will write NPM install slugify I will type slugify And you can see a folder will be made With the name node.js Node.modules folder Will hold all my packages Sometimes packages are more Dependent So I hope you understood We installed NPM So that we can manage Packages All the code written by Another entity And we can use it in this app What is node.js Node.js is basically JavaScript v8 engine Chrome v8 engine Which was available on google chrome Which was available in browsers We took it and put it In C++ program Randal And we basically Made it so that We can use browser To process javascript And we have the power to process it We can use it To write Backend programs And write stand alone programs In JS So when JS became so popular People said why JavaScript Is used only for these things Why JavaScript is used for the web When JavaScript can actually be used For even more functions For example We can use JavaScript to list folders We can use it to list files We can use it to copy files We can do many things in a server So when we want to use JavaScript In a backend language In a server We will use node.js and NPM Why we will use NPM Whenever we have made a node.js package Then we will install NPM And some packages In node modules And when we want to do this We will be able to do it So we have installed node modules In our computer In this project In our NPM project We will get node modules And its information will go to package.json So if you double click on package.json You will see What are the dependencies Dependencies are slugify So suppose someone deleted node modules Now what happens when I push This code to someone Then I won't give node modules I will call it delete I have deleted it And you can see Node modules have gone I can recreate node modules With NPM install Just NPM install So what will it do It will go to package.json And will see what packages it has So node modules have many codes In complex projects Node modules are very big Node modules can be used as memes Let me show you some Because it has so many codes That it has many files If I show you memes of node modules Heavyest object in the universe Neuron, neutron star Black hole node modules Node modules have gone So here are many things Which you can see on the net Actually you should learn from memes I like memes coding So in total You can use Node.js to Backend JavaScript How did you like it Please tell me in the comment section If you have not understood it yet I won't go to complex And you can use it I will copy this code And will come back to server.js And slugify is equal to Require slugify I am using slugify as package Then I will write slugify some string If you prefer something other than Dash as separator You can do it by underscoring So what does slugify do It converts a string into a slug Let's take it as a variable Let a be equal to And I will make console.log a And here I will make b equal to const b equal to So slugify is a package Which makes a string as a slug If you don't know slug Then this slug is in url So what will it do It will remove spaces It will remove characters which are not allowed in url So I will run it It has called some-string If you want to underscore it Then you can do it If I put some special characters Then it is not allowed in url So what will it do It made it like this Such that it is a valid slug Whenever we make blog Then we use packages like this So we didn't have to write this code This is a logic written in slugify In fact if you go to its files You will see this logic But we didn't have to write this logic Because in slugify package Someone has already made a function And given us to use slugify So we used this package And our work is done So I hope you know what is note I hope you know what is npm Note package manager Through which you can use note modules And install your packages Ok One thing is done And another thing is You are not writing JavaScript on front end Remember there is no need of script tag This is standalone JavaScript Which we will run on our computer And in the coming time we will run on our server So I want to introduce you to a resource And that is Nodejs.org Tutorials Nodejs.org So note.js has given us A lot of good tutorials And here is an example When you copy a node application And I will do one thing I will let this file To be a function Server.js I will make another one And I will make it myserver.js So if I write Node myserver.js So a server is running And if I open this server And click on it Hello world is showing Now how it works It works like this Here is a code written We imported node.http We said hostname is this Server is equal to http.createServer Who made this method I don't know I just came to use So I can use it That's why I imported package Like when you use computer You know what is happening inside Don't tell most of the people Don't write comments Most people don't know what is happening inside How the display is working How the circuits are working Most people don't know Similarly here We don't know what is happening inside We don't know how the createServer is working We just know that createServer Will give us a function Will give a request,response Will give address.status code Will set header Will give what content we want to put And finally we can close it And start server Server is listening on port 3000 And hostname is this It is running on localhost And it is writing on console for our information And when we go to this website We are getting this server So we can serve files There can be many things In fact there is a package called express You can install it by using NPM install express If you write Node.js express So when you Do NPM install express Like this I will do ctrl c Press minus minus save And as soon as you do NPM install express You can see that express is installed And see what is installed Express actually needs many things That's why express Has installed all dependencies If you see package.json You can see that express has come In dependencies And express has come here So if I delete node modules And write NPM install I can write NPM install And as soon as I write NPM I It is writing folder access denied Wait a minute I will give it access And I will write only NPM I And it will become folder And all the packages will come That express and slugify need So this is how Basic Node.js project is set up I don't want to go into Details in this video Because we will do all this in the coming videos But express is used Majorly To make back end applications In the coming time React, next.js Then you will know that React, next.js In frameworks You can take back end Like you can use Django back end With React So you will learn Express and next.js And make it easy for you Because back end of JavaScript Let me tell you The code you will write in next.js Will be very similar Many things will be same I hope you understood And I will give you source code I didn't write much But I will give you As much as you need To learn express To make back end applications And I won't go into details Like this tutorial This tutorial goes into details And it tells you many things We set header, status code And what content we want to give We set that And that's it Many things are told here But you can read it I will give you its link I will put its link here And I will write Further reading But how is the course Tell me in comment section And with that By accessing the playlist And giving me a review How was the course If you give review That's it for this video Thank you so much for watching this video And I will see you next time"
+}

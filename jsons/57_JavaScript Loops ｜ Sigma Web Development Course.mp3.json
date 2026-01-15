@@ -1,0 +1,2721 @@
+{
+  "chunks": [
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.0,
+      "text": " Sometimes we have to do repetitions in JavaScript"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 3.0,
+      "end": 6.0,
+      "text": " For example, if I tell you to print numbers from 1 to 10"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 6.0,
+      "end": 8.0,
+      "text": " you can do it by doing console.log"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 8.0,
+      "end": 11.0,
+      "text": " But if I tell you from 1 to 1000 or 1 to 1 billion"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 11.0,
+      "end": 13.0,
+      "text": " then you might not be able to do it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 13.0,
+      "end": 16.0,
+      "text": " and for this we use loops in JavaScript"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 16.0,
+      "end": 19.0,
+      "text": " to automate repetitive tasks"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 19.0,
+      "end": 23.0,
+      "text": " how syntax is there, what is for loop, while loop, do while"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 23.0,
+      "end": 27.0,
+      "text": " along with this we will see for in and for off loop in this video"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 27.0,
+      "end": 31.0,
+      "text": " so do like this video and do write sigma patch op in the comment section"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 31.0,
+      "end": 33.0,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 33.0,
+      "end": 35.0,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 43.0,
+      "end": 47.0,
+      "text": " so as I told you if I tell you to print numbers from 1 to 10"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 47.0,
+      "end": 49.0,
+      "text": " then you can do it by using console.log"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 49.0,
+      "end": 52.0,
+      "text": " 1,2,3,4 all the way till 10"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 52.0,
+      "end": 55.0,
+      "text": " but if I tell you to print numbers from 1 to 1000"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 55.0,
+      "end": 57.0,
+      "text": " then you won't be able to do it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 57.0,
+      "end": 63.0,
+      "text": " so to explain this I will make a folder named 57"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 63.0,
+      "end": 65.0,
+      "text": " and I will open it in VS code"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 65.0,
+      "end": 67.0,
+      "text": " and I guess I have opened 56 too"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 67.0,
+      "end": 69.0,
+      "text": " I will close it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 69.0,
+      "end": 73.0,
+      "text": " and here I will quickly make a file named index.js"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 73.0,
+      "end": 76.0,
+      "text": " note that I am making JavaScript file here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 76.0,
+      "end": 78.0,
+      "text": " I am not making HTML file"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 82.0,
+      "text": " but I can put all the code in HTML in script tag"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 86.0,
+      "text": " as long as I am using those things which are available in DOM"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 86.0,
+      "end": 88.0,
+      "text": " but as we are learning loops"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 88.0,
+      "end": 91.0,
+      "text": " so I will quickly put console.log here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 95.0,
+      "text": " and write I am a tutorial on loops"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 97.0,
+      "text": " ok let me zoom in so that you can see"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 99.0,
+      "text": " and I will run it like this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 99.0,
+      "end": 100.0,
+      "text": " it will open in terminal"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 100.0,
+      "end": 104.0,
+      "text": " I can also make a tab of it which I personally prefer"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 104.0,
+      "end": 107.0,
+      "text": " and after this you can see I am a tutorial on loops"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 107.0,
+      "end": 109.0,
+      "text": " you can see it here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 109.0,
+      "end": 111.0,
+      "text": " now you see one thing here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 111.0,
+      "end": 114.0,
+      "text": " if I write let a is equal to 1"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 114.0,
+      "end": 117.0,
+      "text": " and here I write console.log a"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 117.0,
+      "end": 120.0,
+      "text": " then console.log a plus 1"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 122.0,
+      "text": " then console.log a plus 2"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 122.0,
+      "end": 125.0,
+      "text": " there is a limit till I can do this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 125.0,
+      "end": 127.0,
+      "text": " I will get tired as my program will get so big"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 131.0,
+      "text": " maybe my editor will get hanged if I write millions of lines"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 131.0,
+      "end": 133.0,
+      "text": " so I don't want my editor to get hanged"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 133.0,
+      "end": 136.0,
+      "text": " and JavaScript engine also doesn't want my editor to get hanged"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 139.0,
+      "text": " that's why JavaScript has loop construct"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 139.0,
+      "end": 149.0,
+      "text": " loop construct helps you in repeating your repetitive task"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 153.0,
+      "text": " we have 5 types of loops in JavaScript"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 157.0,
+      "text": " there is a for loop which is a normal for loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 160.0,
+      "text": " one is a foreign loop, one is a for-off loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 163.0,
+      "text": " and after this there is a while loop and one is a do-while loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 163.0,
+      "end": 165.0,
+      "text": " let's see how it works"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 165.0,
+      "end": 168.0,
+      "text": " first of all I will show you a basic for loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 168.0,
+      "end": 170.0,
+      "text": " if you want to do this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " I will run this and you will see 1,2,3"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 174.0,
+      "text": " but suppose I want to print up to 100"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 174.0,
+      "end": 176.0,
+      "text": " and I will show you after printing"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 176.0,
+      "end": 178.0,
+      "text": " if you manually do this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 178.0,
+      "end": 181.0,
+      "text": " 1,2,3,4,5,6 and write a plus 2, a plus 3, a plus 4, a plus 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " you will get tired"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 184.0,
+      "text": " and I don't want you to get tired"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 184.0,
+      "end": 186.0,
+      "text": " JavaScript also doesn't want you to get tired"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 188.0,
+      "text": " that's why we have loop construct"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 190.0,
+      "text": " so you say a is equal to 1"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 190.0,
+      "end": 192.0,
+      "text": " and after this you put a for loop here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " now you see as I have written for here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " you should notice that"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 199.0,
+      "text": " one is a for, one is a for-each, one is a for-in, one is a for-off"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 202.0,
+      "text": " so there is a for-each loop which we will see later"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " but now click on this for loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " which is our classical for loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " you can also go to this with arrow keys"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " I have written for here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " so you can navigate with arrow keys"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " if you don't want to take your hand on the mouse"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " just in case, hit enter"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 219.0,
+      "text": " now instead of index if you want to use any other variable name"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " do it but I let it be index"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 221.0,
+      "end": 223.0,
+      "text": " if you want to change it, then change it in 1,2,3,4 places"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " suppose I prefer I"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " or suppose I prefer only a"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " I put i"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " so it changed in every place"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 233.0,
+      "text": " now I will press tab like on my keyboard"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " I have pressed tab"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " oops, I will press tab on keyboard"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " as soon as I press tab on keyboard"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " here the name of the array will come"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " which array length and which array item"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " you want to access"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " but since I don't want to access the length of the array"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " nor am I dealing with the array"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " so I will put a number here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " which will be let us say 100"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 257.0,
+      "text": " and I will write console.log a plus i"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 259.0,
+      "text": " so i value will vary"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 259.0,
+      "end": 263.0,
+      "text": " all the way from 0 to 100"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 266.0,
+      "text": " so here I have ruined its closing"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 266.0,
+      "end": 268.0,
+      "text": " so you can see here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 270.0,
+      "text": " as soon as I run it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 272.0,
+      "text": " I can type this code manually"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 275.0,
+      "text": " it's not necessary that I bring this for loop of VS code"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " and hit enter with arrow keys"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 280.0,
+      "text": " I will toggle this thing to screencosmo"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 280.0,
+      "end": 282.0,
+      "text": " so I have done for"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 284.0,
+      "text": " I have made index i"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 284.0,
+      "end": 286.0,
+      "text": " then I have pressed tab"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 288.0,
+      "text": " and I will remove the name of array"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 290.0,
+      "text": " and put a number here"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 292.0,
+      "text": " so see how this loop works"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 294.0,
+      "text": " I will run it and show you"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 296.0,
+      "text": " so it has printed from 1 to 100"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 296.0,
+      "end": 298.0,
+      "text": " but how did I do it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 300.0,
+      "text": " first of all it runs this part of the code"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 300.0,
+      "end": 302.0,
+      "text": " only once when loop initializes"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 302.0,
+      "end": 304.0,
+      "text": " this is called initialization"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 306.0,
+      "text": " so let i is equal to 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " it will make i value 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 310.0,
+      "text": " then comes condition"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 312.0,
+      "text": " i is less than 100"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 312.0,
+      "end": 314.0,
+      "text": " if i is less than 100 then it will enter the loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 314.0,
+      "end": 316.0,
+      "text": " otherwise it won't"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 318.0,
+      "text": " because i is less than 100"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 318.0,
+      "end": 320.0,
+      "text": " so it will enter the loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 320.0,
+      "end": 324.0,
+      "text": " and here it will execute console.log a plus i"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 326.0,
+      "text": " which will do"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 328.0,
+      "text": " 1 plus 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 330.0,
+      "text": " i value was 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 330.0,
+      "end": 332.0,
+      "text": " 1 plus 0 which was 1"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 332.0,
+      "end": 334.0,
+      "text": " it will print it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 336.0,
+      "text": " a plus i value is 1"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 336.0,
+      "end": 338.0,
+      "text": " after that it will run this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 338.0,
+      "end": 340.0,
+      "text": " and it will take 1"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 340.0,
+      "end": 342.0,
+      "text": " it will take 1 plus 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 342.0,
+      "end": 344.0,
+      "text": " and after this what it do"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 344.0,
+      "end": 346.0,
+      "text": " it will check 1"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 346.0,
+      "end": 348.0,
+      "text": " and after that it will run"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 348.0,
+      "end": 350.0,
+      "text": " then it run this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 350.0,
+      "end": 352.0,
+      "text": " this will check"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 352.0,
+      "end": 354.0,
+      "text": " true will come"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 354.0,
+      "end": 356.0,
+      "text": " then it run this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 356.0,
+      "end": 358.0,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 358.0,
+      "end": 360.0,
+      "text": " it will check this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 360.0,
+      "end": 362.0,
+      "text": " and value of i will be updated"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 364.0,
+      "text": " and it will take value of 100"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " and 100 less than 100 is false"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 366.0,
+      "end": 372.0,
+      "text": " 100 less than 100 is false, 99 is less than 100, 100 is not less than 100"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 372.0,
+      "end": 375.0,
+      "text": " so this will be false and this loop will be exit"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 378.0,
+      "text": " and I have given this in notes very well"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 378.0,
+      "end": 381.0,
+      "text": " statement 1 will be executed only for the first time"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 385.0,
+      "text": " statement 2 is the condition of loop which will be checked and loop will continue"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 388.0,
+      "text": " and statement 3 will continue"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 388.0,
+      "end": 391.0,
+      "text": " so statement 1 will be executed at the initialization of the loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " then statement 2 will be checked"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " if statement 2 is true loop will be executed"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 398.0,
+      "text": " then statement 3 will continue"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 398.0,
+      "end": 400.0,
+      "text": " then statement 2 will be checked"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 400.0,
+      "end": 403.0,
+      "text": " then statement 3 will continue"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " then statement 3 will continue"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " and so on and so forth"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 411.0,
+      "text": " sometimes statement 2 cannot be a false"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " and we call it infinite loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 416.0,
+      "text": " and if you get trapped in infinite loop then your browser may get hanged"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 416.0,
+      "end": 422.0,
+      "text": " so never write a code by which you can convert loop into infinite loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 422.0,
+      "end": 427.0,
+      "text": " and the for loop gives you the keys of the object"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 430.0,
+      "text": " this is our basic for loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 430.0,
+      "end": 432.0,
+      "text": " suppose i have an object"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 432.0,
+      "end": 434.0,
+      "text": " let obj is equal to"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 434.0,
+      "end": 440.0,
+      "text": " let us say name harry"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 440.0,
+      "end": 445.0,
+      "text": " and let us say role programmer"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 449.0,
+      "text": " and let us say company"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 454.0,
+      "text": " and let us say code with harry"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 454.0,
+      "end": 460.0,
+      "text": " and let us say ai"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 460.0,
+      "end": 464.0,
+      "text": " now if i run for in loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 464.0,
+      "end": 466.0,
+      "text": " and as soon as i type enter"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 466.0,
+      "end": 468.0,
+      "text": " const key in object comes"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 468.0,
+      "end": 471.0,
+      "text": " i will keep key but i want to keep obj"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " and it will change from all the places"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 476.0,
+      "text": " as i wrote obj it changed from all the places"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 476.0,
+      "end": 480.0,
+      "text": " and after this i can write console.log"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 480.0,
+      "end": 486.0,
+      "text": " and this will be printed"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 486.0,
+      "end": 489.0,
+      "text": " now let us see what is this if statement doing"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 492.0,
+      "text": " i will remove it and tell you about a basic for loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 492.0,
+      "end": 495.0,
+      "text": " but we will also know what is has-own property"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 499.0,
+      "text": " so what it will do is it will give me all these keys one by one"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " and elements will be printed"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " so if i print both key and elements"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 507.0,
+      "text": " so here i will run it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 513.0,
+      "text": " so here i have key and value"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 518.0,
+      "text": " so if you want only keys of an object"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 518.0,
+      "end": 520.0,
+      "text": " you can use for loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 520.0,
+      "end": 522.0,
+      "text": " if i want to print only key i can do like this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 522.0,
+      "end": 526.0,
+      "text": " i will keep this loop simple"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 526.0,
+      "end": 530.0,
+      "text": " and now you can see here name role and company"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 530.0,
+      "end": 532.0,
+      "text": " name role and company"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 532.0,
+      "end": 534.0,
+      "text": " first key was this one then this one"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 534.0,
+      "end": 535.0,
+      "text": " and then this one"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " so these are all the keys"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 541.0,
+      "text": " for off loop it is used for iterable data structure"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 544.0,
+      "text": " like array or string"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 544.0,
+      "end": 546.0,
+      "text": " i will show you with string example"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 546.0,
+      "end": 548.0,
+      "text": " and when we will read array i will show you with array example"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 548.0,
+      "end": 550.0,
+      "text": " so i wrote iterator of"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 550.0,
+      "end": 553.0,
+      "text": " i wrote harry and console.log"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 557.0,
+      "text": " i wrote char and i am just calling it char or c"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 561.0,
+      "text": " so i will run it and all characters will come one by one"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " so what does for off loop do?"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " now you never remember this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " what is for in and for off"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 571.0,
+      "text": " so i will write for in and enter"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " here i can see key in object"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " so i can remember it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 578.0,
+      "text": " and if i write for off and enter"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 578.0,
+      "end": 581.0,
+      "text": " i know it is iterator so it is for array"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " so you can remember it like this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 586.0,
+      "text": " i will never ask you to do this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 586.0,
+      "end": 588.0,
+      "text": " if i didn't do it then how can i ask you to do it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 588.0,
+      "end": 590.0,
+      "text": " i forget it by myself"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 590.0,
+      "end": 592.0,
+      "text": " so how can i ask you to forget it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 592.0,
+      "end": 594.0,
+      "text": " so i will never do this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 594.0,
+      "end": 596.0,
+      "text": " i will not keep you in the dark"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 596.0,
+      "end": 598.0,
+      "text": " many people keep it in the dark"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 598.0,
+      "end": 600.0,
+      "text": " they make it look like they remember everything"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 600.0,
+      "end": 602.0,
+      "text": " i am not one of those people"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 602.0,
+      "end": 604.0,
+      "text": " so i want to tell you that"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 604.0,
+      "end": 606.0,
+      "text": " things are not remembered"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 606.0,
+      "end": 608.0,
+      "text": " now next loop is wild loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 608.0,
+      "end": 610.0,
+      "text": " and this loop is very important"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 610.0,
+      "end": 612.0,
+      "text": " because this loop is very old"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 612.0,
+      "end": 614.0,
+      "text": " and classical loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 614.0,
+      "end": 616.0,
+      "text": " and you will see it in many code bases"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 616.0,
+      "end": 618.0,
+      "text": " if you write wild condition like this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 618.0,
+      "end": 622.0,
+      "text": " suppose i write i is equal to 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 622.0,
+      "end": 626.0,
+      "text": " and i will comment out the for which i have written"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 626.0,
+      "end": 630.0,
+      "text": " so if i write for i let i is equal to 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 630.0,
+      "end": 634.0,
+      "text": " i will write while i is less than 6"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 634.0,
+      "end": 638.0,
+      "text": " and here i will write console.log i"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 638.0,
+      "end": 640.0,
+      "text": " and here i will write i++"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 640.0,
+      "end": 642.0,
+      "text": " what should i write?"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 642.0,
+      "end": 644.0,
+      "text": " i++"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 644.0,
+      "end": 646.0,
+      "text": " and how will it work"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 646.0,
+      "end": 648.0,
+      "text": " first i will write i is equal to 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 648.0,
+      "end": 650.0,
+      "text": " yes it will work"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 650.0,
+      "end": 652.0,
+      "text": " and then i is less than 6"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 652.0,
+      "end": 654.0,
+      "text": " is it true?"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 654.0,
+      "end": 656.0,
+      "text": " yes it is true"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 656.0,
+      "end": 658.0,
+      "text": " it will print 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 658.0,
+      "end": 660.0,
+      "text": " and then i is equal to 6"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 660.0,
+      "end": 662.0,
+      "text": " it will check again"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 662.0,
+      "end": 664.0,
+      "text": " is it true or false"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 664.0,
+      "end": 666.0,
+      "text": " so this code will print only 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 666.0,
+      "end": 668.0,
+      "text": " and you can see here it will print only 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 668.0,
+      "end": 670.0,
+      "text": " but if i zero the i value"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 670.0,
+      "end": 672.0,
+      "text": " so what will happen?"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 672.0,
+      "end": 674.0,
+      "text": " i will zero the i value"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 674.0,
+      "end": 676.0,
+      "text": " and run it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 676.0,
+      "end": 678.0,
+      "text": " so you see 0,1,2,3,4,5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 678.0,
+      "end": 680.0,
+      "text": " why this happened?"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 680.0,
+      "end": 682.0,
+      "text": " because first i value was 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 682.0,
+      "end": 684.0,
+      "text": " 0 less than 6 was true"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 684.0,
+      "end": 686.0,
+      "text": " so 0 was printed"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 686.0,
+      "end": 688.0,
+      "text": " then i value was 1"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 688.0,
+      "end": 690.0,
+      "text": " then 1 less than 6 was true"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 690.0,
+      "end": 692.0,
+      "text": " 1 was printed, 2 less than 6 was also true"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 692.0,
+      "end": 694.0,
+      "text": " 2 was printed all the way till 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 694.0,
+      "end": 696.0,
+      "text": " so this condition was true"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 696.0,
+      "end": 698.0,
+      "text": " so it was printed"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 698.0,
+      "end": 700.0,
+      "text": " so it works like this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 700.0,
+      "end": 702.0,
+      "text": " don't confuse it with for loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 702.0,
+      "end": 704.0,
+      "text": " for loop is different from while loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 704.0,
+      "end": 706.0,
+      "text": " while loop works like this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 706.0,
+      "end": 708.0,
+      "text": " first condition will check"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 708.0,
+      "end": 710.0,
+      "text": " if i don't set this condition"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 710.0,
+      "end": 712.0,
+      "text": " it will get stuck in infinite loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 712.0,
+      "end": 714.0,
+      "text": " which obviously i will not want"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 714.0,
+      "end": 716.0,
+      "text": " and i don't want this to happen"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 716.0,
+      "end": 718.0,
+      "text": " if i set a big number"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 718.0,
+      "end": 720.0,
+      "text": " and i run it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 720.0,
+      "end": 722.0,
+      "text": " it will run like this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 722.0,
+      "end": 724.0,
+      "text": " i should not do this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 724.0,
+      "end": 726.0,
+      "text": " so it went away"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 726.0,
+      "end": 728.0,
+      "text": " if i write a big number"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 728.0,
+      "end": 730.0,
+      "text": " it will keep printing"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 730.0,
+      "end": 732.0,
+      "text": " and it will run forever"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 732.0,
+      "end": 734.0,
+      "text": " so you have to be careful with while loops"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 734.0,
+      "end": 736.0,
+      "text": " that you don't want"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 736.0,
+      "end": 738.0,
+      "text": " to write a loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 738.0,
+      "end": 740.0,
+      "text": " which is running infinitely"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 740.0,
+      "end": 742.0,
+      "text": " you will never want that"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 742.0,
+      "end": 744.0,
+      "text": " after this we have do while loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 744.0,
+      "end": 746.0,
+      "text": " it is rarely used"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 746.0,
+      "end": 748.0,
+      "text": " people avoid it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 748.0,
+      "end": 750.0,
+      "text": " in their code basis"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 750.0,
+      "end": 752.0,
+      "text": " why? because it reduces"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 752.0,
+      "end": 754.0,
+      "text": " some complications"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 754.0,
+      "end": 756.0,
+      "text": " like this"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 756.0,
+      "end": 758.0,
+      "text": " where it directly fits"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 758.0,
+      "end": 760.0,
+      "text": " like if you want to run something"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 760.0,
+      "end": 762.0,
+      "text": " use do while loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 762.0,
+      "end": 764.0,
+      "text": " so write do and while"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 764.0,
+      "end": 766.0,
+      "text": " and hit enter"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 766.0,
+      "end": 768.0,
+      "text": " and see this syntax"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 768.0,
+      "end": 770.0,
+      "text": " in do while"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 770.0,
+      "end": 772.0,
+      "text": " if i want to do the same"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 772.0,
+      "end": 774.0,
+      "text": " i will comment it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 774.0,
+      "end": 776.0,
+      "text": " and copy i is equal to 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 776.0,
+      "end": 778.0,
+      "text": " and copy these two"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 778.0,
+      "end": 780.0,
+      "text": " so what it does"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 780.0,
+      "end": 782.0,
+      "text": " see its design"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 782.0,
+      "end": 784.0,
+      "text": " here i is equal to 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 784.0,
+      "end": 786.0,
+      "text": " while condition is checked"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 786.0,
+      "end": 788.0,
+      "text": " then it goes inside"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 788.0,
+      "end": 790.0,
+      "text": " here i is equal to 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 790.0,
+      "end": 792.0,
+      "text": " and it will run"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 792.0,
+      "end": 794.0,
+      "text": " condition is not checked"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 794.0,
+      "end": 796.0,
+      "text": " then condition check will start"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 796.0,
+      "end": 798.0,
+      "text": " see if i write i is equal to 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 798.0,
+      "end": 800.0,
+      "text": " and condition is"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 800.0,
+      "end": 802.0,
+      "text": " i is less than 6"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 802.0,
+      "end": 804.0,
+      "text": " is i less than 6?"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 804.0,
+      "end": 806.0,
+      "text": " yes"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 806.0,
+      "end": 808.0,
+      "text": " so first of all i will be 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 808.0,
+      "end": 810.0,
+      "text": " it will be printed 0"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 810.0,
+      "end": 812.0,
+      "text": " then condition check will start"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 812.0,
+      "end": 814.0,
+      "text": " is 0 less than 6? yes true"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 814.0,
+      "end": 816.0,
+      "text": " 1 will be printed 2 will be printed 3 will be printed"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 816.0,
+      "end": 818.0,
+      "text": " 5 will be printed"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 818.0,
+      "end": 820.0,
+      "text": " so if i run it from 0 to 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 820.0,
+      "end": 822.0,
+      "text": " oops i have selected it by mistake"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 822.0,
+      "end": 824.0,
+      "text": " my bad"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 824.0,
+      "end": 826.0,
+      "text": " don't select it directly"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 826.0,
+      "end": 828.0,
+      "text": " and see from 0 to 5"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 828.0,
+      "end": 830.0,
+      "text": " it is like do while loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 830.0,
+      "end": 832.0,
+      "text": " no, if i make it 10"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 832.0,
+      "end": 834.0,
+      "text": " initial value"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 834.0,
+      "end": 836.0,
+      "text": " it will run irrespective of"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 836.0,
+      "end": 838.0,
+      "text": " is condition true or false"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 838.0,
+      "end": 840.0,
+      "text": " so this is the difference"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 840.0,
+      "end": 842.0,
+      "text": " because here i value is 10"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 842.0,
+      "end": 844.0,
+      "text": " do means it runs once"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 844.0,
+      "end": 846.0,
+      "text": " then condition check is done"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 846.0,
+      "end": 848.0,
+      "text": " so you will get to see 10"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 848.0,
+      "end": 850.0,
+      "text": " so we are getting to see 10"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 850.0,
+      "end": 852.0,
+      "text": " simple as that"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 852.0,
+      "end": 854.0,
+      "text": " so this is do while loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 854.0,
+      "end": 856.0,
+      "text": " so i have told you all the loops"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 856.0,
+      "end": 858.0,
+      "text": " 4 loop, do while loop, do while loop"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 858.0,
+      "end": 860.0,
+      "text": " you will access these notes"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 860.0,
+      "end": 862.0,
+      "text": " and after accessing these notes"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 862.0,
+      "end": 864.0,
+      "text": " you will read them"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 864.0,
+      "end": 866.0,
+      "text": " write in comments whether i will read or not"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 866.0,
+      "end": 868.0,
+      "text": " i want 2 way interaction"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 868.0,
+      "end": 870.0,
+      "text": " comment and read"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 870.0,
+      "end": 872.0,
+      "text": " otherwise i will feel bad"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 872.0,
+      "end": 874.0,
+      "text": " and you don't want me to feel bad"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 874.0,
+      "end": 876.0,
+      "text": " virtually"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 876.0,
+      "end": 878.0,
+      "text": " so think of some logic"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 878.0,
+      "end": 880.0,
+      "text": " and read it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 880.0,
+      "end": 882.0,
+      "text": " you have come here to read"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 882.0,
+      "end": 884.0,
+      "text": " and learn"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 884.0,
+      "end": 886.0,
+      "text": " and if you use this logic"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 886.0,
+      "end": 888.0,
+      "text": " and read it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 888.0,
+      "end": 890.0,
+      "text": " ultimately you have achieved your goal"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 890.0,
+      "end": 892.0,
+      "text": " and i have also achieved my goal"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 892.0,
+      "end": 894.0,
+      "text": " which is i want you to understand"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 894.0,
+      "end": 896.0,
+      "text": " i hope you have understood"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 896.0,
+      "end": 898.0,
+      "text": " about loops"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 898.0,
+      "end": 900.0,
+      "text": " in coming time"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 900.0,
+      "end": 902.0,
+      "text": " when i will tell you about arrays"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 902.0,
+      "end": 904.0,
+      "text": " then we will explore these loops"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 904.0,
+      "end": 906.0,
+      "text": " for off"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 906.0,
+      "end": 908.0,
+      "text": " for in object"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 908.0,
+      "end": 910.0,
+      "text": " for array"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 910.0,
+      "end": 912.0,
+      "text": " now it's not only array"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 912.0,
+      "end": 914.0,
+      "text": " it's string also"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 914.0,
+      "end": 916.0,
+      "text": " but we call it iterable"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 916.0,
+      "end": 918.0,
+      "text": " i won't complicate things"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 918.0,
+      "end": 920.0,
+      "text": " i will tell you all in coming videos"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 920.0,
+      "end": 922.0,
+      "text": " so i hope you have enjoyed"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 922.0,
+      "end": 924.0,
+      "text": " this video"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 924.0,
+      "end": 926.0,
+      "text": " if you haven't access"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 926.0,
+      "end": 928.0,
+      "text": " this sigma web development playlist"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 928.0,
+      "end": 930.0,
+      "text": " then click here and bookmark it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 930.0,
+      "end": 932.0,
+      "text": " and save it"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 932.0,
+      "end": 934.0,
+      "text": " and i am updating all the source codes on github"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 934.0,
+      "end": 936.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 936.0,
+      "end": 938.0,
+      "text": " and i will see you next time"
+    },
+    {
+      "tut_num": "57",
+      "title": "JavaScript Loops \uff5c Sigma Web Development Course",
+      "start": 952.0,
+      "end": 954.0,
+      "text": " bye"
+    }
+  ],
+  "text": " Sometimes we have to do repetitions in JavaScript For example, if I tell you to print numbers from 1 to 10 you can do it by doing console.log But if I tell you from 1 to 1000 or 1 to 1 billion then you might not be able to do it and for this we use loops in JavaScript to automate repetitive tasks how syntax is there, what is for loop, while loop, do while along with this we will see for in and for off loop in this video so do like this video and do write sigma patch op in the comment section let's go to the computer screen let's roll the intro so as I told you if I tell you to print numbers from 1 to 10 then you can do it by using console.log 1,2,3,4 all the way till 10 but if I tell you to print numbers from 1 to 1000 then you won't be able to do it so to explain this I will make a folder named 57 and I will open it in VS code and I guess I have opened 56 too I will close it and here I will quickly make a file named index.js note that I am making JavaScript file here I am not making HTML file but I can put all the code in HTML in script tag as long as I am using those things which are available in DOM but as we are learning loops so I will quickly put console.log here and write I am a tutorial on loops ok let me zoom in so that you can see and I will run it like this it will open in terminal I can also make a tab of it which I personally prefer and after this you can see I am a tutorial on loops you can see it here now you see one thing here if I write let a is equal to 1 and here I write console.log a then console.log a plus 1 then console.log a plus 2 there is a limit till I can do this I will get tired as my program will get so big maybe my editor will get hanged if I write millions of lines so I don't want my editor to get hanged and JavaScript engine also doesn't want my editor to get hanged that's why JavaScript has loop construct loop construct helps you in repeating your repetitive task we have 5 types of loops in JavaScript there is a for loop which is a normal for loop one is a foreign loop, one is a for-off loop and after this there is a while loop and one is a do-while loop let's see how it works first of all I will show you a basic for loop if you want to do this I will run this and you will see 1,2,3 but suppose I want to print up to 100 and I will show you after printing if you manually do this 1,2,3,4,5,6 and write a plus 2, a plus 3, a plus 4, a plus 5 you will get tired and I don't want you to get tired JavaScript also doesn't want you to get tired that's why we have loop construct so you say a is equal to 1 and after this you put a for loop here now you see as I have written for here you should notice that one is a for, one is a for-each, one is a for-in, one is a for-off so there is a for-each loop which we will see later but now click on this for loop which is our classical for loop you can also go to this with arrow keys I have written for here so you can navigate with arrow keys if you don't want to take your hand on the mouse just in case, hit enter now instead of index if you want to use any other variable name do it but I let it be index if you want to change it, then change it in 1,2,3,4 places suppose I prefer I or suppose I prefer only a I put i so it changed in every place now I will press tab like on my keyboard I have pressed tab oops, I will press tab on keyboard as soon as I press tab on keyboard here the name of the array will come which array length and which array item you want to access but since I don't want to access the length of the array nor am I dealing with the array so I will put a number here which will be let us say 100 and I will write console.log a plus i so i value will vary all the way from 0 to 100 so here I have ruined its closing so you can see here as soon as I run it I can type this code manually it's not necessary that I bring this for loop of VS code and hit enter with arrow keys I will toggle this thing to screencosmo so I have done for I have made index i then I have pressed tab and I will remove the name of array and put a number here so see how this loop works I will run it and show you so it has printed from 1 to 100 but how did I do it first of all it runs this part of the code only once when loop initializes this is called initialization so let i is equal to 0 it will make i value 0 then comes condition i is less than 100 if i is less than 100 then it will enter the loop otherwise it won't because i is less than 100 so it will enter the loop and here it will execute console.log a plus i which will do 1 plus 0 i value was 0 1 plus 0 which was 1 it will print it a plus i value is 1 after that it will run this and it will take 1 it will take 1 plus 0 and after this what it do it will check 1 and after that it will run then it run this this will check true will come then it run this and after that it will check this and value of i will be updated and it will take value of 100 and 100 less than 100 is false 100 less than 100 is false, 99 is less than 100, 100 is not less than 100 so this will be false and this loop will be exit and I have given this in notes very well statement 1 will be executed only for the first time statement 2 is the condition of loop which will be checked and loop will continue and statement 3 will continue so statement 1 will be executed at the initialization of the loop then statement 2 will be checked if statement 2 is true loop will be executed then statement 3 will continue then statement 2 will be checked then statement 3 will continue then statement 3 will continue and so on and so forth sometimes statement 2 cannot be a false and we call it infinite loop and if you get trapped in infinite loop then your browser may get hanged so never write a code by which you can convert loop into infinite loop and the for loop gives you the keys of the object this is our basic for loop suppose i have an object let obj is equal to let us say name harry and let us say role programmer and let us say company and let us say code with harry and let us say ai now if i run for in loop and as soon as i type enter const key in object comes i will keep key but i want to keep obj and it will change from all the places as i wrote obj it changed from all the places and after this i can write console.log and this will be printed now let us see what is this if statement doing i will remove it and tell you about a basic for loop but we will also know what is has-own property so what it will do is it will give me all these keys one by one and elements will be printed so if i print both key and elements so here i will run it so here i have key and value so if you want only keys of an object you can use for loop if i want to print only key i can do like this i will keep this loop simple and now you can see here name role and company name role and company first key was this one then this one and then this one so these are all the keys for off loop it is used for iterable data structure like array or string i will show you with string example and when we will read array i will show you with array example so i wrote iterator of i wrote harry and console.log i wrote char and i am just calling it char or c so i will run it and all characters will come one by one so what does for off loop do? now you never remember this what is for in and for off so i will write for in and enter here i can see key in object so i can remember it and if i write for off and enter i know it is iterator so it is for array so you can remember it like this i will never ask you to do this if i didn't do it then how can i ask you to do it i forget it by myself so how can i ask you to forget it so i will never do this i will not keep you in the dark many people keep it in the dark they make it look like they remember everything i am not one of those people so i want to tell you that things are not remembered now next loop is wild loop and this loop is very important because this loop is very old and classical loop and you will see it in many code bases if you write wild condition like this suppose i write i is equal to 5 and i will comment out the for which i have written so if i write for i let i is equal to 5 i will write while i is less than 6 and here i will write console.log i and here i will write i++ what should i write? i++ and how will it work first i will write i is equal to 5 yes it will work and then i is less than 6 is it true? yes it is true it will print 5 and then i is equal to 6 it will check again is it true or false so this code will print only 5 and you can see here it will print only 5 but if i zero the i value so what will happen? i will zero the i value and run it so you see 0,1,2,3,4,5 why this happened? because first i value was 0 0 less than 6 was true so 0 was printed then i value was 1 then 1 less than 6 was true 1 was printed, 2 less than 6 was also true 2 was printed all the way till 5 so this condition was true so it was printed so it works like this don't confuse it with for loop for loop is different from while loop while loop works like this first condition will check if i don't set this condition it will get stuck in infinite loop which obviously i will not want and i don't want this to happen if i set a big number and i run it it will run like this i should not do this so it went away if i write a big number it will keep printing and it will run forever so you have to be careful with while loops that you don't want to write a loop which is running infinitely you will never want that after this we have do while loop it is rarely used people avoid it in their code basis why? because it reduces some complications like this where it directly fits like if you want to run something use do while loop so write do and while and hit enter and see this syntax in do while if i want to do the same i will comment it and copy i is equal to 0 and copy these two so what it does see its design here i is equal to 0 while condition is checked then it goes inside here i is equal to 0 and it will run condition is not checked then condition check will start see if i write i is equal to 0 and condition is i is less than 6 is i less than 6? yes so first of all i will be 0 it will be printed 0 then condition check will start is 0 less than 6? yes true 1 will be printed 2 will be printed 3 will be printed 5 will be printed so if i run it from 0 to 5 oops i have selected it by mistake my bad don't select it directly and see from 0 to 5 it is like do while loop no, if i make it 10 initial value it will run irrespective of is condition true or false so this is the difference because here i value is 10 do means it runs once then condition check is done so you will get to see 10 so we are getting to see 10 simple as that so this is do while loop so i have told you all the loops 4 loop, do while loop, do while loop you will access these notes and after accessing these notes you will read them write in comments whether i will read or not i want 2 way interaction comment and read otherwise i will feel bad and you don't want me to feel bad virtually so think of some logic and read it you have come here to read and learn and if you use this logic and read it ultimately you have achieved your goal and i have also achieved my goal which is i want you to understand i hope you have understood about loops in coming time when i will tell you about arrays then we will explore these loops for off for in object for array now it's not only array it's string also but we call it iterable i won't complicate things i will tell you all in coming videos so i hope you have enjoyed this video if you haven't access this sigma web development playlist then click here and bookmark it and save it and i am updating all the source codes on github thank you so much for watching this video and i will see you next time bye"
+}

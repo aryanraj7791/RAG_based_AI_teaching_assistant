@@ -1,0 +1,2644 @@
+{
+  "chunks": [
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 7.0,
+      "text": " In this video, we'll talk about the use memo hook, why to use it and most importantly how to use it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 7.0,
+      "end": 11.0,
+      "text": " Just like this video and write your reactions in the comment section below"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 11.0,
+      "end": 14.0,
+      "text": " Let's go to the computer screen and roll the intro"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 14.0,
+      "end": 27.0,
+      "text": " Let's talk about the use memo hook which is very confusing in react"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 27.0,
+      "end": 33.0,
+      "text": " I'll open the open with code and create a new vtab"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 33.0,
+      "end": 37.0,
+      "text": " I'll do the same thing as I was doing in npm"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 37.0,
+      "end": 44.0,
+      "text": " I'll simply enter using dot and select react and javascript and install npm"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 44.0,
+      "end": 47.0,
+      "text": " This is a basic counter app"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 47.0,
+      "end": 50.0,
+      "text": " If you haven't used it before or if you're watching this video directly"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 50.0,
+      "end": 53.0,
+      "text": " Just to understand the use memo, follow the steps"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 53.0,
+      "end": 58.0,
+      "text": " You'll get a react app and I'll start my server"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 61.0,
+      "text": " This video is part of the sigma web development series"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 61.0,
+      "end": 65.0,
+      "text": " But if you want to understand the use memo, you can watch this video"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 65.0,
+      "end": 68.0,
+      "text": " I'll run my server by npm run dev"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 72.0,
+      "text": " And my server will start"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 72.0,
+      "end": 78.0,
+      "text": " It gives a basic vtab which increases the count by clicking on count"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 80.0,
+      "text": " Now what is the use memo?"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 80.0,
+      "end": 84.0,
+      "text": " To understand the use memo, I'll take an extreme case example"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 84.0,
+      "end": 92.0,
+      "text": " I'll tell you that if you have an app which is doing an intensive task"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 98.0,
+      "text": " For example, you have an array named nums"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 98.0,
+      "end": 100.0,
+      "text": " It has many numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 100.0,
+      "end": 105.0,
+      "text": " I'll simply create an array of 30 million entries"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 105.0,
+      "end": 109.0,
+      "text": " You can do more but I think 30 million should be enough for this example"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 113.0,
+      "text": " After this, I'll fill it with a dot"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 113.0,
+      "end": 117.0,
+      "text": " It will give you an array of 30 million entries"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 117.0,
+      "end": 121.0,
+      "text": " Now I'll do a dot map"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 121.0,
+      "end": 124.0,
+      "text": " I'll write here"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 127.0,
+      "text": " underscore comma i which gives me an index"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 130.0,
+      "text": " There is an item in the dot map and there is an index"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 132.0,
+      "text": " I've done an underscore here"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 134.0,
+      "text": " I don't want to use the item"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 134.0,
+      "end": 136.0,
+      "text": " Now I'll write here"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 140.0,
+      "text": " return index i"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 144.0,
+      "text": " and return isMagical"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 144.0,
+      "end": 149.0,
+      "text": " if i is equal to 20 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 153.0,
+      "text": " or 29 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 159.0,
+      "text": " If index value is 29 million, then isMagical will be true"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 159.0,
+      "end": 162.0,
+      "text": " I'm simply creating an array"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 162.0,
+      "end": 165.0,
+      "text": " I've created an array named nums"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 165.0,
+      "end": 167.0,
+      "text": " I'm mapping this array"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 167.0,
+      "end": 170.0,
+      "text": " I've created an array of objects"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 175.0,
+      "text": " With index value 0, it will go to 2999999999"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 183.0,
+      "text": " and isMagical will be true only at 29 millionth entry"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 185.0,
+      "text": " I hope you are getting my point"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 185.0,
+      "end": 189.0,
+      "text": " I hope I've made it clear to you"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 189.0,
+      "end": 193.0,
+      "text": " Now we'll create a state"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 198.0,
+      "text": " and we'll call it useStateSnippet"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 198.0,
+      "end": 200.0,
+      "text": " I'll tell you why we are doing this"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 203.0,
+      "text": " We are doing this to understand the useMemo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 203.0,
+      "end": 205.0,
+      "text": " and I'll tell you to do like this"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 205.0,
+      "end": 208.0,
+      "text": " numbers setNumbers is equal to nums"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 211.0,
+      "text": " Now I'll filter the magical number"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 214.0,
+      "text": " constMagical is equal to"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 215.0,
+      "end": 219.0,
+      "text": " and I'll tell you to filter all the numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " or I'll tell you to find that number"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 221.0,
+      "end": 223.0,
+      "text": " so we have a dot find method"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " numbers.find"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " and what will you do with dot find"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " after that you'll give a function"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " I'll say something like this"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 234.0,
+      "text": " and I'll say that I don't need to apply it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 236.0,
+      "text": " i equals to equals to"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 236.0,
+      "end": 238.0,
+      "text": " basically the numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 238.0,
+      "end": 240.0,
+      "text": " the array of objects"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 240.0,
+      "end": 242.0,
+      "text": " I'll say item"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 242.0,
+      "end": 248.0,
+      "text": " item.isMagical should be equal to what?"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " true"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 252.0,
+      "text": " it should be equal to true"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 254.0,
+      "text": " I've done a very simple thing here"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 256.0,
+      "text": " so what we are doing is"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 258.0,
+      "text": " if this is true"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 258.0,
+      "end": 260.0,
+      "text": " and I don't need to write it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 262.0,
+      "text": " I'll just write it directly"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 264.0,
+      "text": " to explain it to you"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 264.0,
+      "end": 266.0,
+      "text": " item.isMagical equals to true"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 266.0,
+      "end": 269.0,
+      "text": " so here I've found the magical number"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " and I'll make a span here"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 273.0,
+      "text": " and I'll write magicalNumbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " and I'll explain it to you"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " don't worry"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " magical.i"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " index"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " so it will be 29 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " so basically what we are doing"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " and why we are doing it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " I'll explain it to you"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " we've made a very big array"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " in which there are objects"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " index will start with 0, 1, 2, 3, 4, 5, 6, 7, 8"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " index will keep going"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " except almost last one"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " 29 millionth entry"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " we are saying"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " find that number"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " which is magical true"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " so we'll find that number"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " and check all the elements from 0"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " 29 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " now suppose I've changed count"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " count is x state"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " and after changing count"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " my whole component will be re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " so this whole component will be re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " and when this whole component is re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " this computation will also be re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " I'll write it down"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " as expensive computation"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " this is very expensive computation"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " because we are"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " checking every element"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " and"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " we'll get this magical true"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " at 29 millionth"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " so this dot find"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " is very complex"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " it's computation complexity is very high"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " so we are doing very expensive computation"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " we'll see that we've changed count"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " we've clicked on this button"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " count is from 0 to 1, 1 to 2, 2 to 3"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " we are getting this computation repeated"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " why?"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " because component is getting re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " how will we stop it?"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " component gets re-rendered whenever state changes"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " so you should know this"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " so now see what's the condition"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " but still I'll reload it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " and try to make it alive again"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " and I'll show you"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " I've changed count to 1"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " I've clicked on it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " now it's happening"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " I hope recording is not stopped"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " because we are getting very expensive computation"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " now if I spam it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " and click on it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " see"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " see what it will do"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " see what it's doing"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " it's stuck"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " it's gone to 24"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " so it should be responsive"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " application is not responding"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " see it's 37, 43"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " it's stuck"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " and if I keep doing this"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " it will crash"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " because it's very expensive"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " so you can do whatever you want"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " count is changing, component is getting re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " there's a solution to this problem"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " so I want"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " this expensive computation"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " we can't stop it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " but why is it happening every time"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " if you want"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " such an expensive computation"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " which you want"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " and if you don't want"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " then what will you do"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " you'll use use memo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " so use memo snippet"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " so what will this first argument"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " use memo take"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " I'll copy it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " so I'll say"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " const magical is equal to use memo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " I'll wrap it like this"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " and I'll keep this value"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " and this second one empty"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " so I'm saying"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " you should memoize it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " memoize"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " memoization is the concept"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " I've put it in the data structure playlist"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " if you haven't seen it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " use memo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " I'm saying memoize this value"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " what does it mean"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " just do this computation"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " and save this value"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " and save this value in between re-renders"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " don't do computation again and again"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " save that value"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " what's the value of magical"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " 29 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " because computation was going on"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " I'll reload it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " I've not imported use memo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " I haven't actually imported use memo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " ok"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " let's reload"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " and reload it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " I'm expecting my app to run"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " and you see magical number is"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " this"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " once our computation is done"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " and it's done"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " and you see how responsive this button is"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " it means between re-renders"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " now that computation is not happening again and again"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " see how responsive this button is"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " see"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " I'm spamming it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " and it's working fine"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " I'm clicking on it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " and it's working fine"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " so when we'll use use memo hook"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " we'll do it when we want"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " between re-renders"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " our value doesn't get computed again and again"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " now the second argument is"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " suppose for some reason"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " numbers change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " and if numbers change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " you'll want to compute this magical again"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " you'll want it or not"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " it's not happening in this case"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " but if by any chance numbers change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " here let's say we do something like"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " change numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " because we can change numbers with set numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " so if we change numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " then"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " the simple thing is"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " that our magical will change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " because who knows what's in our numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " ok"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " so this was the default value of numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " but maybe our magical number"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " is only 200 or 500"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " so we'll want our magical update"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " only when numbers change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " otherwise between re-renders"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " because we're changing count"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " I don't want this computation"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " to happen again and again"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " I want this magical"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 599.0,
+      "text": " to be recalculated"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 601.0,
+      "text": " only when it's necessary"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " and when it's necessary to recalculate it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " only then it's necessary"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " numbers will change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " so there's no difference in numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " but because of re-rendering"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " we're having to do"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " this expensive computation again and again"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " which is making our application inefficient"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " so use memo hook"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " makes your value memoized"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " if you want"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " magical update"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " if you want to update"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " when re-renders happen"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " then you can say"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " whenever numbers change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " you'll want to update"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " when numbers change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " only then your magical update will happen"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " it's simple"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " so if you change numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 645.0,
+      "text": " then your magical will be updated"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " every time your magical will not be updated"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 647.0,
+      "end": 649.0,
+      "text": " so your application will be responsive"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " means it'll respond when you click"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 653.0,
+      "text": " it won't get stuck"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 653.0,
+      "end": 655.0,
+      "text": " it won't bug"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 657.0,
+      "text": " as you saw earlier"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 657.0,
+      "end": 659.0,
+      "text": " how things were lagging"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " now you can't see that lag"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 663.0,
+      "text": " suppose I say"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 665.0,
+      "text": " you're onclick"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 665.0,
+      "end": 667.0,
+      "text": " set count and count plus 1"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " and suppose I"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 671.0,
+      "text": " do one more thing"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 673.0,
+      "text": " if count value"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " I'm making a mistake"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 675.0,
+      "end": 677.0,
+      "text": " I'm writing code"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 679.0,
+      "text": " which will change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 681.0,
+      "text": " numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 681.0,
+      "end": 683.0,
+      "text": " I'm saying"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 683.0,
+      "end": 685.0,
+      "text": " if count is"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 687.0,
+      "text": " equal to 10"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " then"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " you can do this"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " I'll do"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 693.0,
+      "end": 695.0,
+      "text": " set numbers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " and I'll put this"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 699.0,
+      "text": " and this time"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 699.0,
+      "end": 701.0,
+      "text": " I'll take 10 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 703.0,
+      "text": " and do this on 9 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 705.0,
+      "text": " so you see"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " my application"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " it crashed"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " I'll reload"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 711.0,
+      "end": 713.0,
+      "text": " so no problem in going from 0 to 1"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 715.0,
+      "text": " 2,3,4,5,6,7,8"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 717.0,
+      "text": " it's not stuck"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " if count value is 10"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " then this magical number"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " will be updated"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " so I did 9, 10"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " and as I did 11"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 729.0,
+      "text": " my magical value was updated"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 729.0,
+      "end": 731.0,
+      "text": " and my application is smooth"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 733.0,
+      "text": " thanks to dependency array"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 735.0,
+      "text": " which I was able to tell use memo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 735.0,
+      "end": 737.0,
+      "text": " that whenever numbers change"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " you can recalculate your magical"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 741.0,
+      "text": " but please"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 741.0,
+      "end": 743.0,
+      "text": " don't do this every time"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " especially when I'm changing"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " because count is a state"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " and whenever state changes"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " in react"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 753.0,
+      "text": " the whole component is re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 753.0,
+      "end": 755.0,
+      "text": " from here to here"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 755.0,
+      "end": 757.0,
+      "text": " in fact everything is re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 759.0,
+      "text": " you don't want"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 759.0,
+      "end": 761.0,
+      "text": " it to be re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 761.0,
+      "end": 763.0,
+      "text": " when it doesn't need to be re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " so if you want"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " to save between re-renders"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 767.0,
+      "end": 769.0,
+      "text": " then you can use use memo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " I hope I was able to explain"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 771.0,
+      "end": 773.0,
+      "text": " use memo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " it's not used in many applications"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " but you should know"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 779.0,
+      "text": " and this is a little tricky"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 779.0,
+      "end": 781.0,
+      "text": " I agree with you"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 781.0,
+      "end": 783.0,
+      "text": " and if you think you didn't understand"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 783.0,
+      "end": 785.0,
+      "text": " then watch the video again"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 785.0,
+      "end": 787.0,
+      "text": " it's a little tricky"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 787.0,
+      "end": 789.0,
+      "text": " when a state changes in react"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 789.0,
+      "end": 791.0,
+      "text": " the whole component is re-rendered"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 791.0,
+      "end": 793.0,
+      "text": " and if you have expensive computation"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 793.0,
+      "end": 795.0,
+      "text": " then you want it to be"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 795.0,
+      "end": 797.0,
+      "text": " re-rendered only once"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 797.0,
+      "end": 799.0,
+      "text": " and recalculate only when"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 799.0,
+      "end": 801.0,
+      "text": " something changes in your dependency array"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 801.0,
+      "end": 803.0,
+      "text": " I'm just showing you one thing"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 803.0,
+      "end": 805.0,
+      "text": " but if I put count"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 805.0,
+      "end": 807.0,
+      "text": " then it's over"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 807.0,
+      "end": 809.0,
+      "text": " even if count changes"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 809.0,
+      "end": 811.0,
+      "text": " it will recalculate"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 811.0,
+      "end": 813.0,
+      "text": " I'll reload it"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 813.0,
+      "end": 815.0,
+      "text": " and it will be the same"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 815.0,
+      "end": 817.0,
+      "text": " but this time our application is the same"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 817.0,
+      "end": 819.0,
+      "text": " 4, 10, 18"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 819.0,
+      "end": 821.0,
+      "text": " it's skipping"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 821.0,
+      "end": 823.0,
+      "text": " see what's happening"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 823.0,
+      "end": 825.0,
+      "text": " it's 9 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 825.0,
+      "end": 827.0,
+      "text": " so it's working"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 827.0,
+      "end": 829.0,
+      "text": " 20 million was a little big"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 829.0,
+      "end": 831.0,
+      "text": " so we don't want to put count"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 831.0,
+      "end": 833.0,
+      "text": " if we put count"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 833.0,
+      "end": 835.0,
+      "text": " then our application will be buggy"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 835.0,
+      "end": 837.0,
+      "text": " it's still taking 9 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 837.0,
+      "end": 839.0,
+      "text": " but it's not able to take 29-30 million"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 839.0,
+      "end": 841.0,
+      "text": " so I hope you understood"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 841.0,
+      "end": 843.0,
+      "text": " what is use memo"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 843.0,
+      "end": 845.0,
+      "text": " try it out"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 845.0,
+      "end": 847.0,
+      "text": " without trying it out"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 847.0,
+      "end": 849.0,
+      "text": " I guarantee you"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 849.0,
+      "end": 851.0,
+      "text": " you can send me the papers"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 851.0,
+      "end": 853.0,
+      "text": " I'll write it down"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 853.0,
+      "end": 855.0,
+      "text": " if you don't do it then you won't understand"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 855.0,
+      "end": 857.0,
+      "text": " so if you don't know how to access playlists"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 857.0,
+      "end": 859.0,
+      "text": " then go to the first video"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 859.0,
+      "end": 861.0,
+      "text": " and put a review"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 861.0,
+      "end": 863.0,
+      "text": " if you watched this video"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 863.0,
+      "end": 865.0,
+      "text": " then that's it for now"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 865.0,
+      "end": 867.0,
+      "text": " thank you so much for watching"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 867.0,
+      "end": 869.0,
+      "text": " and I'll see you next time"
+    },
+    {
+      "tut_num": "117",
+      "title": "The useMemo hook in React \uff5c Sigma Web Development Course",
+      "start": 887.0,
+      "end": 889.0,
+      "text": " bye"
+    }
+  ],
+  "text": " In this video, we'll talk about the use memo hook, why to use it and most importantly how to use it Just like this video and write your reactions in the comment section below Let's go to the computer screen and roll the intro Let's talk about the use memo hook which is very confusing in react I'll open the open with code and create a new vtab I'll do the same thing as I was doing in npm I'll simply enter using dot and select react and javascript and install npm This is a basic counter app If you haven't used it before or if you're watching this video directly Just to understand the use memo, follow the steps You'll get a react app and I'll start my server This video is part of the sigma web development series But if you want to understand the use memo, you can watch this video I'll run my server by npm run dev And my server will start It gives a basic vtab which increases the count by clicking on count Now what is the use memo? To understand the use memo, I'll take an extreme case example I'll tell you that if you have an app which is doing an intensive task For example, you have an array named nums It has many numbers I'll simply create an array of 30 million entries You can do more but I think 30 million should be enough for this example After this, I'll fill it with a dot It will give you an array of 30 million entries Now I'll do a dot map I'll write here underscore comma i which gives me an index There is an item in the dot map and there is an index I've done an underscore here I don't want to use the item Now I'll write here return index i and return isMagical if i is equal to 20 million or 29 million If index value is 29 million, then isMagical will be true I'm simply creating an array I've created an array named nums I'm mapping this array I've created an array of objects With index value 0, it will go to 2999999999 and isMagical will be true only at 29 millionth entry I hope you are getting my point I hope I've made it clear to you Now we'll create a state and we'll call it useStateSnippet I'll tell you why we are doing this We are doing this to understand the useMemo and I'll tell you to do like this numbers setNumbers is equal to nums Now I'll filter the magical number constMagical is equal to and I'll tell you to filter all the numbers or I'll tell you to find that number so we have a dot find method numbers.find and what will you do with dot find after that you'll give a function I'll say something like this and I'll say that I don't need to apply it i equals to equals to basically the numbers the array of objects I'll say item item.isMagical should be equal to what? true it should be equal to true I've done a very simple thing here so what we are doing is if this is true and I don't need to write it I'll just write it directly to explain it to you item.isMagical equals to true so here I've found the magical number and I'll make a span here and I'll write magicalNumbers and I'll explain it to you don't worry magical.i index so it will be 29 million so basically what we are doing and why we are doing it I'll explain it to you we've made a very big array in which there are objects index will start with 0, 1, 2, 3, 4, 5, 6, 7, 8 index will keep going except almost last one 29 millionth entry we are saying find that number which is magical true so we'll find that number and check all the elements from 0 29 million now suppose I've changed count count is x state and after changing count my whole component will be re-rendered so this whole component will be re-rendered and when this whole component is re-rendered this computation will also be re-rendered I'll write it down as expensive computation this is very expensive computation because we are checking every element and we'll get this magical true at 29 millionth so this dot find is very complex it's computation complexity is very high so we are doing very expensive computation so what will happen we'll see that we've changed count we've clicked on this button count is from 0 to 1, 1 to 2, 2 to 3 we are getting this computation repeated why? because component is getting re-rendered how will we stop it? component gets re-rendered whenever state changes so you should know this so now see what's the condition but still I'll reload it and try to make it alive again and I'll show you I've changed count to 1 I've clicked on it now it's happening I hope recording is not stopped because we are getting very expensive computation now if I spam it and click on it see see what it will do see what it's doing it's stuck it's gone to 24 so it should be responsive application is not responding see it's 37, 43 it's stuck and if I keep doing this it will crash because it's very expensive so you can do whatever you want count is changing, component is getting re-rendered there's a solution to this problem so I want this expensive computation we can't stop it but why is it happening every time if you want such an expensive computation which you want and if you don't want then what will you do you'll use use memo so use memo snippet so what will this first argument use memo take I'll copy it so I'll say const magical is equal to use memo I'll wrap it like this and I'll keep this value and this second one empty so I'm saying you should memoize it memoize memoization is the concept I've put it in the data structure playlist if you haven't seen it use memo I'm saying memoize this value what does it mean just do this computation and save this value and save this value in between re-renders don't do computation again and again save that value what's the value of magical 29 million because computation was going on I'll reload it I've not imported use memo I haven't actually imported use memo ok let's reload and reload it I'm expecting my app to run and you see magical number is this once our computation is done and it's done and you see how responsive this button is it means between re-renders now that computation is not happening again and again see how responsive this button is see I'm spamming it and it's working fine I'm clicking on it and it's working fine so when we'll use use memo hook we'll do it when we want between re-renders our value doesn't get computed again and again now the second argument is suppose for some reason numbers change and if numbers change you'll want to compute this magical again you'll want it or not it's not happening in this case but if by any chance numbers change here let's say we do something like change numbers because we can change numbers with set numbers so if we change numbers then the simple thing is that our magical will change because who knows what's in our numbers ok so this was the default value of numbers but maybe our magical number is only 200 or 500 so we'll want our magical update only when numbers change otherwise between re-renders because we're changing count I don't want this computation to happen again and again I want this magical to be recalculated only when it's necessary and when it's necessary to recalculate it only then it's necessary numbers will change so there's no difference in numbers but because of re-rendering we're having to do this expensive computation again and again which is making our application inefficient so use memo hook makes your value memoized if you want magical update if you want to update when re-renders happen then you can say whenever numbers change you'll want to update when numbers change only then your magical update will happen it's simple so if you change numbers then your magical will be updated every time your magical will not be updated so your application will be responsive means it'll respond when you click it won't get stuck it won't bug as you saw earlier how things were lagging now you can't see that lag suppose I say you're onclick set count and count plus 1 and suppose I do one more thing if count value I'm making a mistake I'm writing code which will change numbers I'm saying if count is equal to 10 then you can do this I'll do set numbers and I'll put this and this time I'll take 10 million and do this on 9 million so you see my application it crashed I'll reload so no problem in going from 0 to 1 2,3,4,5,6,7,8 it's not stuck if count value is 10 then this magical number will be updated so I did 9, 10 and as I did 11 my magical value was updated and my application is smooth thanks to dependency array which I was able to tell use memo that whenever numbers change you can recalculate your magical but please don't do this every time especially when I'm changing because count is a state and whenever state changes in react the whole component is re-rendered from here to here in fact everything is re-rendered you don't want it to be re-rendered when it doesn't need to be re-rendered so if you want to save between re-renders then you can use use memo I hope I was able to explain use memo it's not used in many applications but you should know and this is a little tricky I agree with you and if you think you didn't understand then watch the video again it's a little tricky when a state changes in react the whole component is re-rendered and if you have expensive computation then you want it to be re-rendered only once and recalculate only when something changes in your dependency array I'm just showing you one thing but if I put count then it's over even if count changes it will recalculate I'll reload it and it will be the same but this time our application is the same 4, 10, 18 it's skipping see what's happening it's 9 million so it's working 20 million was a little big so we don't want to put count if we put count then our application will be buggy it's still taking 9 million but it's not able to take 29-30 million so I hope you understood what is use memo try it out without trying it out I guarantee you you can send me the papers I'll write it down if you don't do it then you won't understand so if you don't know how to access playlists then go to the first video and put a review if you watched this video then that's it for now thank you so much for watching and I'll see you next time bye"
+}

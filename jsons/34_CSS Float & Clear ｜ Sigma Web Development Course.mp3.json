@@ -1,0 +1,2000 @@
+{
+  "chunks": [
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 2.8000000000000003,
+      "text": " In today's video we will talk about float and clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 2.8000000000000003,
+      "end": 7.0600000000000005,
+      "text": " Since flexbox has been released, the use of these properties has been very less"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 7.0600000000000005,
+      "end": 12.26,
+      "text": " But if a client shows you a website which has float and clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 12.26,
+      "end": 16.56,
+      "text": " Then you should have an understanding of what float and clear is"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 16.56,
+      "end": 18.06,
+      "text": " In this video we will see this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 18.06,
+      "end": 22.1,
+      "text": " With high energy, like the video and write sigma batch op in the comment section"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 22.1,
+      "end": 23.5,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 23.5,
+      "end": 25.1,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 33.4,
+      "text": " Intro"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 33.4,
+      "end": 35.4,
+      "text": " Guys, I have come inside the computer screen"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 35.4,
+      "end": 39.4,
+      "text": " But in this video I will say something that you might be wondering"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 39.4,
+      "end": 43.4,
+      "text": " But before that I want to explain to you how float and clear works"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 43.4,
+      "end": 48.400000000000006,
+      "text": " So here I am going to make a folder named video34"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 48.400000000000006,
+      "end": 52.900000000000006,
+      "text": " So I made a folder named video34 and opened it in VS code"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 52.900000000000006,
+      "end": 55.900000000000006,
+      "text": " And here what I am going to do is"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 56.3,
+      "end": 62.3,
+      "text": " I will show you guys that exactly on which html we will understand float and clear concept"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 62.3,
+      "end": 66.3,
+      "text": " And the thing I am going to tell you about CSS float and clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 66.3,
+      "end": 68.3,
+      "text": " You guys will say what is this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 68.3,
+      "end": 72.3,
+      "text": " So let's make a div with the name .cards"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 72.3,
+      "end": 76.3,
+      "text": " And in this I will do .card multiply by 3"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 76.3,
+      "end": 79.3,
+      "text": " So there is a card and there are 3 other cards in it"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 79.3,
+      "end": 83.3,
+      "text": " And I will make card 1, card 2, card 3 like this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 83.7,
+      "end": 86.7,
+      "text": " I will make card 2 and then card 3"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 86.7,
+      "end": 90.7,
+      "text": " It's a very simple html that I have written here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 90.7,
+      "end": 92.7,
+      "text": " I will open it in browser and it looks like this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 92.7,
+      "end": 94.7,
+      "text": " It's very nice"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 94.7,
+      "end": 96.7,
+      "text": " Now what is float and clear?"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 96.7,
+      "end": 98.7,
+      "text": " So let me tell you"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 98.7,
+      "end": 100.7,
+      "text": " So I have put an img here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 100.7,
+      "end": 104.7,
+      "text": " And I will take an image from here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 104.7,
+      "end": 106.7,
+      "text": " Open image, new tab"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 106.7,
+      "end": 109.7,
+      "text": " I will take any other image that has a direct URL"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 109.7,
+      "end": 111.7,
+      "text": " Let's use this image"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 112.10000000000001,
+      "end": 114.10000000000001,
+      "text": " And now you guys see here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 114.10000000000001,
+      "end": 116.10000000000001,
+      "text": " As soon as I use this image"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 116.10000000000001,
+      "end": 118.10000000000001,
+      "text": " This image is here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 118.10000000000001,
+      "end": 120.10000000000001,
+      "text": " I will give a width"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 120.10000000000001,
+      "end": 122.10000000000001,
+      "text": " Width is equal to"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 122.10000000000001,
+      "end": 124.10000000000001,
+      "text": " So I will put width is equal to"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 124.10000000000001,
+      "end": 126.10000000000001,
+      "text": " 93 pixels"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 126.10000000000001,
+      "end": 128.1,
+      "text": " And let's see this small image"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 128.1,
+      "end": 130.1,
+      "text": " In fact let's make it 230"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 130.1,
+      "end": 132.1,
+      "text": " So this is our image"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 132.1,
+      "end": 134.1,
+      "text": " And below this is card 1, card 2, card 3"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 134.1,
+      "end": 136.1,
+      "text": " You know that it looks very nice"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 136.1,
+      "end": 140.1,
+      "text": " So let's say that I put a paragraph below this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 140.5,
+      "end": 142.5,
+      "text": " So in card 1, I will put a paragraph"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 142.5,
+      "end": 144.5,
+      "text": " In card 1, I will put a paragraph"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 144.5,
+      "end": 146.5,
+      "text": " In which I will write"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 146.5,
+      "end": 148.5,
+      "text": " Lorem34"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 148.5,
+      "end": 150.5,
+      "text": " So if I write Lorem34 in this, it will come down"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 150.5,
+      "end": 152.5,
+      "text": " But what will happen if I"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 152.5,
+      "end": 154.5,
+      "text": " This image"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 154.5,
+      "end": 156.5,
+      "text": " If I say that"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 156.5,
+      "end": 158.5,
+      "text": " I want to float this image"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 158.5,
+      "end": 160.5,
+      "text": " Left"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 160.5,
+      "end": 162.5,
+      "text": " I want to say float left"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 162.5,
+      "end": 164.5,
+      "text": " So it will float to the left"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 164.5,
+      "end": 166.5,
+      "text": " And will allow content on its right side"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 166.5,
+      "end": 168.5,
+      "text": " Before this, it was not allowing"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 168.5,
+      "end": 170.5,
+      "text": " But now it will allow content on its right side"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 170.5,
+      "end": 172.5,
+      "text": " So this is our float"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 172.5,
+      "end": 174.5,
+      "text": " Now I want to show you"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 174.5,
+      "end": 176.5,
+      "text": " Some things"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 176.5,
+      "end": 178.5,
+      "text": " First of all, I will put a style in dot cards"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 178.5,
+      "end": 180.5,
+      "text": " Which will be border"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 180.5,
+      "end": 182.5,
+      "text": " 2 pixels solid"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 182.5,
+      "end": 184.5,
+      "text": " Black"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 184.5,
+      "end": 186.5,
+      "text": " And along with that"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 186.5,
+      "end": 188.5,
+      "text": " This is black"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 188.5,
+      "end": 190.5,
+      "text": " And you will know why I put borders"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 190.5,
+      "end": 192.5,
+      "text": " And in the dot card"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 192.5,
+      "end": 194.5,
+      "text": " Border"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 194.5,
+      "end": 196.5,
+      "text": " 2 pixels solid red"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 196.5,
+      "end": 198.5,
+      "text": " Why I put this also, you will know"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 198.5,
+      "end": 200.5,
+      "text": " So I have put this in the cards"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 200.5,
+      "end": 202.5,
+      "text": " So every card has a red border"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 202.5,
+      "end": 204.5,
+      "text": " And in the container, there is a black border"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 204.5,
+      "end": 206.5,
+      "text": " Now you have seen one thing"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 206.5,
+      "end": 208.5,
+      "text": " Whenever we use float property"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 208.5,
+      "end": 210.5,
+      "text": " So if the image is overflowing from the container"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 210.5,
+      "end": 212.5,
+      "text": " It overflows"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 212.5,
+      "end": 214.5,
+      "text": " It doesn't accommodate in its container"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 214.5,
+      "end": 216.5,
+      "text": " So we can use this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 216.5,
+      "end": 218.5,
+      "text": " For a property"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 218.5,
+      "end": 220.5,
+      "text": " So in our parent container"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 220.5,
+      "end": 222.5,
+      "text": " We can put display"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 222.5,
+      "end": 224.5,
+      "text": " And in display"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 224.5,
+      "end": 226.5,
+      "text": " We can put flow root"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 226.5,
+      "end": 228.5,
+      "text": " And as soon as we write display flow root"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 228.5,
+      "end": 230.5,
+      "text": " You can see that this issue will be solved"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 230.5,
+      "end": 232.5,
+      "text": " It won't overflow"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 232.5,
+      "end": 234.5,
+      "text": " So this is one way"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 234.5,
+      "end": 236.5,
+      "text": " By putting display flow root"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 236.5,
+      "end": 238.5,
+      "text": " We can fit the elements"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 238.5,
+      "end": 240.5,
+      "text": " Within the container"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 240.5,
+      "end": 242.5,
+      "text": " If I float right, what would happen?"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 242.5,
+      "end": 244.5,
+      "text": " It would float on its right side and content on its left"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 244.5,
+      "end": 246.5,
+      "text": " So you can see here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 246.5,
+      "end": 248.5,
+      "text": " And it is floating on its right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 248.5,
+      "end": 250.5,
+      "text": " If I write"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 250.5,
+      "end": 252.5,
+      "text": " LawRam"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 252.5,
+      "end": 254.5,
+      "text": " LawRam"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 254.5,
+      "end": 256.5,
+      "text": " LawRam"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 256.5,
+      "end": 258.5,
+      "text": " LawRam"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 258.5,
+      "end": 260.5,
+      "text": " So you can see that"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 260.5,
+      "end": 262.5,
+      "text": " It won't overflow"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 262.5,
+      "end": 264.5,
+      "text": " It will float and it will come"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 264.5,
+      "end": 266.5,
+      "text": " So this was used a lot"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 266.5,
+      "end": 268.5,
+      "text": " When we used to make newspaper type content"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 268.5,
+      "end": 270.5,
+      "text": " In most of the blogs"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 270.5,
+      "end": 272.5,
+      "text": " We used to need content on one side"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 272.5,
+      "end": 274.5,
+      "text": " And the image is floating on its left"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 274.5,
+      "end": 276.5,
+      "text": " And on its right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 276.5,
+      "end": 278.5,
+      "text": " And the article is being written"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 278.5,
+      "end": 280.5,
+      "text": " So these modern layouts are not designed like this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 280.5,
+      "end": 282.5,
+      "text": " Now you can see here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 282.5,
+      "end": 284.5,
+      "text": " Clear means"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 284.5,
+      "end": 286.5,
+      "text": " We use clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 286.5,
+      "end": 288.5,
+      "text": " So what we did here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 288.5,
+      "end": 290.5,
+      "text": " We said that the image will flow on its right side"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 290.5,
+      "end": 292.5,
+      "text": " We put borders on the cards"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 292.5,
+      "end": 294.5,
+      "text": " And we saw which element is taking"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 294.5,
+      "end": 296.5,
+      "text": " And where exactly"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 296.5,
+      "end": 298.5,
+      "text": " Now suppose I want"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 298.5,
+      "end": 300.5,
+      "text": " This specific div"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 300.5,
+      "end": 302.5,
+      "text": " Which has more text"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 302.5,
+      "end": 304.5,
+      "text": " I want it not to allow any element"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 304.5,
+      "end": 306.5,
+      "text": " To flow on its right side"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 306.5,
+      "end": 308.5,
+      "text": " Listen to me carefully"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 308.5,
+      "end": 310.5,
+      "text": " So it will say"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 310.5,
+      "end": 312.5,
+      "text": " That"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 312.5,
+      "end": 314.5,
+      "text": " No element should float on its right side"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 314.5,
+      "end": 316.5,
+      "text": " And we use clear property for that"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 316.5,
+      "end": 318.5,
+      "text": " So we will write"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 318.5,
+      "end": 320.5,
+      "text": " Clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 320.5,
+      "end": 322.5,
+      "text": " Of the second child"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 322.5,
+      "end": 324.5,
+      "text": " Or I will put another class"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 324.5,
+      "end": 326.5,
+      "text": " But what I will do here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 326.5,
+      "end": 328.5,
+      "text": " I will write .card"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 328.5,
+      "end": 330.5,
+      "text": " And use nth child"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 330.5,
+      "end": 332.5,
+      "text": " And write 2"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 332.5,
+      "end": 334.5,
+      "text": " If the second child is here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 334.5,
+      "end": 336.5,
+      "text": " Then we can use background color aqua"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 336.5,
+      "end": 338.5,
+      "text": " And clear right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 338.5,
+      "end": 340.5,
+      "text": " So I don't want any element on my right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 340.5,
+      "end": 342.5,
+      "text": " Clear right means"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 342.5,
+      "end": 344.5,
+      "text": " This div is saying"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 344.5,
+      "end": 346.5,
+      "text": " I don't want any element on my right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 346.5,
+      "end": 348.5,
+      "text": " Please remove any float"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 348.5,
+      "end": 350.5,
+      "text": " From my right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 350.5,
+      "end": 352.5,
+      "text": " And give me my place"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 352.5,
+      "end": 354.5,
+      "text": " So you can see here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 354.5,
+      "end": 356.5,
+      "text": " As I clear right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 356.5,
+      "end": 358.5,
+      "text": " This div"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 358.5,
+      "end": 360.5,
+      "text": " I have used nth child 2"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 360.5,
+      "end": 362.5,
+      "text": " And let's see which child"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 362.5,
+      "end": 364.5,
+      "text": " It took"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 364.5,
+      "end": 366.5,
+      "text": " Because this is the first child"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 366.5,
+      "end": 368.5,
+      "text": " This is the second child"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 368.5,
+      "end": 370.5,
+      "text": " And this is the third child"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 370.5,
+      "end": 372.5,
+      "text": " So I should have used nth child 3"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 372.5,
+      "end": 374.5,
+      "text": " So it said"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 374.5,
+      "end": 376.5,
+      "text": " I don't want any element on my right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 376.5,
+      "end": 378.5,
+      "text": " Clear right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 378.5,
+      "end": 380.5,
+      "text": " So it gave its place"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 380.5,
+      "end": 382.5,
+      "text": " But this one"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 382.5,
+      "end": 384.5,
+      "text": " Will float on its right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 384.5,
+      "end": 386.5,
+      "text": " So if you want"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 386.5,
+      "end": 388.5,
+      "text": " An element to fall down"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 388.5,
+      "end": 390.5,
+      "text": " You can clear right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 390.5,
+      "end": 392.5,
+      "text": " Clear left, clear both"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 392.5,
+      "end": 394.5,
+      "text": " But I don't want any element on both sides"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 394.5,
+      "end": 396.5,
+      "text": " If you don't want any element"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 396.5,
+      "end": 398.5,
+      "text": " On both sides of this div"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 398.5,
+      "end": 400.5,
+      "text": " You can say clear both"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 400.5,
+      "end": 402.5,
+      "text": " Now if I float"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 402.5,
+      "end": 404.5,
+      "text": " From right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 404.5,
+      "end": 406.5,
+      "text": " Then what will happen"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 406.5,
+      "end": 408.5,
+      "text": " I will float it"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 408.5,
+      "end": 410.5,
+      "text": " But now"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 410.5,
+      "end": 412.5,
+      "text": " This div will allow"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 412.5,
+      "end": 414.5,
+      "text": " Because it was saying"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 414.5,
+      "end": 416.5,
+      "text": " Don't allow element on my right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 416.5,
+      "end": 418.5,
+      "text": " Clear right was applied"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 418.5,
+      "end": 420.5,
+      "text": " And clear right means"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 420.5,
+      "end": 422.5,
+      "text": " It is not allowed to float"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 422.5,
+      "end": 424.5,
+      "text": " But it is allowed on left"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 424.5,
+      "end": 426.5,
+      "text": " But if I clear both"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 426.5,
+      "end": 428.5,
+      "text": " It means"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 428.5,
+      "end": 430.5,
+      "text": " I can't see here or here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 430.5,
+      "end": 432.5,
+      "text": " What is it saying in the comment section"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 432.5,
+      "end": 434.5,
+      "text": " Everyone tell me what this div is saying"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 434.5,
+      "end": 436.5,
+      "text": " This div is saying don't see"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 436.5,
+      "end": 438.5,
+      "text": " Neither you can see in left"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 438.5,
+      "end": 440.5,
+      "text": " Nor you can see in right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 440.5,
+      "end": 442.5,
+      "text": " So what is this div saying"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 442.5,
+      "end": 444.5,
+      "text": " This div is saying"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 444.5,
+      "end": 446.5,
+      "text": " Don't see in my right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 446.5,
+      "end": 448.5,
+      "text": " Anyone is telling everyone"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 448.5,
+      "end": 450.5,
+      "text": " It is saying"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 450.5,
+      "end": 452.5,
+      "text": " I am announcing"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 452.5,
+      "end": 454.5,
+      "text": " Don't see in my right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 454.5,
+      "end": 456.5,
+      "text": " So it is saying left"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 456.5,
+      "end": 458.5,
+      "text": " It is saying you can see in left"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 458.5,
+      "end": 460.5,
+      "text": " If it wants to say no to both"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 460.5,
+      "end": 462.5,
+      "text": " Then it will say clear both"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 462.5,
+      "end": 464.5,
+      "text": " So clear left, clear right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 464.5,
+      "end": 466.5,
+      "text": " By doing clear both"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 466.5,
+      "end": 468.5,
+      "text": " It says don't see"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 468.5,
+      "end": 470.5,
+      "text": " Neither you can see here nor here"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 470.5,
+      "end": 472.5,
+      "text": " This is saying"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 472.5,
+      "end": 474.5,
+      "text": " Everyone will write this in the comment section"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 474.5,
+      "end": 476.5,
+      "text": " I don't know, it should be a two way interaction"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 476.5,
+      "end": 478.5,
+      "text": " If you write it then it becomes my day"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 478.5,
+      "end": 480.5,
+      "text": " Write it down"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 480.5,
+      "end": 482.5,
+      "text": " What is this div saying"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 482.5,
+      "end": 484.5,
+      "text": " Please write it down in the comment section"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 484.5,
+      "end": 486.5,
+      "text": " Now we have seen float"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 486.5,
+      "end": 488.5,
+      "text": " Left, right, clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 488.5,
+      "end": 490.5,
+      "text": " Left, right and both"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 490.5,
+      "end": 492.5,
+      "text": " So I have done both"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 492.5,
+      "end": 494.5,
+      "text": " So these are some basics"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 494.5,
+      "end": 496.5,
+      "text": " Now I have told you how to"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 496.5,
+      "end": 498.5,
+      "text": " Finish overflow"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 498.5,
+      "end": 500.5,
+      "text": " There are other ways to do it"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 500.5,
+      "end": 502.5,
+      "text": " For example, even if I remove this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 502.5,
+      "end": 504.5,
+      "text": " There are other ways to finish overflow"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 504.5,
+      "end": 506.5,
+      "text": " So what are the ways"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 506.5,
+      "end": 508.5,
+      "text": " You can set margin"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 508.5,
+      "end": 510.5,
+      "text": " Or you can do overflow auto"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 510.5,
+      "end": 512.5,
+      "text": " There are many ways"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 512.5,
+      "end": 514.5,
+      "text": " But here I will say"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 514.5,
+      "end": 516.5,
+      "text": " Float and clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 516.5,
+      "end": 518.5,
+      "text": " After showing this video"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 518.5,
+      "end": 520.5,
+      "text": " I will tell you why I made this video"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 520.5,
+      "end": 522.5,
+      "text": " I don't want to use this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 522.5,
+      "end": 524.5,
+      "text": " Now you will say what is this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 524.5,
+      "end": 526.5,
+      "text": " Some of you will say"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 526.5,
+      "end": 528.5,
+      "text": " What is this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 528.5,
+      "end": 530.5,
+      "text": " So this is"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 530.5,
+      "end": 532.5,
+      "text": " I avoid using float and clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 532.5,
+      "end": 534.5,
+      "text": " I am saying clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 534.5,
+      "end": 536.5,
+      "text": " I am not saying you can do this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 536.5,
+      "end": 538.5,
+      "text": " I am saying it clearly"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 538.5,
+      "end": 540.5,
+      "text": " Don't use float or clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 540.5,
+      "end": 542.5,
+      "text": " You should know these properties"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 542.5,
+      "end": 544.5,
+      "text": " So that no one asks you"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 544.5,
+      "end": 546.5,
+      "text": " Because it is a very simple thing"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 546.5,
+      "end": 548.5,
+      "text": " And if you see or maintain an old website"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 548.5,
+      "end": 550.5,
+      "text": " Someone used float or any other property"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 550.5,
+      "end": 552.5,
+      "text": " Then you are at least"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 552.5,
+      "end": 554.5,
+      "text": " So capable of maintaining the website"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 554.5,
+      "end": 556.5,
+      "text": " So that's why float and clear"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 556.5,
+      "end": 558.5,
+      "text": " Is very important"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 558.5,
+      "end": 560.5,
+      "text": " But make modern layouts from CSS"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 560.5,
+      "end": 562.5,
+      "text": " From Flexbox"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 562.5,
+      "end": 564.5,
+      "text": " There are many other ways"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 564.5,
+      "end": 566.5,
+      "text": " Don't use this circus"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 566.5,
+      "end": 568.5,
+      "text": " Don't use float left, float right"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 568.5,
+      "end": 570.5,
+      "text": " It gets confusing"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 570.5,
+      "end": 572.5,
+      "text": " And this is not the right way to create layouts"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 572.5,
+      "end": 574.5,
+      "text": " In my opinion"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 574.5,
+      "end": 576.5,
+      "text": " Don't create layouts from this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 576.5,
+      "end": 578.5,
+      "text": " Don't do styling from this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 578.5,
+      "end": 580.5,
+      "text": " Flexbox is very easy"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 580.5,
+      "end": 582.5,
+      "text": " We will see in two properties"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 582.5,
+      "end": 584.5,
+      "text": " In the video of Flexbox"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 584.5,
+      "end": 586.5,
+      "text": " And I will use very less websites"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 586.5,
+      "end": 588.5,
+      "text": " Even if I do"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 588.5,
+      "end": 590.5,
+      "text": " I am free to use this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 590.5,
+      "end": 592.5,
+      "text": " You are free to use this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 592.5,
+      "end": 594.5,
+      "text": " It works"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 594.5,
+      "end": 596.5,
+      "text": " But the thing is"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 596.5,
+      "end": 598.5,
+      "text": " If you want to create good layouts"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 598.5,
+      "end": 600.5,
+      "text": " Don't use this"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 600.5,
+      "end": 602.5,
+      "text": " With that said"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 602.5,
+      "end": 604.5,
+      "text": " If you haven't accessed"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 604.5,
+      "end": 606.5,
+      "text": " Sigma Web Dev playlist"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 606.5,
+      "end": 608.5,
+      "text": " Then do click here and bookmark it"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 608.5,
+      "end": 610.5,
+      "text": " Click here and save it"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 610.5,
+      "end": 612.5,
+      "text": " Like the video, subscribe to the channel"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 612.5,
+      "end": 614.5,
+      "text": " Share the video"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 614.5,
+      "end": 616.5,
+      "text": " And say my name in your village"
+    },
+    {
+      "tut_num": "34",
+      "title": "CSS Float & Clear \uff5c Sigma Web Development Course",
+      "start": 616.5,
+      "end": 618.5,
+      "text": " I will see you next time"
+    }
+  ],
+  "text": " In today's video we will talk about float and clear Since flexbox has been released, the use of these properties has been very less But if a client shows you a website which has float and clear Then you should have an understanding of what float and clear is In this video we will see this With high energy, like the video and write sigma batch op in the comment section Let's go to the computer screen Let's roll the intro Intro Guys, I have come inside the computer screen But in this video I will say something that you might be wondering But before that I want to explain to you how float and clear works So here I am going to make a folder named video34 So I made a folder named video34 and opened it in VS code And here what I am going to do is I will show you guys that exactly on which html we will understand float and clear concept And the thing I am going to tell you about CSS float and clear You guys will say what is this So let's make a div with the name .cards And in this I will do .card multiply by 3 So there is a card and there are 3 other cards in it And I will make card 1, card 2, card 3 like this I will make card 2 and then card 3 It's a very simple html that I have written here I will open it in browser and it looks like this It's very nice Now what is float and clear? So let me tell you So I have put an img here And I will take an image from here Open image, new tab I will take any other image that has a direct URL Let's use this image And now you guys see here As soon as I use this image This image is here I will give a width Width is equal to So I will put width is equal to 93 pixels And let's see this small image In fact let's make it 230 So this is our image And below this is card 1, card 2, card 3 You know that it looks very nice So let's say that I put a paragraph below this So in card 1, I will put a paragraph In card 1, I will put a paragraph In which I will write Lorem34 So if I write Lorem34 in this, it will come down But what will happen if I This image If I say that I want to float this image Left I want to say float left So it will float to the left And will allow content on its right side Before this, it was not allowing But now it will allow content on its right side So this is our float Now I want to show you Some things First of all, I will put a style in dot cards Which will be border 2 pixels solid Black And along with that This is black And you will know why I put borders And in the dot card Border 2 pixels solid red Why I put this also, you will know So I have put this in the cards So every card has a red border And in the container, there is a black border Now you have seen one thing Whenever we use float property So if the image is overflowing from the container It overflows It doesn't accommodate in its container So we can use this For a property So in our parent container We can put display And in display We can put flow root And as soon as we write display flow root You can see that this issue will be solved It won't overflow So this is one way By putting display flow root We can fit the elements Within the container If I float right, what would happen? It would float on its right side and content on its left So you can see here And it is floating on its right If I write LawRam LawRam LawRam LawRam So you can see that It won't overflow It will float and it will come So this was used a lot When we used to make newspaper type content In most of the blogs We used to need content on one side And the image is floating on its left And on its right And the article is being written So these modern layouts are not designed like this Now you can see here Clear means We use clear So what we did here We said that the image will flow on its right side We put borders on the cards And we saw which element is taking And where exactly Now suppose I want This specific div Which has more text I want it not to allow any element To flow on its right side Listen to me carefully So it will say That No element should float on its right side And we use clear property for that So we will write Clear Of the second child Or I will put another class But what I will do here I will write .card And use nth child And write 2 If the second child is here Then we can use background color aqua And clear right So I don't want any element on my right Clear right means This div is saying I don't want any element on my right Please remove any float From my right And give me my place So you can see here As I clear right This div I have used nth child 2 And let's see which child It took Because this is the first child This is the second child And this is the third child So I should have used nth child 3 So it said I don't want any element on my right Clear right So it gave its place But this one Will float on its right So if you want An element to fall down You can clear right Clear left, clear both But I don't want any element on both sides If you don't want any element On both sides of this div You can say clear both Now if I float From right Then what will happen I will float it But now This div will allow Because it was saying Don't allow element on my right Clear right was applied And clear right means It is not allowed to float But it is allowed on left But if I clear both It means I can't see here or here What is it saying in the comment section Everyone tell me what this div is saying This div is saying don't see Neither you can see in left Nor you can see in right So what is this div saying This div is saying Don't see in my right Anyone is telling everyone It is saying I am announcing Don't see in my right So it is saying left It is saying you can see in left If it wants to say no to both Then it will say clear both So clear left, clear right By doing clear both It says don't see Neither you can see here nor here This is saying Everyone will write this in the comment section I don't know, it should be a two way interaction If you write it then it becomes my day Write it down What is this div saying Please write it down in the comment section Now we have seen float Left, right, clear Left, right and both So I have done both So these are some basics Now I have told you how to Finish overflow There are other ways to do it For example, even if I remove this There are other ways to finish overflow So what are the ways You can set margin Or you can do overflow auto There are many ways But here I will say Float and clear After showing this video I will tell you why I made this video I don't want to use this Now you will say what is this Some of you will say What is this So this is I avoid using float and clear I am saying clear I am not saying you can do this I am saying it clearly Don't use float or clear You should know these properties So that no one asks you Because it is a very simple thing And if you see or maintain an old website Someone used float or any other property Then you are at least So capable of maintaining the website So that's why float and clear Is very important But make modern layouts from CSS From Flexbox There are many other ways Don't use this circus Don't use float left, float right It gets confusing And this is not the right way to create layouts In my opinion Don't create layouts from this Don't do styling from this Flexbox is very easy We will see in two properties In the video of Flexbox And I will use very less websites Even if I do I am free to use this You are free to use this It works But the thing is If you want to create good layouts Don't use this With that said If you haven't accessed Sigma Web Dev playlist Then do click here and bookmark it Click here and save it Like the video, subscribe to the channel Share the video And say my name in your village I will see you next time"
+}

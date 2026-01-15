@@ -1,0 +1,3813 @@
+{
+  "chunks": [
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.7800000000000002,
+      "text": " Middleware is one of the most confusing concepts"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 3.7800000000000002,
+      "end": 6.66,
+      "text": " In Express, middleware has a very important role"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 6.66,
+      "end": 10.86,
+      "text": " And every back-end developer should understand middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 10.86,
+      "end": 14.96,
+      "text": " Like this video and write JavaScript in the comment section"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 14.96,
+      "end": 16.5,
+      "text": " Let's go to the middle screen"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 16.5,
+      "end": 18.5,
+      "text": " Let's go to the entrance"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 18.5,
+      "end": 22.5,
+      "text": " Let's go to the main.js"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 26.5,
+      "end": 28.5,
+      "text": " I have created a folder here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 28.5,
+      "end": 30.5,
+      "text": " I'll click on the open with code and then on the right click on shift and then on open with code"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 30.5,
+      "end": 32.5,
+      "text": " First I'll click on npminute-y"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 32.5,
+      "end": 35.5,
+      "text": " I need your attention in this video"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 35.5,
+      "end": 39.5,
+      "text": " Because if you didn't pay attention, you might not understand"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 39.5,
+      "end": 44.5,
+      "text": " I'll install express and then I'll start my server by doing node-mon"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 44.5,
+      "end": 47.5,
+      "text": " First I'll create a file named main.js"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 47.5,
+      "end": 49.5,
+      "text": " Which is my minimal express app"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 49.5,
+      "end": 52.5,
+      "text": " Which I'll use all the time"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 52.5,
+      "end": 54.5,
+      "text": " I'll copy it on the documentation"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 54.5,
+      "end": 56.5,
+      "text": " Whenever I need to create an express app"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 56.5,
+      "end": 58.5,
+      "text": " And I'll paste it from here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 58.5,
+      "end": 61.5,
+      "text": " So I'll write node-mon main.js here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 61.5,
+      "end": 63.5,
+      "text": " The server will start"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 63.5,
+      "end": 67.5,
+      "text": " And then I'll come to localhost colon 3000"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 67.5,
+      "end": 71.5,
+      "text": " And you can see that I'll come to localhost colon 3000"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 71.5,
+      "end": 73.5,
+      "text": " I'll get to see our hello world"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 73.5,
+      "end": 76.5,
+      "text": " Which means my express app is running"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 76.5,
+      "end": 79.5,
+      "text": " Now what we'll do is"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 79.5,
+      "end": 81.5,
+      "text": " We'll understand middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 81.5,
+      "end": 83.5,
+      "text": " What is middleware?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 83.5,
+      "end": 85.5,
+      "text": " The request-response cycle works like this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 85.5,
+      "end": 87.5,
+      "text": " Your request came"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 87.5,
+      "end": 89.5,
+      "text": " This is the request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 89.5,
+      "end": 91.5,
+      "text": " You said you want slash"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 91.5,
+      "end": 93.5,
+      "text": " This handler is matched"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 93.5,
+      "end": 97.5,
+      "text": " So express decided that this handler will handle this function"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 97.5,
+      "end": 99.5,
+      "text": " Because this route is matching"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 99.5,
+      "end": 101.5,
+      "text": " If there was about in this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 101.5,
+      "end": 105.5,
+      "text": " If there was about and contact in this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 105.5,
+      "end": 107.5,
+      "text": " There was contact in this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 107.5,
+      "end": 109.5,
+      "text": " There was contact in this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 109.5,
+      "end": 110.5,
+      "text": " Contact"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 110.5,
+      "end": 112.5,
+      "text": " And here also there was contact"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 112.5,
+      "end": 114.5,
+      "text": " Contact"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 114.5,
+      "end": 116.5,
+      "text": " And here about"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 116.5,
+      "end": 119.5,
+      "text": " And whenever I'll write slash about"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 119.5,
+      "end": 121.5,
+      "text": " This will come"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 121.5,
+      "end": 123.5,
+      "text": " Trust me, it'll come"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 123.5,
+      "end": 125.5,
+      "text": " Now what is middleware?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 125.5,
+      "end": 127.5,
+      "text": " Middleware is what"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 127.5,
+      "end": 129.5,
+      "text": " Modifies your request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 129.5,
+      "end": 131.5,
+      "text": " One minute, I'll tell you again"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 131.5,
+      "end": 133.5,
+      "text": " Request came"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 133.5,
+      "end": 135.5,
+      "text": " It matched"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 135.5,
+      "end": 137.5,
+      "text": " This happened"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 137.5,
+      "end": 139.5,
+      "text": " Whatever was in this happened"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 139.5,
+      "end": 141.5,
+      "text": " And response went"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 141.5,
+      "end": 143.5,
+      "text": " Request came, response went"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 143.5,
+      "end": 145.5,
+      "text": " Request object, response object"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 145.5,
+      "end": 147.5,
+      "text": " Request, response, ra, ra"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 147.5,
+      "end": 149.5,
+      "text": " Request came, response went"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 149.5,
+      "end": 151.5,
+      "text": " And here came request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 151.5,
+      "end": 153.5,
+      "text": " And response went"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 153.5,
+      "end": 155.5,
+      "text": " That's all we knew"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 155.5,
+      "end": 157.5,
+      "text": " What middleware does"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 157.5,
+      "end": 159.5,
+      "text": " Modifies this request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 159.5,
+      "end": 161.5,
+      "text": " It says stop request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 161.5,
+      "end": 163.5,
+      "text": " Where are you going? Come here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 163.5,
+      "end": 165.5,
+      "text": " And it starts working with that request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 165.5,
+      "end": 167.5,
+      "text": " For example"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 167.5,
+      "end": 169.5,
+      "text": " If I say arm.use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 169.5,
+      "end": 171.5,
+      "text": " And if I write any middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 171.5,
+      "end": 173.5,
+      "text": " Or I do one thing"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 173.5,
+      "end": 175.5,
+      "text": " First of all I'll show you the built-in middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 175.5,
+      "end": 177.5,
+      "text": " Which is express.static"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 177.5,
+      "end": 179.5,
+      "text": " And I'll say public"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 179.5,
+      "end": 181.5,
+      "text": " And I'll make a public folder here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 181.5,
+      "end": 183.5,
+      "text": " And I'll say harry.txt"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 183.5,
+      "end": 185.5,
+      "text": " And I'll write harry in it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 185.5,
+      "end": 187.5,
+      "text": " So if I go to"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 187.5,
+      "end": 189.5,
+      "text": " Slash harry.txt"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 189.5,
+      "end": 191.5,
+      "text": " Slash harry.txt"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 191.5,
+      "end": 193.5,
+      "text": " Then here harry will come"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 193.5,
+      "end": 195.5,
+      "text": " So here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 195.5,
+      "end": 197.5,
+      "text": " Because harry came"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 197.5,
+      "end": 199.5,
+      "text": " Why did harry come here?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 199.5,
+      "end": 201.5,
+      "text": " Why?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 201.5,
+      "end": 203.5,
+      "text": " Because when request came"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 203.5,
+      "end": 205.5,
+      "text": " Before going here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 205.5,
+      "end": 207.5,
+      "text": " It said stop request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 207.5,
+      "end": 209.5,
+      "text": " Come here quickly"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 209.5,
+      "end": 211.5,
+      "text": " It said"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 211.5,
+      "end": 213.5,
+      "text": " Are you in public folder?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 213.5,
+      "end": 215.5,
+      "text": " Harry.txt said"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 215.5,
+      "end": 217.5,
+      "text": " Yes I am in public folder"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 217.5,
+      "end": 219.5,
+      "text": " It said go"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 219.5,
+      "end": 221.5,
+      "text": " Go to response"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 221.5,
+      "end": 223.5,
+      "text": " That's all"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 223.5,
+      "end": 225.5,
+      "text": " Request response cycle is over"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 225.5,
+      "end": 227.5,
+      "text": " Because it matched"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 227.5,
+      "end": 229.5,
+      "text": " Now I'll comment this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 229.5,
+      "end": 231.5,
+      "text": " And let it be"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 231.5,
+      "end": 233.5,
+      "text": " I want to use one more middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 233.5,
+      "end": 235.5,
+      "text": " And I'll come here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 235.5,
+      "end": 237.5,
+      "text": " And I'll come to writing middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 237.5,
+      "end": 239.5,
+      "text": " And I want to tell you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 239.5,
+      "end": 241.5,
+      "text": " You can write your middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 241.5,
+      "end": 243.5,
+      "text": " Any type of middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 243.5,
+      "end": 245.5,
+      "text": " Code is like this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 245.5,
+      "end": 247.5,
+      "text": " I'll show you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 247.5,
+      "end": 249.5,
+      "text": " You make a function and use it in app.use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 249.5,
+      "end": 251.5,
+      "text": " I'll tell you again"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 251.5,
+      "end": 253.5,
+      "text": " You make a function and use it in app.use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 253.5,
+      "end": 255.5,
+      "text": " Or you can make it like this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 255.5,
+      "end": 257.5,
+      "text": " But to organize it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 257.5,
+      "end": 259.5,
+      "text": " It's done properly"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 259.5,
+      "end": 261.5,
+      "text": " I'll make arrow function"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 261.5,
+      "end": 263.5,
+      "text": " Like we put here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 263.5,
+      "end": 265.5,
+      "text": " Second argument function"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 265.5,
+      "end": 267.5,
+      "text": " You can do it here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 267.5,
+      "end": 269.5,
+      "text": " I'll document"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 269.5,
+      "end": 271.5,
+      "text": " This app.use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 271.5,
+      "end": 273.5,
+      "text": " I wrote middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 273.5,
+      "end": 275.5,
+      "text": " Like this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 275.5,
+      "end": 277.5,
+      "text": " First we write app.use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 277.5,
+      "end": 279.5,
+      "text": " Then middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 279.5,
+      "end": 281.5,
+      "text": " I'll tell you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 281.5,
+      "end": 283.5,
+      "text": " Then it takes a function"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 283.5,
+      "end": 285.5,
+      "text": " Request, response and next"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 285.5,
+      "end": 287.5,
+      "text": " What is request?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 287.5,
+      "end": 289.5,
+      "text": " Request object"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 289.5,
+      "end": 291.5,
+      "text": " Next means"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 291.5,
+      "end": 293.5,
+      "text": " Next means next middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 293.5,
+      "end": 295.5,
+      "text": " Now I'll tell you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 295.5,
+      "end": 297.5,
+      "text": " Why we do middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 297.5,
+      "end": 299.5,
+      "text": " Many middleware can be"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 299.5,
+      "end": 301.5,
+      "text": " Let's say"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 301.5,
+      "end": 303.5,
+      "text": " This is middleware1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 303.5,
+      "end": 305.5,
+      "text": " This is middleware1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 305.5,
+      "end": 307.5,
+      "text": " I'll comment it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 307.5,
+      "end": 309.5,
+      "text": " And this is middleware2"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 313.5,
+      "end": 315.5,
+      "text": " Middleware2"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 315.5,
+      "end": 317.5,
+      "text": " Middleware1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 317.5,
+      "end": 319.5,
+      "text": " Middleware2"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 319.5,
+      "end": 321.5,
+      "text": " And in app.use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 321.5,
+      "end": 323.5,
+      "text": " I'll write m1 and m2"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 323.5,
+      "end": 325.5,
+      "text": " If I"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 325.5,
+      "end": 327.5,
+      "text": " Start my app"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 327.5,
+      "end": 329.5,
+      "text": " I'll go to slash"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 329.5,
+      "end": 331.5,
+      "text": " Like this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 331.5,
+      "end": 333.5,
+      "text": " Hello world came"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 333.5,
+      "end": 335.5,
+      "text": " But if I show you my console"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 335.5,
+      "end": 337.5,
+      "text": " Both m1 and m2 are working"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 337.5,
+      "end": 339.5,
+      "text": " Before request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 339.5,
+      "end": 341.5,
+      "text": " This function is working"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 341.5,
+      "end": 343.5,
+      "text": " This function is also working"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 343.5,
+      "end": 345.5,
+      "text": " This function is also working"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 345.5,
+      "end": 347.5,
+      "text": " This is my app.get"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 347.5,
+      "end": 349.5,
+      "text": " Both functions are working"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 349.5,
+      "end": 351.5,
+      "text": " This has request object"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 351.5,
+      "end": 353.5,
+      "text": " Response object"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 353.5,
+      "end": 355.5,
+      "text": " And next is a special function"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 355.5,
+      "end": 357.5,
+      "text": " Suppose I don't run this function"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 357.5,
+      "end": 359.5,
+      "text": " Next"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 359.5,
+      "end": 361.5,
+      "text": " Then request will be stuck here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 361.5,
+      "end": 363.5,
+      "text": " This is the way"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 363.5,
+      "end": 365.5,
+      "text": " This is express syntax"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 365.5,
+      "end": 367.5,
+      "text": " You have to follow this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 367.5,
+      "end": 369.5,
+      "text": " Now if I refresh it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 369.5,
+      "end": 371.5,
+      "text": " Refresh it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 371.5,
+      "end": 373.5,
+      "text": " Request will be hanging"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 373.5,
+      "end": 375.5,
+      "text": " Request will be hanging"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 375.5,
+      "end": 377.5,
+      "text": " Will be hanging"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 377.5,
+      "end": 379.5,
+      "text": " Request is here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 379.5,
+      "end": 381.5,
+      "text": " Hello express came here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 381.5,
+      "end": 383.5,
+      "text": " Console.log will be m1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 383.5,
+      "end": 385.5,
+      "text": " I'll show you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 385.5,
+      "end": 387.5,
+      "text": " M1 is done"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 387.5,
+      "end": 389.5,
+      "text": " Now what?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 389.5,
+      "end": 391.5,
+      "text": " Now what?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 391.5,
+      "end": 393.5,
+      "text": " Now what?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 393.5,
+      "end": 395.5,
+      "text": " Now what?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 395.5,
+      "end": 397.5,
+      "text": " Now what?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 397.5,
+      "end": 399.5,
+      "text": " Now what?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 399.5,
+      "end": 401.5,
+      "text": " Now what?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 401.5,
+      "end": 403.5,
+      "text": " Now what?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 403.5,
+      "end": 405.5,
+      "text": " Now what?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 405.5,
+      "end": 407.5,
+      "text": " Did you get it?"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 407.5,
+      "end": 409.5,
+      "text": " They don't do anything"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 409.5,
+      "end": 411.5,
+      "text": " They don't agree or ignore"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 411.5,
+      "end": 413.5,
+      "text": " They sit like this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 413.5,
+      "end": 415.5,
+      "text": " So here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 415.5,
+      "end": 417.5,
+      "text": " If I next this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 417.5,
+      "end": 419.5,
+      "text": " So what I did"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 419.5,
+      "end": 421.5,
+      "text": " I said here will be request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 421.5,
+      "end": 423.5,
+      "text": " Then you are giving"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 423.5,
+      "end": 425.5,
+      "text": " Control of request to middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 425.5,
+      "end": 427.5,
+      "text": " Then control of request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 427.5,
+      "end": 429.5,
+      "text": " Going to next"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 429.5,
+      "end": 431.5,
+      "text": " Which is not middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 431.5,
+      "end": 433.5,
+      "text": " It is actual route handler"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 433.5,
+      "end": 435.5,
+      "text": " Then res.send"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 435.5,
+      "end": 437.5,
+      "text": " Hello word"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 437.5,
+      "end": 439.5,
+      "text": " If I say res.send"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 439.5,
+      "end": 441.5,
+      "text": " middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 441.5,
+      "end": 443.5,
+      "text": " 1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 443.5,
+      "end": 445.5,
+      "text": " Hacked by middleware 1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 445.5,
+      "end": 447.5,
+      "text": " So what will happen"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 447.5,
+      "end": 449.5,
+      "text": " If I refresh it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 449.5,
+      "end": 451.5,
+      "text": " Hacked by middleware 1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 451.5,
+      "end": 453.5,
+      "text": " And request will be here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 453.5,
+      "end": 455.5,
+      "text": " Because I got control of request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 455.5,
+      "end": 457.5,
+      "text": " From middleware 1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 457.5,
+      "end": 459.5,
+      "text": " And because middleware 1 got control of request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 459.5,
+      "end": 461.5,
+      "text": " It did console.log m1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 461.5,
+      "end": 463.5,
+      "text": " Res.send"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 463.5,
+      "end": 465.5,
+      "text": " Res.send"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 465.5,
+      "end": 467.5,
+      "text": " Response is sent"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 467.5,
+      "end": 469.5,
+      "text": " No use in next"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 469.5,
+      "end": 471.5,
+      "text": " Now here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 471.5,
+      "end": 473.5,
+      "text": " It says cannot set headers after they are sent to client"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 473.5,
+      "end": 475.5,
+      "text": " Now what is happening"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 475.5,
+      "end": 477.5,
+      "text": " Response is gone"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 477.5,
+      "end": 479.5,
+      "text": " And you are giving control to next middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 479.5,
+      "end": 481.5,
+      "text": " It is saying what is going on"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 481.5,
+      "end": 483.5,
+      "text": " You sent headers"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 483.5,
+      "end": 485.5,
+      "text": " You are saying res.send again"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 485.5,
+      "end": 487.5,
+      "text": " So don't do this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 487.5,
+      "end": 489.5,
+      "text": " Don't do this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 489.5,
+      "end": 491.5,
+      "text": " You are saying I want to send response here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 491.5,
+      "end": 493.5,
+      "text": " So how will you send"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 493.5,
+      "end": 495.5,
+      "text": " So if you want to send response here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 495.5,
+      "end": 497.5,
+      "text": " Then don't do next"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 497.5,
+      "end": 499.5,
+      "text": " Then you will get one error"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 499.5,
+      "end": 501.5,
+      "text": " So if I refresh it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 501.5,
+      "end": 503.5,
+      "text": " Hacked by middleware 1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 503.5,
+      "end": 505.5,
+      "text": " And you won't get that error"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 505.5,
+      "end": 507.5,
+      "text": " But we won't do this ideally"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 507.5,
+      "end": 509.5,
+      "text": " Now you are saying"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 509.5,
+      "end": 511.5,
+      "text": " You are saying middleware request is changed"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 511.5,
+      "end": 513.5,
+      "text": " You can send it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 513.5,
+      "end": 515.5,
+      "text": " And control gives to next middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 515.5,
+      "end": 517.5,
+      "text": " Then control gives to next middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 517.5,
+      "end": 519.5,
+      "text": " And finally gives to next route handler"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 519.5,
+      "end": 521.5,
+      "text": " Which ever match"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 521.5,
+      "end": 523.5,
+      "text": " And it works"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 523.5,
+      "end": 525.5,
+      "text": " But why I do this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 525.5,
+      "end": 527.5,
+      "text": " Why middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 527.5,
+      "end": 529.5,
+      "text": " It was all good"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 529.5,
+      "end": 531.5,
+      "text": " I will tell you why middleware is needed"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 531.5,
+      "end": 533.5,
+      "text": " I will tell middleware 1"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 533.5,
+      "end": 535.5,
+      "text": " What is this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 535.5,
+      "end": 537.5,
+      "text": " It tells me"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 537.5,
+      "end": 539.5,
+      "text": " It logs"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 539.5,
+      "end": 541.5,
+      "text": " Logger for our application"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 541.5,
+      "end": 543.5,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 543.5,
+      "end": 545.5,
+      "text": " So what am I doing"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 545.5,
+      "end": 547.5,
+      "text": " My request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 547.5,
+      "end": 549.5,
+      "text": " I want it to log"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 549.5,
+      "end": 551.5,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 551.5,
+      "end": 553.5,
+      "text": " So I will write dollar"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 553.5,
+      "end": 555.5,
+      "text": " And I will write date.now"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 555.5,
+      "end": 557.5,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 557.5,
+      "end": 559.5,
+      "text": " I did console.log date.now"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 559.5,
+      "end": 561.5,
+      "text": " And if I send request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 561.5,
+      "end": 563.5,
+      "text": " Then what will happen"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 563.5,
+      "end": 565.5,
+      "text": " I will make a new tab"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 565.5,
+      "end": 567.5,
+      "text": " And you see here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 567.5,
+      "end": 569.5,
+      "text": " So I will write date.now"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 569.5,
+      "end": 571.5,
+      "text": " So I will get timestamp"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 571.5,
+      "end": 573.5,
+      "text": " So if I refresh it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 573.5,
+      "end": 575.5,
+      "text": " So timestamp is here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 575.5,
+      "end": 577.5,
+      "text": " And M2 is here because of second middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 577.5,
+      "end": 579.5,
+      "text": " I want to get all the things here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 579.5,
+      "end": 581.5,
+      "text": " Like how is request coming"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 581.5,
+      "end": 583.5,
+      "text": " From where, what time"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 583.5,
+      "end": 585.5,
+      "text": " I took time here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 585.5,
+      "end": 587.5,
+      "text": " What can I do with time"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 587.5,
+      "end": 589.5,
+      "text": " I can take here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 589.5,
+      "end": 591.5,
+      "text": " This is a"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 591.5,
+      "end": 593.5,
+      "text": " And I will write here request."
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 593.5,
+      "end": 595.5,
+      "text": " I think"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 595.5,
+      "end": 597.5,
+      "text": " I can do request.method"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 597.5,
+      "end": 599.5,
+      "text": " If I am not wrong"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 599.5,
+      "end": 601.5,
+      "text": " I can do method"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 601.5,
+      "end": 603.5,
+      "text": " I will reload"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 603.5,
+      "end": 605.5,
+      "text": " And here you see"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 605.5,
+      "end": 607.5,
+      "text": " Is a get"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 607.5,
+      "end": 609.5,
+      "text": " This is a get"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 609.5,
+      "end": 611.5,
+      "text": " I can write here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 611.5,
+      "end": 613.5,
+      "text": " I can write here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 613.5,
+      "end": 615.5,
+      "text": " I can use fsmodule"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 615.5,
+      "end": 617.5,
+      "text": " const fs is equal to"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 617.5,
+      "end": 619.5,
+      "text": " require fs"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 619.5,
+      "end": 621.5,
+      "text": " And here I can say"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 621.5,
+      "end": 623.5,
+      "text": " Write it in file"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 623.5,
+      "end": 625.5,
+      "text": " So I can say"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 625.5,
+      "end": 627.5,
+      "text": " fs.write file sync"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 627.5,
+      "end": 629.5,
+      "text": " And here I can say"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 629.5,
+      "end": 631.5,
+      "text": " Logs.txt"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 631.5,
+      "end": 633.5,
+      "text": " What to do"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 633.5,
+      "end": 635.5,
+      "text": " Put this string"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 635.5,
+      "end": 637.5,
+      "text": " Logs.txt"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 637.5,
+      "end": 639.5,
+      "text": " Put this string"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 639.5,
+      "end": 641.5,
+      "text": " And as I put this string"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 641.5,
+      "end": 643.5,
+      "text": " I will reload it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 643.5,
+      "end": 645.5,
+      "text": " So here will be a file"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 645.5,
+      "end": 647.5,
+      "text": " Logs.txt and I will append"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 647.5,
+      "end": 649.5,
+      "text": " So I will not write"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 649.5,
+      "end": 651.5,
+      "text": " File sync"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 651.5,
+      "end": 653.5,
+      "text": " I will append file sync"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 653.5,
+      "end": 655.5,
+      "text": " So I will refresh"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 655.5,
+      "end": 657.5,
+      "text": " And here you see"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 657.5,
+      "end": 659.5,
+      "text": " This is a get"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 659.5,
+      "end": 661.5,
+      "text": " And yes I know"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 661.5,
+      "end": 663.5,
+      "text": " I will refresh"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 663.5,
+      "end": 665.5,
+      "text": " So I will refresh it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 665.5,
+      "end": 667.5,
+      "text": " As many times as I see logs"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 667.5,
+      "end": 669.5,
+      "text": " So I will see"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 669.5,
+      "end": 671.5,
+      "text": " Application logs on timestamp"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 671.5,
+      "end": 673.5,
+      "text": " You can convert timestamp in time"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 673.5,
+      "end": 675.5,
+      "text": " You can do that"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 675.5,
+      "end": 677.5,
+      "text": " Using date object"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 677.5,
+      "end": 679.5,
+      "text": " So I hope"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 679.5,
+      "end": 681.5,
+      "text": " You understood"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 681.5,
+      "end": 683.5,
+      "text": " What is the use of middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 683.5,
+      "end": 685.5,
+      "text": " I can modify request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 685.5,
+      "end": 687.5,
+      "text": " Request object is here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 687.5,
+      "end": 689.5,
+      "text": " Now"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 689.5,
+      "end": 691.5,
+      "text": " One more thing"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 691.5,
+      "end": 693.5,
+      "text": " I can do console.log"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 693.5,
+      "end": 695.5,
+      "text": " Request.headers"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 695.5,
+      "end": 697.5,
+      "text": " I can add something in request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 697.5,
+      "end": 699.5,
+      "text": " Request.harry"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 699.5,
+      "end": 701.5,
+      "text": " Is equal to 56"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 701.5,
+      "end": 703.5,
+      "text": " Suppose I am doing this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 703.5,
+      "end": 705.5,
+      "text": " I will refresh it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 705.5,
+      "end": 707.5,
+      "text": " So here I will get headers"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 707.5,
+      "end": 709.5,
+      "text": " So here I got all headers"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 709.5,
+      "end": 711.5,
+      "text": " So all headers like host"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 711.5,
+      "end": 713.5,
+      "text": " Cache control"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 713.5,
+      "end": 715.5,
+      "text": " Except one header"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 715.5,
+      "end": 717.5,
+      "text": " I got all the headers"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 717.5,
+      "end": 719.5,
+      "text": " And"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 719.5,
+      "end": 721.5,
+      "text": " What I did"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 721.5,
+      "end": 723.5,
+      "text": " I said console.log request.headers"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 723.5,
+      "end": 725.5,
+      "text": " And request.harry is equal to 56"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 725.5,
+      "end": 727.5,
+      "text": " When I did request.harry is equal to 56"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 727.5,
+      "end": 729.5,
+      "text": " Then what happened"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 729.5,
+      "end": 731.5,
+      "text": " I added harry in request object"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 731.5,
+      "end": 733.5,
+      "text": " I can get it anywhere"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 733.5,
+      "end": 735.5,
+      "text": " Hello world and suppose I write"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 735.5,
+      "end": 737.5,
+      "text": " Plus request.harry"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 737.5,
+      "end": 739.5,
+      "text": " Suppose I do something like this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 739.5,
+      "end": 741.5,
+      "text": " And I do .2 string"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 741.5,
+      "end": 743.5,
+      "text": " I will do this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 743.5,
+      "end": 745.5,
+      "text": " I will do imharry"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 747.5,
+      "end": 749.5,
+      "text": " I will do imharry"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 749.5,
+      "end": 751.5,
+      "text": " So I can modify request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 751.5,
+      "end": 753.5,
+      "text": " And get it anywhere"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 753.5,
+      "end": 755.5,
+      "text": " So if I go to slash about"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 755.5,
+      "end": 757.5,
+      "text": " If I go to slash about"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 757.5,
+      "end": 759.5,
+      "text": " Hello about"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 759.5,
+      "end": 761.5,
+      "text": " I am harry"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 761.5,
+      "end": 763.5,
+      "text": " So what is the use of middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 763.5,
+      "end": 765.5,
+      "text": " You can do middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 765.5,
+      "end": 767.5,
+      "text": " If you want to do something for all requests"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 767.5,
+      "end": 769.5,
+      "text": " You can do it for all requests"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 769.5,
+      "end": 771.5,
+      "text": " If you want to check all requests"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 771.5,
+      "end": 773.5,
+      "text": " That"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 773.5,
+      "end": 775.5,
+      "text": " Is it logged in or not"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 775.5,
+      "end": 777.5,
+      "text": " So you can do middleware run"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 777.5,
+      "end": 779.5,
+      "text": " So you can do middleware run"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 779.5,
+      "end": 781.5,
+      "text": " In last video I told you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 781.5,
+      "end": 783.5,
+      "text": " You can make routes"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 783.5,
+      "end": 785.5,
+      "text": " We said make blog.js"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 785.5,
+      "end": 787.5,
+      "text": " And use it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 787.5,
+      "end": 789.5,
+      "text": " You are here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 789.5,
+      "end": 791.5,
+      "text": " If I show you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 791.5,
+      "end": 793.5,
+      "text": " By taking it to documentation"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 793.5,
+      "end": 795.5,
+      "text": " And I show you in routing"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 795.5,
+      "end": 797.5,
+      "text": " So we made this kind of route"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 797.5,
+      "end": 799.5,
+      "text": " We said make blog.js"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 799.5,
+      "end": 801.5,
+      "text": " And after that"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 801.5,
+      "end": 803.5,
+      "text": " Do this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 803.5,
+      "end": 805.5,
+      "text": " So what was this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 805.5,
+      "end": 807.5,
+      "text": " What was this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 807.5,
+      "end": 809.5,
+      "text": " We said"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 809.5,
+      "end": 811.5,
+      "text": " App.use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 811.5,
+      "end": 813.5,
+      "text": " I will press alt"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 813.5,
+      "end": 815.5,
+      "text": " We said app.use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 815.5,
+      "end": 817.5,
+      "text": " And slash birds"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 817.5,
+      "end": 819.5,
+      "text": " Will use birds"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 819.5,
+      "end": 821.5,
+      "text": " And I will block it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 821.5,
+      "end": 823.5,
+      "text": " I don't know why I am changing it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 823.5,
+      "end": 825.5,
+      "text": " Birds is fine"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 825.5,
+      "end": 827.5,
+      "text": " And here I will write"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 827.5,
+      "end": 829.5,
+      "text": " Blog is equal to"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 829.5,
+      "end": 831.5,
+      "text": " I have to block it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 831.5,
+      "end": 833.5,
+      "text": " And here"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 833.5,
+      "end": 835.5,
+      "text": " Routes slash"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 835.5,
+      "end": 837.5,
+      "text": " Routes slash block"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 837.5,
+      "end": 839.5,
+      "text": " After doing this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 839.5,
+      "end": 841.5,
+      "text": " If I go to slash block"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 841.5,
+      "end": 843.5,
+      "text": " slash block"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 843.5,
+      "end": 845.5,
+      "text": " So birds home page is there"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 845.5,
+      "end": 847.5,
+      "text": " Now suppose I want"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 847.5,
+      "end": 849.5,
+      "text": " A middleware is only for"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 849.5,
+      "end": 851.5,
+      "text": " Blog routes"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 851.5,
+      "end": 853.5,
+      "text": " This middleware is specific to this route"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 853.5,
+      "end": 855.5,
+      "text": " So if you want to make middleware only for this route"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 855.5,
+      "end": 857.5,
+      "text": " You can do it like this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 857.5,
+      "end": 859.5,
+      "text": " So what is middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 859.5,
+      "end": 861.5,
+      "text": " A function that will run before every request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 861.5,
+      "end": 863.5,
+      "text": " In this case blog will run before every request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 863.5,
+      "end": 865.5,
+      "text": " And it has"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 865.5,
+      "end": 867.5,
+      "text": " Request object and response object"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 867.5,
+      "end": 869.5,
+      "text": " Which means it has the power to send response"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 869.5,
+      "end": 871.5,
+      "text": " And"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 871.5,
+      "end": 873.5,
+      "text": " It has request object as well"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 873.5,
+      "end": 875.5,
+      "text": " So it has response object and request object"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 875.5,
+      "end": 877.5,
+      "text": " And it can modify request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 877.5,
+      "end": 879.5,
+      "text": " It can check request headers"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 879.5,
+      "end": 881.5,
+      "text": " And can do authentication"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 881.5,
+      "end": 883.5,
+      "text": " And can do all the things you want to do in middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 883.5,
+      "end": 885.5,
+      "text": " And can send request on route handler"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 885.5,
+      "end": 887.5,
+      "text": " So if you want to do anything"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 887.5,
+      "end": 889.5,
+      "text": " Which runs for every route"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 889.5,
+      "end": 891.5,
+      "text": " You can use middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 891.5,
+      "end": 893.5,
+      "text": " So"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 893.5,
+      "end": 895.5,
+      "text": " I hope you understood middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 895.5,
+      "end": 897.5,
+      "text": " Now what happens in middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 897.5,
+      "end": 899.5,
+      "text": " Order is very important"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 899.5,
+      "end": 901.5,
+      "text": " First this middleware runs, then this, then this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 901.5,
+      "end": 903.5,
+      "text": " Then this middleware runs"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 903.5,
+      "end": 905.5,
+      "text": " So who modified the request first"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 905.5,
+      "end": 907.5,
+      "text": " As I wrote request.hari is equal to I am Hari"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 907.5,
+      "end": 909.5,
+      "text": " If I"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 909.5,
+      "end": 911.5,
+      "text": " If I write I am Rohan"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 911.5,
+      "end": 913.5,
+      "text": " In middleware 2"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 913.5,
+      "end": 915.5,
+      "text": " Then what will happen"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 915.5,
+      "end": 917.5,
+      "text": " I will refresh this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 917.5,
+      "end": 919.5,
+      "text": " I will go to about"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 919.5,
+      "end": 921.5,
+      "text": " I will refresh this and I am Rohan"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 921.5,
+      "end": 923.5,
+      "text": " So the middleware that runs after"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 923.5,
+      "end": 925.5,
+      "text": " That request.hari"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 925.5,
+      "end": 927.5,
+      "text": " You can take JavaScript code"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 927.5,
+      "end": 929.5,
+      "text": " If you wrote request.hari first"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 929.5,
+      "end": 931.5,
+      "text": " Then you wrote request.hari"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 931.5,
+      "end": 933.5,
+      "text": " Then you wrote request.hari"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 933.5,
+      "end": 935.5,
+      "text": " Then you write request.hari"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 935.5,
+      "end": 937.5,
+      "text": " So ordering is important"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 937.5,
+      "end": 939.5,
+      "text": " So this is also very simple"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 939.5,
+      "end": 941.5,
+      "text": " Now I want to tell"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 941.5,
+      "end": 943.5,
+      "text": " What kind of middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 943.5,
+      "end": 945.5,
+      "text": " Are there"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 945.5,
+      "end": 947.5,
+      "text": " So middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 947.5,
+      "end": 949.5,
+      "text": " We have 5 types"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 949.5,
+      "end": 951.5,
+      "text": " One is application level middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 951.5,
+      "end": 953.5,
+      "text": " Application level middleware is what we make using app."
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 953.5,
+      "end": 955.5,
+      "text": " We made using app."
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 955.5,
+      "end": 957.5,
+      "text": " Application level middleware is that"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 957.5,
+      "end": 959.5,
+      "text": " Then router level middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 959.5,
+      "end": 961.5,
+      "text": " Router level middleware is"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 961.5,
+      "end": 963.5,
+      "text": " Router level middleware is"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 963.5,
+      "end": 965.5,
+      "text": " Which we have in a particular router"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 965.5,
+      "end": 967.5,
+      "text": " We have this block router"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 967.5,
+      "end": 969.5,
+      "text": " Which will work in a specific router"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 969.5,
+      "end": 971.5,
+      "text": " Which will work in a specific router"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 971.5,
+      "end": 973.5,
+      "text": " Router level middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 973.5,
+      "end": 975.5,
+      "text": " Then third is error handling middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 975.5,
+      "end": 977.5,
+      "text": " Listen about this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 977.5,
+      "end": 979.5,
+      "text": " This is a very good middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 979.5,
+      "end": 981.5,
+      "text": " So suppose if there is an error"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 981.5,
+      "end": 983.5,
+      "text": " So what you want to do by handling that error"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 983.5,
+      "end": 985.5,
+      "text": " Then you can use this kind of middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 985.5,
+      "end": 987.5,
+      "text": " So this is error handling middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 987.5,
+      "end": 989.5,
+      "text": " So this is error handling middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 989.5,
+      "end": 991.5,
+      "text": " Then there are built in middlewares"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 991.5,
+      "end": 993.5,
+      "text": " Like we used express.static"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 993.5,
+      "end": 995.5,
+      "text": " To handle static files"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 995.5,
+      "end": 997.5,
+      "text": " Like we can use express.json"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 997.5,
+      "end": 999.5,
+      "text": " Like we can use express.url encoded"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 999.5,
+      "end": 1001.5,
+      "text": " Which will pass incoming request"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1001.5,
+      "end": 1003.5,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1003.5,
+      "end": 1005.5,
+      "text": " So we saw express.static"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1005.5,
+      "end": 1007.5,
+      "text": " How it works"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1007.5,
+      "end": 1009.5,
+      "text": " This was built in middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1009.5,
+      "end": 1011.5,
+      "text": " Which was already in express package"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1011.5,
+      "end": 1013.5,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1013.5,
+      "end": 1015.5,
+      "text": " Then we will talk about third party middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1015.5,
+      "end": 1017.5,
+      "text": " Which you can install and install"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1017.5,
+      "end": 1019.5,
+      "text": " Require and use app."
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1019.5,
+      "end": 1021.5,
+      "text": " Means someone has written middleware for you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1021.5,
+      "end": 1023.5,
+      "text": " You are importing it in your application"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1023.5,
+      "end": 1025.5,
+      "text": " And you are writing app.use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1025.5,
+      "end": 1027.5,
+      "text": " And that imported code"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1027.5,
+      "end": 1029.5,
+      "text": " Require and use"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1029.5,
+      "end": 1031.5,
+      "text": " That's it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1031.5,
+      "end": 1033.5,
+      "text": " And if you don't understand this"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1033.5,
+      "end": 1035.5,
+      "text": " Then you can watch this video again"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1035.5,
+      "end": 1037.5,
+      "text": " And let me tell you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1037.5,
+      "end": 1039.5,
+      "text": " Until you write code you won't understand"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1039.5,
+      "end": 1041.5,
+      "text": " And at times, in the first time"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1041.5,
+      "end": 1043.5,
+      "text": " These types of concepts are difficult to grasp"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1043.5,
+      "end": 1045.5,
+      "text": " This is reality"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1045.5,
+      "end": 1047.5,
+      "text": " So watch the video again if you need it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1047.5,
+      "end": 1049.5,
+      "text": " And I am sure that you will understand"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1049.5,
+      "end": 1051.5,
+      "text": " What I am talking about"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1051.5,
+      "end": 1053.5,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1053.5,
+      "end": 1055.5,
+      "text": " I hope I have explained it well"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1055.5,
+      "end": 1057.5,
+      "text": " Ok, there are many things"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1057.5,
+      "end": 1059.5,
+      "text": " But it is important"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1059.5,
+      "end": 1061.5,
+      "text": " I could have skipped them"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1061.5,
+      "end": 1063.5,
+      "text": " But no, I can't skip them"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1063.5,
+      "end": 1065.5,
+      "text": " Because when I will make projects"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1065.5,
+      "end": 1067.5,
+      "text": " And use them"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1067.5,
+      "end": 1069.5,
+      "text": " I won't let that happen"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1069.5,
+      "end": 1071.5,
+      "text": " So middleware can do logging"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1071.5,
+      "end": 1073.5,
+      "text": " With the help of middleware"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1073.5,
+      "end": 1075.5,
+      "text": " You can validate cookies"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1075.5,
+      "end": 1077.5,
+      "text": " You can validate user log"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1077.5,
+      "end": 1079.5,
+      "text": " This function is very useful"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1079.5,
+      "end": 1081.5,
+      "text": " And it makes it easy for you"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1081.5,
+      "end": 1083.5,
+      "text": " I hope you are enjoying it"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1083.5,
+      "end": 1085.5,
+      "text": " And you are understanding"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1085.5,
+      "end": 1087.5,
+      "text": " How middleware is used"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1087.5,
+      "end": 1089.5,
+      "text": " Stay tuned in sigma web development playlist"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1089.5,
+      "end": 1091.5,
+      "text": " Because we will make projects"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1091.5,
+      "end": 1093.5,
+      "text": " And there will be many interesting things"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1093.5,
+      "end": 1095.5,
+      "text": " That's it for this video"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1095.5,
+      "end": 1097.5,
+      "text": " If you give me a review"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1097.5,
+      "end": 1099.5,
+      "text": " In the first video of this course"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1099.5,
+      "end": 1101.5,
+      "text": " I will be very happy"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1101.5,
+      "end": 1103.5,
+      "text": " You can give me 5 stars"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1103.5,
+      "end": 1105.5,
+      "text": " And tell me how this course is going"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1105.5,
+      "end": 1107.5,
+      "text": " Are we doing it at a good level"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1107.5,
+      "end": 1109.5,
+      "text": " Or not"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1109.5,
+      "end": 1111.5,
+      "text": " Many people are confused"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1111.5,
+      "end": 1113.5,
+      "text": " That is it just a beginner's course"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1113.5,
+      "end": 1115.5,
+      "text": " Or it is not good"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1115.5,
+      "end": 1117.5,
+      "text": " Tell me, I will be very happy"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1117.5,
+      "end": 1119.5,
+      "text": " That's it for this video"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1119.5,
+      "end": 1121.5,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1121.5,
+      "end": 1123.5,
+      "text": " And I will see you next time"
+    },
+    {
+      "tut_num": "90",
+      "title": "Middlewares in Express Js \uff5c Sigma Web Development Course",
+      "start": 1135.5,
+      "end": 1137.5,
+      "text": " Thank you"
+    }
+  ],
+  "text": " Middleware is one of the most confusing concepts In Express, middleware has a very important role And every back-end developer should understand middleware Like this video and write JavaScript in the comment section Let's go to the middle screen Let's go to the entrance Let's go to the main.js I have created a folder here I'll click on the open with code and then on the right click on shift and then on open with code First I'll click on npminute-y I need your attention in this video Because if you didn't pay attention, you might not understand I'll install express and then I'll start my server by doing node-mon First I'll create a file named main.js Which is my minimal express app Which I'll use all the time I'll copy it on the documentation Whenever I need to create an express app And I'll paste it from here So I'll write node-mon main.js here The server will start And then I'll come to localhost colon 3000 And you can see that I'll come to localhost colon 3000 I'll get to see our hello world Which means my express app is running Now what we'll do is We'll understand middleware What is middleware? The request-response cycle works like this Your request came This is the request You said you want slash This handler is matched So express decided that this handler will handle this function Because this route is matching If there was about in this If there was about and contact in this There was contact in this There was contact in this Contact And here also there was contact Contact And here about And whenever I'll write slash about This will come Trust me, it'll come Now what is middleware? Middleware is what Modifies your request One minute, I'll tell you again Request came It matched This happened Whatever was in this happened And response went Request came, response went Request object, response object Request, response, ra, ra Request came, response went And here came request And response went That's all we knew What middleware does Modifies this request It says stop request Where are you going? Come here And it starts working with that request For example If I say arm.use And if I write any middleware Or I do one thing First of all I'll show you the built-in middleware Which is express.static And I'll say public And I'll make a public folder here And I'll say harry.txt And I'll write harry in it So if I go to Slash harry.txt Slash harry.txt Then here harry will come So here Because harry came Why did harry come here? Why? Because when request came Before going here It said stop request Come here quickly It said Are you in public folder? Harry.txt said Yes I am in public folder It said go Go to response That's all Request response cycle is over Because it matched Now I'll comment this And let it be I want to use one more middleware And I'll come here And I'll come to writing middleware And I want to tell you You can write your middleware Any type of middleware Code is like this I'll show you You make a function and use it in app.use I'll tell you again You make a function and use it in app.use Or you can make it like this But to organize it It's done properly I'll make arrow function Like we put here Second argument function You can do it here I'll document This app.use I wrote middleware Like this First we write app.use Then middleware I'll tell you Then it takes a function Request, response and next What is request? Request object Next means Next means next middleware Now I'll tell you Why we do middleware Many middleware can be Let's say This is middleware1 This is middleware1 I'll comment it And this is middleware2 Middleware2 Middleware1 Middleware2 And in app.use I'll write m1 and m2 If I Start my app I'll go to slash Like this Hello world came But if I show you my console Both m1 and m2 are working Before request This function is working This function is also working This function is also working This is my app.get Both functions are working This has request object Response object And next is a special function Suppose I don't run this function Next Then request will be stuck here This is the way This is express syntax You have to follow this Now if I refresh it Refresh it Request will be hanging Request will be hanging Will be hanging Request is here Hello express came here Console.log will be m1 I'll show you M1 is done Now what? Now what? Now what? Now what? Now what? Now what? Now what? Now what? Now what? Did you get it? They don't do anything They don't agree or ignore They sit like this So here If I next this So what I did I said here will be request Then you are giving Control of request to middleware Then control of request Going to next Which is not middleware It is actual route handler Then res.send Hello word If I say res.send middleware 1 Hacked by middleware 1 So what will happen If I refresh it Hacked by middleware 1 And request will be here Because I got control of request From middleware 1 And because middleware 1 got control of request It did console.log m1 Res.send Res.send Response is sent No use in next Now here It says cannot set headers after they are sent to client Now what is happening Response is gone And you are giving control to next middleware It is saying what is going on You sent headers You are saying res.send again So don't do this Don't do this You are saying I want to send response here So how will you send So if you want to send response here Then don't do next Then you will get one error So if I refresh it Hacked by middleware 1 And you won't get that error But we won't do this ideally Now you are saying You are saying middleware request is changed You can send it And control gives to next middleware Then control gives to next middleware And finally gives to next route handler Which ever match And it works But why I do this Why middleware It was all good I will tell you why middleware is needed I will tell middleware 1 What is this It tells me It logs Logger for our application Ok So what am I doing My request I want it to log Ok So I will write dollar And I will write date.now Ok I did console.log date.now And if I send request Then what will happen I will make a new tab And you see here So I will write date.now So I will get timestamp So if I refresh it So timestamp is here And M2 is here because of second middleware I want to get all the things here Like how is request coming From where, what time I took time here What can I do with time I can take here This is a And I will write here request. I think I can do request.method If I am not wrong I can do method I will reload And here you see Is a get This is a get I can write here I can write here I can use fsmodule const fs is equal to require fs And here I can say Write it in file So I can say fs.write file sync And here I can say Logs.txt What to do Put this string Logs.txt Put this string And as I put this string I will reload it So here will be a file Logs.txt and I will append So I will not write File sync I will append file sync So I will refresh And here you see This is a get And yes I know I will refresh So I will refresh it As many times as I see logs So I will see Application logs on timestamp You can convert timestamp in time You can do that Using date object So I hope You understood What is the use of middleware I can modify request Request object is here Now One more thing I can do console.log Request.headers I can add something in request Request.harry Is equal to 56 Suppose I am doing this I will refresh it So here I will get headers So here I got all headers So all headers like host Cache control Except one header I got all the headers And What I did I said console.log request.headers And request.harry is equal to 56 When I did request.harry is equal to 56 Then what happened I added harry in request object I can get it anywhere Hello world and suppose I write Plus request.harry Suppose I do something like this And I do .2 string I will do this I will do imharry I will do imharry So I can modify request And get it anywhere So if I go to slash about If I go to slash about Hello about I am harry So what is the use of middleware You can do middleware If you want to do something for all requests You can do it for all requests If you want to check all requests That Is it logged in or not So you can do middleware run So you can do middleware run In last video I told you You can make routes We said make blog.js And use it You are here If I show you By taking it to documentation And I show you in routing So we made this kind of route We said make blog.js And after that Do this So what was this What was this We said App.use I will press alt We said app.use And slash birds Will use birds And I will block it I don't know why I am changing it Birds is fine And here I will write Blog is equal to I have to block it And here Routes slash Routes slash block After doing this If I go to slash block slash block So birds home page is there Now suppose I want A middleware is only for Blog routes This middleware is specific to this route So if you want to make middleware only for this route You can do it like this So what is middleware A function that will run before every request In this case blog will run before every request And it has Request object and response object Which means it has the power to send response And It has request object as well So it has response object and request object And it can modify request It can check request headers And can do authentication And can do all the things you want to do in middleware And can send request on route handler So if you want to do anything Which runs for every route You can use middleware So I hope you understood middleware Now what happens in middleware Order is very important First this middleware runs, then this, then this Then this middleware runs So who modified the request first As I wrote request.hari is equal to I am Hari If I If I write I am Rohan In middleware 2 Then what will happen I will refresh this I will go to about I will refresh this and I am Rohan So the middleware that runs after That request.hari You can take JavaScript code If you wrote request.hari first Then you wrote request.hari Then you wrote request.hari Then you write request.hari So ordering is important So this is also very simple Now I want to tell What kind of middleware Are there So middleware We have 5 types One is application level middleware Application level middleware is what we make using app. We made using app. Application level middleware is that Then router level middleware Router level middleware is Router level middleware is Which we have in a particular router We have this block router Which will work in a specific router Which will work in a specific router Router level middleware Then third is error handling middleware Listen about this This is a very good middleware So suppose if there is an error So what you want to do by handling that error Then you can use this kind of middleware So this is error handling middleware So this is error handling middleware Then there are built in middlewares Like we used express.static To handle static files Like we can use express.json Like we can use express.url encoded Which will pass incoming request Ok So we saw express.static How it works This was built in middleware Which was already in express package Ok Then we will talk about third party middleware Which you can install and install Require and use app. Means someone has written middleware for you You are importing it in your application And you are writing app.use And that imported code Require and use That's it And if you don't understand this Then you can watch this video again And let me tell you Until you write code you won't understand And at times, in the first time These types of concepts are difficult to grasp This is reality So watch the video again if you need it And I am sure that you will understand What I am talking about Ok I hope I have explained it well Ok, there are many things But it is important I could have skipped them But no, I can't skip them Because when I will make projects And use them I won't let that happen So middleware can do logging With the help of middleware You can validate cookies You can validate user log This function is very useful And it makes it easy for you I hope you are enjoying it And you are understanding How middleware is used Stay tuned in sigma web development playlist Because we will make projects And there will be many interesting things That's it for this video If you give me a review In the first video of this course I will be very happy You can give me 5 stars And tell me how this course is going Are we doing it at a good level Or not Many people are confused That is it just a beginner's course Or it is not good Tell me, I will be very happy That's it for this video Thank you so much for watching this video And I will see you next time Thank you"
+}

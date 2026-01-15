@@ -1,0 +1,4100 @@
+{
+  "chunks": [
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.92,
+      "text": " In this video, we will know what are the forms and what is the input tag in the form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 4.92,
+      "end": 7.8,
+      "text": " Using the form is an important element of websites"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 7.8,
+      "end": 11.3,
+      "text": " because you submit data from client to server through the form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 11.3,
+      "end": 16.18,
+      "text": " These are the forms which you see on contact pages, google forms or enquiry forms"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 16.18,
+      "end": 20.6,
+      "text": " The details of the flight or railway ticket, date and time, where to go and where to go"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 20.6,
+      "end": 23.02,
+      "text": " are submitted through the HTML forms"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 23.02,
+      "end": 24.78,
+      "text": " In the last video, very few people liked it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 24.78,
+      "end": 28.14,
+      "text": " I will request you to like this video with high energy"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 28.14,
+      "end": 30.94,
+      "text": " so that we can maintain high energy throughout the course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 30.94,
+      "end": 36.14,
+      "text": " So let's go to the computer screen and see the forms, input tags and some best practices"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 36.14,
+      "end": 37.64,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 46.84,
+      "end": 48.540000000000006,
+      "text": " So guys, I have come to my computer screen"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 48.540000000000006,
+      "end": 51.540000000000006,
+      "text": " and now see I am going to make a folder here quickly"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 51.540000000000006,
+      "end": 53.540000000000006,
+      "text": " whose name I am going to keep as video 6"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 53.540000000000006,
+      "end": 57.040000000000006,
+      "text": " because this is the 6th video, I will click on shift right and open with code"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 57.04,
+      "end": 58.64,
+      "text": " I have already told you all this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 58.64,
+      "end": 61.64,
+      "text": " and here I am going to make index.html"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 61.64,
+      "end": 63.839999999999996,
+      "text": " and with an exclamation mark in it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 63.839999999999996,
+      "end": 70.84,
+      "text": " I will do view, word wrap, screen, smote, and here I will write forms"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 70.84,
+      "end": 72.84,
+      "text": " Let's learn it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 72.84,
+      "end": 75.84,
+      "text": " So I have set the title of this forms page"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 75.84,
+      "end": 80.34,
+      "text": " and by setting the title, you can see the actual title on our page"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 80.34,
+      "end": 83.84,
+      "text": " Here I want to tell you an important setting of the show preview"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 83.84,
+      "end": 86.84,
+      "text": " and some of you guys have also pointed out in the comments that"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 86.84,
+      "end": 89.34,
+      "text": " we have to click so many times, can we do something?"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 89.34,
+      "end": 92.84,
+      "text": " Yes, you can click on gear, then on settings"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 92.84,
+      "end": 99.84,
+      "text": " and after that, simply write live preview"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 99.84,
+      "end": 101.84,
+      "text": " and we can actually set it such that"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 101.84,
+      "end": 105.84,
+      "text": " whenever we click on it, it will open on the external browser"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 105.84,
+      "end": 107.84,
+      "text": " so now I will close everything"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 107.84,
+      "end": 110.84,
+      "text": " and as soon as I click on it, it will open on the external browser"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 110.84,
+      "end": 112.84,
+      "text": " and I will come to my browser"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 112.84,
+      "end": 114.84,
+      "text": " and the sigma web development codes playlist"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 114.84,
+      "end": 118.84,
+      "text": " you can access it by clicking on star or bookmark"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 118.84,
+      "end": 121.84,
+      "text": " but now I want to tell you that as soon as we click on it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 121.84,
+      "end": 122.84,
+      "text": " it will open"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 122.84,
+      "end": 124.84,
+      "text": " so if you want to do this, then do it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 124.84,
+      "end": 127.84,
+      "text": " but sometimes you will want to do side by side view"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 127.84,
+      "end": 130.84,
+      "text": " and when you want to do that, you can do it by using HTML CSS"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 130.84,
+      "end": 132.84,
+      "text": " and working on the design"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 132.84,
+      "end": 134.84,
+      "text": " so whenever you are working on the design"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 134.84,
+      "end": 137.84,
+      "text": " you will definitely want to see the live previews"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 137.84,
+      "end": 139.84,
+      "text": " which is why this extension was made"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 139.84,
+      "end": 141.84,
+      "text": " and this live server was made different"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 141.84,
+      "end": 143.84,
+      "text": " so that you can see the previews on the side"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 143.84,
+      "end": 145.84,
+      "text": " now what we will do here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 145.84,
+      "end": 146.84,
+      "text": " about the forms"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 146.84,
+      "end": 147.84,
+      "text": " what is a form?"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 147.84,
+      "end": 149.84,
+      "text": " you know the name, form means"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 149.84,
+      "end": 152.84,
+      "text": " like a railway form, we fill it and our reservation is done"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 152.84,
+      "end": 155.84,
+      "text": " along with that, we fill the form of IIT JEE"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 155.84,
+      "end": 157.84,
+      "text": " need form, any exam form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 157.84,
+      "end": 160.84,
+      "text": " so that our data can reach those who want it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 160.84,
+      "end": 162.84,
+      "text": " so this is a form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 162.84,
+      "end": 164.84,
+      "text": " HTML is a form tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 164.84,
+      "end": 166.84,
+      "text": " as soon as you write a form, you will enter"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 166.84,
+      "end": 168.84,
+      "text": " so the first question will be"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 168.84,
+      "end": 170.84,
+      "text": " what is the action of your form?"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 170.84,
+      "end": 171.84,
+      "text": " get or post?"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 171.84,
+      "end": 174.84,
+      "text": " there is a quick difference between get request and post request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 174.84,
+      "end": 176.84,
+      "text": " we will see this later when we will read the backend"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 176.84,
+      "end": 178.84,
+      "text": " get request is a very simple request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 178.84,
+      "end": 180.84,
+      "text": " and post request is when we have to send"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 180.84,
+      "end": 183.84,
+      "text": " in most of the cases when we have to give a lot of data"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 183.84,
+      "end": 185.84,
+      "text": " like whenever our form is post"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 185.84,
+      "end": 188.84,
+      "text": " so in most of the cases we will use post request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 188.84,
+      "end": 189.84,
+      "text": " and what is get request?"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 189.84,
+      "end": 191.84,
+      "text": " it is a very simple request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 191.84,
+      "end": 193.84,
+      "text": " that we just have to tell the server something"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 193.84,
+      "end": 194.84,
+      "text": " and that's it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 194.84,
+      "end": 196.84,
+      "text": " or we have to hit the server with a request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 196.84,
+      "end": 197.84,
+      "text": " that's it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 197.84,
+      "end": 199.84,
+      "text": " but if you still don't understand this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 199.84,
+      "end": 200.84,
+      "text": " that should be fine"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 200.84,
+      "end": 201.84,
+      "text": " there is no problem"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 201.84,
+      "end": 203.84,
+      "text": " because we will do this in detail later"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 203.84,
+      "end": 205.84,
+      "text": " so form action is equal to post"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 205.84,
+      "end": 206.84,
+      "text": " I have written it here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 206.84,
+      "end": 208.84,
+      "text": " now I can show you some input tags"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 208.84,
+      "end": 210.84,
+      "text": " I will tell you what are the input tags"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 210.84,
+      "end": 213.84,
+      "text": " that will be in your form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 213.84,
+      "end": 215.84,
+      "text": " what elements will come"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 215.84,
+      "end": 216.84,
+      "text": " like you can put date"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 216.84,
+      "end": 218.84,
+      "text": " you can put in the form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 218.84,
+      "end": 219.84,
+      "text": " tell the name"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 219.84,
+      "end": 221.84,
+      "text": " you can say phone number"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 221.84,
+      "end": 222.84,
+      "text": " you can say your age"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 222.84,
+      "end": 223.84,
+      "text": " it can be just number"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 223.84,
+      "end": 226.84,
+      "text": " you can put such things in the form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 226.84,
+      "end": 228.84,
+      "text": " so I want to tell you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 228.84,
+      "end": 229.84,
+      "text": " that the input tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 229.84,
+      "end": 231.84,
+      "text": " you put in the form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 231.84,
+      "end": 232.84,
+      "text": " and there is a label tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 232.84,
+      "end": 234.84,
+      "text": " which is used to label the input"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 234.84,
+      "end": 235.84,
+      "text": " so what I will do here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 235.84,
+      "end": 237.84,
+      "text": " you see the simplest input tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 237.84,
+      "end": 239.84,
+      "text": " is type is equal to text"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 239.84,
+      "end": 241.84,
+      "text": " so I will put the type is equal to text input here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 241.84,
+      "end": 242.84,
+      "text": " and you see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 242.84,
+      "end": 244.84,
+      "text": " if I zoom out and show you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 244.84,
+      "end": 246.84,
+      "text": " so here input type is equal to text"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 246.84,
+      "end": 247.84,
+      "text": " name is equal to username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 247.84,
+      "end": 249.84,
+      "text": " placeholder is entering in username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 249.84,
+      "end": 251.84,
+      "text": " and it will look like this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 251.84,
+      "end": 253.84,
+      "text": " you can say enter your username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 253.84,
+      "end": 257.84000000000003,
+      "text": " and the user will have to enter his username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 257.84000000000003,
+      "end": 258.84000000000003,
+      "text": " I will write an h1 here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 258.84000000000003,
+      "end": 260.84000000000003,
+      "text": " and I will write"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 260.84000000000003,
+      "end": 267.84000000000003,
+      "text": " form to apply for sigma web dev ta"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 267.84000000000003,
+      "end": 272.84000000000003,
+      "text": " sigma web development codes ta"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 272.84000000000003,
+      "end": 274.84000000000003,
+      "text": " suppose we are hiring teaching assistants"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 274.84000000000003,
+      "end": 276.84000000000003,
+      "text": " for sigma web development codes"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 276.84000000000003,
+      "end": 278.84000000000003,
+      "text": " so we can write something like this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 278.84,
+      "end": 280.84,
+      "text": " by the way I have put subtitles"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 280.84,
+      "end": 281.84,
+      "text": " if you haven't access the playlist"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 281.84,
+      "end": 282.84,
+      "text": " then do it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 282.84,
+      "end": 284.84,
+      "text": " and I will show you one more thing"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 284.84,
+      "end": 286.84,
+      "text": " the subtitles are very funny"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 286.84,
+      "end": 287.84,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 287.84,
+      "end": 288.84,
+      "text": " then write sigma batch op"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 288.84,
+      "end": 290.84,
+      "text": " and give your village land"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 290.84,
+      "end": 292.84,
+      "text": " means if someone is watching this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 292.84,
+      "end": 294.84,
+      "text": " or someone who doesn't know Hindi"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 294.84,
+      "end": 295.84,
+      "text": " he will say"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 295.84,
+      "end": 296.84,
+      "text": " what happened till here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 296.84,
+      "end": 298.84,
+      "text": " and give your village land to me"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 298.84,
+      "end": 299.84,
+      "text": " you can see this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 299.84,
+      "end": 300.84,
+      "text": " now you can see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 300.84,
+      "end": 301.84,
+      "text": " I have put the h1 here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 301.84,
+      "end": 302.84,
+      "text": " which is our heading"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 302.84,
+      "end": 303.84,
+      "text": " this is our main heading"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 303.84,
+      "end": 304.84,
+      "text": " enter your username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 304.84,
+      "end": 305.84,
+      "text": " this is our input tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 305.84,
+      "end": 307.84,
+      "text": " we use label tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 307.84,
+      "end": 309.84,
+      "text": " now whose label is this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 309.84,
+      "end": 311.84,
+      "text": " so I will write its id"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 311.84,
+      "end": 313.84,
+      "text": " for example I will write its id username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 313.84,
+      "end": 316.84,
+      "text": " and what I will do in for is equal to"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 316.84,
+      "end": 318.84,
+      "text": " I will put its id"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 318.84,
+      "end": 320.84,
+      "text": " now what is this id"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 320.84,
+      "end": 321.84,
+      "text": " I will tell you this later"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 321.84,
+      "end": 322.84,
+      "text": " for now you just understand"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 322.84,
+      "end": 323.84,
+      "text": " this is a unique identifier"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 323.84,
+      "end": 324.84,
+      "text": " of an element"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 324.84,
+      "end": 326.84,
+      "text": " to identify this element uniquely"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 326.84,
+      "end": 327.84,
+      "text": " like your Aadhar number"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 327.84,
+      "end": 328.84,
+      "text": " cannot be of anyone else"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 328.84,
+      "end": 330.84,
+      "text": " in the same way this id username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 330.84,
+      "end": 331.84,
+      "text": " has been obtained"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 331.84,
+      "end": 332.84,
+      "text": " now it cannot be obtained by anyone else"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 332.84,
+      "end": 333.84,
+      "text": " this is the id"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 333.84,
+      "end": 334.84,
+      "text": " I will tell you more in detail"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 334.84,
+      "end": 335.84,
+      "text": " but now just understand"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 335.84,
+      "end": 337.84,
+      "text": " so I have written label for is equal to username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 337.84,
+      "end": 338.84,
+      "text": " this is the input"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 338.84,
+      "end": 339.84,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 339.84,
+      "end": 341.84,
+      "text": " that the label will appear"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 341.84,
+      "end": 342.84,
+      "text": " so here I am seeing"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 342.84,
+      "end": 344.84,
+      "text": " I have not put anything in the label"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 344.84,
+      "end": 345.84,
+      "text": " actually"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 345.84,
+      "end": 347.84,
+      "text": " so I will enter your username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 347.84,
+      "end": 348.84,
+      "text": " and you can see"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 348.84,
+      "end": 350.84,
+      "text": " as soon as I put this here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 350.84,
+      "end": 351.84,
+      "text": " you will see enter your username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 351.84,
+      "end": 353.84,
+      "text": " after that you can enter your username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 353.84,
+      "end": 356.84,
+      "text": " along with that you can enter your expertise"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 356.84,
+      "end": 357.84,
+      "text": " you can put anything"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 357.84,
+      "end": 358.84,
+      "text": " suppose I have to ask here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 358.84,
+      "end": 359.84,
+      "text": " what is your gender"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 359.84,
+      "end": 361.84,
+      "text": " so I can do something like this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 361.84,
+      "end": 363.84,
+      "text": " and you see enter your gender"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 363.84,
+      "end": 364.84,
+      "text": " and as soon as I do this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 364.84,
+      "end": 366.84,
+      "text": " I can ask you from male or female"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 366.84,
+      "end": 367.84,
+      "text": " what is it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 367.84,
+      "end": 368.84,
+      "text": " now what happens here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 368.84,
+      "end": 370.84,
+      "text": " sometimes we wrap it in div"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 370.84,
+      "end": 371.84,
+      "text": " what is div"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 371.84,
+      "end": 373.84,
+      "text": " div is our block element"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 373.84,
+      "end": 374.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 374.84,
+      "end": 376.84,
+      "text": " and what are inline and block elements"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 376.84,
+      "end": 378.84,
+      "text": " I have not told you in this course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 378.84,
+      "end": 380.84,
+      "text": " but I will tell you in the coming videos"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 380.84,
+      "end": 381.84,
+      "text": " so for now you just understand"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 381.84,
+      "end": 382.84,
+      "text": " to give a new space"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 382.84,
+      "end": 383.84,
+      "text": " I am putting it in div"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 383.84,
+      "end": 384.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 384.84,
+      "end": 385.84,
+      "text": " so as soon as I put it in div"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 385.84,
+      "end": 386.84,
+      "text": " it will come in new space"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 386.84,
+      "end": 387.84,
+      "text": " yes br tag also happens"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 387.84,
+      "end": 388.84,
+      "text": " ok br tag also happens"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 388.84,
+      "end": 389.84,
+      "text": " because of which the line breaks"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 389.84,
+      "end": 391.84,
+      "text": " but I don't prefer br tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 391.84,
+      "end": 392.84,
+      "text": " and you will get to know why"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 392.84,
+      "end": 394.84,
+      "text": " why we don't want to bloat our HTML"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 394.84,
+      "end": 396.84,
+      "text": " with br tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 396.84,
+      "end": 398.84,
+      "text": " you will get to know this in the coming videos"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 398.84,
+      "end": 400.84,
+      "text": " now you see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 400.84,
+      "end": 401.84,
+      "text": " enter your username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 401.84,
+      "end": 402.84,
+      "text": " male or female"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 402.84,
+      "end": 403.84,
+      "text": " what is it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 403.84,
+      "end": 404.84,
+      "text": " now you see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 404.84,
+      "end": 405.84,
+      "text": " as soon as I am clicking on female"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 405.84,
+      "end": 407.84,
+      "text": " this radio button is selected"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 407.84,
+      "end": 408.84,
+      "text": " I am clicking on male"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 408.84,
+      "end": 409.84,
+      "text": " this is selected"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 409.84,
+      "end": 410.84,
+      "text": " why is this happening"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 410.84,
+      "end": 411.84,
+      "text": " because the label of this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 411.84,
+      "end": 412.84,
+      "text": " I have done for is equal to female"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 412.84,
+      "end": 413.84,
+      "text": " and here I have put id female"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 413.84,
+      "end": 414.84,
+      "text": " you see"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 414.84,
+      "end": 415.84,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 415.84,
+      "end": 417.84,
+      "text": " you see I have put the names of these two"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 417.84,
+      "end": 418.84,
+      "text": " same"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 418.84,
+      "end": 419.84,
+      "text": " here name is equal to gender"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 419.84,
+      "end": 420.84,
+      "text": " I have also put this input tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 420.84,
+      "end": 422.84,
+      "text": " and name is equal to gender"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 422.84,
+      "end": 424.84,
+      "text": " is also input radio tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 424.84,
+      "end": 426.84,
+      "text": " and as soon as we have type is equal to radio"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 426.84,
+      "end": 427.84,
+      "text": " it means this is radio button"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 427.84,
+      "end": 429.84,
+      "text": " and if we have made its name same"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 429.84,
+      "end": 431.84,
+      "text": " then only one of these two can be selected at a time"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 431.84,
+      "end": 433.84,
+      "text": " means if I select this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 433.84,
+      "end": 434.84,
+      "text": " then only this will happen"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 434.84,
+      "end": 435.84,
+      "text": " if I select this then only this will happen"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 435.84,
+      "end": 436.84,
+      "text": " now I will show you one thing"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 436.84,
+      "end": 439.84,
+      "text": " if I make the id in the label form wrong"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 439.84,
+      "end": 440.84,
+      "text": " and here also in the form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 440.84,
+      "end": 442.84,
+      "text": " I don't make the id wrong in the first one"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 442.84,
+      "end": 443.84,
+      "text": " I make it wrong in the second one"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 443.84,
+      "end": 445.84,
+      "text": " so when I click on the female of the second one"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 445.84,
+      "end": 446.84,
+      "text": " see it won't be selected"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 446.84,
+      "end": 447.84,
+      "text": " I am clicking it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 447.84,
+      "end": 448.84,
+      "text": " it is not selected"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 448.84,
+      "end": 449.84,
+      "text": " I am clicking on male"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 449.84,
+      "end": 450.84,
+      "text": " so to select female"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 450.84,
+      "end": 452.84,
+      "text": " I have to click on this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 452.84,
+      "end": 453.84,
+      "text": " see"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 453.84,
+      "end": 454.84,
+      "text": " so what I have to do is"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 454.84,
+      "end": 456.84,
+      "text": " always put the id of the input tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 456.84,
+      "end": 458.84,
+      "text": " which is equal to 4"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 458.84,
+      "end": 459.84,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 459.84,
+      "end": 461.84,
+      "text": " here I have put the label 4 is equal to female"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 461.84,
+      "end": 462.84,
+      "text": " along with that"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 462.84,
+      "end": 463.84,
+      "text": " we have an input tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 463.84,
+      "end": 465.84,
+      "text": " which is type is equal to check box"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 465.84,
+      "end": 466.84,
+      "text": " now see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 466.84,
+      "end": 468.84,
+      "text": " if I put the type is equal to check box"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 468.84,
+      "end": 469.84,
+      "text": " input"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 469.84,
+      "end": 470.84,
+      "text": " I will put this in div"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 470.84,
+      "end": 471.84,
+      "text": " and right click"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 471.84,
+      "end": 472.84,
+      "text": " format document"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 472.84,
+      "end": 473.84,
+      "text": " as soon as I do"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 473.84,
+      "end": 475.84,
+      "text": " our document will be very good"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 475.84,
+      "end": 476.84,
+      "text": " means its formatting"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 476.84,
+      "end": 478.84,
+      "text": " and indents will be very good"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 478.84,
+      "end": 479.84,
+      "text": " now see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 479.84,
+      "end": 481.84,
+      "text": " subscribe to newsletter"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 481.84,
+      "end": 482.84,
+      "text": " here I can check it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 482.84,
+      "end": 483.84,
+      "text": " and radio button"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 483.84,
+      "end": 484.84,
+      "text": " and check box"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 484.84,
+      "end": 485.84,
+      "text": " the difference is that"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 485.84,
+      "end": 486.84,
+      "text": " you can check check box"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 486.84,
+      "end": 487.84,
+      "text": " different check box"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 487.84,
+      "end": 488.84,
+      "text": " here if you want"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 488.84,
+      "end": 489.84,
+      "text": " male or female"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 489.84,
+      "end": 490.84,
+      "text": " or any of the options"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 490.84,
+      "end": 492.84,
+      "text": " you can select it like this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 492.84,
+      "end": 494.84,
+      "text": " after this we have"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 494.84,
+      "end": 495.84,
+      "text": " text area"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 495.84,
+      "end": 496.84,
+      "text": " and select tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 496.84,
+      "end": 498.84,
+      "text": " and I will show you that too"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 498.84,
+      "end": 499.84,
+      "text": " so this is text area"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 499.84,
+      "end": 500.84,
+      "text": " and select tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 500.84,
+      "end": 501.84,
+      "text": " it works like this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 501.84,
+      "end": 503.84,
+      "text": " as soon as you copy text area"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 503.84,
+      "end": 504.84,
+      "text": " I will put it here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 504.84,
+      "end": 505.84,
+      "text": " and show you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 505.84,
+      "end": 506.84,
+      "text": " text area"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 506.84,
+      "end": 507.84,
+      "text": " so text area input type"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 507.84,
+      "end": 508.84,
+      "text": " it works for text only"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 508.84,
+      "end": 510.84,
+      "text": " but it has rows and column attributes"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 510.84,
+      "end": 511.84,
+      "text": " which helps you to"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 511.84,
+      "end": 513.8399999999999,
+      "text": " make it smaller"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 513.8399999999999,
+      "end": 514.8399999999999,
+      "text": " now see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 514.8399999999999,
+      "end": 515.8399999999999,
+      "text": " the placeholder inside it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 515.8399999999999,
+      "end": 516.8399999999999,
+      "text": " I have given it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 516.8399999999999,
+      "end": 517.8399999999999,
+      "text": " enter your comment here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 517.8399999999999,
+      "end": 518.8399999999999,
+      "text": " so I have given it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 518.8399999999999,
+      "end": 519.8399999999999,
+      "text": " text in it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 519.8399999999999,
+      "end": 520.8399999999999,
+      "text": " ideally"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 520.8399999999999,
+      "end": 521.8399999999999,
+      "text": " we will keep it empty"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 521.8399999999999,
+      "end": 522.8399999999999,
+      "text": " or we will not give it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 522.8399999999999,
+      "end": 523.8399999999999,
+      "text": " at least new line"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 523.8399999999999,
+      "end": 524.8399999999999,
+      "text": " so I will paste it here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 524.8399999999999,
+      "end": 525.8399999999999,
+      "text": " enter your comment here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 525.8399999999999,
+      "end": 526.8399999999999,
+      "text": " and now it will"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 526.8399999999999,
+      "end": 527.8399999999999,
+      "text": " reach to the left side"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 527.8399999999999,
+      "end": 528.8399999999999,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 528.8399999999999,
+      "end": 529.8399999999999,
+      "text": " so it has reached to the left side"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 529.8399999999999,
+      "end": 530.8399999999999,
+      "text": " see enter your comment here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 530.8399999999999,
+      "end": 531.8399999999999,
+      "text": " and here any user"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 531.8399999999999,
+      "end": 532.8399999999999,
+      "text": " can put his comment"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 532.8399999999999,
+      "end": 533.8399999999999,
+      "text": " now see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 533.8399999999999,
+      "end": 534.8399999999999,
+      "text": " I have put the content"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 534.8399999999999,
+      "end": 535.8399999999999,
+      "text": " of text area"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 535.84,
+      "end": 536.84,
+      "text": " here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 536.84,
+      "end": 537.84,
+      "text": " enter your comment here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 537.84,
+      "end": 539.84,
+      "text": " so you will not want to do this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 539.84,
+      "end": 541.84,
+      "text": " you will want to keep text area empty"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 541.84,
+      "end": 543.84,
+      "text": " and you will want to put a label"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 543.84,
+      "end": 544.84,
+      "text": " and you can say"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 544.84,
+      "end": 546.84,
+      "text": " label for is equal to comment"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 546.84,
+      "end": 548.84,
+      "text": " and definitely we will put the id here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 548.84,
+      "end": 549.84,
+      "text": " whenever we put for"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 549.84,
+      "end": 550.84,
+      "text": " so it is inside for"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 550.84,
+      "end": 551.84,
+      "text": " the id of the element"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 551.84,
+      "end": 552.84,
+      "text": " which is there"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 552.84,
+      "end": 553.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 553.84,
+      "end": 554.84,
+      "text": " now see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 554.84,
+      "end": 556.84,
+      "text": " enter your comment"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 556.84,
+      "end": 557.84,
+      "text": " if I write here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 557.84,
+      "end": 558.84,
+      "text": " then"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 558.84,
+      "end": 559.84,
+      "text": " what will happen"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 559.84,
+      "end": 560.84,
+      "text": " if I write enter your comment"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 560.84,
+      "end": 561.84,
+      "text": " then enter your comment"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 561.84,
+      "end": 562.84,
+      "text": " then enter your comment"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 562.84,
+      "end": 563.84,
+      "text": " will come here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 563.84,
+      "end": 564.84,
+      "text": " now you will say"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 564.84,
+      "end": 565.84,
+      "text": " so this style is not there"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 565.84,
+      "end": 568.84,
+      "text": " because we will style it with css later"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 568.84,
+      "end": 570.84,
+      "text": " for now I will just put br tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 570.84,
+      "end": 571.84,
+      "text": " but I don't recommend br tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 571.84,
+      "end": 573.84,
+      "text": " I am telling you this again"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 573.84,
+      "end": 575.84,
+      "text": " I don't recommend br tag at all"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 575.84,
+      "end": 577.84,
+      "text": " because br tag causes problems"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 577.84,
+      "end": 578.84,
+      "text": " by the way you should know br tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 578.84,
+      "end": 579.84,
+      "text": " line break tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 579.84,
+      "end": 580.84,
+      "text": " it causes line break"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 580.84,
+      "end": 581.84,
+      "text": " something like this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 581.84,
+      "end": 582.84,
+      "text": " now you must be thinking"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 582.84,
+      "end": 583.84,
+      "text": " everything is fine"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 583.84,
+      "end": 584.84,
+      "text": " you must be thinking"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 584.84,
+      "end": 585.84,
+      "text": " what is the problem in br tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 585.84,
+      "end": 586.84,
+      "text": " but I will tell you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 586.84,
+      "end": 587.84,
+      "text": " br tag is something"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 587.84,
+      "end": 588.84,
+      "text": " that I don't recommend"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 588.84,
+      "end": 589.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 589.84,
+      "end": 590.84,
+      "text": " it is not like this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 590.84,
+      "end": 591.84,
+      "text": " you don't have to use it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 591.84,
+      "end": 592.84,
+      "text": " but I don't recommend using it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 592.84,
+      "end": 593.84,
+      "text": " all the time"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 593.84,
+      "end": 594.84,
+      "text": " just put br tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 594.84,
+      "end": 595.84,
+      "text": " and add new spaces"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 595.84,
+      "end": 597.84,
+      "text": " I oppose this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 597.84,
+      "end": 598.84,
+      "text": " so I will copy it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 598.84,
+      "end": 599.84,
+      "text": " and show you select tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 599.84,
+      "end": 601.84,
+      "text": " something like this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 601.84,
+      "end": 602.84,
+      "text": " and you see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 602.84,
+      "end": 604.84,
+      "text": " as soon as I put select tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 604.84,
+      "end": 605.84,
+      "text": " I will put it in div"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 605.84,
+      "end": 606.84,
+      "text": " so in select"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 606.84,
+      "end": 607.84,
+      "text": " you get some options"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 607.84,
+      "end": 610.84,
+      "text": " select syntax is something like this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 610.84,
+      "end": 611.84,
+      "text": " apple banana"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 611.84,
+      "end": 612.84,
+      "text": " and"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 612.84,
+      "end": 613.84,
+      "text": " you can use any of the three"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 613.84,
+      "end": 614.84,
+      "text": " from cherry"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 614.84,
+      "end": 615.84,
+      "text": " now you see here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 615.84,
+      "end": 616.84,
+      "text": " any of the three can be used"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 616.84,
+      "end": 617.84,
+      "text": " and here what I did"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 617.84,
+      "end": 618.84,
+      "text": " value is equal to apple"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 618.84,
+      "end": 619.84,
+      "text": " first I made select tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 619.84,
+      "end": 621.84,
+      "text": " name is equal to fruits"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 621.84,
+      "end": 623.84,
+      "text": " then option value is equal to apple"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 623.84,
+      "end": 625.84,
+      "text": " option value is equal to banana"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 625.84,
+      "end": 626.84,
+      "text": " option value is equal to cherry"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 626.84,
+      "end": 628.84,
+      "text": " when we will parse this form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 628.84,
+      "end": 630.84,
+      "text": " I will tell you in the javascript part"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 630.84,
+      "end": 633.84,
+      "text": " how to send this data to the server"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 633.84,
+      "end": 635.84,
+      "text": " so there are many things"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 635.84,
+      "end": 636.84,
+      "text": " about form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 636.84,
+      "end": 637.84,
+      "text": " that I will tell you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 637.84,
+      "end": 638.84,
+      "text": " so stay tuned for that"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 638.84,
+      "end": 639.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 639.84,
+      "end": 640.84,
+      "text": " this was about forms"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 640.84,
+      "end": 641.84,
+      "text": " I had to tell you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 641.84,
+      "end": 642.84,
+      "text": " all the elements of forms"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 642.84,
+      "end": 643.84,
+      "text": " in this video"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 643.84,
+      "end": 644.84,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 644.84,
+      "end": 645.84,
+      "text": " I have told you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 645.84,
+      "end": 647.84,
+      "text": " select tag and all these things"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 647.84,
+      "end": 648.84,
+      "text": " about form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 648.84,
+      "end": 649.84,
+      "text": " these other attributes"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 649.84,
+      "end": 650.84,
+      "text": " like action"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 650.84,
+      "end": 651.84,
+      "text": " I told you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 651.84,
+      "end": 652.84,
+      "text": " you can submit a form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 652.84,
+      "end": 653.84,
+      "text": " from action"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 653.84,
+      "end": 654.84,
+      "text": " on any page"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 654.84,
+      "end": 655.84,
+      "text": " and where it will handle the form"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 655.84,
+      "end": 657.84,
+      "text": " so you can give that data here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 657.84,
+      "end": 659.84,
+      "text": " then method is get request or post request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 659.84,
+      "end": 660.84,
+      "text": " I will tell you the difference"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 660.84,
+      "end": 661.84,
+      "text": " in the coming videos"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 661.84,
+      "end": 663.84,
+      "text": " but I have told you in a very rough way"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 663.84,
+      "end": 665.84,
+      "text": " that get request is a very simple request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 665.84,
+      "end": 666.84,
+      "text": " post request is used"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 666.84,
+      "end": 668.84,
+      "text": " when you have to send big data to the server"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 668.84,
+      "end": 670.84,
+      "text": " because get request has a limit"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 670.84,
+      "end": 672.84,
+      "text": " you can send a lot of data in post request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 672.84,
+      "end": 673.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 673.84,
+      "end": 674.84,
+      "text": " we don't even send passwords"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 674.84,
+      "end": 675.84,
+      "text": " in get request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 675.84,
+      "end": 677.84,
+      "text": " we send it with the help of post request"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 677.84,
+      "end": 678.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 678.84,
+      "end": 679.84,
+      "text": " now here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 679.84,
+      "end": 680.84,
+      "text": " I have told you the method"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 680.84,
+      "end": 681.84,
+      "text": " what happens in name"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 681.84,
+      "end": 682.84,
+      "text": " name is equal to username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 682.84,
+      "end": 684.84,
+      "text": " means we mark it with name"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 684.84,
+      "end": 685.84,
+      "text": " when we mark it with name"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 685.84,
+      "end": 686.84,
+      "text": " then server will know"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 686.84,
+      "end": 688.84,
+      "text": " which key is corresponding value"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 688.84,
+      "end": 689.84,
+      "text": " so key value pair"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 689.84,
+      "end": 690.84,
+      "text": " which will go to the server"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 690.84,
+      "end": 691.84,
+      "text": " will go according to the name"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 691.84,
+      "end": 692.84,
+      "text": " its name and value will go"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 692.84,
+      "end": 693.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 693.84,
+      "end": 694.84,
+      "text": " so we will see this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 694.84,
+      "end": 695.84,
+      "text": " when we will do server side processing"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 695.84,
+      "end": 696.84,
+      "text": " what is the meaning of placeholder"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 696.84,
+      "end": 697.84,
+      "text": " placeholder means"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 697.84,
+      "end": 698.84,
+      "text": " what will be written inside it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 698.84,
+      "end": 699.84,
+      "text": " like here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 699.84,
+      "end": 700.84,
+      "text": " see the entry and username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 700.84,
+      "end": 701.84,
+      "text": " is placeholder"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 701.84,
+      "end": 702.84,
+      "text": " if I click on this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 702.84,
+      "end": 703.84,
+      "text": " then this entry and username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 703.84,
+      "end": 704.84,
+      "text": " is not written inside it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 704.84,
+      "end": 705.84,
+      "text": " whatever I write"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 705.84,
+      "end": 706.84,
+      "text": " see it came"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 706.84,
+      "end": 707.84,
+      "text": " but"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 707.84,
+      "end": 708.84,
+      "text": " entry and username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 708.84,
+      "end": 709.84,
+      "text": " is telling me"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 709.84,
+      "end": 711.84,
+      "text": " that I have to put username in it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 711.84,
+      "end": 713.84,
+      "text": " then required means"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 713.84,
+      "end": 714.84,
+      "text": " you have to require it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 714.84,
+      "end": 715.84,
+      "text": " you have to put value of it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 715.84,
+      "end": 717.84,
+      "text": " otherwise your form won't be submitted"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 717.84,
+      "end": 719.84,
+      "text": " so we will use this a lot"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 719.84,
+      "end": 720.84,
+      "text": " then after this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 720.84,
+      "end": 721.84,
+      "text": " we have autofocus"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 721.84,
+      "end": 723.84,
+      "text": " what does autofocus do"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 723.84,
+      "end": 724.84,
+      "text": " autofocus automatically"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 724.84,
+      "end": 725.84,
+      "text": " focuses cursor"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 725.84,
+      "end": 726.84,
+      "text": " so I will show you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 726.84,
+      "end": 727.84,
+      "text": " the magic of autofocus"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 727.84,
+      "end": 729.84,
+      "text": " so if you have written autofocus"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 729.84,
+      "end": 730.84,
+      "text": " in the input tag"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 730.84,
+      "end": 731.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 731.84,
+      "end": 732.84,
+      "text": " so I have written autofocus"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 732.84,
+      "end": 733.84,
+      "text": " in entry and username"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 733.84,
+      "end": 734.84,
+      "text": " now I will reload it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 734.84,
+      "end": 736.84,
+      "text": " so see I will type on it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 736.84,
+      "end": 737.84,
+      "text": " so if I type on it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 737.84,
+      "end": 738.84,
+      "text": " it will automatically focus on it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 738.84,
+      "end": 739.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 739.84,
+      "end": 740.84,
+      "text": " so autofocus"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 740.84,
+      "end": 741.84,
+      "text": " means"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 741.84,
+      "end": 742.84,
+      "text": " whatever you type"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 742.84,
+      "end": 743.84,
+      "text": " it will type on it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 743.84,
+      "end": 744.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 744.84,
+      "end": 745.84,
+      "text": " I hope you are understanding"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 745.84,
+      "end": 746.84,
+      "text": " things"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 746.84,
+      "end": 747.84,
+      "text": " now validation attribute"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 747.84,
+      "end": 748.84,
+      "text": " required here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 748.84,
+      "end": 749.84,
+      "text": " I have told you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 749.84,
+      "end": 750.84,
+      "text": " you can give pattern"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 750.84,
+      "end": 751.84,
+      "text": " in which you can give"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 751.84,
+      "end": 752.84,
+      "text": " regular expression pattern"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 752.84,
+      "end": 753.84,
+      "text": " now you people"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 753.84,
+      "end": 754.84,
+      "text": " don't get confused"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 754.84,
+      "end": 755.84,
+      "text": " don't say"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 755.84,
+      "end": 756.84,
+      "text": " what are you talking about"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 756.84,
+      "end": 757.84,
+      "text": " we don't know regular expression"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 757.84,
+      "end": 758.84,
+      "text": " so I am sitting here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 758.84,
+      "end": 759.84,
+      "text": " I will teach you all"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 759.84,
+      "end": 760.84,
+      "text": " but you understand"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 760.84,
+      "end": 761.84,
+      "text": " that we will accept"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 761.84,
+      "end": 762.84,
+      "text": " a particular pattern only"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 762.84,
+      "end": 763.84,
+      "text": " if we put pattern is equal to this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 763.84,
+      "end": 764.84,
+      "text": " then you can't"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 764.84,
+      "end": 765.84,
+      "text": " put any other pattern"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 765.84,
+      "end": 766.84,
+      "text": " ok"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 766.84,
+      "end": 768.84,
+      "text": " so you should know this"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 768.84,
+      "end": 769.84,
+      "text": " here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 769.84,
+      "end": 772.84,
+      "text": " so I hope you are enjoying this video"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 772.84,
+      "end": 773.84,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 773.84,
+      "end": 774.84,
+      "text": " please write sigma batch op"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 774.84,
+      "end": 775.84,
+      "text": " in the comment section"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 775.84,
+      "end": 776.84,
+      "text": " and in the first video"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 776.84,
+      "end": 777.84,
+      "text": " please review this course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 777.84,
+      "end": 778.84,
+      "text": " because still many people"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 778.84,
+      "end": 779.84,
+      "text": " ask me"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 779.84,
+      "end": 780.84,
+      "text": " should I do this course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 780.84,
+      "end": 781.84,
+      "text": " or not"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 781.84,
+      "end": 782.84,
+      "text": " if it is a free course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 782.84,
+      "end": 783.84,
+      "text": " then people don't value it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 783.84,
+      "end": 784.84,
+      "text": " they say this course is free"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 784.84,
+      "end": 785.84,
+      "text": " so we should watch it"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 785.84,
+      "end": 786.84,
+      "text": " or take a paid course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 786.84,
+      "end": 787.84,
+      "text": " and I would like to give a note"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 787.84,
+      "end": 788.84,
+      "text": " to those people"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 788.84,
+      "end": 789.84,
+      "text": " who told me"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 789.84,
+      "end": 790.84,
+      "text": " that we took a paid course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 790.84,
+      "end": 791.84,
+      "text": " and they said"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 791.84,
+      "end": 792.84,
+      "text": " that we took a paid course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 792.84,
+      "end": 793.84,
+      "text": " and they said"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 793.84,
+      "end": 794.84,
+      "text": " that we took a paid course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 794.84,
+      "end": 795.84,
+      "text": " and what should we do now"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 795.84,
+      "end": 796.84,
+      "text": " should we collect the money"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 796.84,
+      "end": 799.84,
+      "text": " or should we join sigma batch"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 799.84,
+      "end": 800.84,
+      "text": " you should join sigma batch"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 800.84,
+      "end": 801.84,
+      "text": " cut your losses"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 801.84,
+      "end": 802.84,
+      "text": " and join sigma batch"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 802.84,
+      "end": 803.84,
+      "text": " because"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 803.84,
+      "end": 804.84,
+      "text": " I don't think"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 804.84,
+      "end": 805.84,
+      "text": " I need to tell you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 805.84,
+      "end": 806.84,
+      "text": " the quality of this course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 806.84,
+      "end": 807.84,
+      "text": " so you should come here"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 807.84,
+      "end": 808.84,
+      "text": " and do this course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 808.84,
+      "end": 810.84,
+      "text": " and you will get everything"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 810.84,
+      "end": 811.84,
+      "text": " I am telling you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 811.84,
+      "end": 812.84,
+      "text": " I don't know what free means"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 812.84,
+      "end": 813.84,
+      "text": " I was going to sell this course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 813.84,
+      "end": 814.84,
+      "text": " for 10,000 rupees"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 814.84,
+      "end": 815.84,
+      "text": " yes that was the amount"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 815.84,
+      "end": 816.84,
+      "text": " which we fixed"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 816.84,
+      "end": 817.84,
+      "text": " I was going to sell this course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 817.84,
+      "end": 818.84,
+      "text": " for 10,000 rupees"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 818.84,
+      "end": 819.84,
+      "text": " and I think there is nothing wrong"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 819.84,
+      "end": 820.84,
+      "text": " in selling any course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 820.84,
+      "end": 821.84,
+      "text": " if anyone is selling"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 822.84,
+      "end": 823.84,
+      "text": " if anyone is selling"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 823.84,
+      "end": 824.84,
+      "text": " there is nothing wrong"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 824.84,
+      "end": 825.84,
+      "text": " in selling any course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 825.84,
+      "end": 826.84,
+      "text": " but the thing is"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 826.84,
+      "end": 827.84,
+      "text": " if you have bought"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 827.84,
+      "end": 828.84,
+      "text": " any other course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 828.84,
+      "end": 829.84,
+      "text": " and you still feel"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 829.84,
+      "end": 830.84,
+      "text": " that sigma is a very good course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 830.84,
+      "end": 831.84,
+      "text": " which is there"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 831.84,
+      "end": 832.84,
+      "text": " then you should join"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 832.84,
+      "end": 833.84,
+      "text": " cut your losses"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 833.84,
+      "end": 834.84,
+      "text": " and join"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 834.84,
+      "end": 835.84,
+      "text": " because if you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 835.84,
+      "end": 836.84,
+      "text": " make your career"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 836.84,
+      "end": 837.84,
+      "text": " then in future"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 837.84,
+      "end": 838.84,
+      "text": " you won't need"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 838.84,
+      "end": 839.84,
+      "text": " any of these things"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 839.84,
+      "end": 840.84,
+      "text": " you will look back"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 840.84,
+      "end": 841.84,
+      "text": " in the coming time"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 841.84,
+      "end": 842.84,
+      "text": " and you will say"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 842.84,
+      "end": 843.84,
+      "text": " yes we took a paid course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 843.84,
+      "end": 844.84,
+      "text": " and then we took a pre-course"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 844.84,
+      "end": 845.84,
+      "text": " from which we understood"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 845.84,
+      "end": 846.84,
+      "text": " and if you make a career"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 846.84,
+      "end": 847.84,
+      "text": " then all these things"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 847.84,
+      "end": 848.84,
+      "text": " won't matter in future"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 848.84,
+      "end": 850.84,
+      "text": " so do what is right for you"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 850.84,
+      "end": 851.84,
+      "text": " and do your work"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 851.84,
+      "end": 852.84,
+      "text": " while understanding your mistakes"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 852.84,
+      "end": 854.84,
+      "text": " I hope you are understanding things"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 854.84,
+      "end": 855.84,
+      "text": " so like the video"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 855.84,
+      "end": 856.84,
+      "text": " access the playlist"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 856.84,
+      "end": 858.84,
+      "text": " subscribe to the channel"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 858.84,
+      "end": 859.84,
+      "text": " and in the comment section below"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 859.84,
+      "end": 860.84,
+      "text": " write sigma batch op"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 860.84,
+      "end": 862.84,
+      "text": " and name your village and uncle's land"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 862.84,
+      "end": 863.84,
+      "text": " in my name"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 863.84,
+      "end": 864.84,
+      "text": " that's it for now"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 864.84,
+      "end": 865.84,
+      "text": " in this video"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 865.84,
+      "end": 866.84,
+      "text": " thank you so much guys"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 866.84,
+      "end": 867.84,
+      "text": " for watching this video"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 867.84,
+      "end": 869.84,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "7",
+      "title": "Forms and input tags in HTML \uff5c Sigma Web Development Course",
+      "start": 880.84,
+      "end": 882.84,
+      "text": " BYE"
+    }
+  ],
+  "text": " In this video, we will know what are the forms and what is the input tag in the form Using the form is an important element of websites because you submit data from client to server through the form These are the forms which you see on contact pages, google forms or enquiry forms The details of the flight or railway ticket, date and time, where to go and where to go are submitted through the HTML forms In the last video, very few people liked it I will request you to like this video with high energy so that we can maintain high energy throughout the course So let's go to the computer screen and see the forms, input tags and some best practices Let's roll the intro So guys, I have come to my computer screen and now see I am going to make a folder here quickly whose name I am going to keep as video 6 because this is the 6th video, I will click on shift right and open with code I have already told you all this and here I am going to make index.html and with an exclamation mark in it I will do view, word wrap, screen, smote, and here I will write forms Let's learn it So I have set the title of this forms page and by setting the title, you can see the actual title on our page Here I want to tell you an important setting of the show preview and some of you guys have also pointed out in the comments that we have to click so many times, can we do something? Yes, you can click on gear, then on settings and after that, simply write live preview and we can actually set it such that whenever we click on it, it will open on the external browser so now I will close everything and as soon as I click on it, it will open on the external browser and I will come to my browser and the sigma web development codes playlist you can access it by clicking on star or bookmark but now I want to tell you that as soon as we click on it it will open so if you want to do this, then do it but sometimes you will want to do side by side view and when you want to do that, you can do it by using HTML CSS and working on the design so whenever you are working on the design you will definitely want to see the live previews which is why this extension was made and this live server was made different so that you can see the previews on the side now what we will do here about the forms what is a form? you know the name, form means like a railway form, we fill it and our reservation is done along with that, we fill the form of IIT JEE need form, any exam form so that our data can reach those who want it so this is a form HTML is a form tag as soon as you write a form, you will enter so the first question will be what is the action of your form? get or post? there is a quick difference between get request and post request we will see this later when we will read the backend get request is a very simple request and post request is when we have to send in most of the cases when we have to give a lot of data like whenever our form is post so in most of the cases we will use post request and what is get request? it is a very simple request that we just have to tell the server something and that's it or we have to hit the server with a request that's it but if you still don't understand this that should be fine there is no problem because we will do this in detail later so form action is equal to post I have written it here now I can show you some input tags I will tell you what are the input tags that will be in your form what elements will come like you can put date you can put in the form tell the name you can say phone number you can say your age it can be just number you can put such things in the form so I want to tell you that the input tag you put in the form and there is a label tag which is used to label the input so what I will do here you see the simplest input tag is type is equal to text so I will put the type is equal to text input here and you see here if I zoom out and show you so here input type is equal to text name is equal to username placeholder is entering in username and it will look like this you can say enter your username and the user will have to enter his username I will write an h1 here and I will write form to apply for sigma web dev ta sigma web development codes ta suppose we are hiring teaching assistants for sigma web development codes so we can write something like this by the way I have put subtitles if you haven't access the playlist then do it and I will show you one more thing the subtitles are very funny I will show you then write sigma batch op and give your village land means if someone is watching this or someone who doesn't know Hindi he will say what happened till here and give your village land to me you can see this now you can see here I have put the h1 here which is our heading this is our main heading enter your username this is our input tag we use label tag now whose label is this so I will write its id for example I will write its id username and what I will do in for is equal to I will put its id now what is this id I will tell you this later for now you just understand this is a unique identifier of an element to identify this element uniquely like your Aadhar number cannot be of anyone else in the same way this id username has been obtained now it cannot be obtained by anyone else this is the id I will tell you more in detail but now just understand so I have written label for is equal to username this is the input and you can see here that the label will appear so here I am seeing I have not put anything in the label actually so I will enter your username and you can see as soon as I put this here you will see enter your username after that you can enter your username along with that you can enter your expertise you can put anything suppose I have to ask here what is your gender so I can do something like this and you see enter your gender and as soon as I do this I can ask you from male or female what is it now what happens here sometimes we wrap it in div what is div div is our block element ok and what are inline and block elements I have not told you in this course but I will tell you in the coming videos so for now you just understand to give a new space I am putting it in div ok so as soon as I put it in div it will come in new space yes br tag also happens ok br tag also happens because of which the line breaks but I don't prefer br tag and you will get to know why why we don't want to bloat our HTML with br tag you will get to know this in the coming videos now you see here enter your username male or female what is it now you see here as soon as I am clicking on female this radio button is selected I am clicking on male this is selected why is this happening because the label of this I have done for is equal to female and here I have put id female you see and along with that you see I have put the names of these two same here name is equal to gender I have also put this input tag and name is equal to gender is also input radio tag and as soon as we have type is equal to radio it means this is radio button and if we have made its name same then only one of these two can be selected at a time means if I select this then only this will happen if I select this then only this will happen now I will show you one thing if I make the id in the label form wrong and here also in the form I don't make the id wrong in the first one I make it wrong in the second one so when I click on the female of the second one see it won't be selected I am clicking it it is not selected I am clicking on male so to select female I have to click on this see so what I have to do is always put the id of the input tag which is equal to 4 so you can see here I have put the label 4 is equal to female along with that we have an input tag which is type is equal to check box now see here if I put the type is equal to check box input I will put this in div and right click format document as soon as I do our document will be very good means its formatting and indents will be very good now see here subscribe to newsletter here I can check it and radio button and check box the difference is that you can check check box different check box here if you want male or female or any of the options you can select it like this after this we have text area and select tag and I will show you that too so this is text area and select tag it works like this as soon as you copy text area I will put it here and show you text area so text area input type it works for text only but it has rows and column attributes which helps you to make it smaller now see here the placeholder inside it I have given it enter your comment here so I have given it text in it ideally we will keep it empty or we will not give it at least new line so I will paste it here enter your comment here and now it will reach to the left side I will show you so it has reached to the left side see enter your comment here and here any user can put his comment now see here I have put the content of text area here enter your comment here so you will not want to do this you will want to keep text area empty and you will want to put a label and you can say label for is equal to comment and definitely we will put the id here whenever we put for so it is inside for the id of the element which is there ok now see here enter your comment if I write here then what will happen if I write enter your comment then enter your comment then enter your comment will come here now you will say so this style is not there because we will style it with css later for now I will just put br tag but I don't recommend br tag I am telling you this again I don't recommend br tag at all because br tag causes problems by the way you should know br tag line break tag it causes line break something like this now you must be thinking everything is fine you must be thinking what is the problem in br tag but I will tell you br tag is something that I don't recommend ok it is not like this you don't have to use it but I don't recommend using it all the time just put br tag and add new spaces I oppose this so I will copy it and show you select tag something like this and you see here as soon as I put select tag I will put it in div so in select you get some options select syntax is something like this apple banana and you can use any of the three from cherry now you see here any of the three can be used and here what I did value is equal to apple first I made select tag name is equal to fruits then option value is equal to apple option value is equal to banana option value is equal to cherry when we will parse this form I will tell you in the javascript part how to send this data to the server so there are many things about form that I will tell you so stay tuned for that ok this was about forms I had to tell you all the elements of forms in this video and along with that I have told you select tag and all these things about form these other attributes like action I told you you can submit a form from action on any page and where it will handle the form so you can give that data here then method is get request or post request I will tell you the difference in the coming videos but I have told you in a very rough way that get request is a very simple request post request is used when you have to send big data to the server because get request has a limit you can send a lot of data in post request ok we don't even send passwords in get request we send it with the help of post request ok now here I have told you the method what happens in name name is equal to username means we mark it with name when we mark it with name then server will know which key is corresponding value so key value pair which will go to the server will go according to the name its name and value will go ok so we will see this when we will do server side processing what is the meaning of placeholder placeholder means what will be written inside it like here see the entry and username is placeholder if I click on this then this entry and username is not written inside it whatever I write see it came but entry and username is telling me that I have to put username in it then required means you have to require it you have to put value of it otherwise your form won't be submitted so we will use this a lot then after this we have autofocus what does autofocus do autofocus automatically focuses cursor so I will show you the magic of autofocus so if you have written autofocus in the input tag ok so I have written autofocus in entry and username now I will reload it so see I will type on it so if I type on it it will automatically focus on it ok so autofocus means whatever you type it will type on it ok I hope you are understanding things now validation attribute required here I have told you you can give pattern in which you can give regular expression pattern now you people don't get confused don't say what are you talking about we don't know regular expression so I am sitting here I will teach you all but you understand that we will accept a particular pattern only if we put pattern is equal to this then you can't put any other pattern ok so you should know this here so I hope you are enjoying this video and along with that please write sigma batch op in the comment section and in the first video please review this course because still many people ask me should I do this course or not if it is a free course then people don't value it they say this course is free so we should watch it or take a paid course and I would like to give a note to those people who told me that we took a paid course and they said that we took a paid course and they said that we took a paid course and what should we do now should we collect the money or should we join sigma batch you should join sigma batch cut your losses and join sigma batch because I don't think I need to tell you the quality of this course so you should come here and do this course and you will get everything I am telling you I don't know what free means I was going to sell this course for 10,000 rupees yes that was the amount which we fixed I was going to sell this course for 10,000 rupees and I think there is nothing wrong in selling any course if anyone is selling if anyone is selling there is nothing wrong in selling any course but the thing is if you have bought any other course and you still feel that sigma is a very good course which is there then you should join cut your losses and join because if you make your career then in future you won't need any of these things you will look back in the coming time and you will say yes we took a paid course and then we took a pre-course from which we understood and if you make a career then all these things won't matter in future so do what is right for you and do your work while understanding your mistakes I hope you are understanding things so like the video access the playlist subscribe to the channel and in the comment section below write sigma batch op and name your village and uncle's land in my name that's it for now in this video thank you so much guys for watching this video and I will see you next time BYE"
+}

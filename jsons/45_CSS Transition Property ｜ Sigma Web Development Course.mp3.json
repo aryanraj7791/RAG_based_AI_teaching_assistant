@@ -1,0 +1,3001 @@
+{
+  "chunks": [
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 2.4,
+      "text": " Suppose I have a website with a sidebar"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 2.4,
+      "end": 4.2,
+      "text": " Suppose I click on a button"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 4.2,
+      "end": 6.4,
+      "text": " Sidebar comes out from the left side"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 6.4,
+      "end": 7.4,
+      "text": " You tell me yourself"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 7.4,
+      "end": 9.700000000000001,
+      "text": " Will the sidebar look good like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 9.700000000000001,
+      "end": 11.700000000000001,
+      "text": " Or will it look good like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 11.700000000000001,
+      "end": 14.4,
+      "text": " This smooth transition that you just saw on your screen"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 14.4,
+      "end": 17.400000000000002,
+      "text": " This transition is made with the help of the property in CSS"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 17.400000000000002,
+      "end": 18.7,
+      "text": " Means we say that"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 18.7,
+      "end": 21.400000000000002,
+      "text": " From one property to the other"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 21.400000000000002,
+      "end": 23.400000000000002,
+      "text": " There should be a smooth transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 23.400000000000002,
+      "end": 25.3,
+      "text": " So that it looks appealing to the eyes"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 25.3,
+      "end": 28.6,
+      "text": " In today's video, we will learn to make such transitions"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 28.6,
+      "end": 31.200000000000003,
+      "text": " Like this video and in the comment section below"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 31.200000000000003,
+      "end": 32.800000000000004,
+      "text": " Do write sigma batchop"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 32.800000000000004,
+      "end": 34.300000000000004,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 34.300000000000004,
+      "end": 36.0,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 44.5,
+      "end": 46.7,
+      "text": " So guys I have come back to the computer screen"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 46.7,
+      "end": 49.2,
+      "text": " And I will make a new folder called video45"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 49.2,
+      "end": 51.7,
+      "text": " Now what is this transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 51.7,
+      "end": 52.8,
+      "text": " First of all I will tell you this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 52.8,
+      "end": 54.8,
+      "text": " Because if you don't know what a transition is"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 54.8,
+      "end": 56.900000000000006,
+      "text": " Then you won't be able to understand this property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 57.0,
+      "end": 58.6,
+      "text": " Transition means"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 58.6,
+      "end": 62.1,
+      "text": " Going from one state to another state very smoothly"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 62.1,
+      "end": 64.6,
+      "text": " So what happens in CSS transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 64.6,
+      "end": 65.8,
+      "text": " It's the same thing"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 65.8,
+      "end": 68.9,
+      "text": " Going from one state to another state very smoothly"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 68.9,
+      "end": 70.8,
+      "text": " Now suppose I have a container"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 70.8,
+      "end": 71.8,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 72.4,
+      "end": 75.1,
+      "text": " And after this I have a box inside this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 75.1,
+      "end": 77.5,
+      "text": " And suppose I write some styles here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 77.5,
+      "end": 79.1,
+      "text": " So I will put a style here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 79.1,
+      "end": 80.7,
+      "text": " Now suppose I will put some styles here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 80.7,
+      "end": 82.3,
+      "text": " Here I will write .container"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 82.3,
+      "end": 84.0,
+      "text": " And after this I will write .box"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 84.0,
+      "end": 85.7,
+      "text": " What will I write inside .container"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 86.0,
+      "end": 88.0,
+      "text": " I will write inside .container"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 88.0,
+      "end": 89.9,
+      "text": " Let's write background color red"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 89.9,
+      "end": 91.5,
+      "text": " Okay, now don't say why are you choosing red"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 91.5,
+      "end": 92.5,
+      "text": " It's my choice"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 92.5,
+      "end": 94.5,
+      "text": " Now I will write background color here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 94.5,
+      "end": 95.5,
+      "text": " Let's say aquamarine"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 95.5,
+      "end": 97.5,
+      "text": " Okay, if that's the case then I will write aqua"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 97.5,
+      "end": 99.0,
+      "text": " It's not a bad thing"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 99.0,
+      "end": 99.7,
+      "text": " Okay, I have done this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 99.7,
+      "end": 101.0,
+      "text": " I have done antique white"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 101.0,
+      "end": 102.4,
+      "text": " Now I will show you its preview"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 102.4,
+      "end": 103.9,
+      "text": " You will say that you have seen the preview"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 103.9,
+      "end": 105.9,
+      "text": " I know but I haven't put its width and height"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 105.9,
+      "end": 107.7,
+      "text": " So we don't have to do it so soon"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 107.7,
+      "end": 109.7,
+      "text": " So I will make its width let's say"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 109.7,
+      "end": 112.10000000000001,
+      "text": " 50 v w"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 112.10000000000001,
+      "end": 115.10000000000001,
+      "text": " And I will make its height say"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 115.3,
+      "end": 117.5,
+      "text": " 40 v h"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 117.5,
+      "end": 120.5,
+      "text": " And here I will make its height 10 times less"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 120.5,
+      "end": 121.89999999999999,
+      "text": " It's basically a very simple box"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 121.89999999999999,
+      "end": 122.89999999999999,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 122.89999999999999,
+      "end": 124.89999999999999,
+      "text": " So our structure has been created"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 124.89999999999999,
+      "end": 127.69999999999999,
+      "text": " Okay, now I want it to translate to the front"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 127.69999999999999,
+      "end": 129.29999999999998,
+      "text": " So if I put a class here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 129.29999999999998,
+      "end": 130.7,
+      "text": " Suppose I write class here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 130.7,
+      "end": 131.9,
+      "text": " .tr"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 131.9,
+      "end": 133.1,
+      "text": " Which will translate"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 133.1,
+      "end": 135.7,
+      "text": " I will name it translate"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 135.7,
+      "end": 136.9,
+      "text": " And what I am doing here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 136.9,
+      "end": 139.7,
+      "text": " I am saying that the transform"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 140.5,
+      "end": 142.7,
+      "text": " Do that, translate x"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 142.7,
+      "end": 143.9,
+      "text": " You have talked about it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 143.9,
+      "end": 145.1,
+      "text": " Translate x"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 145.1,
+      "end": 147.1,
+      "text": " And let's say we do it 10%"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 147.1,
+      "end": 148.9,
+      "text": " Okay, and along with that"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 148.9,
+      "end": 149.9,
+      "text": " Translate y"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 149.9,
+      "end": 151.3,
+      "text": " I want to do it 10%"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 151.3,
+      "end": 153.9,
+      "text": " Okay, so if I translate x translate y"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 153.9,
+      "end": 155.70000000000002,
+      "text": " And as soon as I put a class here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 155.70000000000002,
+      "end": 156.9,
+      "text": " Translate name"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 156.9,
+      "end": 157.70000000000002,
+      "text": " What will happen"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 157.70000000000002,
+      "end": 158.9,
+      "text": " I put a class here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 158.9,
+      "end": 160.70000000000002,
+      "text": " Translate name class"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 160.70000000000002,
+      "end": 161.9,
+      "text": " As soon as I put a class here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 161.9,
+      "end": 162.70000000000002,
+      "text": " Translate name class"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 162.70000000000002,
+      "end": 163.9,
+      "text": " It will be translated 10%"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 163.9,
+      "end": 165.9,
+      "text": " Okay, 10% x will be translated"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 165.9,
+      "end": 167.1,
+      "text": " 10% y will be translated"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 167.1,
+      "end": 168.9,
+      "text": " And the percentage will be its width"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 168.9,
+      "end": 169.70000000000002,
+      "text": " percentage"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 169.70000000000002,
+      "end": 171.9,
+      "text": " Okay, so if I let's say"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 171.9,
+      "end": 173.1,
+      "text": " I do it a little more"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 173.1,
+      "end": 174.29999999999998,
+      "text": " Or I do one thing"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 174.29999999999998,
+      "end": 176.29999999999998,
+      "text": " Why don't I do it vwe"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 176.29999999999998,
+      "end": 177.5,
+      "text": " Why don't I do it vhe"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 177.5,
+      "end": 178.7,
+      "text": " So that it looks a little shaky"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 178.7,
+      "end": 179.5,
+      "text": " So it came down"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 179.5,
+      "end": 181.7,
+      "text": " Okay, now if I remove this class from it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 181.7,
+      "end": 183.1,
+      "text": " I will show you by inspecting"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 183.1,
+      "end": 184.7,
+      "text": " We do this work with JavaScript"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 184.7,
+      "end": 186.29999999999998,
+      "text": " But I will show you now"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 186.29999999999998,
+      "end": 187.29999999999998,
+      "text": " If I do it like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 187.29999999999998,
+      "end": 188.7,
+      "text": " And I put it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 188.7,
+      "end": 190.29999999999998,
+      "text": " So look, it's coming out of a sudden"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 190.29999999999998,
+      "end": 193.1,
+      "text": " Okay, so what does it mean to come out of a sudden"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 193.1,
+      "end": 194.29999999999998,
+      "text": " Coming out of a sudden means"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 194.29999999999998,
+      "end": 196.5,
+      "text": " That this is not smooth transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 196.5,
+      "end": 198.29999999999998,
+      "text": " It's not coming out of a slow"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 198.29999999999998,
+      "end": 199.7,
+      "text": " No, it's not doing this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 199.7,
+      "end": 201.1,
+      "text": " Now because it's not coming out of a slow"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 201.1,
+      "end": 203.29999999999998,
+      "text": " That's why we have to make it smooth"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 203.29999999999998,
+      "end": 205.1,
+      "text": " And that's what transition property does"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 205.1,
+      "end": 206.29999999999998,
+      "text": " So what I will simply do"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 206.29999999999998,
+      "end": 210.29999999999998,
+      "text": " I will say that wherever dot x dot translate is applied"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 210.29999999999998,
+      "end": 212.1,
+      "text": " Or what I will do in this element"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 212.1,
+      "end": 214.1,
+      "text": " I will say transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 214.1,
+      "end": 215.5,
+      "text": " Put transition property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 215.5,
+      "end": 218.9,
+      "text": " Now the transition property is made up of four properties"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 218.9,
+      "end": 220.7,
+      "text": " Never learn transition property directly"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 220.7,
+      "end": 221.9,
+      "text": " Learn four properties"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 221.9,
+      "end": 223.9,
+      "text": " First of all, transition property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 224.9,
+      "end": 226.7,
+      "text": " What is transition property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 226.7,
+      "end": 227.9,
+      "text": " Okay, then after this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 227.9,
+      "end": 229.9,
+      "text": " Your transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 230.3,
+      "end": 231.5,
+      "text": " One is timing function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 231.5,
+      "end": 232.70000000000002,
+      "text": " Then transition duration"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 232.70000000000002,
+      "end": 234.5,
+      "text": " On the other number, transition duration"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 234.5,
+      "end": 236.5,
+      "text": " Then transition timing function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 236.5,
+      "end": 239.3,
+      "text": " Transition timing function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 239.3,
+      "end": 241.3,
+      "text": " And after this comes transition delay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 241.3,
+      "end": 243.5,
+      "text": " Okay, so these four functions"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 243.5,
+      "end": 244.9,
+      "text": " You guys remember this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 244.9,
+      "end": 247.1,
+      "text": " Which property I want to transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 247.1,
+      "end": 249.1,
+      "text": " I want to transition the transform property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 249.1,
+      "end": 250.3,
+      "text": " How long is the duration"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 250.3,
+      "end": 252.3,
+      "text": " Let's say 3 seconds"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 252.3,
+      "end": 253.70000000000002,
+      "text": " What function will happen"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 253.70000000000002,
+      "end": 255.1,
+      "text": " Ease in is with us"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 255.1,
+      "end": 256.5,
+      "text": " Ease in out is with us"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 256.5,
+      "end": 257.7,
+      "text": " There are many other options"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 257.7,
+      "end": 258.5,
+      "text": " If you do this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 258.5,
+      "end": 260.7,
+      "text": " You will see many functions"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 260.7,
+      "end": 261.5,
+      "text": " What does this mean"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 261.5,
+      "end": 262.3,
+      "text": " I will tell you"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 262.3,
+      "end": 264.5,
+      "text": " But for now, we do ease in out here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 264.5,
+      "end": 266.5,
+      "text": " Ease in out, ease in"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 266.5,
+      "end": 268.1,
+      "text": " And what is the difference between ease out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 268.1,
+      "end": 269.1,
+      "text": " I will tell you this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 269.1,
+      "end": 270.3,
+      "text": " And transition delay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 270.3,
+      "end": 271.1,
+      "text": " Let's say I say"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 271.1,
+      "end": 272.7,
+      "text": " I want it after 4 seconds"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 272.7,
+      "end": 274.5,
+      "text": " I want it after at least 1 second"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 274.5,
+      "end": 276.3,
+      "text": " I will explain all four properties"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 276.3,
+      "end": 278.1,
+      "text": " Which property should I transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 278.1,
+      "end": 279.5,
+      "text": " First of all, let me show you its output"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 279.5,
+      "end": 280.1,
+      "text": " How will it be"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 280.1,
+      "end": 281.1,
+      "text": " I will reload it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 281.1,
+      "end": 282.7,
+      "text": " As I reload it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 282.7,
+      "end": 283.7,
+      "text": " You see here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 283.7,
+      "end": 285.5,
+      "text": " As soon as I remove this transform"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 285.5,
+      "end": 287.9,
+      "text": " See this went up"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 287.9,
+      "end": 291.09999999999997,
+      "text": " And how many seconds will it take to go from here to there"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 291.09999999999997,
+      "end": 292.5,
+      "text": " It will take 4 seconds"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 292.5,
+      "end": 294.29999999999995,
+      "text": " How many seconds I put there"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 294.29999999999995,
+      "end": 296.09999999999997,
+      "text": " I put 3 seconds transition duration"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 296.09999999999997,
+      "end": 298.7,
+      "text": " Means how long you want to transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 298.7,
+      "end": 300.5,
+      "text": " That is your transition duration"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 300.5,
+      "end": 301.7,
+      "text": " So what did I keep"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 301.7,
+      "end": 303.09999999999997,
+      "text": " I kept 3 seconds"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 303.09999999999997,
+      "end": 304.29999999999995,
+      "text": " What will happen with the transition delay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 304.29999999999995,
+      "end": 305.5,
+      "text": " As soon as this class is put"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 305.5,
+      "end": 307.09999999999997,
+      "text": " How long will it affect"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 307.09999999999997,
+      "end": 308.09999999999997,
+      "text": " So that is transition delay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 308.09999999999997,
+      "end": 309.09999999999997,
+      "text": " See as soon as I tick"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 309.09999999999997,
+      "end": 311.5,
+      "text": " Work will start after 1 second"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 311.5,
+      "end": 312.5,
+      "text": " I did tick"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 312.5,
+      "end": 314.09999999999997,
+      "text": " After 1 second it came down"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 314.09999999999997,
+      "end": 316.29999999999995,
+      "text": " And it will go down for 3 seconds"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 316.3,
+      "end": 319.1,
+      "text": " So this is the difference between transition duration and transition delay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 319.1,
+      "end": 320.3,
+      "text": " Transition duration means"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 320.3,
+      "end": 322.1,
+      "text": " How long will this animation last"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 322.1,
+      "end": 323.5,
+      "text": " Transition delay means"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 323.5,
+      "end": 325.5,
+      "text": " How long will this animation last"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 325.5,
+      "end": 327.5,
+      "text": " Now I am using the word animation"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 327.5,
+      "end": 329.7,
+      "text": " It doesn't mean that you get confused with animation property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 329.7,
+      "end": 331.7,
+      "text": " I will tell you that in the upcoming videos"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 331.7,
+      "end": 333.7,
+      "text": " But it is animation"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 333.7,
+      "end": 335.3,
+      "text": " But the property is called animation"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 335.3,
+      "end": 336.3,
+      "text": " It is transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 336.3,
+      "end": 337.7,
+      "text": " So this transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 337.7,
+      "end": 339.7,
+      "text": " We are doing it to transform property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 339.7,
+      "end": 341.7,
+      "text": " The transform property in this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 341.7,
+      "end": 342.90000000000003,
+      "text": " It will be transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 342.90000000000003,
+      "end": 345.90000000000003,
+      "text": " Means you don't go from 1 to 100"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 345.9,
+      "end": 348.29999999999995,
+      "text": " You will go from 1 to 100 easily"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 348.29999999999995,
+      "end": 349.7,
+      "text": " Like you have put petrol"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 349.7,
+      "end": 352.7,
+      "text": " You must have seen that it is not from 1 to 500"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 352.7,
+      "end": 353.7,
+      "text": " It is transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 353.7,
+      "end": 355.7,
+      "text": " It is 1, 2, it keeps going"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 355.7,
+      "end": 357.7,
+      "text": " It is 2.33"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 357.7,
+      "end": 358.7,
+      "text": " It is 3.88"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 358.7,
+      "end": 359.7,
+      "text": " It is like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 359.7,
+      "end": 361.7,
+      "text": " Your petrol is put for 100 rupees"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 361.7,
+      "end": 362.9,
+      "text": " Some people put even 20 rupees"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 362.9,
+      "end": 364.9,
+      "text": " But it is put"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 364.9,
+      "end": 365.9,
+      "text": " How much do you put"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 365.9,
+      "end": 367.9,
+      "text": " Tell me in the comment section"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 367.9,
+      "end": 368.9,
+      "text": " Now what we will do here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 368.9,
+      "end": 369.9,
+      "text": " We will move ahead"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 369.9,
+      "end": 373.9,
+      "text": " And learn to combine these 4 properties in one property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 373.9,
+      "end": 374.9,
+      "text": " Now what happens is"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 374.9,
+      "end": 376.9,
+      "text": " You can combine these 4 properties in one property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 376.9,
+      "end": 377.9,
+      "text": " Who will write this long"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 377.9,
+      "end": 378.9,
+      "text": " Who has so much time"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 378.9,
+      "end": 381.9,
+      "text": " We don't write here lorem 59"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 381.9,
+      "end": 382.9,
+      "text": " Lorem 25"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 382.9,
+      "end": 383.9,
+      "text": " Sorry Lorem 23"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 383.9,
+      "end": 384.9,
+      "text": " Lorem 34"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 384.9,
+      "end": 385.9,
+      "text": " Lorem 45"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 385.9,
+      "end": 388.9,
+      "text": " Where do we have so much time to write these 4 properties"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 388.9,
+      "end": 390.9,
+      "text": " So it has a short end"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 390.9,
+      "end": 391.9,
+      "text": " Before telling you the short end"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 391.9,
+      "end": 393.9,
+      "text": " I will tell you that you can also do transition all"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 393.9,
+      "end": 394.9,
+      "text": " By doing transition all"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 394.9,
+      "end": 396.9,
+      "text": " It will be applied to all the properties"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 396.9,
+      "end": 398.9,
+      "text": " For example, let's say I put a translate"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 398.9,
+      "end": 399.9,
+      "text": " I change its background color"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 399.9,
+      "end": 400.9,
+      "text": " Let's say I do it blue"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 400.9,
+      "end": 401.9,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 401.9,
+      "end": 402.9,
+      "text": " So"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 402.9,
+      "end": 403.9,
+      "text": " You see"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 403.9,
+      "end": 406.9,
+      "text": " As soon as I remove this property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 406.9,
+      "end": 408.9,
+      "text": " I will remove the translate class from it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 408.9,
+      "end": 409.9,
+      "text": " Let's say"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 409.9,
+      "end": 411.9,
+      "text": " I removed the translate class"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 411.9,
+      "end": 413.9,
+      "text": " And as soon as I put the translate class"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 413.9,
+      "end": 415.9,
+      "text": " I will make a face gap"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 415.9,
+      "end": 417.9,
+      "text": " So I removed the translate class"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 417.9,
+      "end": 418.9,
+      "text": " I removed it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 418.9,
+      "end": 419.9,
+      "text": " Entered"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 419.9,
+      "end": 420.9,
+      "text": " As soon as I remove the translate class"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 420.9,
+      "end": 421.9,
+      "text": " It went up"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 421.9,
+      "end": 422.9,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 422.9,
+      "end": 423.9,
+      "text": " And its color has also changed"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 423.9,
+      "end": 425.9,
+      "text": " And as soon as I put the translate class"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 427.9,
+      "end": 428.9,
+      "text": " I will enter"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 428.9,
+      "end": 429.9,
+      "text": " So after a second"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 429.9,
+      "end": 430.9,
+      "text": " It will come down"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 430.9,
+      "end": 431.9,
+      "text": " And its color will change"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 431.9,
+      "end": 433.9,
+      "text": " It will change while doing the transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 433.9,
+      "end": 435.9,
+      "text": " Because I am doing the color property transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 435.9,
+      "end": 437.9,
+      "text": " Now let's say I want to do transition to 2 properties"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 437.9,
+      "end": 439.9,
+      "text": " So I can use the comma separated values"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 439.9,
+      "end": 441.9,
+      "text": " So instead of saying all"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 441.9,
+      "end": 443.9,
+      "text": " I can say do color transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 443.9,
+      "end": 445.9,
+      "text": " And also do the transform transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 445.9,
+      "end": 447.9,
+      "text": " So this will also help me"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 447.9,
+      "end": 448.9,
+      "text": " So I had to do color"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 448.9,
+      "end": 450.9,
+      "text": " Sorry, background color"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 452.9,
+      "end": 454.9,
+      "text": " I will say do background color"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 454.9,
+      "end": 455.9,
+      "text": " And do transform"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 455.9,
+      "end": 456.9,
+      "text": " So if you come here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 456.9,
+      "end": 458.9,
+      "text": " And after this you will do this again"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 458.9,
+      "end": 460.9,
+      "text": " So let's say you remove the translate class"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 460.9,
+      "end": 462.9,
+      "text": " So as soon as you remove"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 462.9,
+      "end": 464.9,
+      "text": " So after a second"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 464.9,
+      "end": 465.9,
+      "text": " It went up"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 465.9,
+      "end": 467.9,
+      "text": " So you can do transition to only 2 properties"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 467.9,
+      "end": 469.9,
+      "text": " But you can use all"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 469.9,
+      "end": 471.9,
+      "text": " If you want to do transition to all"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 471.9,
+      "end": 473.9,
+      "text": " You can also put transformer multiple"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 473.9,
+      "end": 475.9,
+      "text": " As I have already told you"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 475.9,
+      "end": 477.9,
+      "text": " If you want to scale it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 477.9,
+      "end": 479.9,
+      "text": " So if I say scale"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 479.9,
+      "end": 481.9,
+      "text": " And I say 2"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 481.9,
+      "end": 483.9,
+      "text": " So it will also become big"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 483.9,
+      "end": 485.9,
+      "text": " So you see it has become big"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 485.9,
+      "end": 487.9,
+      "text": " And if I remove the class from this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 487.9,
+      "end": 489.9,
+      "text": " Translate class"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 489.9,
+      "end": 491.9,
+      "text": " Let's say I translate it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 491.9,
+      "end": 493.9,
+      "text": " So it will go up"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 493.9,
+      "end": 495.9,
+      "text": " And then it will become big"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 495.9,
+      "end": 497.9,
+      "text": " So as soon as I translate it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 497.9,
+      "end": 499.9,
+      "text": " So this class is done"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 499.9,
+      "end": 501.9,
+      "text": " After a second it will come down"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 501.9,
+      "end": 503.9,
+      "text": " Now let me tell you about timing function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 503.9,
+      "end": 505.9,
+      "text": " So look at timing function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 505.9,
+      "end": 507.9,
+      "text": " Your dev tool is a very good friend"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 507.9,
+      "end": 509.9,
+      "text": " So transition timing function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 509.9,
+      "end": 511.9,
+      "text": " First of all look at linear"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 511.9,
+      "end": 513.9,
+      "text": " What does linear mean?"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 513.9,
+      "end": 515.9,
+      "text": " It goes from here to here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 515.9,
+      "end": 517.9,
+      "text": " So it increases the speed"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 517.9,
+      "end": 519.9,
+      "text": " Then you have ease in out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 519.9,
+      "end": 521.9,
+      "text": " What is it?"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 521.9,
+      "end": 523.9,
+      "text": " Ease in out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 523.9,
+      "end": 525.9,
+      "text": " And look at the bottom"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 525.9,
+      "end": 527.9,
+      "text": " It is easy in out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 527.9,
+      "end": 529.9,
+      "text": " You can also make your own function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 529.9,
+      "end": 531.9,
+      "text": " By pulling it like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 531.9,
+      "end": 533.9,
+      "text": " And see how the animation will work"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 533.9,
+      "end": 535.9,
+      "text": " So this animation will work like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 535.9,
+      "end": 537.9,
+      "text": " That the speed will increase"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 537.9,
+      "end": 539.9,
+      "text": " Then it will become constant"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 539.9,
+      "end": 541.9,
+      "text": " So this animation will work like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 541.9,
+      "end": 543.9,
+      "text": " If you want it to work like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 543.9,
+      "end": 545.9,
+      "text": " It will grow and become slow"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 545.9,
+      "end": 547.9,
+      "text": " First the speed will increase"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 547.9,
+      "end": 549.9,
+      "text": " Then it will become saturated"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 549.9,
+      "end": 551.9,
+      "text": " It will stop"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 551.9,
+      "end": 553.9,
+      "text": " So if you do it like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 553.9,
+      "end": 555.9,
+      "text": " It will grow faster"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 555.9,
+      "end": 557.9,
+      "text": " And then it will stop slowly"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 557.9,
+      "end": 559.9,
+      "text": " So you can see its traces"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 559.9,
+      "end": 561.9,
+      "text": " And you can also make your own"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 561.9,
+      "end": 563.9,
+      "text": " If you want to use this function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 563.9,
+      "end": 565.9,
+      "text": " Copy it and bring it here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 565.9,
+      "end": 567.9,
+      "text": " Where I wrote ease in out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 567.9,
+      "end": 569.9,
+      "text": " Bring it there"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 569.9,
+      "end": 571.9,
+      "text": " So this is a cubic bezier function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 571.9,
+      "end": 573.9,
+      "text": " You don't have to memorize this function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 573.9,
+      "end": 575.9,
+      "text": " Don't sit here and do it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 575.9,
+      "end": 577.9,
+      "text": " Make it yourself"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 577.9,
+      "end": 579.9,
+      "text": " There are other tools to make"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 579.9,
+      "end": 581.9,
+      "text": " But I think this is the best tool"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 581.9,
+      "end": 583.9,
+      "text": " If you do editing"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 583.9,
+      "end": 585.9,
+      "text": " You will know this is also in Premiere Pro"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 585.9,
+      "end": 587.9,
+      "text": " When you use scale"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 587.9,
+      "end": 589.9,
+      "text": " Or when you try to make smooth animations"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 589.9,
+      "end": 591.9,
+      "text": " You can do it by right clicking"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 591.9,
+      "end": 593.9,
+      "text": " In your keyframes"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 593.9,
+      "end": 595.9,
+      "text": " You can select"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 595.9,
+      "end": 597.9,
+      "text": " Temporal, interpolation, ease in out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 597.9,
+      "end": 599.9,
+      "text": " All these are options"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 599.9,
+      "end": 601.9,
+      "text": " Now we will see"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 601.9,
+      "end": 603.9,
+      "text": " CSS"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 603.9,
+      "end": 605.9,
+      "text": " So here ease out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 605.9,
+      "end": 607.9,
+      "text": " This is how it works"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 607.9,
+      "end": 609.9,
+      "text": " I spoiled it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 609.9,
+      "end": 611.9,
+      "text": " This is our linear in"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 611.9,
+      "end": 613.9,
+      "text": " And here is ease in"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 613.9,
+      "end": 615.9,
+      "text": " There are many functions"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 615.9,
+      "end": 617.9,
+      "text": " There are many functions"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 617.9,
+      "end": 619.9,
+      "text": " There are so many functions"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 619.9,
+      "end": 621.9,
+      "text": " You can copy and paste"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 621.9,
+      "end": 623.9,
+      "text": " Whichever you want"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 623.9,
+      "end": 625.9,
+      "text": " As simple as that"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 625.9,
+      "end": 627.9,
+      "text": " So this is the transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 627.9,
+      "end": 629.9,
+      "text": " Nothing more"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 629.9,
+      "end": 631.9,
+      "text": " But I will tell you one more thing"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 631.9,
+      "end": 633.9,
+      "text": " Short hand property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 633.9,
+      "end": 635.9,
+      "text": " Which makes all four of them one"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 635.9,
+      "end": 637.9,
+      "text": " As I told you we are lazy"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 637.9,
+      "end": 639.9,
+      "text": " We don't have time"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 639.9,
+      "end": 641.9,
+      "text": " So you write transition"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 641.9,
+      "end": 643.9,
+      "text": " And then write all four properties"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 643.9,
+      "end": 645.9,
+      "text": " I want to do all properties"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 645.9,
+      "end": 647.9,
+      "text": " For 3 seconds"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 647.9,
+      "end": 649.9,
+      "text": " Ease in out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 649.9,
+      "end": 651.9,
+      "text": " And 1 second delay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 651.9,
+      "end": 653.9,
+      "text": " So all four properties are set"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 653.9,
+      "end": 655.9,
+      "text": " After that if you need help"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 655.9,
+      "end": 657.9,
+      "text": " You can go to its MDN reference"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 657.9,
+      "end": 659.9,
+      "text": " And here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 659.9,
+      "end": 661.9,
+      "text": " In MDN reference"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 661.9,
+      "end": 663.9,
+      "text": " You can see syntax with all these comments"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 663.9,
+      "end": 665.9,
+      "text": " So syntax alert is never"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 665.9,
+      "end": 667.9,
+      "text": " My priority"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 667.9,
+      "end": 669.9,
+      "text": " I understand the concept"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 669.9,
+      "end": 671.9,
+      "text": " And coming here from VS code"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 671.9,
+      "end": 673.9,
+      "text": " Feels good"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 673.9,
+      "end": 675.9,
+      "text": " Because you come to official documentation"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 675.9,
+      "end": 677.9,
+      "text": " And you can see things"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 677.9,
+      "end": 679.9,
+      "text": " So here you can see"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 679.9,
+      "end": 681.9,
+      "text": " That this is working"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 681.9,
+      "end": 683.9,
+      "text": " If I show you my page"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 683.9,
+      "end": 685.9,
+      "text": " After that"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 685.9,
+      "end": 687.9,
+      "text": " It will go up"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 687.9,
+      "end": 689.9,
+      "text": " And I will translate it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 689.9,
+      "end": 691.9,
+      "text": " So this is 1 second delay"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 691.9,
+      "end": 693.9,
+      "text": " It will work for 3 seconds"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 693.9,
+      "end": 695.9,
+      "text": " Everything is working"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 695.9,
+      "end": 697.9,
+      "text": " Let's change this function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 697.9,
+      "end": 699.9,
+      "text": " Let's make it a little aggressive"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 699.9,
+      "end": 701.9,
+      "text": " It will go very fast and then slow"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 701.9,
+      "end": 703.9,
+      "text": " I make it like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 703.9,
+      "end": 705.9,
+      "text": " It will go very fast and then slow"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 705.9,
+      "end": 707.9,
+      "text": " It will go very fast and then slow"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 707.9,
+      "end": 709.9,
+      "text": " So I will copy this function"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 709.9,
+      "end": 711.9,
+      "text": " And paste it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 711.9,
+      "end": 713.9,
+      "text": " I made it like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 713.9,
+      "end": 715.9,
+      "text": " I will keep it in ease and out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 715.9,
+      "end": 717.9,
+      "text": " And I will reload the page"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 717.9,
+      "end": 719.9,
+      "text": " And I will translate it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 719.9,
+      "end": 721.9,
+      "text": " And see how aggressive it is"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 721.9,
+      "end": 723.9,
+      "text": " And it will slow down"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 723.9,
+      "end": 725.9,
+      "text": " And if I will translate it again"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 725.9,
+      "end": 727.9,
+      "text": " It will start very aggressive"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 727.9,
+      "end": 729.9,
+      "text": " So you can make functions like this"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 729.9,
+      "end": 731.9,
+      "text": " And you can bring its cubic base here"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 731.9,
+      "end": 733.9,
+      "text": " And it will work"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 733.9,
+      "end": 735.9,
+      "text": " That was all about transition property"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 735.9,
+      "end": 737.9,
+      "text": " I don't want to stretch the course"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 737.9,
+      "end": 739.9,
+      "text": " I want to keep things short and to the point"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 739.9,
+      "end": 741.9,
+      "text": " If you haven't solved the exercise"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 741.9,
+      "end": 743.9,
+      "text": " Then do it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 743.9,
+      "end": 745.9,
+      "text": " Because it will be solved very soon"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 745.9,
+      "end": 747.9,
+      "text": " And people will get shout out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 747.9,
+      "end": 749.9,
+      "text": " So I won't record it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 749.9,
+      "end": 751.9,
+      "text": " You have time to design this grid"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 751.9,
+      "end": 753.9,
+      "text": " And you will get shout out"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 753.9,
+      "end": 755.9,
+      "text": " And many people were saying"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 755.9,
+      "end": 757.9,
+      "text": " Views are less so don't be devout"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 757.9,
+      "end": 759.9,
+      "text": " So I made videos after watching the views"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 759.9,
+      "end": 761.9,
+      "text": " To be very honest"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 761.9,
+      "end": 763.9,
+      "text": " I am making the web development"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 763.9,
+      "end": 765.9,
+      "text": " The best course"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 765.9,
+      "end": 767.9,
+      "text": " I have to make it 100% from my side"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 767.9,
+      "end": 769.9,
+      "text": " That's all I can do"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 769.9,
+      "end": 771.9,
+      "text": " I can't do anything more"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 771.9,
+      "end": 773.9,
+      "text": " And I am doing it"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 773.9,
+      "end": 775.9,
+      "text": " Very well"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 775.9,
+      "end": 777.9,
+      "text": " And I will do it in the upcoming videos"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 777.9,
+      "end": 779.9,
+      "text": " You can access the GitHub code"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 779.9,
+      "end": 781.9,
+      "text": " You can access this playlist"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 781.9,
+      "end": 783.9,
+      "text": " Click on the bookmark or save"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 783.9,
+      "end": 785.9,
+      "text": " And like the video"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 785.9,
+      "end": 787.9,
+      "text": " It motivates me"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 787.9,
+      "end": 789.9,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 789.9,
+      "end": 791.9,
+      "text": " And I will see you next time"
+    },
+    {
+      "tut_num": "45",
+      "title": "CSS Transition Property \uff5c Sigma Web Development Course",
+      "start": 797.9,
+      "end": 799.9,
+      "text": " Thank you"
+    }
+  ],
+  "text": " Suppose I have a website with a sidebar Suppose I click on a button Sidebar comes out from the left side You tell me yourself Will the sidebar look good like this Or will it look good like this This smooth transition that you just saw on your screen This transition is made with the help of the property in CSS Means we say that From one property to the other There should be a smooth transition So that it looks appealing to the eyes In today's video, we will learn to make such transitions Like this video and in the comment section below Do write sigma batchop Let's go to the computer screen Let's roll the intro So guys I have come back to the computer screen And I will make a new folder called video45 Now what is this transition First of all I will tell you this Because if you don't know what a transition is Then you won't be able to understand this property Transition means Going from one state to another state very smoothly So what happens in CSS transition It's the same thing Going from one state to another state very smoothly Now suppose I have a container Okay And after this I have a box inside this And suppose I write some styles here So I will put a style here Now suppose I will put some styles here Here I will write .container And after this I will write .box What will I write inside .container I will write inside .container Let's write background color red Okay, now don't say why are you choosing red It's my choice Now I will write background color here Let's say aquamarine Okay, if that's the case then I will write aqua It's not a bad thing Okay, I have done this I have done antique white Now I will show you its preview You will say that you have seen the preview I know but I haven't put its width and height So we don't have to do it so soon So I will make its width let's say 50 v w And I will make its height say 40 v h And here I will make its height 10 times less It's basically a very simple box I will show you So our structure has been created Okay, now I want it to translate to the front So if I put a class here Suppose I write class here .tr Which will translate I will name it translate And what I am doing here I am saying that the transform Do that, translate x You have talked about it Translate x And let's say we do it 10% Okay, and along with that Translate y I want to do it 10% Okay, so if I translate x translate y And as soon as I put a class here Translate name What will happen I put a class here Translate name class As soon as I put a class here Translate name class It will be translated 10% Okay, 10% x will be translated 10% y will be translated And the percentage will be its width percentage Okay, so if I let's say I do it a little more Or I do one thing Why don't I do it vwe Why don't I do it vhe So that it looks a little shaky So it came down Okay, now if I remove this class from it I will show you by inspecting We do this work with JavaScript But I will show you now If I do it like this And I put it So look, it's coming out of a sudden Okay, so what does it mean to come out of a sudden Coming out of a sudden means That this is not smooth transition It's not coming out of a slow No, it's not doing this Now because it's not coming out of a slow That's why we have to make it smooth And that's what transition property does So what I will simply do I will say that wherever dot x dot translate is applied Or what I will do in this element I will say transition Put transition property Now the transition property is made up of four properties Never learn transition property directly Learn four properties First of all, transition property What is transition property Okay, then after this Your transition One is timing function Then transition duration On the other number, transition duration Then transition timing function Transition timing function And after this comes transition delay Okay, so these four functions You guys remember this Which property I want to transition I want to transition the transform property How long is the duration Let's say 3 seconds What function will happen Ease in is with us Ease in out is with us There are many other options If you do this You will see many functions What does this mean I will tell you But for now, we do ease in out here Ease in out, ease in And what is the difference between ease out I will tell you this And transition delay Let's say I say I want it after 4 seconds I want it after at least 1 second I will explain all four properties Which property should I transition First of all, let me show you its output How will it be I will reload it As I reload it You see here As soon as I remove this transform See this went up And how many seconds will it take to go from here to there It will take 4 seconds How many seconds I put there I put 3 seconds transition duration Means how long you want to transition That is your transition duration So what did I keep I kept 3 seconds What will happen with the transition delay As soon as this class is put How long will it affect So that is transition delay See as soon as I tick Work will start after 1 second I did tick After 1 second it came down And it will go down for 3 seconds So this is the difference between transition duration and transition delay Transition duration means How long will this animation last Transition delay means How long will this animation last Now I am using the word animation It doesn't mean that you get confused with animation property I will tell you that in the upcoming videos But it is animation But the property is called animation It is transition So this transition We are doing it to transform property The transform property in this It will be transition Means you don't go from 1 to 100 You will go from 1 to 100 easily Like you have put petrol You must have seen that it is not from 1 to 500 It is transition It is 1, 2, it keeps going It is 2.33 It is 3.88 It is like this Your petrol is put for 100 rupees Some people put even 20 rupees But it is put How much do you put Tell me in the comment section Now what we will do here We will move ahead And learn to combine these 4 properties in one property Now what happens is You can combine these 4 properties in one property Who will write this long Who has so much time We don't write here lorem 59 Lorem 25 Sorry Lorem 23 Lorem 34 Lorem 45 Where do we have so much time to write these 4 properties So it has a short end Before telling you the short end I will tell you that you can also do transition all By doing transition all It will be applied to all the properties For example, let's say I put a translate I change its background color Let's say I do it blue Okay So You see As soon as I remove this property I will remove the translate class from it Let's say I removed the translate class And as soon as I put the translate class I will make a face gap So I removed the translate class I removed it Entered As soon as I remove the translate class It went up Okay And its color has also changed And as soon as I put the translate class I will enter So after a second It will come down And its color will change It will change while doing the transition Because I am doing the color property transition Now let's say I want to do transition to 2 properties So I can use the comma separated values So instead of saying all I can say do color transition And also do the transform transition So this will also help me So I had to do color Sorry, background color I will say do background color And do transform So if you come here And after this you will do this again So let's say you remove the translate class So as soon as you remove So after a second It went up So you can do transition to only 2 properties But you can use all If you want to do transition to all You can also put transformer multiple As I have already told you If you want to scale it So if I say scale And I say 2 So it will also become big So you see it has become big And if I remove the class from this Translate class Let's say I translate it So it will go up And then it will become big So as soon as I translate it So this class is done After a second it will come down Now let me tell you about timing function So look at timing function Your dev tool is a very good friend So transition timing function First of all look at linear What does linear mean? It goes from here to here So it increases the speed Then you have ease in out What is it? Ease in out And look at the bottom It is easy in out You can also make your own function By pulling it like this And see how the animation will work So this animation will work like this That the speed will increase Then it will become constant So this animation will work like this If you want it to work like this It will grow and become slow First the speed will increase Then it will become saturated It will stop So if you do it like this It will grow faster And then it will stop slowly So you can see its traces And you can also make your own If you want to use this function Copy it and bring it here Where I wrote ease in out Bring it there So this is a cubic bezier function You don't have to memorize this function Don't sit here and do it Make it yourself There are other tools to make But I think this is the best tool If you do editing You will know this is also in Premiere Pro When you use scale Or when you try to make smooth animations You can do it by right clicking In your keyframes You can select Temporal, interpolation, ease in out All these are options Now we will see CSS So here ease out This is how it works I spoiled it This is our linear in And here is ease in There are many functions There are many functions There are so many functions You can copy and paste Whichever you want As simple as that So this is the transition Nothing more But I will tell you one more thing Short hand property Which makes all four of them one As I told you we are lazy We don't have time So you write transition And then write all four properties I want to do all properties For 3 seconds Ease in out And 1 second delay So all four properties are set After that if you need help You can go to its MDN reference And here In MDN reference You can see syntax with all these comments So syntax alert is never My priority I understand the concept And coming here from VS code Feels good Because you come to official documentation And you can see things So here you can see That this is working If I show you my page After that It will go up And I will translate it So this is 1 second delay It will work for 3 seconds Everything is working Let's change this function Let's make it a little aggressive It will go very fast and then slow I make it like this It will go very fast and then slow It will go very fast and then slow So I will copy this function And paste it I made it like this I will keep it in ease and out And I will reload the page And I will translate it And see how aggressive it is And it will slow down And if I will translate it again It will start very aggressive So you can make functions like this And you can bring its cubic base here And it will work That was all about transition property I don't want to stretch the course I want to keep things short and to the point If you haven't solved the exercise Then do it Because it will be solved very soon And people will get shout out So I won't record it You have time to design this grid And you will get shout out And many people were saying Views are less so don't be devout So I made videos after watching the views To be very honest I am making the web development The best course I have to make it 100% from my side That's all I can do I can't do anything more And I am doing it Very well And I will do it in the upcoming videos You can access the GitHub code You can access this playlist Click on the bookmark or save And like the video It motivates me Thank you so much for watching this video And I will see you next time Thank you"
+}

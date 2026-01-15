@@ -1,0 +1,1636 @@
+{
+  "chunks": [
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.36,
+      "text": " Guys, we are going to start with CSS in this video."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 3.36,
+      "end": 5.36,
+      "text": " We have gone ahead in this course."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 5.36,
+      "end": 7.36,
+      "text": " We have completed the entire HTML."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 7.36,
+      "end": 10.68,
+      "text": " And some of you have shown a lot of enthusiasm."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 10.68,
+      "end": 13.36,
+      "text": " Don't decline your interest in this video."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 13.36,
+      "end": 16.84,
+      "text": " Like this video and write in the comments section with high energy"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 16.84,
+      "end": 18.84,
+      "text": " sigma batch op."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 18.84,
+      "end": 21.84,
+      "text": " We have to maintain such high energy throughout the course."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 21.84,
+      "end": 24.32,
+      "text": " CSS stands for cascading style sheets."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 24.32,
+      "end": 29.48,
+      "text": " And with the help of cascading style sheets, we supplement HTML with some styles."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 29.48,
+      "end": 33.480000000000004,
+      "text": " HTML was never intended to create styled pages."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 33.480000000000004,
+      "end": 38.480000000000004,
+      "text": " The purpose of HTML was to create a basic website structure."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 38.480000000000004,
+      "end": 41.480000000000004,
+      "text": " And then CSS takes the responsibility of styling the page."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 41.480000000000004,
+      "end": 45.480000000000004,
+      "text": " CSS has selectors that help in selecting any element."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 45.480000000000004,
+      "end": 50.480000000000004,
+      "text": " In this video, I will tell you what a selector is, how CSS is written."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 50.480000000000004,
+      "end": 53.480000000000004,
+      "text": " In the upcoming videos, we are going to raise the bar like anything."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 53.480000000000004,
+      "end": 55.480000000000004,
+      "text": " We will create real-world websites."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 55.48,
+      "end": 59.48,
+      "text": " And websites like Amazon, Flipkart, Netflix, YouTube,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 59.48,
+      "end": 62.48,
+      "text": " all these websites will be capable of creating."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 62.48,
+      "end": 64.47999999999999,
+      "text": " So guys, I am very excited."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 64.47999999999999,
+      "end": 66.47999999999999,
+      "text": " Let's go to the computer screen."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 66.47999999999999,
+      "end": 68.47999999999999,
+      "text": " Let's roll the intro."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 75.47999999999999,
+      "end": 77.47999999999999,
+      "text": " So guys, I have come to my computer screen."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 77.47999999999999,
+      "end": 79.47999999999999,
+      "text": " As always, I will create a folder here."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 79.47999999999999,
+      "end": 82.47999999999999,
+      "text": " And I will create a folder named video14."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 82.47999999999999,
+      "end": 84.47999999999999,
+      "text": " It's a lot of fun in this course."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 84.48,
+      "end": 87.48,
+      "text": " Because honestly speaking, I have never created a course of this level."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 87.48,
+      "end": 90.48,
+      "text": " Now here I will tell you about CSS."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 90.48,
+      "end": 93.48,
+      "text": " Why would you use CSS?"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 93.48,
+      "end": 96.48,
+      "text": " HTML was never intended to create web pages."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 96.48,
+      "end": 100.48,
+      "text": " HTML was always intended to create a skeleton."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 100.48,
+      "end": 103.48,
+      "text": " There were many tags in HTML that were deprecated."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 103.48,
+      "end": 104.48,
+      "text": " Like font tag."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 104.48,
+      "end": 108.48,
+      "text": " Because HTML was the responsibility of creating a skeleton website."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 108.48,
+      "end": 109.48,
+      "text": " That's about it."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 109.48,
+      "end": 112.48,
+      "text": " After that, CSS had to handle all the work."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 112.48,
+      "end": 115.48,
+      "text": " In this video, we will create real-world websites."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 115.48,
+      "end": 117.48,
+      "text": " And if you haven't accessed the playlist,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 117.48,
+      "end": 118.48,
+      "text": " you can do that as well."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 118.48,
+      "end": 120.48,
+      "text": " All the source codes are available here."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 120.48,
+      "end": 122.48,
+      "text": " Go to codewithhari.com."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 122.48,
+      "end": 125.48,
+      "text": " If you go there, you can download HTML notes."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 125.48,
+      "end": 127.48,
+      "text": " You will get to see additional things."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 127.48,
+      "end": 129.48000000000002,
+      "text": " So you will click on PDF notes."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 129.48000000000002,
+      "end": 132.48000000000002,
+      "text": " You will get to see PDF notes of HTML."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 132.48000000000002,
+      "end": 135.48000000000002,
+      "text": " These are handwritten notes written by me."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 135.48000000000002,
+      "end": 137.48000000000002,
+      "text": " I have put a lot of effort in writing them."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 137.48000000000002,
+      "end": 139.48000000000002,
+      "text": " So you can download them."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 139.48000000000002,
+      "end": 141.48000000000002,
+      "text": " I will add a link in the description."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 141.48,
+      "end": 143.48,
+      "text": " One more thing I want to mention."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 143.48,
+      "end": 146.48,
+      "text": " If HTML is the body of a car,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 146.48,
+      "end": 148.48,
+      "text": " meaning the frame of a car,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 148.48,
+      "end": 153.48,
+      "text": " then CSS is the paint, decoration, designs, seeds, interior of a car."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 153.48,
+      "end": 157.48,
+      "text": " And JavaScript is the engine and internal logic."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 157.48,
+      "end": 160.48,
+      "text": " We will talk about engine and internal logic later."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 160.48,
+      "end": 161.48,
+      "text": " We have completed HTML."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 161.48,
+      "end": 164.48,
+      "text": " Now, we will talk about CSS."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 164.48,
+      "end": 167.48,
+      "text": " Now, I will tell you some more examples."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 167.48,
+      "end": 168.48,
+      "text": " Like, you have a human body."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 168.48,
+      "end": 170.48,
+      "text": " A human body is a skeleton."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 170.48,
+      "end": 172.48,
+      "text": " You can think of a skeleton as HTML."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 172.48,
+      "end": 174.48,
+      "text": " Skin, hair, etc."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 174.48,
+      "end": 176.48,
+      "text": " You can think of CSS as such."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 176.48,
+      "end": 179.48,
+      "text": " And our brain, nerves, neurons,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 179.48,
+      "end": 182.48,
+      "text": " they constitute JavaScript."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 182.48,
+      "end": 185.48,
+      "text": " So I hope you have understood this."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 185.48,
+      "end": 188.48,
+      "text": " So, HTML was never intended to style websites."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 188.48,
+      "end": 190.48,
+      "text": " CSS took this responsibility."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 190.48,
+      "end": 192.48,
+      "text": " CSS said, HTML is enough for you."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 192.48,
+      "end": 196.48,
+      "text": " Now I have come and I will help you in styling."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 196.48,
+      "end": 199.48,
+      "text": " CSS took the responsibility of styling the pages."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 199.48,
+      "end": 201.48,
+      "text": " So, you must download HTML notes."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 201.48,
+      "end": 205.48,
+      "text": " Spoiler alert, CSS notes are very expensive."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 205.48,
+      "end": 206.48,
+      "text": " But listen to me first."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 206.48,
+      "end": 207.48,
+      "text": " Then download."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 207.48,
+      "end": 209.48,
+      "text": " I have given you the spoiler."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 209.48,
+      "end": 210.48,
+      "text": " But don't download now."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 210.48,
+      "end": 213.48,
+      "text": " I have taken this a lot of time and effort."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 213.48,
+      "end": 216.48,
+      "text": " So, you are going to get a lot of things."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 216.48,
+      "end": 219.48,
+      "text": " And I am enjoying this level of course."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 219.48,
+      "end": 223.48,
+      "text": " So, if I right click on the shift and click on Open with Code,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 223.48,
+      "end": 227.48,
+      "text": " then this video14 folder opens in my VS Code."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 227.48,
+      "end": 230.48,
+      "text": " Now, if I make a file called index.html"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 230.48,
+      "end": 234.48,
+      "text": " and exclamation mark it and put a boilerplate code."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 234.48,
+      "end": 237.48,
+      "text": " Like we were doing this in our HTML course."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 237.48,
+      "end": 240.48,
+      "text": " If we do it like in HTML videos,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 240.48,
+      "end": 242.48,
+      "text": " and if I write CSS in the title,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 242.48,
+      "end": 244.48,
+      "text": " and if I write a div in the body,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 244.48,
+      "end": 245.48,
+      "text": " and if I write,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 245.48,
+      "end": 251.48,
+      "text": " Hey, I am Harry and today I am in CSS mood."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 251.48,
+      "end": 254.48,
+      "text": " So, if I click on preview,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 254.48,
+      "end": 255.48,
+      "text": " you can see here,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 255.48,
+      "end": 257.48,
+      "text": " Hey, I am Harry and today I am in CSS mood."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 257.48,
+      "end": 259.48,
+      "text": " So, what is CSS?"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 259.48,
+      "end": 263.48,
+      "text": " CSS is basically you can add using style tech."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 263.48,
+      "end": 266.48,
+      "text": " There are two other ways which I will tell you in the coming videos."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 266.48,
+      "end": 268.48,
+      "text": " I will tell you a lot of things."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 268.48,
+      "end": 270.48,
+      "text": " Now, if I say that,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 270.48,
+      "end": 272.48,
+      "text": " Look, the div,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 272.48,
+      "end": 275.48,
+      "text": " the color of the div is red."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 275.48,
+      "end": 276.48,
+      "text": " Let's say I say this."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 276.48,
+      "end": 277.48,
+      "text": " I said what?"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 277.48,
+      "end": 279.48,
+      "text": " That the color of the div is red."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 279.48,
+      "end": 280.48,
+      "text": " So, in this div,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 280.48,
+      "end": 284.48,
+      "text": " the div is the selector and this is our declaration."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 284.48,
+      "end": 286.48,
+      "text": " So, selector and declaration."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 286.48,
+      "end": 288.48,
+      "text": " The selector is the div."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 288.48,
+      "end": 291.48,
+      "text": " That is, the color of all the divs in this page,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 291.48,
+      "end": 292.48,
+      "text": " which is our key,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 292.48,
+      "end": 293.48,
+      "text": " this is our value,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 293.48,
+      "end": 294.48,
+      "text": " this is our property,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 294.48,
+      "end": 295.48,
+      "text": " this is the value of that property."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 295.48,
+      "end": 297.48,
+      "text": " Make the color red."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 297.48,
+      "end": 300.48,
+      "text": " So, this is our declaration and this is our selector."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 300.48,
+      "end": 302.48,
+      "text": " I hope you understood."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 302.48,
+      "end": 304.48,
+      "text": " So, now if I show you the page,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 304.48,
+      "end": 306.48,
+      "text": " see, the color of this page is red."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 306.48,
+      "end": 309.48,
+      "text": " Because I said that the color of the div in this page is red."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 309.48,
+      "end": 312.48,
+      "text": " So, if I make another div here,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 312.48,
+      "end": 314.48,
+      "text": " and if I write I am good in it,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 314.48,
+      "end": 316.48,
+      "text": " then the color of I am good will also be red."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 316.48,
+      "end": 317.48,
+      "text": " As you can see."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 317.48,
+      "end": 320.48,
+      "text": " And if I put another declaration in this,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 320.48,
+      "end": 322.48,
+      "text": " and if I write background yellow,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 322.48,
+      "end": 323.48,
+      "text": " then here,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 323.48,
+      "end": 325.48,
+      "text": " its background is also yellow."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 325.48,
+      "end": 327.48,
+      "text": " Its background is also yellow."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 327.48,
+      "end": 329.48,
+      "text": " Whoever matches this selector,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 329.48,
+      "end": 331.48,
+      "text": " the background of that element will be yellow."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 331.48,
+      "end": 332.48,
+      "text": " As you can see here,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 332.48,
+      "end": 333.48,
+      "text": " I said div."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 333.48,
+      "end": 334.48,
+      "text": " And here,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 334.48,
+      "end": 336.48,
+      "text": " this was a div and this was a div."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 336.48,
+      "end": 338.48,
+      "text": " If I make a span here,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 338.48,
+      "end": 340.48,
+      "text": " and I write I am also good,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 340.48,
+      "end": 342.48,
+      "text": " then what will happen?"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 342.48,
+      "end": 344.48,
+      "text": " Will this also be red?"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 344.48,
+      "end": 346.48,
+      "text": " No, this color will not be red."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 346.48,
+      "end": 349.48,
+      "text": " Because this selector and these declarations"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 349.48,
+      "end": 352.48,
+      "text": " are not applicable on these elements."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 352.48,
+      "end": 353.48,
+      "text": " Okay?"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 353.48,
+      "end": 354.48,
+      "text": " No element is a div."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 354.48,
+      "end": 355.48,
+      "text": " Okay?"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 355.48,
+      "end": 357.48,
+      "text": " If I put a paragraph here,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 357.48,
+      "end": 359.48,
+      "text": " and put Lorem435 in it,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 359.48,
+      "end": 362.48,
+      "text": " oops, I think 435 is too much."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 362.48,
+      "end": 363.48,
+      "text": " 43 is enough."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 363.48,
+      "end": 364.48,
+      "text": " Okay?"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 364.48,
+      "end": 366.48,
+      "text": " So here I put a big Lorem,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 366.48,
+      "end": 368.48,
+      "text": " which will make our page bigger."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 368.48,
+      "end": 371.48,
+      "text": " This declaration was not applied in this."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 371.48,
+      "end": 373.48,
+      "text": " It was not applied in this also."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 373.48,
+      "end": 374.48,
+      "text": " I only said div."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 374.48,
+      "end": 378.48,
+      "text": " That's why all these conditions were applied in div."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 378.48,
+      "end": 380.48,
+      "text": " Now I can put a comma here"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 380.48,
+      "end": 382.48,
+      "text": " and select multiple elements."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 382.48,
+      "end": 383.48,
+      "text": " I can say,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 383.48,
+      "end": 385.48,
+      "text": " do this in both div and span."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 385.48,
+      "end": 387.48,
+      "text": " Div and span will be red in both."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 387.48,
+      "end": 389.48,
+      "text": " And here the background color will be yellow."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 389.48,
+      "end": 391.48,
+      "text": " Div and span are my selectors."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 391.48,
+      "end": 393.48,
+      "text": " So, in all selectors,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 393.48,
+      "end": 395.48,
+      "text": " this declaration was applied."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 395.48,
+      "end": 396.48,
+      "text": " This is the property."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 396.48,
+      "end": 397.48,
+      "text": " Background color is the property,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 397.48,
+      "end": 398.48,
+      "text": " whose value is yellow."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 398.48,
+      "end": 399.48,
+      "text": " Color is the property,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 399.48,
+      "end": 400.48,
+      "text": " whose value is red."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 400.48,
+      "end": 401.48,
+      "text": " Okay?"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 401.48,
+      "end": 403.48,
+      "text": " So here you can see,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 403.48,
+      "end": 405.48,
+      "text": " wherever there will be div,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 405.48,
+      "end": 406.48,
+      "text": " wherever there will be span,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 406.48,
+      "end": 408.48,
+      "text": " this thing will be applied there."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 408.48,
+      "end": 411.48,
+      "text": " And that's pretty much how CSS works."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 411.48,
+      "end": 412.48,
+      "text": " That's it."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 412.48,
+      "end": 414.48,
+      "text": " Now what we'll learn in the coming videos,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 414.48,
+      "end": 416.48,
+      "text": " that this is done with this property,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 416.48,
+      "end": 418.48,
+      "text": " and this is done with this selector."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 418.48,
+      "end": 421.48,
+      "text": " I'll tell you about different types of selectors."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 421.48,
+      "end": 422.48,
+      "text": " That's about it."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 422.48,
+      "end": 424.48,
+      "text": " It's as simple as that."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 424.48,
+      "end": 426.48,
+      "text": " And using these selectors,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 426.48,
+      "end": 428.48,
+      "text": " we can create websites like Amazon,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 428.48,
+      "end": 430.48,
+      "text": " Flipkart, Facebook,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 430.48,
+      "end": 434.48,
+      "text": " and also websites like Instagram."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 434.48,
+      "end": 435.48,
+      "text": " And nowadays,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 435.48,
+      "end": 437.48,
+      "text": " there are so many technologies in the market"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 437.48,
+      "end": 439.48,
+      "text": " through which you can make"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 439.48,
+      "end": 441.48,
+      "text": " mobile apps by coding like this."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 441.48,
+      "end": 444.48,
+      "text": " We'll explore all these things."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 444.48,
+      "end": 447.48,
+      "text": " This course is going to be very extensive."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 447.48,
+      "end": 450.48,
+      "text": " We'll be touching so many things."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 450.48,
+      "end": 453.48,
+      "text": " I gave you an exercise in video number 12."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 453.48,
+      "end": 455.48,
+      "text": " So if you haven't posted your answer,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 455.48,
+      "end": 457.48,
+      "text": " please post it as soon as possible."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 457.48,
+      "end": 459.48,
+      "text": " Because I'm going to shout out"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 459.48,
+      "end": 461.48,
+      "text": " whoever will post their answer in the comment section."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 461.48,
+      "end": 463.48,
+      "text": " So make sure you go to video 12"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 463.48,
+      "end": 466.48,
+      "text": " and solve the exercises of Pure HTML Player."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 466.48,
+      "end": 468.48,
+      "text": " Because if there's a two-way interaction,"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 468.48,
+      "end": 469.48,
+      "text": " it'll be fun."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 469.48,
+      "end": 471.48,
+      "text": " There will be talks from both sides."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 471.48,
+      "end": 473.48,
+      "text": " I'll shout out to you from here."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 473.48,
+      "end": 475.48,
+      "text": " You'll have fun solving it."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 475.48,
+      "end": 476.48,
+      "text": " So please solve it."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 476.48,
+      "end": 478.48,
+      "text": " Now I want to tell you about Replet."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 478.48,
+      "end": 480.48,
+      "text": " Many people say that they don't have a laptop"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 480.48,
+      "end": 481.48,
+      "text": " or a phone."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 481.48,
+      "end": 482.48,
+      "text": " Many people have problems."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 482.48,
+      "end": 484.48,
+      "text": " Replet is an amazing platform"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 484.48,
+      "end": 486.48,
+      "text": " which you can try out."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 486.48,
+      "end": 488.48,
+      "text": " You just have to sign up here"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 488.48,
+      "end": 490.48,
+      "text": " and you'll be able to write"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 490.48,
+      "end": 492.48,
+      "text": " HTML, CSS, and JavaScript here."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 492.48,
+      "end": 494.48,
+      "text": " And it works really well."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 494.48,
+      "end": 497.48,
+      "text": " I've used it for my production-grade projects."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 497.48,
+      "end": 500.48,
+      "text": " And I've made a lot of videos on this channel."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 500.48,
+      "end": 503.48,
+      "text": " So we've done 100 days of code on Replet."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 503.48,
+      "end": 505.48,
+      "text": " So you can use it if you don't have a laptop."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 505.48,
+      "end": 507.48,
+      "text": " You can use it if you don't have a laptop."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 507.48,
+      "end": 509.48,
+      "text": " It'll be a great experience."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 509.48,
+      "end": 511.48,
+      "text": " So please write in the comment section"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 511.48,
+      "end": 513.48,
+      "text": " if you're enjoying this course or not."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 513.48,
+      "end": 515.48,
+      "text": " Because I want to hear your comments"
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 515.48,
+      "end": 517.48,
+      "text": " in the comment section."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 517.48,
+      "end": 519.48,
+      "text": " Make sure you access this playlist."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 519.48,
+      "end": 521.48,
+      "text": " And also access the source code."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 521.48,
+      "end": 523.48,
+      "text": " I've updated all the sources of the videos."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 523.48,
+      "end": 525.48,
+      "text": " And please name your villages and lands."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 525.48,
+      "end": 527.48,
+      "text": " That's it for this video."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 527.48,
+      "end": 529.48,
+      "text": " Thank you so much for watching this video."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 529.48,
+      "end": 531.48,
+      "text": " And I'll see you next time."
+    },
+    {
+      "tut_num": "14",
+      "title": "Introduction to CSS \uff5c Sigma Web Development Course",
+      "start": 531.48,
+      "end": 533.48,
+      "text": " Bye."
+    }
+  ],
+  "text": " Guys, we are going to start with CSS in this video. We have gone ahead in this course. We have completed the entire HTML. And some of you have shown a lot of enthusiasm. Don't decline your interest in this video. Like this video and write in the comments section with high energy sigma batch op. We have to maintain such high energy throughout the course. CSS stands for cascading style sheets. And with the help of cascading style sheets, we supplement HTML with some styles. HTML was never intended to create styled pages. The purpose of HTML was to create a basic website structure. And then CSS takes the responsibility of styling the page. CSS has selectors that help in selecting any element. In this video, I will tell you what a selector is, how CSS is written. In the upcoming videos, we are going to raise the bar like anything. We will create real-world websites. And websites like Amazon, Flipkart, Netflix, YouTube, all these websites will be capable of creating. So guys, I am very excited. Let's go to the computer screen. Let's roll the intro. So guys, I have come to my computer screen. As always, I will create a folder here. And I will create a folder named video14. It's a lot of fun in this course. Because honestly speaking, I have never created a course of this level. Now here I will tell you about CSS. Why would you use CSS? HTML was never intended to create web pages. HTML was always intended to create a skeleton. There were many tags in HTML that were deprecated. Like font tag. Because HTML was the responsibility of creating a skeleton website. That's about it. After that, CSS had to handle all the work. In this video, we will create real-world websites. And if you haven't accessed the playlist, you can do that as well. All the source codes are available here. Go to codewithhari.com. If you go there, you can download HTML notes. You will get to see additional things. So you will click on PDF notes. You will get to see PDF notes of HTML. These are handwritten notes written by me. I have put a lot of effort in writing them. So you can download them. I will add a link in the description. One more thing I want to mention. If HTML is the body of a car, meaning the frame of a car, then CSS is the paint, decoration, designs, seeds, interior of a car. And JavaScript is the engine and internal logic. We will talk about engine and internal logic later. We have completed HTML. Now, we will talk about CSS. Now, I will tell you some more examples. Like, you have a human body. A human body is a skeleton. You can think of a skeleton as HTML. Skin, hair, etc. You can think of CSS as such. And our brain, nerves, neurons, they constitute JavaScript. So I hope you have understood this. So, HTML was never intended to style websites. CSS took this responsibility. CSS said, HTML is enough for you. Now I have come and I will help you in styling. CSS took the responsibility of styling the pages. So, you must download HTML notes. Spoiler alert, CSS notes are very expensive. But listen to me first. Then download. I have given you the spoiler. But don't download now. I have taken this a lot of time and effort. So, you are going to get a lot of things. And I am enjoying this level of course. So, if I right click on the shift and click on Open with Code, then this video14 folder opens in my VS Code. Now, if I make a file called index.html and exclamation mark it and put a boilerplate code. Like we were doing this in our HTML course. If we do it like in HTML videos, and if I write CSS in the title, and if I write a div in the body, and if I write, Hey, I am Harry and today I am in CSS mood. So, if I click on preview, you can see here, Hey, I am Harry and today I am in CSS mood. So, what is CSS? CSS is basically you can add using style tech. There are two other ways which I will tell you in the coming videos. I will tell you a lot of things. Now, if I say that, Look, the div, the color of the div is red. Let's say I say this. I said what? That the color of the div is red. So, in this div, the div is the selector and this is our declaration. So, selector and declaration. The selector is the div. That is, the color of all the divs in this page, which is our key, this is our value, this is our property, this is the value of that property. Make the color red. So, this is our declaration and this is our selector. I hope you understood. So, now if I show you the page, see, the color of this page is red. Because I said that the color of the div in this page is red. So, if I make another div here, and if I write I am good in it, then the color of I am good will also be red. As you can see. And if I put another declaration in this, and if I write background yellow, then here, its background is also yellow. Its background is also yellow. Whoever matches this selector, the background of that element will be yellow. As you can see here, I said div. And here, this was a div and this was a div. If I make a span here, and I write I am also good, then what will happen? Will this also be red? No, this color will not be red. Because this selector and these declarations are not applicable on these elements. Okay? No element is a div. Okay? If I put a paragraph here, and put Lorem435 in it, oops, I think 435 is too much. 43 is enough. Okay? So here I put a big Lorem, which will make our page bigger. This declaration was not applied in this. It was not applied in this also. I only said div. That's why all these conditions were applied in div. Now I can put a comma here and select multiple elements. I can say, do this in both div and span. Div and span will be red in both. And here the background color will be yellow. Div and span are my selectors. So, in all selectors, this declaration was applied. This is the property. Background color is the property, whose value is yellow. Color is the property, whose value is red. Okay? So here you can see, wherever there will be div, wherever there will be span, this thing will be applied there. And that's pretty much how CSS works. That's it. Now what we'll learn in the coming videos, that this is done with this property, and this is done with this selector. I'll tell you about different types of selectors. That's about it. It's as simple as that. And using these selectors, we can create websites like Amazon, Flipkart, Facebook, and also websites like Instagram. And nowadays, there are so many technologies in the market through which you can make mobile apps by coding like this. We'll explore all these things. This course is going to be very extensive. We'll be touching so many things. I gave you an exercise in video number 12. So if you haven't posted your answer, please post it as soon as possible. Because I'm going to shout out whoever will post their answer in the comment section. So make sure you go to video 12 and solve the exercises of Pure HTML Player. Because if there's a two-way interaction, it'll be fun. There will be talks from both sides. I'll shout out to you from here. You'll have fun solving it. So please solve it. Now I want to tell you about Replet. Many people say that they don't have a laptop or a phone. Many people have problems. Replet is an amazing platform which you can try out. You just have to sign up here and you'll be able to write HTML, CSS, and JavaScript here. And it works really well. I've used it for my production-grade projects. And I've made a lot of videos on this channel. So we've done 100 days of code on Replet. So you can use it if you don't have a laptop. You can use it if you don't have a laptop. It'll be a great experience. So please write in the comment section if you're enjoying this course or not. Because I want to hear your comments in the comment section. Make sure you access this playlist. And also access the source code. I've updated all the sources of the videos. And please name your villages and lands. That's it for this video. Thank you so much for watching this video. And I'll see you next time. Bye."
+}

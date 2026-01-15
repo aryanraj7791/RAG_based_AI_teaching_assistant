@@ -1,0 +1,3162 @@
+{
+  "chunks": [
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.7600000000000002,
+      "text": " In this video, I will tell you how to render a list in react"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 3.7600000000000002,
+      "end": 7.92,
+      "text": " and how we can use keyprop to render a list"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 7.92,
+      "end": 10.08,
+      "text": " or you can use javascript map method"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 10.08,
+      "end": 11.120000000000001,
+      "text": " it will be fun"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 11.120000000000001,
+      "end": 14.6,
+      "text": " please like this video and write react in the comment section"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 14.6,
+      "end": 15.88,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 15.88,
+      "end": 17.400000000000002,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 25.84,
+      "end": 28.560000000000002,
+      "text": " so today we will see how conditional rendering is done"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 28.599999999999998,
+      "end": 31.799999999999997,
+      "text": " so I will open the terminal in the VS code"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 31.799999999999997,
+      "end": 38.2,
+      "text": " and after that I will write npm create read latest"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 38.2,
+      "end": 40.879999999999995,
+      "text": " and after that we will write dot"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 40.879999999999995,
+      "end": 45.76,
+      "text": " and keeping the project name same, we will create a react app"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 45.76,
+      "end": 52.28,
+      "text": " and after that we will create a react app and install npm"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 52.28,
+      "end": 55.04,
+      "text": " and after that we will run this app"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 55.04,
+      "end": 58.6,
+      "text": " now I will tell you how to render conditional rendering"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 58.6,
+      "end": 63.4,
+      "text": " and after that I will tell you how to render a list"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 63.4,
+      "end": 66.76,
+      "text": " so this is a standard method in react"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 66.76,
+      "end": 68.76,
+      "text": " and you will use this method multiple times"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 68.76,
+      "end": 75.08,
+      "text": " and don't ask me why I did this and why I didn't install FLS"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 75.08,
+      "end": 76.36,
+      "text": " you can understand it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 76.36,
+      "end": 81.68,
+      "text": " that you will use this method in every react app"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 81.68,
+      "end": 85.76,
+      "text": " conditional rendering method is all javascript"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 85.76,
+      "end": 88.76,
+      "text": " but the technique I will tell you in this video"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 88.76,
+      "end": 90.76,
+      "text": " you have to watch it carefully"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 90.76,
+      "end": 93.56,
+      "text": " so in src our app.jsx is there"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 93.56,
+      "end": 97.88000000000001,
+      "text": " and we will write npm run dev and run our script"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 97.88000000000001,
+      "end": 99.88000000000001,
+      "text": " so that localhost will get exposed"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 99.88000000000001,
+      "end": 101.88000000000001,
+      "text": " and we will see this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 101.88000000000001,
+      "end": 107.08000000000001,
+      "text": " now let's assume that there is a button here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 107.08000000000001,
+      "end": 109.08000000000001,
+      "text": " and I will create a state"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 109.76,
+      "end": 113.56,
+      "text": " and I will name that state showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 113.56,
+      "end": 115.56,
+      "text": " and setShowBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 115.56,
+      "end": 118.03999999999999,
+      "text": " this is showBtn and this is setShowBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 118.03999999999999,
+      "end": 121.88,
+      "text": " showBtn setShowBtn is equal to useState of false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 121.88,
+      "end": 124.6,
+      "text": " assume that its default value is false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 124.6,
+      "end": 127.2,
+      "text": " the default value of showBtn is false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 127.2,
+      "end": 133.6,
+      "text": " now I want to see my button only if showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 133.6,
+      "end": 136.6,
+      "text": " so I will create a button here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 136.6,
+      "end": 141.6,
+      "text": " and I will write that I will be shown only when"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 144.6,
+      "end": 146.6,
+      "text": " another button is clicked"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 146.6,
+      "end": 148.6,
+      "text": " I will write something like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 148.6,
+      "end": 150.6,
+      "text": " yes I know that a big button is texted"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 150.6,
+      "end": 152.6,
+      "text": " and it will look like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 152.6,
+      "end": 154.6,
+      "text": " it's a big button text"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 154.6,
+      "end": 156.6,
+      "text": " but let's keep it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 156.6,
+      "end": 160.6,
+      "text": " I want to see this button only when showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 160.6,
+      "end": 162.6,
+      "text": " so what can be a way to do this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 162.6,
+      "end": 165.6,
+      "text": " I can say that I will write javascript first"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 165.6,
+      "end": 167.6,
+      "text": " I will put it in curly bracket"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 167.6,
+      "end": 169.6,
+      "text": " because I am writing javascript"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 169.6,
+      "end": 171.6,
+      "text": " and then I will write that"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 171.6,
+      "end": 173.6,
+      "text": " if showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 173.6,
+      "end": 175.6,
+      "text": " I will write showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 175.6,
+      "end": 177.6,
+      "text": " then return this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 177.6,
+      "end": 179.6,
+      "text": " then showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 179.6,
+      "end": 181.6,
+      "text": " or else don't show anything"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 181.6,
+      "end": 183.6,
+      "text": " or else show this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 183.6,
+      "end": 185.6,
+      "text": " if showBtn is not true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 185.6,
+      "end": 187.6,
+      "text": " then showBtn will be shown"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 187.6,
+      "end": 189.6,
+      "text": " if I make showBtn true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 189.6,
+      "end": 191.6,
+      "text": " then this button will be shown"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 191.6,
+      "end": 193.6,
+      "text": " so this is turnery operator"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 193.6,
+      "end": 195.6,
+      "text": " we all have read this in javascript"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 195.6,
+      "end": 197.6,
+      "text": " and here curly bracket is here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 197.6,
+      "end": 199.6,
+      "text": " because we are writing javascript"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 199.6,
+      "end": 201.6,
+      "text": " we have to write curly bracket"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 201.6,
+      "end": 203.6,
+      "text": " when we are writing javascript"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 203.6,
+      "end": 205.6,
+      "text": " to tell that we are writing javascript"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 205.6,
+      "end": 207.6,
+      "text": " so this is done"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 207.6,
+      "end": 209.6,
+      "text": " so this is one condition rendering"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 209.6,
+      "end": 211.6,
+      "text": " but suppose I don't want to write the thinga"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 211.6,
+      "end": 213.6,
+      "text": " I will write it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 213.6,
+      "end": 215.6,
+      "text": " is there any easy way to do this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 215.6,
+      "end": 217.6,
+      "text": " I want showBtn to be true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 217.6,
+      "end": 219.6,
+      "text": " then show this button or else don't show anything"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 219.6,
+      "end": 221.6,
+      "text": " so if I show you inspect element"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 221.6,
+      "end": 223.6,
+      "text": " then showBtn is showing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 223.6,
+      "end": 225.6,
+      "text": " and if I make false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 225.6,
+      "end": 227.6,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 227.6,
+      "end": 229.6,
+      "text": " then nothing is showing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 229.6,
+      "end": 231.6,
+      "text": " after the beat it is showing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 231.6,
+      "end": 233.6,
+      "text": " so this thing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 233.6,
+      "end": 235.6,
+      "text": " will solve our purpose"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 235.6,
+      "end": 237.6,
+      "text": " but there is a way to make it better"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 237.6,
+      "end": 239.6,
+      "text": " what you can do"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 239.6,
+      "end": 241.6,
+      "text": " you can write"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 241.6,
+      "end": 243.6,
+      "text": " first of all we are writing javascript"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 243.6,
+      "end": 245.6,
+      "text": " so I will zoom in"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 245.6,
+      "end": 247.6,
+      "text": " because many people"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 247.6,
+      "end": 249.6,
+      "text": " watch it on mobile"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 249.6,
+      "end": 251.6,
+      "text": " now here I have written curly bracket"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 251.6,
+      "end": 253.6,
+      "text": " after that"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 253.6,
+      "end": 255.6,
+      "text": " I will say showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 255.6,
+      "end": 257.6,
+      "text": " ampersand ampersand"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 257.6,
+      "end": 259.6,
+      "text": " and after that I will put this button"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 259.6,
+      "end": 261.6,
+      "text": " I will only be shown when"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 261.6,
+      "end": 263.6,
+      "text": " second button is clicked"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 263.6,
+      "end": 265.6,
+      "text": " something like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 265.6,
+      "end": 267.6,
+      "text": " so what does this mean in javascript"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 267.6,
+      "end": 269.6,
+      "text": " this means showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 269.6,
+      "end": 271.6,
+      "text": " then show this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 271.6,
+      "end": 273.6,
+      "text": " so this translates into"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 273.6,
+      "end": 275.6,
+      "text": " if showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 275.6,
+      "end": 277.6,
+      "text": " then return this otherwise return nothing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 277.6,
+      "end": 279.6,
+      "text": " so basically I am saying"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 279.6,
+      "end": 281.6,
+      "text": " if showBtn is true then show this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 281.6,
+      "end": 283.6,
+      "text": " so this is a way"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 283.6,
+      "end": 285.6,
+      "text": " you will see this syntax in many applications"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 285.6,
+      "end": 287.6,
+      "text": " showBtn ampersand ampersand"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 287.6,
+      "end": 289.6,
+      "text": " and if showBtn is true then this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 289.6,
+      "end": 291.6,
+      "text": " will be shown otherwise not"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 291.6,
+      "end": 293.6,
+      "text": " like you can see here it is not showing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 293.6,
+      "end": 295.6,
+      "text": " because showBtn is false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 295.6,
+      "end": 297.6,
+      "text": " now I want to toggle showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 297.6,
+      "end": 299.6,
+      "text": " so I will do one thing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 299.6,
+      "end": 301.6,
+      "text": " I will do it in onclick"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 301.6,
+      "end": 303.6,
+      "text": " showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 303.6,
+      "end": 305.6,
+      "text": " set showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 305.6,
+      "end": 307.6,
+      "text": " I will remove count"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 307.6,
+      "end": 309.6,
+      "text": " for once"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 309.6,
+      "end": 311.6,
+      "text": " because this is count application"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 311.6,
+      "end": 313.6,
+      "text": " and here I will say"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 313.6,
+      "end": 315.6,
+      "text": " showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 315.6,
+      "end": 317.6,
+      "text": " not of"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 317.6,
+      "end": 319.6,
+      "text": " set showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 319.6,
+      "end": 321.6,
+      "text": " not of showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 321.6,
+      "end": 323.6,
+      "text": " if showBtn is true then false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 323.6,
+      "end": 325.6,
+      "text": " so as soon as I click here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 325.6,
+      "end": 327.6,
+      "text": " showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 327.6,
+      "end": 329.6,
+      "text": " so it is showing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 329.6,
+      "end": 331.6,
+      "text": " I will click again and it disappears"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 331.6,
+      "end": 333.6,
+      "text": " so showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 333.6,
+      "end": 335.6,
+      "text": " so here I am saying showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 335.6,
+      "end": 337.6,
+      "text": " then show this otherwise"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 337.6,
+      "end": 339.6,
+      "text": " don't do anything"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 339.6,
+      "end": 341.6,
+      "text": " so basically I am saying showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 341.6,
+      "end": 343.6,
+      "text": " then show this otherwise do nothing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 343.6,
+      "end": 345.6,
+      "text": " but sometimes we have to do something"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 345.6,
+      "end": 347.6,
+      "text": " otherwise"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 347.6,
+      "end": 349.6,
+      "text": " so here if I am saying"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 349.6,
+      "end": 351.6,
+      "text": " showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 351.6,
+      "end": 353.6,
+      "text": " so here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 353.6,
+      "end": 355.6,
+      "text": " showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 355.6,
+      "end": 357.6,
+      "text": " showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 357.6,
+      "end": 359.6,
+      "text": " and if I want showBtn is false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 359.6,
+      "end": 361.6,
+      "text": " if this is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 361.6,
+      "end": 363.6,
+      "text": " then I will use the syntax above"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 363.6,
+      "end": 365.6,
+      "text": " then in that case"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 365.6,
+      "end": 367.6,
+      "text": " I will write something like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 367.6,
+      "end": 369.6,
+      "text": " showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 369.6,
+      "end": 371.6,
+      "text": " showBtn is true"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 371.6,
+      "end": 373.6,
+      "text": " otherwise showBtn is false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 373.6,
+      "end": 375.6,
+      "text": " so if you want to use else"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 375.6,
+      "end": 377.6,
+      "text": " then you will use this turnary operator"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 377.6,
+      "end": 379.6,
+      "text": " so this is conditional rendering"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 379.6,
+      "end": 381.6,
+      "text": " if you are not a beginner"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 381.6,
+      "end": 383.6,
+      "text": " then this is easy"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 383.6,
+      "end": 385.6,
+      "text": " because this is a javascript concept"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 385.6,
+      "end": 387.6,
+      "text": " I have put some new rocket science"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 387.6,
+      "end": 389.6,
+      "text": " code in this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 389.6,
+      "end": 391.6,
+      "text": " so here I will click on count"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 391.6,
+      "end": 393.6,
+      "text": " it is toggling true false true false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 393.6,
+      "end": 395.6,
+      "text": " so what is happening here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 395.6,
+      "end": 397.6,
+      "text": " by clicking here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 397.6,
+      "end": 399.6,
+      "text": " I have done the text account"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 399.6,
+      "end": 401.6,
+      "text": " toggle"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 401.6,
+      "end": 403.6,
+      "text": " I will say toggle showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 403.6,
+      "end": 405.6,
+      "text": " I can call this toggle showBtn"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 405.6,
+      "end": 407.6,
+      "text": " so toggle showBtn will show up"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 407.6,
+      "end": 409.6,
+      "text": " and see here it is changing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 409.6,
+      "end": 411.6,
+      "text": " because I have put turnary operator"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 411.6,
+      "end": 413.6,
+      "text": " so you have to remember this syntax"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 413.6,
+      "end": 415.6,
+      "text": " you have to remember this one and this one"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 415.6,
+      "end": 417.6,
+      "text": " so this is done"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 417.6,
+      "end": 419.6,
+      "text": " so this is how we use"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 419.6,
+      "end": 421.6,
+      "text": " our turnary operator"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 421.6,
+      "end": 423.6,
+      "text": " and how conditional rendering is done"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 423.6,
+      "end": 425.6,
+      "text": " so this is how"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 425.6,
+      "end": 427.6,
+      "text": " conditional rendering is done"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 427.6,
+      "end": 429.6,
+      "text": " I want to tell you one more thing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 429.6,
+      "end": 431.6,
+      "text": " we are talking about conditional rendering"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 431.6,
+      "end": 433.6,
+      "text": " so we can make a component like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 433.6,
+      "end": 435.6,
+      "text": " const todo is equal to"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 435.6,
+      "end": 437.6,
+      "text": " and we can say"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 437.6,
+      "end": 439.6,
+      "text": " const todo is equal to"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 439.6,
+      "end": 441.6,
+      "text": " something like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 441.6,
+      "end": 443.6,
+      "text": " and here I will write div.todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 443.6,
+      "end": 445.6,
+      "text": " and here I will write imtodo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 445.6,
+      "end": 447.6,
+      "text": " so here I have made const todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 447.6,
+      "end": 449.6,
+      "text": " a todo component"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 449.6,
+      "end": 451.6,
+      "text": " I can use this component"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 451.6,
+      "end": 453.6,
+      "text": " where?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 453.6,
+      "end": 455.6,
+      "text": " here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 455.6,
+      "end": 457.6,
+      "text": " if I use this card"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 457.6,
+      "end": 459.6,
+      "text": " like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 459.6,
+      "end": 461.6,
+      "text": " and I will close it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 461.6,
+      "end": 463.6,
+      "text": " and I have to make a function"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 463.6,
+      "end": 465.6,
+      "text": " so I will do one thing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 465.6,
+      "end": 467.6,
+      "text": " to make a function"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 467.6,
+      "end": 469.6,
+      "text": " I will make it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 469.6,
+      "end": 471.6,
+      "text": " and here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 471.6,
+      "end": 473.6,
+      "text": " it will be like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 473.6,
+      "end": 475.6,
+      "text": " const todo is equal to this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 475.6,
+      "end": 477.6,
+      "text": " and I will return this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 477.6,
+      "end": 479.6,
+      "text": " so I will do this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 479.6,
+      "end": 481.6,
+      "text": " so I will refresh it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 481.6,
+      "end": 483.6,
+      "text": " so here you can see imtodo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 483.6,
+      "end": 485.6,
+      "text": " so if I want to make something"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 485.6,
+      "end": 487.6,
+      "text": " in one component"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 487.6,
+      "end": 489.6,
+      "text": " I can make it within this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 489.6,
+      "end": 491.6,
+      "text": " I don't have to put it in components folder"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 491.6,
+      "end": 493.6,
+      "text": " I am just telling you for your information"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 493.6,
+      "end": 495.6,
+      "text": " what we are doing with this function app"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 495.6,
+      "end": 497.6,
+      "text": " what is a component?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 497.6,
+      "end": 499.6,
+      "text": " so I want to tell you this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 499.6,
+      "end": 501.6,
+      "text": " although you will do this very less"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 501.6,
+      "end": 503.6,
+      "text": " so now I will tell you"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 503.6,
+      "end": 505.6,
+      "text": " how we can use a list"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 505.6,
+      "end": 507.6,
+      "text": " so I will do one thing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 507.6,
+      "end": 509.6,
+      "text": " here I will write imtodo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 509.6,
+      "end": 511.6,
+      "text": " so here I will write"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 511.6,
+      "end": 513.6,
+      "text": " todo.title"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 513.6,
+      "end": 515.6,
+      "text": " and I will give small todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 515.6,
+      "end": 517.6,
+      "text": " and it will take todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 517.6,
+      "end": 519.6,
+      "text": " and I will do one thing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 519.6,
+      "end": 521.6,
+      "text": " it is taking props todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 521.6,
+      "end": 523.6,
+      "text": " so todo is taking props todo.title"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 523.6,
+      "end": 525.6,
+      "text": " and after this todo.desc will come"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 525.6,
+      "end": 527.6,
+      "text": " so I will write here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 527.6,
+      "end": 529.6,
+      "text": " div.todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 529.6,
+      "end": 531.6,
+      "text": " and I will write"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 531.6,
+      "end": 533.6,
+      "text": " todo.desc"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 533.6,
+      "end": 535.6,
+      "text": " and I am not designing this card"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 535.6,
+      "end": 537.6,
+      "text": " but you can design it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 537.6,
+      "end": 539.6,
+      "text": " so I can do one thing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 539.6,
+      "end": 541.6,
+      "text": " const"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 541.6,
+      "end": 543.6,
+      "text": " use state snippet"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 543.6,
+      "end": 545.6,
+      "text": " and I will write"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 545.6,
+      "end": 547.6,
+      "text": " todo set todos is equal to"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 547.6,
+      "end": 549.6,
+      "text": " and I will take an initial value of todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 549.6,
+      "end": 551.6,
+      "text": " here will be a title"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 551.6,
+      "end": 553.6,
+      "text": " and here will be hey"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 553.6,
+      "end": 555.6,
+      "text": " and here will be desc"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 555.6,
+      "end": 557.6,
+      "text": " and here will be good todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 557.6,
+      "end": 559.6,
+      "text": " so now we will write"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 559.6,
+      "end": 561.6,
+      "text": " comma"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 561.6,
+      "end": 563.6,
+      "text": " and we will write"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 563.6,
+      "end": 565.6,
+      "text": " like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 565.6,
+      "end": 567.6,
+      "text": " and here I will write"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 567.6,
+      "end": 569.6,
+      "text": " hey another todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 569.6,
+      "end": 571.6,
+      "text": " and here I will write good todo too"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 571.6,
+      "end": 573.6,
+      "text": " and I am"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 573.6,
+      "end": 575.6,
+      "text": " grocery todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 575.6,
+      "end": 577.6,
+      "text": " I am a good todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 577.6,
+      "end": 579.6,
+      "text": " but I am a grocery todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 579.6,
+      "end": 581.6,
+      "text": " I took a random one"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 581.6,
+      "end": 583.6,
+      "text": " so I have done todo set todos"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 583.6,
+      "end": 585.6,
+      "text": " now suppose I want to display"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 585.6,
+      "end": 587.6,
+      "text": " how will I display it?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 587.6,
+      "end": 589.6,
+      "text": " so what can I do here?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 589.6,
+      "end": 591.6,
+      "text": " suppose I want to display all the todos"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 591.6,
+      "end": 593.6,
+      "text": " I will need a for loop"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 593.6,
+      "end": 595.6,
+      "text": " so how will I put a for loop"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 595.6,
+      "end": 597.6,
+      "text": " so in javascript"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 597.6,
+      "end": 599.6,
+      "text": " to render a list"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 599.6,
+      "end": 601.6,
+      "text": " in fact in react"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 601.6,
+      "end": 603.6,
+      "text": " to render a list"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 603.6,
+      "end": 605.6,
+      "text": " we use a special technique"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 605.6,
+      "end": 607.6,
+      "text": " and what we do is"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 607.6,
+      "end": 609.6,
+      "text": " first we put a curly bracket"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 609.6,
+      "end": 611.6,
+      "text": " then we write"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 611.6,
+      "end": 613.6,
+      "text": " todo.map"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 613.6,
+      "end": 615.6,
+      "text": " then we run a function in the map"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 615.6,
+      "end": 617.6,
+      "text": " and this is item"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 617.6,
+      "end": 619.6,
+      "text": " basically it is an arrow function"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 619.6,
+      "end": 621.6,
+      "text": " and here we will return"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 621.6,
+      "end": 623.6,
+      "text": " a todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 623.6,
+      "end": 625.6,
+      "text": " and here I will return it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 625.6,
+      "end": 627.6,
+      "text": " and I will return todo component"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 627.6,
+      "end": 629.6,
+      "text": " and I will give 3 things"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 629.6,
+      "end": 631.6,
+      "text": " first of all I will write"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 631.6,
+      "end": 633.6,
+      "text": " title is equal to"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 633.6,
+      "end": 635.6,
+      "text": " and I will write item.title"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 635.6,
+      "end": 637.6,
+      "text": " and I will write todo instead of item"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 637.6,
+      "end": 639.6,
+      "text": " so I will write todo.title"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 639.6,
+      "end": 641.6,
+      "text": " todo.title"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 641.6,
+      "end": 643.6,
+      "text": " maybe I can just give"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 643.6,
+      "end": 645.6,
+      "text": " todo is equal to todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 645.6,
+      "end": 647.6,
+      "text": " yes it is taking a todo prop"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 647.6,
+      "end": 649.6,
+      "text": " I can give todo is equal to todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 649.6,
+      "end": 651.6,
+      "text": " so I will replace todo is equal to todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 651.6,
+      "end": 653.6,
+      "text": " so I will give todo is equal to todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 655.6,
+      "end": 657.6,
+      "text": " and here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 657.6,
+      "end": 659.6,
+      "text": " if I look at this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 659.6,
+      "end": 661.6,
+      "text": " hey another todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 661.6,
+      "end": 663.6,
+      "text": " I am a todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 663.6,
+      "end": 665.6,
+      "text": " so now lets do one thing"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 665.6,
+      "end": 667.6,
+      "text": " in div"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 667.6,
+      "end": 669.6,
+      "text": " I will give div.M4"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 671.6,
+      "end": 675.6,
+      "text": " and I'll close the border"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 675.6,
+      "end": 678.6,
+      "text": " and wrap it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 678.6,
+      "end": 681.6,
+      "text": " let's see if it came or not"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 681.6,
+      "end": 684.6,
+      "text": " why it didn't come?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 684.6,
+      "end": 687.6,
+      "text": " I didn't use tailwind in this case"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 687.6,
+      "end": 690.6,
+      "text": " you can add tailwind in global.css"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 690.6,
+      "end": 693.6,
+      "text": " you'll have to add tailwind here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 693.6,
+      "end": 696.6,
+      "text": " let's add tailwind"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 696.6,
+      "end": 699.6,
+      "text": " I'll complete the tailwind setup"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 699.6,
+      "end": 702.6,
+      "text": " I'll show you how I'm using tailwind in my project"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 702.6,
+      "end": 705.6,
+      "text": " you should also watch it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 705.6,
+      "end": 708.6,
+      "text": " I'll add the second command"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 708.6,
+      "end": 711.6,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 711.6,
+      "end": 714.6,
+      "text": " we have less time"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 714.6,
+      "end": 717.6,
+      "text": " I'll copy this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 717.6,
+      "end": 720.6,
+      "text": " in tailwind.config.js"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 720.6,
+      "end": 723.6,
+      "text": " I'll paste it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 723.6,
+      "end": 726.6,
+      "text": " and then I'll copy it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 726.6,
+      "end": 729.6,
+      "text": " and then I'll do npm run dev"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 729.6,
+      "end": 732.6,
+      "text": " what will happen?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 732.6,
+      "end": 735.6,
+      "text": " it's not working"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 735.6,
+      "end": 738.6,
+      "text": " what kind of joke is this?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 738.6,
+      "end": 741.6,
+      "text": " it's not working"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 741.6,
+      "end": 744.6,
+      "text": " I should have clicked on framework guides"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 744.6,
+      "end": 747.6,
+      "text": " and I should have installed auto prefixer and post css"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 747.6,
+      "end": 750.6,
+      "text": " so, whatever framework you're using"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 750.6,
+      "end": 753.6,
+      "text": " you should watch the framework guides"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 753.6,
+      "end": 756.6,
+      "text": " because if you don't watch the framework guides"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 756.6,
+      "end": 759.6,
+      "text": " you'll have a problem"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 759.6,
+      "end": 762.6,
+      "text": " so, you should ensure that you run all the commands"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 762.6,
+      "end": 765.6,
+      "text": " which are specifically for wheat"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 765.6,
+      "end": 768.6,
+      "text": " then tailwind will work"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 768.6,
+      "end": 771.6,
+      "text": " I've installed css"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 771.6,
+      "end": 774.6,
+      "text": " I don't want to remove css"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 774.6,
+      "end": 777.6,
+      "text": " so, I'm getting an error"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 777.6,
+      "end": 780.6,
+      "text": " it says that each child in a list should have a unique key prop"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 780.6,
+      "end": 783.6,
+      "text": " now, whenever you enter a list"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 783.6,
+      "end": 786.6,
+      "text": " we'll do styling"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 786.6,
+      "end": 789.6,
+      "text": " we'll do it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 789.6,
+      "end": 792.6,
+      "text": " I'll do border purple"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 792.6,
+      "end": 795.6,
+      "text": " I'll do border 400"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 795.6,
+      "end": 798.6,
+      "text": " and I'll also have to add border class"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 798.6,
+      "end": 801.6,
+      "text": " and you'll see border 400"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 801.6,
+      "end": 804.6,
+      "text": " so, let's fix this error"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 804.6,
+      "end": 807.6,
+      "text": " why is this error?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 807.6,
+      "end": 810.6,
+      "text": " so, if you're rendering a map"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 810.6,
+      "end": 813.6,
+      "text": " then remember that whatever you're returning"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 813.6,
+      "end": 816.6,
+      "text": " like I've done todoos.map"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 816.6,
+      "end": 819.6,
+      "text": " so, whatever is in todoos will be rendered in this format"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 819.6,
+      "end": 822.6,
+      "text": " but you'll have to give a unique key"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 822.6,
+      "end": 825.6,
+      "text": " what does key mean?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 825.6,
+      "end": 828.6,
+      "text": " so, what is unique in todo?"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 828.6,
+      "end": 831.6,
+      "text": " so, it can be title or id"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 831.6,
+      "end": 834.6,
+      "text": " so, I'm sure that my titles are unique"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 834.6,
+      "end": 837.6,
+      "text": " so, we should first choose a key"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 837.6,
+      "end": 840.6,
+      "text": " like a serial number"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 840.6,
+      "end": 843.6,
+      "text": " which is guaranteed unique"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 843.6,
+      "end": 846.6,
+      "text": " but for now, I'll give a todo.title"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 846.6,
+      "end": 849.6,
+      "text": " but ideally, I should give an id"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 849.6,
+      "end": 852.6,
+      "text": " we'll check the id when we use the database"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 852.6,
+      "end": 855.6,
+      "text": " but for now, you'll see that this error has gone"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 855.6,
+      "end": 858.6,
+      "text": " which means that it's working well"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 858.6,
+      "end": 861.6,
+      "text": " now, all the todo's are displayed"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 861.6,
+      "end": 864.6,
+      "text": " so, we can render them in any format"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 864.6,
+      "end": 867.6,
+      "text": " now, it's not necessary to render them in a component"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 867.6,
+      "end": 870.6,
+      "text": " I can copy this whole file"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 870.6,
+      "end": 873.6,
+      "text": " and I can cut it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 873.6,
+      "end": 876.6,
+      "text": " or I can just tell you that you can make a component"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 876.6,
+      "end": 879.6,
+      "text": " in the same file"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 879.6,
+      "end": 882.6,
+      "text": " but ideally, we don't do this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 882.6,
+      "end": 885.6,
+      "text": " instead of saying return todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 885.6,
+      "end": 888.6,
+      "text": " we'll return it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 888.6,
+      "end": 891.6,
+      "text": " and here we'll do todo.title and todo.dsc"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 891.6,
+      "end": 894.6,
+      "text": " I'll document the format"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 894.6,
+      "end": 897.6,
+      "text": " and I won't delete this comment"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 897.6,
+      "end": 900.6,
+      "text": " so that you can see it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 900.6,
+      "end": 903.6,
+      "text": " I'll tell you a caveat"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 903.6,
+      "end": 906.6,
+      "text": " now, everything is working well"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 906.6,
+      "end": 909.6,
+      "text": " we have an error here"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 909.6,
+      "end": 912.6,
+      "text": " let me refresh it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 912.6,
+      "end": 915.6,
+      "text": " we'll have to add a key"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 915.6,
+      "end": 918.6,
+      "text": " and I'll add todo.title"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 918.6,
+      "end": 921.6,
+      "text": " so, this error will also go away"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 921.6,
+      "end": 924.6,
+      "text": " so, everything is working fine"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 924.6,
+      "end": 927.6,
+      "text": " now, I want to tell you that"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 927.6,
+      "end": 930.6,
+      "text": " suppose you've entered it by mistake"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 930.6,
+      "end": 933.6,
+      "text": " and if you've entered it, then return blank"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 933.6,
+      "end": 936.6,
+      "text": " and it'll ignore it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 936.6,
+      "end": 939.6,
+      "text": " so, you'll think why you can't see all the todo's"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 939.6,
+      "end": 942.6,
+      "text": " so, if you want to do something like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 942.6,
+      "end": 945.6,
+      "text": " or you can do it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 945.6,
+      "end": 948.6,
+      "text": " or if you want to do it like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 948.6,
+      "end": 951.6,
+      "text": " then you can wrap it in a parenthesis"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 951.6,
+      "end": 954.6,
+      "text": " so that it'll return"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 954.6,
+      "end": 957.6,
+      "text": " and you can bring it up"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 957.6,
+      "end": 960.6,
+      "text": " so, you'll have to keep this in mind"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 960.6,
+      "end": 963.6,
+      "text": " otherwise, you'll face problems"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 963.6,
+      "end": 966.6,
+      "text": " and vscode is telling you"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 966.6,
+      "end": 969.6,
+      "text": " but you have to keep in mind that it'll be different"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 969.6,
+      "end": 972.6,
+      "text": " so, I hope you got to know about conditional rendering"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 972.6,
+      "end": 975.6,
+      "text": " there are 3 takeaways of this video"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 975.6,
+      "end": 978.6,
+      "text": " 1st is that you can do something like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 978.6,
+      "end": 981.6,
+      "text": " and 2nd is that you can do something like this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 981.6,
+      "end": 984.6,
+      "text": " so, I've told you 2 main ways to do rendering"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 984.6,
+      "end": 987.6,
+      "text": " which you'll do a lot in react"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 987.6,
+      "end": 990.6,
+      "text": " 1st is this, and 2nd is this"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 990.6,
+      "end": 993.6,
+      "text": " you'll do this when you'll use if and if"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 993.6,
+      "end": 996.6,
+      "text": " show btn true or false"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 996.6,
+      "end": 999.6,
+      "text": " so, we used ternary operator"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 999.6,
+      "end": 1002.6,
+      "text": " so, this is a kind of conditional rendering"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1002.6,
+      "end": 1005.6,
+      "text": " and this is a kind of conditional rendering"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1005.6,
+      "end": 1008.6,
+      "text": " and we saw how to render a list through map"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1008.6,
+      "end": 1011.6,
+      "text": " and react demands you to give a unique key prop"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1011.6,
+      "end": 1014.6,
+      "text": " and you have to give it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1014.6,
+      "end": 1017.6,
+      "text": " so, whatever is unique in your todo"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1017.6,
+      "end": 1020.6,
+      "text": " you can put it in keys equal to"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1020.6,
+      "end": 1023.6,
+      "text": " if you think why I put this key"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1023.6,
+      "end": 1026.6,
+      "text": " in react you need a unique attribute"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1026.6,
+      "end": 1029.6,
+      "text": " you need a unique attribute in div"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1029.6,
+      "end": 1032.6,
+      "text": " which is a key"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1032.6,
+      "end": 1035.6,
+      "text": " but in a simplified html language"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1035.6,
+      "end": 1038.6,
+      "text": " you'll think that it needs an attribute"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1038.6,
+      "end": 1041.6,
+      "text": " in fact it's a prop"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1041.6,
+      "end": 1044.6,
+      "text": " which is unique"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1044.6,
+      "end": 1047.6,
+      "text": " so, key is equal to todo.title"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1047.6,
+      "end": 1050.6,
+      "text": " if it was id, I would've given it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1050.6,
+      "end": 1053.6,
+      "text": " if it's unique, you'll have to give it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1053.6,
+      "end": 1056.6,
+      "text": " but if there's nothing unique in my list"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1056.6,
+      "end": 1059.6,
+      "text": " then what can I do, I have no guarantee"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1059.6,
+      "end": 1062.6,
+      "text": " that my description is unique"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1062.6,
+      "end": 1065.6,
+      "text": " so, you'll have to make something unique in your list"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1065.6,
+      "end": 1068.6,
+      "text": " so, wherever you're fetching data, bring something unique"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1068.6,
+      "end": 1071.6,
+      "text": " and if you don't have anything unique, then put it in your data"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1071.6,
+      "end": 1074.6,
+      "text": " and then give it to me"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1074.6,
+      "end": 1077.6,
+      "text": " so, you understood the rest"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1077.6,
+      "end": 1080.6,
+      "text": " so, that's it for this video"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1080.6,
+      "end": 1083.6,
+      "text": " that's about it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1083.6,
+      "end": 1086.6,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1086.6,
+      "end": 1089.6,
+      "text": " so, that's it for this video"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1089.6,
+      "end": 1092.6,
+      "text": " tailwind css"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1092.6,
+      "end": 1095.6,
+      "text": " whenever you're using tailwind css"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1095.6,
+      "end": 1098.6,
+      "text": " select the framework you're using"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1098.6,
+      "end": 1101.6,
+      "text": " and then follow the steps"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1101.6,
+      "end": 1104.6,
+      "text": " then you'll be able to do your work"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1104.6,
+      "end": 1107.6,
+      "text": " so, you'll have to use post css and auto prefixer"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1107.6,
+      "end": 1110.6,
+      "text": " and you don't need watch command"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1110.6,
+      "end": 1113.6,
+      "text": " so, keep this in mind"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1113.6,
+      "end": 1116.6,
+      "text": " and everything works smoothly"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1116.6,
+      "end": 1119.6,
+      "text": " if you haven't accessed this playlist yet, then do it"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1119.6,
+      "end": 1122.6,
+      "text": " that's it for this video, thank you so much for watching"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1122.6,
+      "end": 1125.6,
+      "text": " and I'll see you next time"
+    },
+    {
+      "tut_num": "110",
+      "title": "Conditional Rendering  & Rendering Lists in React \uff5c Sigma Web Development Course",
+      "start": 1134.6,
+      "end": 1136.6,
+      "text": " BYE"
+    }
+  ],
+  "text": " In this video, I will tell you how to render a list in react and how we can use keyprop to render a list or you can use javascript map method it will be fun please like this video and write react in the comment section let's go to the computer screen let's roll the intro so today we will see how conditional rendering is done so I will open the terminal in the VS code and after that I will write npm create read latest and after that we will write dot and keeping the project name same, we will create a react app and after that we will create a react app and install npm and after that we will run this app now I will tell you how to render conditional rendering and after that I will tell you how to render a list so this is a standard method in react and you will use this method multiple times and don't ask me why I did this and why I didn't install FLS you can understand it like this that you will use this method in every react app conditional rendering method is all javascript but the technique I will tell you in this video you have to watch it carefully so in src our app.jsx is there and we will write npm run dev and run our script so that localhost will get exposed and we will see this now let's assume that there is a button here and I will create a state and I will name that state showBtn and setShowBtn this is showBtn and this is setShowBtn showBtn setShowBtn is equal to useState of false assume that its default value is false the default value of showBtn is false now I want to see my button only if showBtn is true so I will create a button here and I will write that I will be shown only when another button is clicked I will write something like this yes I know that a big button is texted and it will look like this it's a big button text but let's keep it like this I want to see this button only when showBtn is true so what can be a way to do this I can say that I will write javascript first I will put it in curly bracket because I am writing javascript and then I will write that if showBtn is true I will write showBtn is true then return this then showBtn is true or else don't show anything or else show this if showBtn is not true then showBtn will be shown if I make showBtn true then this button will be shown so this is turnery operator we all have read this in javascript and here curly bracket is here because we are writing javascript we have to write curly bracket when we are writing javascript to tell that we are writing javascript so this is done so this is one condition rendering but suppose I don't want to write the thinga I will write it like this is there any easy way to do this I want showBtn to be true then show this button or else don't show anything so if I show you inspect element then showBtn is showing and if I make false then what will happen then nothing is showing after the beat it is showing so this thing will solve our purpose but there is a way to make it better what you can do you can write first of all we are writing javascript so I will zoom in because many people watch it on mobile now here I have written curly bracket after that I will say showBtn ampersand ampersand and after that I will put this button I will only be shown when second button is clicked something like this so what does this mean in javascript this means showBtn is true then show this so this translates into if showBtn is true then return this otherwise return nothing so basically I am saying if showBtn is true then show this so this is a way you will see this syntax in many applications showBtn ampersand ampersand and if showBtn is true then this will be shown otherwise not like you can see here it is not showing because showBtn is false now I want to toggle showBtn so I will do one thing I will do it in onclick showBtn set showBtn I will remove count for once because this is count application and here I will say showBtn not of set showBtn not of showBtn if showBtn is true then false so as soon as I click here showBtn is true so it is showing I will click again and it disappears so showBtn is true so here I am saying showBtn is true then show this otherwise don't do anything so basically I am saying showBtn is true then show this otherwise do nothing but sometimes we have to do something otherwise so here if I am saying showBtn is true so here showBtn is true showBtn is true and if I want showBtn is false if this is true then I will use the syntax above then in that case I will write something like this showBtn is true showBtn is true otherwise showBtn is false so if you want to use else then you will use this turnary operator so this is conditional rendering if you are not a beginner then this is easy because this is a javascript concept I have put some new rocket science code in this so here I will click on count it is toggling true false true false so what is happening here by clicking here I have done the text account toggle I will say toggle showBtn I can call this toggle showBtn so toggle showBtn will show up and see here it is changing because I have put turnary operator so you have to remember this syntax you have to remember this one and this one so this is done so this is how we use our turnary operator and how conditional rendering is done so this is how conditional rendering is done I want to tell you one more thing we are talking about conditional rendering so we can make a component like this const todo is equal to and we can say const todo is equal to something like this and here I will write div.todo and here I will write imtodo so here I have made const todo a todo component I can use this component where? here if I use this card like this and I will close it like this and I have to make a function so I will do one thing to make a function I will make it like this and here it will be like this const todo is equal to this and I will return this so I will do this so I will refresh it so here you can see imtodo so if I want to make something in one component I can make it within this I don't have to put it in components folder I am just telling you for your information what we are doing with this function app what is a component? so I want to tell you this although you will do this very less so now I will tell you how we can use a list so I will do one thing here I will write imtodo so here I will write todo.title and I will give small todo and it will take todo and I will do one thing it is taking props todo so todo is taking props todo.title and after this todo.desc will come so I will write here div.todo and I will write todo.desc and I am not designing this card but you can design it so I can do one thing const use state snippet and I will write todo set todos is equal to and I will take an initial value of todo here will be a title and here will be hey and here will be desc and here will be good todo so now we will write comma and we will write like this and here I will write hey another todo and here I will write good todo too and I am grocery todo I am a good todo but I am a grocery todo I took a random one so I have done todo set todos now suppose I want to display how will I display it? so what can I do here? suppose I want to display all the todos I will need a for loop so how will I put a for loop so in javascript to render a list in fact in react to render a list we use a special technique and what we do is first we put a curly bracket then we write todo.map then we run a function in the map and this is item basically it is an arrow function and here we will return a todo and here I will return it and I will return todo component and I will give 3 things first of all I will write title is equal to and I will write item.title and I will write todo instead of item so I will write todo.title todo.title maybe I can just give todo is equal to todo yes it is taking a todo prop I can give todo is equal to todo so I will replace todo is equal to todo so I will give todo is equal to todo and here if I look at this hey another todo I am a todo so now lets do one thing in div I will give div.M4 and I'll close the border and wrap it like this let's see if it came or not why it didn't come? I didn't use tailwind in this case you can add tailwind in global.css you'll have to add tailwind here let's add tailwind I'll complete the tailwind setup I'll show you how I'm using tailwind in my project you should also watch it I'll add the second command and after that we have less time I'll copy this in tailwind.config.js I'll paste it like this and then I'll copy it and then I'll do npm run dev what will happen? it's not working what kind of joke is this? it's not working I should have clicked on framework guides and I should have installed auto prefixer and post css so, whatever framework you're using you should watch the framework guides because if you don't watch the framework guides you'll have a problem so, you should ensure that you run all the commands which are specifically for wheat then tailwind will work I've installed css I don't want to remove css so, I'm getting an error it says that each child in a list should have a unique key prop now, whenever you enter a list we'll do styling we'll do it like this I'll do border purple I'll do border 400 and I'll also have to add border class and you'll see border 400 so, let's fix this error why is this error? so, if you're rendering a map then remember that whatever you're returning like I've done todoos.map so, whatever is in todoos will be rendered in this format but you'll have to give a unique key what does key mean? so, what is unique in todo? so, it can be title or id so, I'm sure that my titles are unique so, we should first choose a key like a serial number which is guaranteed unique but for now, I'll give a todo.title but ideally, I should give an id we'll check the id when we use the database but for now, you'll see that this error has gone which means that it's working well now, all the todo's are displayed so, we can render them in any format now, it's not necessary to render them in a component I can copy this whole file and I can cut it or I can just tell you that you can make a component in the same file but ideally, we don't do this instead of saying return todo we'll return it like this and here we'll do todo.title and todo.dsc I'll document the format and I won't delete this comment so that you can see it I'll tell you a caveat now, everything is working well we have an error here let me refresh it we'll have to add a key and I'll add todo.title so, this error will also go away so, everything is working fine now, I want to tell you that suppose you've entered it by mistake and if you've entered it, then return blank and it'll ignore it so, you'll think why you can't see all the todo's so, if you want to do something like this or you can do it like this or if you want to do it like this then you can wrap it in a parenthesis so that it'll return and you can bring it up so, you'll have to keep this in mind otherwise, you'll face problems and vscode is telling you but you have to keep in mind that it'll be different so, I hope you got to know about conditional rendering there are 3 takeaways of this video 1st is that you can do something like this and 2nd is that you can do something like this so, I've told you 2 main ways to do rendering which you'll do a lot in react 1st is this, and 2nd is this you'll do this when you'll use if and if show btn true or false so, we used ternary operator so, this is a kind of conditional rendering and this is a kind of conditional rendering and we saw how to render a list through map and react demands you to give a unique key prop and you have to give it so, whatever is unique in your todo you can put it in keys equal to if you think why I put this key in react you need a unique attribute you need a unique attribute in div which is a key but in a simplified html language you'll think that it needs an attribute in fact it's a prop which is unique so, key is equal to todo.title if it was id, I would've given it if it's unique, you'll have to give it but if there's nothing unique in my list then what can I do, I have no guarantee that my description is unique so, you'll have to make something unique in your list so, wherever you're fetching data, bring something unique and if you don't have anything unique, then put it in your data and then give it to me so, you understood the rest so, that's it for this video that's about it I hope you understood so, that's it for this video tailwind css whenever you're using tailwind css select the framework you're using and then follow the steps then you'll be able to do your work so, you'll have to use post css and auto prefixer and you don't need watch command so, keep this in mind and everything works smoothly if you haven't accessed this playlist yet, then do it that's it for this video, thank you so much for watching and I'll see you next time BYE"
+}

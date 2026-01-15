@@ -1,0 +1,4912 @@
+{
+  "chunks": [
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.38,
+      "text": " Sometimes we do some things in JavaScript when conditions meet"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 3.38,
+      "end": 6.38,
+      "text": " and for this we use JavaScript conditionals"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 6.38,
+      "end": 8.78,
+      "text": " What are the reasons for using AFLs"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 8.78,
+      "end": 10.78,
+      "text": " What are the other options in JavaScript"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 10.78,
+      "end": 13.780000000000001,
+      "text": " To apply AFLs, we will understand this in this video"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 13.780000000000001,
+      "end": 15.780000000000001,
+      "text": " and I will make your understanding very good"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 15.780000000000001,
+      "end": 20.080000000000002,
+      "text": " Just like this video and write sigma batch of in the comment section"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 20.080000000000002,
+      "end": 21.580000000000002,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 21.580000000000002,
+      "end": 23.580000000000002,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 31.0,
+      "end": 33.0,
+      "text": " So guys I have come to my computer screen"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 33.0,
+      "end": 35.0,
+      "text": " and as you can see I have opened these notes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 35.0,
+      "end": 37.0,
+      "text": " which you can access on codevidari.com"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 37.0,
+      "end": 40.0,
+      "text": " or you can click on JavaScript PDF notes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 40.0,
+      "end": 42.0,
+      "text": " and it will open automatically"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 42.0,
+      "end": 44.0,
+      "text": " but I have already opened these notes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 44.0,
+      "end": 50.0,
+      "text": " and I will show you how you can work with conditionals and expressions in JavaScript"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 50.0,
+      "end": 53.0,
+      "text": " So here I will create a folder named video56"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 53.0,
+      "end": 55.0,
+      "text": " video56"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 55.0,
+      "end": 58.0,
+      "text": " Wow guys we have reached video 56"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 60.0,
+      "text": " It's very fun"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 60.0,
+      "end": 62.0,
+      "text": " and I want to create such amazing websites"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 64.0,
+      "text": " which will be fun to watch"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 64.0,
+      "end": 66.0,
+      "text": " I will not write index.html here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 66.0,
+      "end": 68.0,
+      "text": " I will write index.js here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 70.0,
+      "text": " and I will run my program from notes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 70.0,
+      "end": 72.0,
+      "text": " because I want you to know the expected note"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 72.0,
+      "end": 75.0,
+      "text": " when we will work with some browser specific"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 75.0,
+      "end": 81.0,
+      "text": " then we will see how we can work with script.js"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 81.0,
+      "end": 84.0,
+      "text": " Now I will simply write console.log"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 84.0,
+      "end": 88.0,
+      "text": " Hello I am conditional tutorial"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 88.0,
+      "end": 90.0,
+      "text": " and if I run it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 90.0,
+      "end": 92.0,
+      "text": " I will show you one thing"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 94.0,
+      "text": " Go to extension and go to code runner"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 94.0,
+      "end": 97.0,
+      "text": " and install code runner extension"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 99.0,
+      "text": " and as soon as you install code runner extension"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 99.0,
+      "end": 101.0,
+      "text": " you will see a play button"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 101.0,
+      "end": 105.0,
+      "text": " and click on it and your I am conditional tutorial will be run"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 105.0,
+      "end": 107.0,
+      "text": " Now there is one more setting"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 107.0,
+      "end": 109.0,
+      "text": " I don't want to bore you but this is an important setting"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 109.0,
+      "end": 111.0,
+      "text": " There is one more setting"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 111.0,
+      "end": 114.0,
+      "text": " Go to settings and type code runner"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 114.0,
+      "end": 117.0,
+      "text": " and you will see that"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 117.0,
+      "end": 119.0,
+      "text": " if you want to run in terminal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 119.0,
+      "end": 121.0,
+      "text": " then there is a option called run in terminal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 121.0,
+      "end": 125.0,
+      "text": " which I am not getting"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 125.0,
+      "end": 127.0,
+      "text": " I will type run in terminal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 129.0,
+      "text": " I just saw it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 131.0,
+      "text": " where did it go"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 131.0,
+      "end": 133.0,
+      "text": " I will search it and check"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 133.0,
+      "end": 135.0,
+      "text": " and now if I run any code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 135.0,
+      "end": 137.0,
+      "text": " it will run in terminal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 137.0,
+      "end": 139.0,
+      "text": " like I was running before"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 139.0,
+      "end": 141.0,
+      "text": " and now whatever we will do will run in terminal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 141.0,
+      "end": 143.0,
+      "text": " I will tell you one more trick"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 143.0,
+      "end": 145.0,
+      "text": " that you can make terminal a tab"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 147.0,
+      "text": " like I have closed this and this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 147.0,
+      "end": 149.0,
+      "text": " I can make terminal a tab"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " very few people know this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 153.0,
+      "text": " I am telling you from experience"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 155.0,
+      "text": " I also found out very late"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 157.0,
+      "text": " and I will tell you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 159.0,
+      "text": " if you click on code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 159.0,
+      "end": 161.0,
+      "text": " it will run directly"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 161.0,
+      "end": 163.0,
+      "text": " so both things are convenient"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 163.0,
+      "end": 165.0,
+      "text": " code output code output code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 165.0,
+      "end": 167.0,
+      "text": " ok great"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 167.0,
+      "end": 169.0,
+      "text": " so what are the statements"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 169.0,
+      "end": 171.0,
+      "text": " we saw that in JavaScript"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 171.0,
+      "end": 173.0,
+      "text": " we have numbers, strings"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 173.0,
+      "end": 175.0,
+      "text": " objects"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 177.0,
+      "text": " let's say"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 177.0,
+      "end": 179.0,
+      "text": " let a is equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 179.0,
+      "end": 181.0,
+      "text": " or let's say a is equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " and I write 45"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 185.0,
+      "text": " now I can configure JavaScript"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 185.0,
+      "end": 187.0,
+      "text": " like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 187.0,
+      "end": 189.0,
+      "text": " if age is greater than"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 189.0,
+      "end": 191.0,
+      "text": " I will say age is greater than 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 191.0,
+      "end": 193.0,
+      "text": " then what will we do"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 195.0,
+      "text": " we will say"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 195.0,
+      "end": 197.0,
+      "text": " console.log you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 197.0,
+      "end": 199.0,
+      "text": " or else"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 201.0,
+      "text": " console.log"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 201.0,
+      "end": 203.0,
+      "text": " you cannot drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 203.0,
+      "end": 205.0,
+      "text": " you cannot drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 205.0,
+      "end": 207.0,
+      "text": " and I will run this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 207.0,
+      "end": 209.0,
+      "text": " by the way I will tell you one more thing"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 209.0,
+      "end": 211.0,
+      "text": " semicolon in JavaScript is optional"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 213.0,
+      "text": " but it's always a good idea"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 213.0,
+      "end": 215.0,
+      "text": " if you run semicolon"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 215.0,
+      "end": 217.0,
+      "text": " you can drive because it is greater than 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 217.0,
+      "end": 219.0,
+      "text": " by any chance if it is 5"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " age 5 then what will this program do"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 221.0,
+      "end": 223.0,
+      "text": " first of all we will see whether age is greater than 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " 5 is greater than 18 is false"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " because if it is false"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " then it goes to else"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " so if it is not"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 233.0,
+      "text": " then it will go to but"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " if it is not then it will go to but"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " so if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " it is not then it will come here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " and here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " you cannot drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " if I run it then"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " as you can see"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " so this is how if else statements work"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " now here the thing I have written"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " condition is our if statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " and this is if block"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 255.0,
+      "end": 257.0,
+      "text": " this is our else block"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 259.0,
+      "text": " I told you about block in the last video"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " what is block?"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " what is block scope?"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " I told you that let"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " is a block and the variables"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " that are made from it are called block scope variables"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " and if you make something from var"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 273.0,
+      "text": " then it makes the variables of your global scope"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " so while not using var"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " we will use let and const"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " in the upcoming videos"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " so we can do projects or videos in it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " now there are some operators"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " in JavaScript and you guys"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " know how to divide plus and minus"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " but this is an exponential operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " which I want to tell you about"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " means if I do here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " let grace is equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " let me say grace is equal to 2"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " I will give 2 as grace"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " if your age is greater than"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " or age minus"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " grace"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " and I will write it in brackets"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " I hope you guys understand"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " age minus grace will be evaluated"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " if it is greater than 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " then you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " so what will be 5-2?"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " in fact I should give"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " plus in age because I am giving grace"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " so if someone is just 17"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " then he will get 2 of grace and he can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " so if I run it then you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " and if I just"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " console.log"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " and I say age plus grace"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " then you guys see here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " age plus grace is 19"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " so what is this?"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " if I do here age"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " let's say 3 and I do"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " age multiplied by grace then you know what will happen"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " and you also know that if I do minus"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " or times divide"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " then you will say that this is a waste of time"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " because we know how to divide times"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " but if I say"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " age times grace"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " star grace"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " then what is this?"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " this will print 9"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " so if I show you then it has"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " plus, minus, times, divide"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " and then it has printed exponentiation"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " so this is done"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " now here is a modulus operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " what does modulus operator do?"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " it is a percent and"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " it tells you remainder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " so if I put modulus operator here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " then you guys see when we divide 3 by 2"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " then remainder will be 1 so here 1 will come"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " so this is our"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " modulus operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " and decrement operator I will tell you in a while"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " what does it do? it updates a variable"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " so I will tell you about this in a while"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " now let's talk about assignment"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " if we say a is equal to 1"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " then a has 1 so it is equal to assignment operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " if I say a plus equals to 3"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " it means"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " add 3 to the value in a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " so I can write something like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " this is what I wrote"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " age plus grace, let's say real age"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " and I will write"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " real age"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " I can also make a constant"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " and I will say"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " real age is equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " or I will update age"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " not real age"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " so I will say age is equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " plus equals to grace"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " so in age, grace will be added"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " so if we only print age"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " if we only print age"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " then it will be 5"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " so age value is 5"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " after writing this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " so this is increment operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " and what happens with this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " increment assignment operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " which"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " adds the number"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " after equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " similarly"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " decrement assignment operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " which decreases"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " the number you write on the right"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " then with multiplication"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " divide, modulo"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " and exponentiation"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " it works"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " in JavaScript, equal to is assignment operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " so double equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " will be equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " because equal to is assignment"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " so we can't accept equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " so I have to check condition"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " if I have to check"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " if age is equal to equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " 18 then you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " I can drive for 18 years"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " I will comment out all this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " I will comment out grace"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " if I write 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " so I am checking"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " if age is equal to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " then it will be true or false"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " if age is equal to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " then it will be true or false"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " so I checked age equals to equals to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " if age is equal to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " then you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " and yes it is"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " so this program will tell me you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " as you can see it is telling you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " so we can do it like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " by the way I will show you one more thing"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " you can do it side by side"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " and this looks even better"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " so when you run code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " you will see output directly"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " so this interface is very beautiful"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " you can see it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " so if I show you like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " you can see it better"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " here is the code and here is the output"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " this is fun to do"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " so you can see you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " and if you want it to be wider"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " you can do it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " so I am writing code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " so I will do it like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " and here I told you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " I will use double equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " I can't use single equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " I will do it and I won't get what I want"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " so here I did age equals to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " so it will always be true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " so even if it is not 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " even if it is 134"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " it is telling you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " so this will be wrong"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " so if I want to check I will use double equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " and if I want to write not equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " I will write exclamation equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " it means if age is not equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " so here I will write"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " if I write like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " age is not equals to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " then this will be evaluated in true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " when age is not equal to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " so now it will not be evaluated in true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 599.0,
+      "text": " now it will be evaluated in true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 601.0,
+      "text": " because age is 19"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " so 19 is not equal to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " this overall statement is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " and since this overall statement is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " we will go inside the CIF"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " so if I select it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " oops I did it by selecting it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " my bad, don't select it and run it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " so what it does is"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " it puts the selection in temp code runner file"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " so it complicates things"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " so I will delete this file"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " because I created it by mistake"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " so don't select it and run it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " so I did it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " and you can see what it says"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " that you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " which means it is going inside the CIF"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " so this is not equals to operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " similarly triple equals to operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " which checks type and"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " also values"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 645.0,
+      "text": " so let me explain"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " suppose I write something here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 647.0,
+      "end": 649.0,
+      "text": " and I want to tell you about"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " node.js's rappel"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 653.0,
+      "text": " which is redevaluate print loop"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 653.0,
+      "end": 655.0,
+      "text": " and rappel is"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 657.0,
+      "text": " if you open terminal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 657.0,
+      "end": 659.0,
+      "text": " and write node"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " so here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 663.0,
+      "text": " you will see something like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 665.0,
+      "text": " if you write it as calculator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 665.0,
+      "end": 667.0,
+      "text": " so this is rappel"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " redevaluate print loop"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 671.0,
+      "text": " this is your javascript engine"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 673.0,
+      "text": " suppose I write"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " is 3 equals to 3"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 679.0,
+      "text": " which means 3 in string"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 681.0,
+      "text": " and 3 in number"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 681.0,
+      "end": 683.0,
+      "text": " is it equals to 3"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 683.0,
+      "end": 685.0,
+      "text": " are they equal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 687.0,
+      "text": " so it says yes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " but actually it is not equal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " it is not equal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " their value is equal"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 693.0,
+      "end": 695.0,
+      "text": " but this is string and this is number"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " so this statement is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 699.0,
+      "text": " javascript gave it true in double equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 699.0,
+      "end": 701.0,
+      "text": " it just compared value"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 703.0,
+      "text": " it doesn't care about type"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 705.0,
+      "text": " if you want to compare type also"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " then you type triple equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " and it will give false"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " if I give 3 as a number"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 711.0,
+      "end": 713.0,
+      "text": " then it will give true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 715.0,
+      "text": " or if I give 3 as a string then it will give true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 717.0,
+      "text": " so this thing you have to keep in mind"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " because they forget"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " if we want to match value and type"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " then we use triple equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " then node of double equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " means it will check both value and type"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 729.0,
+      "text": " if it is correct then it will return you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 729.0,
+      "end": 731.0,
+      "text": " then it is greater than, less than, greater than equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 733.0,
+      "text": " then it is a ternary operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 735.0,
+      "text": " which I will tell you about in a while"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 735.0,
+      "end": 737.0,
+      "text": " after this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " there are logical operators in javascript"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 741.0,
+      "text": " double end means logical end"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 741.0,
+      "end": 743.0,
+      "text": " parallel two pipe means logical or"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " and not means logical not"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " if I want to say not equals to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " if I say not of true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " then it will reverse it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 753.0,
+      "text": " suppose I say not of"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 753.0,
+      "end": 755.0,
+      "text": " a is equal to 6"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 755.0,
+      "end": 757.0,
+      "text": " a is equal to 7, a is not equal to b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 759.0,
+      "text": " then it will be true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 759.0,
+      "end": 761.0,
+      "text": " because it is not equal to a, it is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 761.0,
+      "end": 763.0,
+      "text": " and I can do something like"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " a is not equal to b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " and b is not equal to a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " so if I do this then it will check both"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 771.0,
+      "end": 773.0,
+      "text": " when both are true then it will return true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " end means if I say"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " I am a human"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 779.0,
+      "text": " and I am an alien"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 779.0,
+      "end": 781.0,
+      "text": " or I say I am a human"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 781.0,
+      "end": 783.0,
+      "text": " and I live on the moon"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 783.0,
+      "end": 785.0,
+      "text": " so this statement is wrong"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 785.0,
+      "end": 787.0,
+      "text": " overall statement is wrong"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 787.0,
+      "end": 789.0,
+      "text": " but you are not living on the moon"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 789.0,
+      "end": 791.0,
+      "text": " so I said more"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 791.0,
+      "end": 793.0,
+      "text": " because I said more not end"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 793.0,
+      "end": 795.0,
+      "text": " so this statement is false with logical end"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 795.0,
+      "end": 797.0,
+      "text": " I am a human and I live on the moon"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 797.0,
+      "end": 799.0,
+      "text": " am I telling the truth?"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 799.0,
+      "end": 801.0,
+      "text": " I am a human but I don't live on the moon"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 801.0,
+      "end": 803.0,
+      "text": " both conditions should be true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 803.0,
+      "end": 805.0,
+      "text": " then overall statement will be true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 805.0,
+      "end": 807.0,
+      "text": " and I"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 807.0,
+      "end": 809.0,
+      "text": " I will say either I am a human"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 809.0,
+      "end": 811.0,
+      "text": " or I live on the moon"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 811.0,
+      "end": 813.0,
+      "text": " so this is the truth"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 813.0,
+      "end": 815.0,
+      "text": " so when we put logical end"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 815.0,
+      "end": 817.0,
+      "text": " then any one of the two"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 817.0,
+      "end": 819.0,
+      "text": " conditions"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 819.0,
+      "end": 821.0,
+      "text": " one condition is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 821.0,
+      "end": 823.0,
+      "text": " then overall statement is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 823.0,
+      "end": 825.0,
+      "text": " for example if I say"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 825.0,
+      "end": 827.0,
+      "text": " b is equal to equal to a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 827.0,
+      "end": 829.0,
+      "text": " and it is wrong because"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 829.0,
+      "end": 831.0,
+      "text": " b is not equal to equal to a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 831.0,
+      "end": 833.0,
+      "text": " so this statement is false"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 833.0,
+      "end": 835.0,
+      "text": " but if I put double pipe"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 835.0,
+      "end": 837.0,
+      "text": " like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 837.0,
+      "end": 839.0,
+      "text": " it is on the enter"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 839.0,
+      "end": 841.0,
+      "text": " so this statement will be true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 841.0,
+      "end": 843.0,
+      "text": " because this statement is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 843.0,
+      "end": 845.0,
+      "text": " so this statement is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 845.0,
+      "end": 847.0,
+      "text": " so this is how our logical operators work"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 847.0,
+      "end": 849.0,
+      "text": " download the notes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 849.0,
+      "end": 851.0,
+      "text": " I will insist you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 851.0,
+      "end": 853.0,
+      "text": " print this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 853.0,
+      "end": 855.0,
+      "text": " in your nearest section"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 855.0,
+      "end": 857.0,
+      "text": " and do spiral binding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 857.0,
+      "end": 859.0,
+      "text": " and keep it with you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 859.0,
+      "end": 861.0,
+      "text": " you can do the same with HTML and CSS"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 861.0,
+      "end": 863.0,
+      "text": " I have put a lot of effort"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 863.0,
+      "end": 865.0,
+      "text": " trust me, you see its pdf"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 865.0,
+      "end": 867.0,
+      "text": " and print it and keep it with you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 867.0,
+      "end": 869.0,
+      "text": " I have made a resource"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 869.0,
+      "end": 871.0,
+      "text": " I want you to use it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 871.0,
+      "end": 873.0,
+      "text": " so print it and spend"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 873.0,
+      "end": 875.0,
+      "text": " some money"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 875.0,
+      "end": 877.0,
+      "text": " its course free"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 877.0,
+      "end": 879.0,
+      "text": " so you can use it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 879.0,
+      "end": 881.0,
+      "text": " that's all I want to say"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 881.0,
+      "end": 883.0,
+      "text": " now I will tell you about comments"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 883.0,
+      "end": 885.0,
+      "text": " if I want to write something"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 885.0,
+      "end": 887.0,
+      "text": " which is not executed"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 887.0,
+      "end": 889.0,
+      "text": " which I am already doing"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 889.0,
+      "end": 891.0,
+      "text": " so I will put control forward slash"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 891.0,
+      "end": 893.0,
+      "text": " it will ignore the compiler"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 893.0,
+      "end": 895.0,
+      "text": " our interpreter"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 895.0,
+      "end": 897.0,
+      "text": " our engine"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 897.0,
+      "end": 899.0,
+      "text": " now you can see"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 899.0,
+      "end": 901.0,
+      "text": " if I want to write"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 901.0,
+      "end": 903.0,
+      "text": " multi-line comment"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 903.0,
+      "end": 905.0,
+      "text": " there is another way"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 905.0,
+      "end": 907.0,
+      "text": " if I write something in between"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 907.0,
+      "end": 909.0,
+      "text": " like star slash"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 909.0,
+      "end": 911.0,
+      "text": " so whatever I write in between"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 911.0,
+      "end": 913.0,
+      "text": " I am a multi-line"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 913.0,
+      "end": 915.0,
+      "text": " comment"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 915.0,
+      "end": 917.0,
+      "text": " but now because most of the people"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 917.0,
+      "end": 919.0,
+      "text": " use VS code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 919.0,
+      "end": 921.0,
+      "text": " where they select control slash"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 921.0,
+      "end": 923.0,
+      "text": " I will toggle screencast mode"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 923.0,
+      "end": 925.0,
+      "text": " so whenever I want to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 925.0,
+      "end": 927.0,
+      "text": " comment out"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 927.0,
+      "end": 929.0,
+      "text": " I can put control forward slash"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 929.0,
+      "end": 931.0,
+      "text": " and I can do it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 931.0,
+      "end": 933.0,
+      "text": " so if you do this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 933.0,
+      "end": 935.0,
+      "text": " it will be convenient"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 935.0,
+      "end": 937.0,
+      "text": " but earlier people used to write like this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 937.0,
+      "end": 939.0,
+      "text": " now this is less popular"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 939.0,
+      "end": 941.0,
+      "text": " because very few people use it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 941.0,
+      "end": 943.0,
+      "text": " people automatically select and do control forward slash"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 943.0,
+      "end": 945.0,
+      "text": " and their comment becomes uncommented"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 945.0,
+      "end": 947.0,
+      "text": " so this is about comments"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 947.0,
+      "end": 949.0,
+      "text": " its a very simple thing"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 949.0,
+      "end": 951.0,
+      "text": " so let's not discuss it a lot"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 951.0,
+      "end": 953.0,
+      "text": " now I will tell you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 953.0,
+      "end": 955.0,
+      "text": " things which you might not understand"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 955.0,
+      "end": 957.0,
+      "text": " so I will keep it a little fast"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 957.0,
+      "end": 959.0,
+      "text": " at the same time I want to make sure"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 959.0,
+      "end": 961.0,
+      "text": " that beginners can do it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 961.0,
+      "end": 963.0,
+      "text": " put some effort"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 963.0,
+      "end": 965.0,
+      "text": " you will enjoy reading these notes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 965.0,
+      "end": 967.0,
+      "text": " trust me you will enjoy"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 967.0,
+      "end": 969.0,
+      "text": " now here you can see"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 969.0,
+      "end": 971.0,
+      "text": " sometimes we have to execute a block of code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 971.0,
+      "end": 973.0,
+      "text": " on the basis of a condition"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 973.0,
+      "end": 975.0,
+      "text": " as we have already seen"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 975.0,
+      "end": 977.0,
+      "text": " we have already seen this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 977.0,
+      "end": 979.0,
+      "text": " we put it in if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 979.0,
+      "end": 981.0,
+      "text": " but there is a ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 981.0,
+      "end": 983.0,
+      "text": " which is called if else ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 983.0,
+      "end": 985.0,
+      "text": " and what we do in that"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 985.0,
+      "end": 987.0,
+      "text": " we put if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 987.0,
+      "end": 989.0,
+      "text": " we put condition"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 989.0,
+      "end": 991.0,
+      "text": " if it is true then code will execute"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 991.0,
+      "end": 993.0,
+      "text": " if not then it will not execute"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 993.0,
+      "end": 995.0,
+      "text": " this is a very simple if statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 995.0,
+      "end": 997.0,
+      "text": " else is not compulsory"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 997.0,
+      "end": 999.0,
+      "text": " then there is if else"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 999.0,
+      "end": 1001.0,
+      "text": " which I explained in the example of driving"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1001.0,
+      "end": 1003.0,
+      "text": " there is if else statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1003.0,
+      "end": 1005.0,
+      "text": " with if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1005.0,
+      "end": 1007.0,
+      "text": " else is paired"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1007.0,
+      "end": 1009.0,
+      "text": " and then there is another"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1009.0,
+      "end": 1011.0,
+      "text": " if else if statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1011.0,
+      "end": 1013.0,
+      "text": " which has multiple if else if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1013.0,
+      "end": 1015.0,
+      "text": " let's see this code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1015.0,
+      "end": 1017.0,
+      "text": " I am saying if age is greater than 0"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1017.0,
+      "end": 1019.0,
+      "text": " then print a valid age"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1019.0,
+      "end": 1021.0,
+      "text": " let's write code here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1021.0,
+      "end": 1023.0,
+      "text": " let's write code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1023.0,
+      "end": 1025.0,
+      "text": " suppose I say age is not equal to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1025.0,
+      "end": 1027.0,
+      "text": " so console.log you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1027.0,
+      "end": 1029.0,
+      "text": " suppose I want else if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1029.0,
+      "end": 1031.0,
+      "text": " age is"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1031.0,
+      "end": 1033.0,
+      "text": " equal to equal to 0"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1033.0,
+      "end": 1035.0,
+      "text": " so I want"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1035.0,
+      "end": 1037.0,
+      "text": " console.log are you kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1037.0,
+      "end": 1039.0,
+      "text": " I say are you kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1039.0,
+      "end": 1041.0,
+      "text": " and if I write"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1041.0,
+      "end": 1043.0,
+      "text": " age 0 then what will happen"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1043.0,
+      "end": 1045.0,
+      "text": " first of all it will check"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1045.0,
+      "end": 1047.0,
+      "text": " is it not equal to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1047.0,
+      "end": 1049.0,
+      "text": " if it is true then it will print"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1049.0,
+      "end": 1051.0,
+      "text": " this is a whole ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1051.0,
+      "end": 1053.0,
+      "text": " this if else if and else"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1053.0,
+      "end": 1055.0,
+      "text": " are working together"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1055.0,
+      "end": 1057.0,
+      "text": " one of these will execute"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1057.0,
+      "end": 1059.0,
+      "text": " based on the condition"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1059.0,
+      "end": 1061.0,
+      "text": " so this is called if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1061.0,
+      "end": 1063.0,
+      "text": " if else if else ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1063.0,
+      "end": 1065.0,
+      "text": " in python it is"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1065.0,
+      "end": 1067.0,
+      "text": " if if else if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1067.0,
+      "end": 1069.0,
+      "text": " but here it is called if else if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1069.0,
+      "end": 1071.0,
+      "text": " else ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1071.0,
+      "end": 1073.0,
+      "text": " and you can use"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1073.0,
+      "end": 1075.0,
+      "text": " this type of ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1075.0,
+      "end": 1077.0,
+      "text": " if you want one of the three"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1077.0,
+      "end": 1079.0,
+      "text": " statement one block of code to execute"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1079.0,
+      "end": 1081.0,
+      "text": " in this case if I run it will execute"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1081.0,
+      "end": 1083.0,
+      "text": " but it will not execute"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1083.0,
+      "end": 1085.0,
+      "text": " because it's work is over once it executes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1085.0,
+      "end": 1087.0,
+      "text": " so if I run it and show you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1087.0,
+      "end": 1089.0,
+      "text": " then you can say you can drive"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1089.0,
+      "end": 1091.0,
+      "text": " that's it it didn't say are you kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1091.0,
+      "end": 1093.0,
+      "text": " but if you think this statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1093.0,
+      "end": 1095.0,
+      "text": " would have been wrong"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1095.0,
+      "end": 1097.0,
+      "text": " if I was checking here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1097.0,
+      "end": 1099.0,
+      "text": " age equals to 18"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1099.0,
+      "end": 1101.0,
+      "text": " so what is the process"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1101.0,
+      "end": 1103.0,
+      "text": " first of all it will check the value of age"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1103.0,
+      "end": 1105.0,
+      "text": " will check if it is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1105.0,
+      "end": 1107.0,
+      "text": " it will not go inside"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1107.0,
+      "end": 1109.0,
+      "text": " it will check the next else if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1109.0,
+      "end": 1111.0,
+      "text": " and it will check if it is true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1111.0,
+      "end": 1113.0,
+      "text": " age is equal to 0"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1113.0,
+      "end": 1115.0,
+      "text": " yes it is equal to 0"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1115.0,
+      "end": 1117.0,
+      "text": " so this time it will execute"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1117.0,
+      "end": 1119.0,
+      "text": " and that's it it will jump out"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1119.0,
+      "end": 1121.0,
+      "text": " from this ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1121.0,
+      "end": 1123.0,
+      "text": " so it is called ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1123.0,
+      "end": 1125.0,
+      "text": " it will jump out of this ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1125.0,
+      "end": 1127.0,
+      "text": " and execute the next block of code"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1127.0,
+      "end": 1129.0,
+      "text": " so it is called ladder"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1129.0,
+      "end": 1131.0,
+      "text": " so it will only print are you kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1131.0,
+      "end": 1133.0,
+      "text": " and I hope that you are able to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1133.0,
+      "end": 1135.0,
+      "text": " connect the dots"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1135.0,
+      "end": 1137.0,
+      "text": " it only printed are you kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1137.0,
+      "end": 1139.0,
+      "text": " why it printed because only one of these three"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1139.0,
+      "end": 1141.0,
+      "text": " will be printed based on the condition"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1141.0,
+      "end": 1143.0,
+      "text": " if I run one more if statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1143.0,
+      "end": 1145.0,
+      "text": " then it will be calculated in another if statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1145.0,
+      "end": 1147.0,
+      "text": " means it will be considered"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1147.0,
+      "end": 1149.0,
+      "text": " as a if statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1149.0,
+      "end": 1151.0,
+      "text": " so I can write something else"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1151.0,
+      "end": 1153.0,
+      "text": " so it will be considered as a second if statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1153.0,
+      "end": 1155.0,
+      "text": " here I can also put multiple if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1155.0,
+      "end": 1157.0,
+      "text": " if I want to put age equals to one"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1157.0,
+      "end": 1159.0,
+      "text": " so I can say are you again kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1159.0,
+      "end": 1161.0,
+      "text": " so if I run it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1161.0,
+      "end": 1163.0,
+      "text": " it is showing are you kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1163.0,
+      "end": 1165.0,
+      "text": " as you can see"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1165.0,
+      "end": 1167.0,
+      "text": " I will keep it here so that it is seen well"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1167.0,
+      "end": 1169.0,
+      "text": " are you kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1169.0,
+      "end": 1171.0,
+      "text": " but if I"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1171.0,
+      "end": 1173.0,
+      "text": " close it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1173.0,
+      "end": 1175.0,
+      "text": " close it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1175.0,
+      "end": 1177.0,
+      "text": " and now if I run it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1177.0,
+      "end": 1179.0,
+      "text": " it will say are you again kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1179.0,
+      "end": 1181.0,
+      "text": " why it did are you again kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1181.0,
+      "end": 1183.0,
+      "text": " because it checked this first"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1183.0,
+      "end": 1185.0,
+      "text": " and this is false"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1185.0,
+      "end": 1187.0,
+      "text": " then it checked this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1187.0,
+      "end": 1189.0,
+      "text": " and this is also false"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1189.0,
+      "end": 1191.0,
+      "text": " but then it checked this and this was true"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1191.0,
+      "end": 1193.0,
+      "text": " so it executed this block and printed"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1193.0,
+      "end": 1195.0,
+      "text": " are you again kidding"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1195.0,
+      "end": 1197.0,
+      "text": " this is a basic if else else if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1197.0,
+      "end": 1199.0,
+      "text": " ladder which I hope you have understood"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1199.0,
+      "end": 1201.0,
+      "text": " and practice it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1201.0,
+      "end": 1203.0,
+      "text": " and you will understand it better"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1203.0,
+      "end": 1205.0,
+      "text": " in a first-gram there is a ternary operator"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1205.0,
+      "end": 1207.0,
+      "text": " which is in one line"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1207.0,
+      "end": 1209.0,
+      "text": " is suitable to put if else"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1209.0,
+      "end": 1211.0,
+      "text": " and I will tell you this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1211.0,
+      "end": 1213.0,
+      "text": " from here with rappel"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1213.0,
+      "end": 1215.0,
+      "text": " suppose I say 5 plus 6"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1215.0,
+      "end": 1217.0,
+      "text": " so 11 will be printed"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1217.0,
+      "end": 1219.0,
+      "text": " there is no surprise in this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1219.0,
+      "end": 1221.0,
+      "text": " but if I write a is equal to 5 plus 6"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1221.0,
+      "end": 1223.0,
+      "text": " so yes a will be 11"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1223.0,
+      "end": 1225.0,
+      "text": " if I write"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1225.0,
+      "end": 1227.0,
+      "text": " a is equal to 5"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1227.0,
+      "end": 1229.0,
+      "text": " if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1229.0,
+      "end": 1231.0,
+      "text": " or I say c is equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1231.0,
+      "end": 1233.0,
+      "text": " 6, b is equal to 8"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1233.0,
+      "end": 1235.0,
+      "text": " and I say c is equal to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1235.0,
+      "end": 1237.0,
+      "text": " a plus b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1237.0,
+      "end": 1239.0,
+      "text": " I say a plus b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1239.0,
+      "end": 1241.0,
+      "text": " but under a certain condition"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1241.0,
+      "end": 1243.0,
+      "text": " if a is greater than b then a plus b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1243.0,
+      "end": 1247.0,
+      "text": " but if b is greater than a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1247.0,
+      "end": 1249.0,
+      "text": " then it will be b minus a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1249.0,
+      "end": 1251.0,
+      "text": " or I will make it simple"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1251.0,
+      "end": 1253.0,
+      "text": " I will say a minus b if"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1253.0,
+      "end": 1255.0,
+      "text": " a is greater than b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1255.0,
+      "end": 1257.0,
+      "text": " so I say if a is greater than b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1257.0,
+      "end": 1259.0,
+      "text": " then I will say a is greater than b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1259.0,
+      "end": 1261.0,
+      "text": " so I will put a minus b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1261.0,
+      "end": 1263.0,
+      "text": " or else b minus a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1263.0,
+      "end": 1265.0,
+      "text": " or else b minus a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1265.0,
+      "end": 1267.0,
+      "text": " ok"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1267.0,
+      "end": 1269.0,
+      "text": " so c is equal to 2"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1269.0,
+      "end": 1271.0,
+      "text": " because a was not greater than b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1271.0,
+      "end": 1273.0,
+      "text": " so here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1273.0,
+      "end": 1275.0,
+      "text": " it gave this value to c"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1275.0,
+      "end": 1277.0,
+      "text": " I hope you can understand how it works"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1277.0,
+      "end": 1279.0,
+      "text": " so to explain this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1279.0,
+      "end": 1281.0,
+      "text": " I will zoom in once more"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1281.0,
+      "end": 1283.0,
+      "text": " we did 6 in a and 8 in b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1283.0,
+      "end": 1285.0,
+      "text": " we said c should be the value of a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1285.0,
+      "end": 1287.0,
+      "text": " if a is greater than b then a minus b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1287.0,
+      "end": 1289.0,
+      "text": " so this is our statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1289.0,
+      "end": 1291.0,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1291.0,
+      "end": 1293.0,
+      "text": " this is our statement"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1293.0,
+      "end": 1295.0,
+      "text": " I will write let"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1295.0,
+      "end": 1297.0,
+      "text": " and I write a is equal to 6"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1297.0,
+      "end": 1299.0,
+      "text": " and b is equal to 8"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1299.0,
+      "end": 1301.0,
+      "text": " and I will put a semicolon here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1301.0,
+      "end": 1303.0,
+      "text": " and I will document the format"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1303.0,
+      "end": 1305.0,
+      "text": " so that the code gets well formatted"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1305.0,
+      "end": 1307.0,
+      "text": " this translates to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1307.0,
+      "end": 1309.0,
+      "text": " which code does it translate to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1309.0,
+      "end": 1311.0,
+      "text": " and here I will use the multi-line comment"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1311.0,
+      "end": 1313.0,
+      "text": " just because in this video"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1313.0,
+      "end": 1315.0,
+      "text": " I told you about the multi-line comment"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1315.0,
+      "end": 1317.0,
+      "text": " so let's translate to"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1317.0,
+      "end": 1319.0,
+      "text": " if a is greater than b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1319.0,
+      "end": 1323.0,
+      "text": " then let c is equal to a minus b"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1323.0,
+      "end": 1325.0,
+      "text": " ok"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1325.0,
+      "end": 1327.0,
+      "text": " or else"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1327.0,
+      "end": 1329.0,
+      "text": " let c is equal to b minus a"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1329.0,
+      "end": 1331.0,
+      "text": " so we do this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1331.0,
+      "end": 1333.0,
+      "text": " what we did better than this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1333.0,
+      "end": 1335.0,
+      "text": " we did it in one line"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1335.0,
+      "end": 1337.0,
+      "text": " so the javascript developers"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1337.0,
+      "end": 1339.0,
+      "text": " who made javascript"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1339.0,
+      "end": 1341.0,
+      "text": " they made javascript"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1341.0,
+      "end": 1343.0,
+      "text": " they thought that"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1343.0,
+      "end": 1345.0,
+      "text": " they will do this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1345.0,
+      "end": 1347.0,
+      "text": " and give it in one line"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1347.0,
+      "end": 1349.0,
+      "text": " capability"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1349.0,
+      "end": 1351.0,
+      "text": " that they can express this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1351.0,
+      "end": 1353.0,
+      "text": " so here"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1353.0,
+      "end": 1355.0,
+      "text": " if a is greater than b then this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1355.0,
+      "end": 1357.0,
+      "text": " and if a is not greater than b then this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1357.0,
+      "end": 1359.0,
+      "text": " it is a symbol"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1359.0,
+      "end": 1361.0,
+      "text": " it translates to this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1361.0,
+      "end": 1363.0,
+      "text": " you must have understood the term"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1363.0,
+      "end": 1365.0,
+      "text": " so it is written in the notes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1365.0,
+      "end": 1367.0,
+      "text": " that if marks is greater than 10 then yes"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1367.0,
+      "end": 1369.0,
+      "text": " or else no"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1369.0,
+      "end": 1371.0,
+      "text": " I have told you this very well"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1371.0,
+      "end": 1373.0,
+      "text": " I am enjoying this and if you want"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1373.0,
+      "end": 1375.0,
+      "text": " solve its practice set"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1375.0,
+      "end": 1377.0,
+      "text": " it has questions"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1377.0,
+      "end": 1379.0,
+      "text": " you will get a better grip on javascript"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1379.0,
+      "end": 1381.0,
+      "text": " but my goal is"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1381.0,
+      "end": 1383.0,
+      "text": " in sigma web development course"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1383.0,
+      "end": 1385.0,
+      "text": " I will take you so far"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1385.0,
+      "end": 1387.0,
+      "text": " that you can do"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1387.0,
+      "end": 1389.0,
+      "text": " the most dangerous projects"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1389.0,
+      "end": 1391.0,
+      "text": " either client side scripting or back end"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1391.0,
+      "end": 1393.0,
+      "text": " and I will complete this target"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1393.0,
+      "end": 1395.0,
+      "text": " very soon"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1395.0,
+      "end": 1397.0,
+      "text": " and I will make this javascript course"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1397.0,
+      "end": 1399.0,
+      "text": " the best javascript course"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1399.0,
+      "end": 1401.0,
+      "text": " I will not just say it, I will do it"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1401.0,
+      "end": 1403.0,
+      "text": " and all those who are saying that this course is free"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1403.0,
+      "end": 1405.0,
+      "text": " and it has no value because it is free"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1405.0,
+      "end": 1407.0,
+      "text": " I will prove them wrong"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1407.0,
+      "end": 1409.0,
+      "text": " so I hope that you are enjoying"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1409.0,
+      "end": 1411.0,
+      "text": " doing this course"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1411.0,
+      "end": 1413.0,
+      "text": " I am updating all the code in github"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1413.0,
+      "end": 1415.0,
+      "text": " you just do one thing"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1415.0,
+      "end": 1417.0,
+      "text": " that first go to the video and give the review"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1417.0,
+      "end": 1419.0,
+      "text": " so that those who are not starting"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1419.0,
+      "end": 1421.0,
+      "text": " this course know that it is free"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1421.0,
+      "end": 1423.0,
+      "text": " I want you to go to the first video"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1423.0,
+      "end": 1425.0,
+      "text": " and give a review of this course"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1425.0,
+      "end": 1427.0,
+      "text": " whatever you think this course is"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1427.0,
+      "end": 1429.0,
+      "text": " how many stars will you give me out of 5"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1429.0,
+      "end": 1431.0,
+      "text": " in this course"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1431.0,
+      "end": 1433.0,
+      "text": " please comment in the comments of the first video"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1433.0,
+      "end": 1435.0,
+      "text": " I will be very happy"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1435.0,
+      "end": 1437.0,
+      "text": " if you do this"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1437.0,
+      "end": 1439.0,
+      "text": " so that's it for this video"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1439.0,
+      "end": 1441.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1441.0,
+      "end": 1443.0,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "56",
+      "title": "JavaScript Conditionals\uff1a if, else if,  else ladder \uff5c Sigma Web Development Course",
+      "start": 1457.0,
+      "end": 1459.0,
+      "text": " bye"
+    }
+  ],
+  "text": " Sometimes we do some things in JavaScript when conditions meet and for this we use JavaScript conditionals What are the reasons for using AFLs What are the other options in JavaScript To apply AFLs, we will understand this in this video and I will make your understanding very good Just like this video and write sigma batch of in the comment section Let's go to the computer screen Let's roll the intro So guys I have come to my computer screen and as you can see I have opened these notes which you can access on codevidari.com or you can click on JavaScript PDF notes and it will open automatically but I have already opened these notes and I will show you how you can work with conditionals and expressions in JavaScript So here I will create a folder named video56 video56 Wow guys we have reached video 56 It's very fun and I want to create such amazing websites which will be fun to watch I will not write index.html here I will write index.js here and I will run my program from notes because I want you to know the expected note when we will work with some browser specific then we will see how we can work with script.js Now I will simply write console.log Hello I am conditional tutorial and if I run it I will show you one thing Go to extension and go to code runner and install code runner extension and as soon as you install code runner extension you will see a play button and click on it and your I am conditional tutorial will be run Now there is one more setting I don't want to bore you but this is an important setting There is one more setting Go to settings and type code runner and you will see that if you want to run in terminal then there is a option called run in terminal which I am not getting I will type run in terminal I just saw it where did it go I will search it and check and now if I run any code it will run in terminal like I was running before and now whatever we will do will run in terminal I will tell you one more trick that you can make terminal a tab like I have closed this and this I can make terminal a tab very few people know this I am telling you from experience I also found out very late and I will tell you if you click on code it will run directly so both things are convenient code output code output code ok great so what are the statements we saw that in JavaScript we have numbers, strings objects let's say let a is equal to or let's say a is equal to and I write 45 now I can configure JavaScript like this if age is greater than I will say age is greater than 18 then what will we do we will say console.log you can drive or else console.log you cannot drive you cannot drive and I will run this by the way I will tell you one more thing semicolon in JavaScript is optional but it's always a good idea if you run semicolon you can drive because it is greater than 18 by any chance if it is 5 age 5 then what will this program do first of all we will see whether age is greater than 18 5 is greater than 18 is false because if it is false then it goes to else so if it is not then it will go to but if it is not then it will go to but so if it is not then it will come here and here you cannot drive if I run it then as you can see so this is how if else statements work now here the thing I have written condition is our if statement and this is if block this is our else block I told you about block in the last video what is block? what is block scope? I told you that let is a block and the variables that are made from it are called block scope variables and if you make something from var then it makes the variables of your global scope so while not using var we will use let and const in the upcoming videos so we can do projects or videos in it now there are some operators in JavaScript and you guys know how to divide plus and minus but this is an exponential operator which I want to tell you about means if I do here let grace is equal to let me say grace is equal to 2 I will give 2 as grace if your age is greater than or age minus grace and I will write it in brackets I hope you guys understand age minus grace will be evaluated if it is greater than 18 then you can drive so what will be 5-2? in fact I should give plus in age because I am giving grace so if someone is just 17 then he will get 2 of grace and he can drive so if I run it then you can drive and if I just console.log and I say age plus grace then you guys see here age plus grace is 19 so what is this? if I do here age let's say 3 and I do age multiplied by grace then you know what will happen and you also know that if I do minus or times divide then you will say that this is a waste of time because we know how to divide times but if I say age times grace star grace then what is this? this will print 9 so if I show you then it has plus, minus, times, divide and then it has printed exponentiation so this is done now here is a modulus operator what does modulus operator do? it is a percent and it tells you remainder so if I put modulus operator here like this then you guys see when we divide 3 by 2 then remainder will be 1 so here 1 will come so this is our modulus operator and decrement operator I will tell you in a while what does it do? it updates a variable so I will tell you about this in a while now let's talk about assignment if we say a is equal to 1 then a has 1 so it is equal to assignment operator if I say a plus equals to 3 it means add 3 to the value in a so I can write something like this this is what I wrote age plus grace, let's say real age and I will write real age I can also make a constant and I will say real age is equal to or I will update age not real age so I will say age is equal to plus equals to grace so in age, grace will be added so if we only print age I will show you if we only print age then it will be 5 so age value is 5 after writing this so this is increment operator and what happens with this increment assignment operator which adds the number after equals to similarly decrement assignment operator which decreases the number you write on the right then with multiplication divide, modulo and exponentiation it works in JavaScript, equal to is assignment operator so double equal to will be equal to because equal to is assignment so we can't accept equal to so I have to check condition if I have to check if age is equal to equal to 18 then you can drive I can drive for 18 years I will comment out all this I will comment out grace if I write 18 so I am checking if age is equal to 18 then it will be true or false if age is equal to 18 then it will be true or false so I checked age equals to equals to 18 if age is equal to 18 then you can drive and yes it is so this program will tell me you can drive as you can see it is telling you can drive so we can do it like this by the way I will show you one more thing you can do it side by side and this looks even better so when you run code you will see output directly so this interface is very beautiful you can see it so if I show you like this you can see it better here is the code and here is the output this is fun to do so you can see you can drive and if you want it to be wider you can do it so I am writing code so I will do it like this and here I told you I will use double equals to I can't use single equals to I will do it and I won't get what I want so here I did age equals to 18 so it will always be true so even if it is not 18 even if it is 134 it is telling you can drive so this will be wrong so if I want to check I will use double equals to and if I want to write not equals to I will write exclamation equals to it means if age is not equals to so here I will write if I write like this age is not equals to 18 then this will be evaluated in true when age is not equal to 18 so now it will not be evaluated in true now it will be evaluated in true because age is 19 so 19 is not equal to 18 this overall statement is true and since this overall statement is true we will go inside the CIF so if I select it oops I did it by selecting it my bad, don't select it and run it so what it does is it puts the selection in temp code runner file so it complicates things so I will delete this file because I created it by mistake so don't select it and run it so I did it and you can see what it says that you can drive which means it is going inside the CIF so this is not equals to operator similarly triple equals to operator which checks type and also values so let me explain suppose I write something here and I want to tell you about node.js's rappel which is redevaluate print loop and rappel is if you open terminal and write node so here you will see something like this if you write it as calculator so this is rappel redevaluate print loop this is your javascript engine suppose I write is 3 equals to 3 which means 3 in string and 3 in number is it equals to 3 are they equal so it says yes but actually it is not equal it is not equal their value is equal but this is string and this is number so this statement is true javascript gave it true in double equals to it just compared value it doesn't care about type if you want to compare type also then you type triple equals to and it will give false if I give 3 as a number then it will give true or if I give 3 as a string then it will give true so this thing you have to keep in mind because they forget if we want to match value and type then we use triple equals to then node of double equals to means it will check both value and type if it is correct then it will return you then it is greater than, less than, greater than equal to then it is a ternary operator which I will tell you about in a while after this there are logical operators in javascript double end means logical end parallel two pipe means logical or and not means logical not if I want to say not equals to if I say not of true then it will reverse it suppose I say not of a is equal to 6 a is equal to 7, a is not equal to b then it will be true because it is not equal to a, it is true and I can do something like a is not equal to b and b is not equal to a so if I do this then it will check both when both are true then it will return true end means if I say I am a human and I am an alien or I say I am a human and I live on the moon so this statement is wrong overall statement is wrong but you are not living on the moon so I said more because I said more not end so this statement is false with logical end I am a human and I live on the moon am I telling the truth? I am a human but I don't live on the moon both conditions should be true then overall statement will be true and I I will say either I am a human or I live on the moon so this is the truth so when we put logical end then any one of the two conditions one condition is true then overall statement is true for example if I say b is equal to equal to a and it is wrong because b is not equal to equal to a so this statement is false but if I put double pipe like this it is on the enter so this statement will be true because this statement is true so this statement is true so this is how our logical operators work download the notes I will insist you print this in your nearest section and do spiral binding and keep it with you you can do the same with HTML and CSS I have put a lot of effort trust me, you see its pdf and print it and keep it with you I have made a resource I want you to use it so print it and spend some money its course free so you can use it that's all I want to say now I will tell you about comments if I want to write something which is not executed which I am already doing so I will put control forward slash it will ignore the compiler our interpreter our engine now you can see if I want to write multi-line comment there is another way if I write something in between like star slash so whatever I write in between I am a multi-line comment but now because most of the people use VS code where they select control slash I will toggle screencast mode so whenever I want to comment out I can put control forward slash and I can do it so if you do this it will be convenient but earlier people used to write like this now this is less popular because very few people use it people automatically select and do control forward slash and their comment becomes uncommented so this is about comments its a very simple thing so let's not discuss it a lot now I will tell you things which you might not understand so I will keep it a little fast at the same time I want to make sure that beginners can do it put some effort you will enjoy reading these notes trust me you will enjoy now here you can see sometimes we have to execute a block of code on the basis of a condition as we have already seen we have already seen this we put it in if but there is a ladder which is called if else ladder and what we do in that we put if we put condition if it is true then code will execute if not then it will not execute this is a very simple if statement else is not compulsory then there is if else which I explained in the example of driving there is if else statement with if else is paired and then there is another if else if statement which has multiple if else if let's see this code I am saying if age is greater than 0 then print a valid age let's write code here let's write code suppose I say age is not equal to 18 so console.log you can drive suppose I want else if age is equal to equal to 0 so I want console.log are you kidding I say are you kidding and if I write age 0 then what will happen first of all it will check is it not equal to 18 if it is true then it will print this is a whole ladder this if else if and else are working together one of these will execute based on the condition so this is called if if else if else ladder in python it is if if else if but here it is called if else if else ladder and you can use this type of ladder if you want one of the three statement one block of code to execute in this case if I run it will execute but it will not execute because it's work is over once it executes so if I run it and show you then you can say you can drive that's it it didn't say are you kidding but if you think this statement would have been wrong if I was checking here age equals to 18 so what is the process first of all it will check the value of age will check if it is true it will not go inside it will check the next else if and it will check if it is true age is equal to 0 yes it is equal to 0 so this time it will execute and that's it it will jump out from this ladder so it is called ladder it will jump out of this ladder and execute the next block of code so it is called ladder so it will only print are you kidding and I hope that you are able to connect the dots it only printed are you kidding why it printed because only one of these three will be printed based on the condition if I run one more if statement then it will be calculated in another if statement means it will be considered as a if statement so I can write something else so it will be considered as a second if statement here I can also put multiple if if I want to put age equals to one so I can say are you again kidding so if I run it it is showing are you kidding as you can see I will keep it here so that it is seen well are you kidding but if I close it close it and now if I run it it will say are you again kidding why it did are you again kidding because it checked this first and this is false then it checked this and this is also false but then it checked this and this was true so it executed this block and printed are you again kidding this is a basic if else else if ladder which I hope you have understood and practice it and you will understand it better in a first-gram there is a ternary operator which is in one line is suitable to put if else and I will tell you this from here with rappel suppose I say 5 plus 6 so 11 will be printed there is no surprise in this but if I write a is equal to 5 plus 6 so yes a will be 11 if I write a is equal to 5 if or I say c is equal to 6, b is equal to 8 and I say c is equal to a plus b I say a plus b but under a certain condition if a is greater than b then a plus b but if b is greater than a then it will be b minus a or I will make it simple I will say a minus b if a is greater than b so I say if a is greater than b then I will say a is greater than b so I will put a minus b or else b minus a or else b minus a ok so c is equal to 2 because a was not greater than b so here it gave this value to c I hope you can understand how it works so to explain this I will zoom in once more we did 6 in a and 8 in b we said c should be the value of a if a is greater than b then a minus b so this is our statement I will show you this is our statement I will write let and I write a is equal to 6 and b is equal to 8 and I will put a semicolon here and I will document the format so that the code gets well formatted this translates to which code does it translate to and here I will use the multi-line comment just because in this video I told you about the multi-line comment so let's translate to if a is greater than b then let c is equal to a minus b ok or else let c is equal to b minus a so we do this what we did better than this we did it in one line so the javascript developers who made javascript they made javascript they thought that they will do this and give it in one line capability that they can express this so here if a is greater than b then this and if a is not greater than b then this it is a symbol it translates to this you must have understood the term so it is written in the notes that if marks is greater than 10 then yes or else no I have told you this very well I am enjoying this and if you want solve its practice set it has questions you will get a better grip on javascript but my goal is in sigma web development course I will take you so far that you can do the most dangerous projects either client side scripting or back end and I will complete this target very soon and I will make this javascript course the best javascript course I will not just say it, I will do it and all those who are saying that this course is free and it has no value because it is free I will prove them wrong so I hope that you are enjoying doing this course I am updating all the code in github you just do one thing that first go to the video and give the review so that those who are not starting this course know that it is free I want you to go to the first video and give a review of this course whatever you think this course is how many stars will you give me out of 5 in this course please comment in the comments of the first video I will be very happy if you do this so that's it for this video thank you so much for watching this video and I will see you next time bye"
+}

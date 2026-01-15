@@ -1,0 +1,3162 @@
+{
+  "chunks": [
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 5.7,
+      "text": " we have seen many concepts of JavaScript, in this video I will talk about error handling"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 5.7,
+      "end": 13.08,
+      "text": " JavaScript has a mechanism, from which you can handle the error and continue the execution of your program"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 13.08,
+      "end": 16.56,
+      "text": " like this video and write sigma batch in the comment section"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 16.56,
+      "end": 18.06,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 18.06,
+      "end": 19.56,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 19.56,
+      "end": 27.56,
+      "text": " intro"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 27.56,
+      "end": 29.56,
+      "text": " so guys I am here in my computer screen"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 29.56,
+      "end": 33.06,
+      "text": " and here I am going to create video no.79"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 33.06,
+      "end": 35.06,
+      "text": " folder named video79"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 35.06,
+      "end": 38.06,
+      "text": " and today I am going to tell you about error handling in JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 38.06,
+      "end": 40.06,
+      "text": " error handling is very important because"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 40.06,
+      "end": 46.06,
+      "text": " because of error handling, we can handle the errors in JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 46.06,
+      "end": 48.06,
+      "text": " so I am going to add a boilerplate template"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 48.06,
+      "end": 55.06,
+      "text": " and write a script named script.js"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 55.06,
+      "end": 57.06,
+      "text": " and we will work in this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 57.06,
+      "end": 61.56,
+      "text": " so let's write script.js and handle the errors"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 61.56,
+      "end": 64.06,
+      "text": " let's say I tell the user"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 64.06,
+      "end": 68.56,
+      "text": " let a is equal to prompt, enter a number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 68.56,
+      "end": 70.56,
+      "text": " let's say I write enter a number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 70.56,
+      "end": 74.56,
+      "text": " and I write let b is equal to prompt"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 75.06,
+      "end": 79.06,
+      "text": " and here I write enter second number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 79.06,
+      "end": 82.06,
+      "text": " let me make it enter first number, enter second number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 82.06,
+      "end": 90.06,
+      "text": " and here I simply write console.log or we can also write alert"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 90.06,
+      "end": 92.06,
+      "text": " the sum is"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 92.06,
+      "end": 94.06,
+      "text": " so I will capitalize t here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 94.06,
+      "end": 96.06,
+      "text": " so I will say the sum is"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 96.06,
+      "end": 99.06,
+      "text": " and I will add a plus b here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 99.06,
+      "end": 100.06,
+      "text": " or I will do sum"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 100.06,
+      "end": 102.06,
+      "text": " let sum is equal to a plus b"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 102.56,
+      "end": 105.56,
+      "text": " let sum is equal to a plus b"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 105.56,
+      "end": 108.56,
+      "text": " and I wrote console.log sum is"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 108.56,
+      "end": 110.56,
+      "text": " whatever sum of these two numbers should come"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 110.56,
+      "end": 112.56,
+      "text": " now this code is correct or wrong"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 112.56,
+      "end": 114.56,
+      "text": " many of you might know it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 114.56,
+      "end": 116.56,
+      "text": " but let me tell you that this code is wrong"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 116.56,
+      "end": 118.56,
+      "text": " why you will know in a second"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 118.56,
+      "end": 120.56,
+      "text": " let me tell you why I am saying this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 120.56,
+      "end": 122.56,
+      "text": " if I preview this code here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 122.56,
+      "end": 124.56,
+      "text": " so you can enter first number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 124.56,
+      "end": 126.56,
+      "text": " let's say I did 12"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 126.56,
+      "end": 128.56,
+      "text": " enter second number, let's say I did 67"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 128.56,
+      "end": 130.56,
+      "text": " 67 plus 12 is 79"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 130.56,
+      "end": 133.06,
+      "text": " but see what it wrote on console"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 133.06,
+      "end": 135.06,
+      "text": " it wrote 1267"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 135.06,
+      "end": 138.06,
+      "text": " which means it appended this number at the end"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 138.06,
+      "end": 140.06,
+      "text": " why it did this?"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 140.06,
+      "end": 142.06,
+      "text": " if I write 4 and I write 7"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 142.06,
+      "end": 144.06,
+      "text": " it is writing 47"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 144.06,
+      "end": 146.06,
+      "text": " but it should have written 11"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 146.06,
+      "end": 148.06,
+      "text": " it is not saying 11"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 148.06,
+      "end": 149.06,
+      "text": " it is saying wrong"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 149.06,
+      "end": 150.06,
+      "text": " why it is saying wrong?"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 150.06,
+      "end": 151.06,
+      "text": " because"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 151.06,
+      "end": 152.06,
+      "text": " is this error?"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 152.06,
+      "end": 153.06,
+      "text": " no this is not error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 153.06,
+      "end": 154.06,
+      "text": " because"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 154.06,
+      "end": 156.06,
+      "text": " fundamentally when you use"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 156.06,
+      "end": 159.06,
+      "text": " when you use a plus b"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 159.56,
+      "end": 161.56,
+      "text": " it appends"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 161.56,
+      "end": 162.56,
+      "text": " plus operation"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 162.56,
+      "end": 164.56,
+      "text": " if you do it in two strings"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 164.56,
+      "end": 165.56,
+      "text": " it will append"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 165.56,
+      "end": 167.56,
+      "text": " it will add this string to this string"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 167.56,
+      "end": 169.56,
+      "text": " so what we have to do"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 169.56,
+      "end": 171.56,
+      "text": " we have to convert these two in integer"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 171.56,
+      "end": 173.56,
+      "text": " so what I will write here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 173.56,
+      "end": 174.56,
+      "text": " I will write here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 174.56,
+      "end": 175.56,
+      "text": " parsent"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 175.56,
+      "end": 177.56,
+      "text": " parsent is a function in JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 177.56,
+      "end": 179.56,
+      "text": " which parses a string in integer"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 179.56,
+      "end": 181.56,
+      "text": " and same thing I will do with b"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 181.56,
+      "end": 183.56,
+      "text": " and now you guys see"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 183.56,
+      "end": 185.56,
+      "text": " when I do first number 5"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 185.56,
+      "end": 186.56,
+      "text": " and second number 3"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 186.56,
+      "end": 188.56,
+      "text": " so 5 and 3 are there"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 188.56,
+      "end": 189.56,
+      "text": " pa is not defined"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 189.56,
+      "end": 190.56,
+      "text": " let me see what is wrong"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 190.56,
+      "end": 192.56,
+      "text": " pa is not defined"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 192.56,
+      "end": 194.56,
+      "text": " where did I write pa?"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 194.56,
+      "end": 196.56,
+      "text": " pa is not defined"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 196.56,
+      "end": 198.56,
+      "text": " where did I write this?"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 198.56,
+      "end": 200.56,
+      "text": " oh I wrote pa plus b by mistake"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 200.56,
+      "end": 204.56,
+      "text": " let c is equal to a plus b"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 204.56,
+      "end": 206.56,
+      "text": " sum is equal to"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 206.56,
+      "end": 208.56,
+      "text": " parsent a"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 208.56,
+      "end": 210.56,
+      "text": " parsent b"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 210.56,
+      "end": 212.56,
+      "text": " let me see what is wrong"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 212.56,
+      "end": 214.56,
+      "text": " let me reload this again"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 214.56,
+      "end": 216.56,
+      "text": " and see what is happening"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 216.56,
+      "end": 218.56,
+      "text": " I wrote 3 and 5"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 218.56,
+      "end": 220.56,
+      "text": " 3 and 5"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 220.56,
+      "end": 222.56,
+      "text": " so sum is 8"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 222.56,
+      "end": 224.56,
+      "text": " let me reload this again"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 224.56,
+      "end": 226.56,
+      "text": " I wrote 1 and 5"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 226.56,
+      "end": 228.56,
+      "text": " and here you can see 6"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 228.56,
+      "end": 230.56,
+      "text": " I hope you can see the console"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 230.56,
+      "end": 232.56,
+      "text": " sum is 6"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 232.56,
+      "end": 234.56,
+      "text": " so basically"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 234.56,
+      "end": 236.56,
+      "text": " if you use prompt"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 236.56,
+      "end": 238.56,
+      "text": " it will give you a string"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 238.56,
+      "end": 240.56,
+      "text": " and you don't want it to give you"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 240.56,
+      "end": 242.56,
+      "text": " string when you are dealing with numbers"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 242.56,
+      "end": 244.56,
+      "text": " so you used parsent"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 244.56,
+      "end": 246.56,
+      "text": " sometimes"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 246.56,
+      "end": 248.56,
+      "text": " your user will give you"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 248.56,
+      "end": 250.56,
+      "text": " an input that you didn't expect"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 250.56,
+      "end": 252.56,
+      "text": " but he is a user"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 252.56,
+      "end": 254.56,
+      "text": " he will play around with your application"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 254.56,
+      "end": 256.56,
+      "text": " so if I write"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 256.56,
+      "end": 258.56,
+      "text": " enter first number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 258.56,
+      "end": 260.56,
+      "text": " I write harry"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 260.56,
+      "end": 262.56,
+      "text": " enter second number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 262.56,
+      "end": 264.56,
+      "text": " let me write rohan"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 264.56,
+      "end": 266.56,
+      "text": " the sum is nan"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 266.56,
+      "end": 268.56,
+      "text": " why is the sum is nan?"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 268.56,
+      "end": 270.56,
+      "text": " the sum is nan because"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 270.56,
+      "end": 272.56,
+      "text": " when you passent"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 272.56,
+      "end": 274.56,
+      "text": " it will not give you a string"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 274.56,
+      "end": 276.56,
+      "text": " it will give you a nan"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 276.56,
+      "end": 278.56,
+      "text": " not a number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 278.56,
+      "end": 280.56,
+      "text": " and"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 280.56,
+      "end": 282.56,
+      "text": " if you do something like"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 282.56,
+      "end": 284.56,
+      "text": " add something"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 284.56,
+      "end": 286.56,
+      "text": " or subtract something"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 286.56,
+      "end": 288.56,
+      "text": " you won't be able to do that"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 288.56,
+      "end": 290.56,
+      "text": " because simply"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 290.56,
+      "end": 292.56,
+      "text": " this number is not a number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 292.56,
+      "end": 294.56,
+      "text": " it is a string"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 294.56,
+      "end": 296.56,
+      "text": " so how can you passent a string?"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 296.56,
+      "end": 298.56,
+      "text": " I don't want this behavior"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 298.56,
+      "end": 300.56,
+      "text": " to be acceptable"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 300.56,
+      "end": 302.56,
+      "text": " because it will introduce"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 302.56,
+      "end": 304.56,
+      "text": " bugs in my code"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 304.56,
+      "end": 306.56,
+      "text": " I am not getting error message"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 306.56,
+      "end": 308.56,
+      "text": " and JavaScript does it intentionally"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 308.56,
+      "end": 310.56,
+      "text": " that you don't get error message"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 310.56,
+      "end": 312.56,
+      "text": " it is a forgiving nature of JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 312.56,
+      "end": 314.56,
+      "text": " but you don't want JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 314.56,
+      "end": 316.56,
+      "text": " to be forgiving"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 316.56,
+      "end": 318.56,
+      "text": " because you want to tell me if there is an error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 318.56,
+      "end": 320.56,
+      "text": " then I will fix it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 320.56,
+      "end": 322.56,
+      "text": " so to close the forgiving nature"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 322.56,
+      "end": 324.56,
+      "text": " you can throw an error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 324.56,
+      "end": 326.56,
+      "text": " so I will check here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 326.56,
+      "end": 328.56,
+      "text": " if a is equal to nan"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 328.56,
+      "end": 330.56,
+      "text": " so we check nan with this nan function"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 330.56,
+      "end": 332.56,
+      "text": " in JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 332.56,
+      "end": 334.56,
+      "text": " we do something like this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 334.56,
+      "end": 336.56,
+      "text": " and I will say or"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 336.56,
+      "end": 338.56,
+      "text": " and we will use it for or"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 338.56,
+      "end": 340.56,
+      "text": " and we will say"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 340.56,
+      "end": 342.56,
+      "text": " if it is bnan"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 342.56,
+      "end": 344.56,
+      "text": " we will throw an error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 344.56,
+      "end": 346.56,
+      "text": " and what error we will throw"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 346.56,
+      "end": 348.56,
+      "text": " if we want to throw syntax error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 348.56,
+      "end": 350.56,
+      "text": " we will throw syntax error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 350.56,
+      "end": 352.56,
+      "text": " sorry this is not allowed"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 352.56,
+      "end": 354.56,
+      "text": " so we can throw many errors like this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 354.56,
+      "end": 356.56,
+      "text": " in JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 356.56,
+      "end": 358.56,
+      "text": " if you want to list errors"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 358.56,
+      "end": 360.56,
+      "text": " in JS MDN"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 360.56,
+      "end": 362.56,
+      "text": " so you can go to MDN error reference"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 362.56,
+      "end": 364.56,
+      "text": " and you will see many errors"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 364.56,
+      "end": 366.56,
+      "text": " of JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 366.56,
+      "end": 368.56,
+      "text": " which are different"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 368.56,
+      "end": 370.56,
+      "text": " like you can"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 370.56,
+      "end": 372.56,
+      "text": " throw type error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 372.56,
+      "end": 374.56,
+      "text": " or syntax error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 374.56,
+      "end": 376.56,
+      "text": " or internal error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 376.56,
+      "end": 378.56,
+      "text": " you can throw any error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 378.56,
+      "end": 380.56,
+      "text": " or you can throw a generic error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 380.56,
+      "end": 382.56,
+      "text": " with just error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 382.56,
+      "end": 384.56,
+      "text": " so if I write a string"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 384.56,
+      "end": 386.56,
+      "text": " and I reload it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 386.56,
+      "end": 388.56,
+      "text": " any string"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 388.56,
+      "end": 390.56,
+      "text": " so here it is writing"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 390.56,
+      "end": 392.56,
+      "text": " sorry this is not allowed"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 392.56,
+      "end": 394.56,
+      "text": " so you can throw any error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 394.56,
+      "end": 396.56,
+      "text": " in JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 396.56,
+      "end": 398.56,
+      "text": " you made this error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 398.56,
+      "end": 400.56,
+      "text": " you wanted to tell user"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 400.56,
+      "end": 402.56,
+      "text": " that you are doing wrong"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 402.56,
+      "end": 404.56,
+      "text": " you are not doing right"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 404.56,
+      "end": 406.56,
+      "text": " fix this before moving forward"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 406.56,
+      "end": 408.56,
+      "text": " otherwise he will not know"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 408.56,
+      "end": 410.56,
+      "text": " where he is doing wrong"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 410.56,
+      "end": 412.56,
+      "text": " so errors are good"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 412.56,
+      "end": 414.56,
+      "text": " sometimes errors are good"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 414.56,
+      "end": 416.56,
+      "text": " so you can know what is it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 416.56,
+      "end": 418.56,
+      "text": " so here we can throw syntax error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 418.56,
+      "end": 420.56,
+      "text": " suppose I write"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 420.56,
+      "end": 422.56,
+      "text": " sum is equal to sum into x"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 422.56,
+      "end": 424.56,
+      "text": " what is x? I have never defined x"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 424.56,
+      "end": 426.56,
+      "text": " suppose I am writing something like this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 426.56,
+      "end": 428.56,
+      "text": " and what I will do"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 428.56,
+      "end": 430.56,
+      "text": " I will reload it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 430.56,
+      "end": 432.56,
+      "text": " I wrote 4, then 7"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 432.56,
+      "end": 434.56,
+      "text": " so here x is not defined reference error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 434.56,
+      "end": 436.56,
+      "text": " now I want"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 436.56,
+      "end": 438.56,
+      "text": " if any error like this comes"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 438.56,
+      "end": 440.56,
+      "text": " I can handle it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 440.56,
+      "end": 442.56,
+      "text": " so I can take some actions"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 442.56,
+      "end": 444.56,
+      "text": " based on error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 444.56,
+      "end": 446.56,
+      "text": " thrown by a JavaScript library"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 446.56,
+      "end": 448.56,
+      "text": " or any JavaScript error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 448.56,
+      "end": 450.56,
+      "text": " so if I want"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 450.56,
+      "end": 452.56,
+      "text": " any kind of error is giving me JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 452.56,
+      "end": 454.56,
+      "text": " means I am getting it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 454.56,
+      "end": 456.56,
+      "text": " there are two types of errors"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 456.56,
+      "end": 458.56,
+      "text": " you will encounter"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 458.56,
+      "end": 460.56,
+      "text": " you will say you are doing wrong"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 460.56,
+      "end": 462.56,
+      "text": " take this error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 462.56,
+      "end": 464.56,
+      "text": " so you will throw"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 464.56,
+      "end": 466.56,
+      "text": " so you will make custom errors"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 466.56,
+      "end": 468.56,
+      "text": " so you will handle the errors"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 468.56,
+      "end": 470.56,
+      "text": " so if by mistake"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 470.56,
+      "end": 472.56,
+      "text": " something like"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 472.56,
+      "end": 474.56,
+      "text": " network error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 474.56,
+      "end": 476.56,
+      "text": " and the data came from there"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 476.56,
+      "end": 478.56,
+      "text": " and it threw you an error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 478.56,
+      "end": 480.56,
+      "text": " so you can handle that error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 480.56,
+      "end": 482.56,
+      "text": " maybe you want to"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 482.56,
+      "end": 484.56,
+      "text": " retry"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 484.56,
+      "end": 486.56,
+      "text": " so what you can do"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 486.56,
+      "end": 488.56,
+      "text": " console.log"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 488.56,
+      "end": 490.56,
+      "text": " this sum is sum into x"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 490.56,
+      "end": 492.56,
+      "text": " now you want me to handle it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 492.56,
+      "end": 494.56,
+      "text": " how will it handle?"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 494.56,
+      "end": 496.56,
+      "text": " you can handle"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 496.56,
+      "end": 498.56,
+      "text": " you can handle the error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 498.56,
+      "end": 500.56,
+      "text": " by using try catch"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 500.56,
+      "end": 502.56,
+      "text": " so you will get try catch snippet"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 502.56,
+      "end": 504.56,
+      "text": " in JavaScript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 504.56,
+      "end": 506.56,
+      "text": " try catch"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 506.56,
+      "end": 508.56,
+      "text": " so you will say try it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 508.56,
+      "end": 510.56,
+      "text": " try to run this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 510.56,
+      "end": 512.56,
+      "text": " and try to run it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 512.56,
+      "end": 514.56,
+      "text": " if it runs"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 514.56,
+      "end": 516.56,
+      "text": " then it's ok"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 516.56,
+      "end": 518.56,
+      "text": " so here what you can do"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 518.56,
+      "end": 520.56,
+      "text": " console.log error came"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 520.56,
+      "end": 522.56,
+      "text": " so what we did"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 522.56,
+      "end": 524.56,
+      "text": " we handled the error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 524.56,
+      "end": 526.56,
+      "text": " we didn't let the error get through"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 526.56,
+      "end": 528.56,
+      "text": " we caught it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 528.56,
+      "end": 530.56,
+      "text": " now we won't get error from red color"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 530.56,
+      "end": 532.56,
+      "text": " now we will get this code"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 532.56,
+      "end": 534.56,
+      "text": " executed"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 534.56,
+      "end": 536.56,
+      "text": " I have written console.log in it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 536.56,
+      "end": 538.56,
+      "text": " so it will come like normal console.log"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 538.56,
+      "end": 540.56,
+      "text": " so you see here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 540.56,
+      "end": 542.56,
+      "text": " as I put something here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 542.56,
+      "end": 544.56,
+      "text": " sorry this is not allowed"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 544.56,
+      "end": 546.56,
+      "text": " but if I put numbers"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 546.56,
+      "end": 548.56,
+      "text": " 1 and 4"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 548.56,
+      "end": 550.56,
+      "text": " then error came"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 550.56,
+      "end": 552.56,
+      "text": " why this happened?"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 552.56,
+      "end": 554.56,
+      "text": " whenever we throw an error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 554.56,
+      "end": 556.56,
+      "text": " script stops there"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 556.56,
+      "end": 558.56,
+      "text": " script says error came"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 558.56,
+      "end": 560.56,
+      "text": " stop, it's not working"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 560.56,
+      "end": 562.56,
+      "text": " if you threw an error in script"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 562.56,
+      "end": 564.56,
+      "text": " but in this case"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 564.56,
+      "end": 566.56,
+      "text": " what is happening is"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 566.56,
+      "end": 568.56,
+      "text": " because I gave valid numbers"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 568.56,
+      "end": 570.56,
+      "text": " it's not going inside if"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 570.56,
+      "end": 572.56,
+      "text": " so it's calculating sum"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 572.56,
+      "end": 574.56,
+      "text": " finally we are trying a code"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 574.56,
+      "end": 576.56,
+      "text": " which is throwing error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 576.56,
+      "end": 578.56,
+      "text": " and we are catching it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 578.56,
+      "end": 580.56,
+      "text": " so it's going in catch code"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 580.56,
+      "end": 582.56,
+      "text": " I have explained this thing clearly"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 582.56,
+      "end": 584.56,
+      "text": " in notes"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 584.56,
+      "end": 586.56,
+      "text": " so"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 586.56,
+      "end": 588.56,
+      "text": " if I show you"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 588.56,
+      "end": 590.56,
+      "text": " try catch syntax"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 590.56,
+      "end": 592.56,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 592.56,
+      "end": 594.56,
+      "text": " if I want to tell you"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 594.56,
+      "end": 596.56,
+      "text": " an important thing"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 596.56,
+      "end": 598.56,
+      "text": " which I have written in notes"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 598.56,
+      "end": 600.56,
+      "text": " so I have told you about"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 600.56,
+      "end": 602.56,
+      "text": " two main blocks of try catch"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 602.56,
+      "end": 604.56,
+      "text": " try to catch the code"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 604.56,
+      "end": 606.56,
+      "text": " then I have told you"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 606.56,
+      "end": 608.56,
+      "text": " if there is no error then catch is ignored"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 608.56,
+      "end": 610.56,
+      "text": " try catch works synchronously"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 610.56,
+      "end": 612.56,
+      "text": " if you have an async function"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 612.56,
+      "end": 614.56,
+      "text": " like set timeout"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 614.56,
+      "end": 616.56,
+      "text": " then script will die"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 616.56,
+      "end": 618.56,
+      "text": " and catch won't work"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 618.56,
+      "end": 620.56,
+      "text": " so you have to see this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 620.56,
+      "end": 622.56,
+      "text": " and here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 622.56,
+      "end": 624.56,
+      "text": " I have told you about error object"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 624.56,
+      "end": 626.56,
+      "text": " which you can see"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 626.56,
+      "end": 628.56,
+      "text": " here in this object"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 628.56,
+      "end": 630.56,
+      "text": " you can get error name, error message"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 630.56,
+      "end": 632.56,
+      "text": " and error stack"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 632.56,
+      "end": 634.56,
+      "text": " so you have to try this thing"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 634.56,
+      "end": 636.56,
+      "text": " now the final thing"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 636.56,
+      "end": 638.56,
+      "text": " which I will tell you is"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 638.56,
+      "end": 640.56,
+      "text": " finally clause"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 640.56,
+      "end": 642.56,
+      "text": " I have told you to throw custom error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 642.56,
+      "end": 644.56,
+      "text": " you can throw new error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 644.56,
+      "end": 646.56,
+      "text": " and you can"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 646.56,
+      "end": 648.56,
+      "text": " throw syntax error"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 648.56,
+      "end": 650.56,
+      "text": " and a new syntax error will be thrown"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 650.56,
+      "end": 652.56,
+      "text": " so here I will tell you about"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 652.56,
+      "end": 654.56,
+      "text": " finally clause"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 654.56,
+      "end": 656.56,
+      "text": " in finally clause"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 656.56,
+      "end": 658.56,
+      "text": " you use try catch construct"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 658.56,
+      "end": 660.56,
+      "text": " and you want to do this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 660.56,
+      "end": 662.56,
+      "text": " whenever you want to clean up"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 662.56,
+      "end": 664.56,
+      "text": " so I have written try"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 664.56,
+      "end": 666.56,
+      "text": " catch here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 666.56,
+      "end": 668.56,
+      "text": " now finally"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 668.56,
+      "end": 670.56,
+      "text": " what will it do"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 670.56,
+      "end": 672.56,
+      "text": " it will close your files"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 672.56,
+      "end": 674.56,
+      "text": " if you want"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 674.56,
+      "end": 676.56,
+      "text": " files are"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 676.56,
+      "end": 678.56,
+      "text": " being closed"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 678.56,
+      "end": 680.56,
+      "text": " and db connection"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 680.56,
+      "end": 682.56,
+      "text": " is being"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 682.56,
+      "end": 684.56,
+      "text": " closed"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 684.56,
+      "end": 686.56,
+      "text": " now I will explain this to you"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 686.56,
+      "end": 688.56,
+      "text": " and this is something you won't get everywhere"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 688.56,
+      "end": 690.56,
+      "text": " so try to understand"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 690.56,
+      "end": 692.56,
+      "text": " I am telling you this from my experience"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 692.56,
+      "end": 694.56,
+      "text": " I don't explain it properly"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 694.56,
+      "end": 696.56,
+      "text": " so whenever"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 696.56,
+      "end": 698.56,
+      "text": " we have try catch"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 698.56,
+      "end": 700.56,
+      "text": " you will say ok you told me"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 700.56,
+      "end": 702.56,
+      "text": " try code inside try will be tried"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 702.56,
+      "end": 704.56,
+      "text": " then catch code will be used"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 704.56,
+      "end": 706.56,
+      "text": " if error comes"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 706.56,
+      "end": 708.56,
+      "text": " and finally"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 708.56,
+      "end": 710.56,
+      "text": " why are we writing"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 710.56,
+      "end": 712.56,
+      "text": " finally people tell us"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 712.56,
+      "end": 714.56,
+      "text": " try and catch will be used"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 714.56,
+      "end": 716.56,
+      "text": " finally it will work"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 716.56,
+      "end": 718.56,
+      "text": " so why I should not do this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 718.56,
+      "end": 720.56,
+      "text": " why I should not do this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 720.56,
+      "end": 722.56,
+      "text": " so this is the main use of writing"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 722.56,
+      "end": 724.56,
+      "text": " I will tell you what is the main use"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 724.56,
+      "end": 726.56,
+      "text": " if this is the same"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 726.56,
+      "end": 728.56,
+      "text": " try and catch will work"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 728.56,
+      "end": 730.56,
+      "text": " then finally it will not work"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 730.56,
+      "end": 732.56,
+      "text": " this is the main use of functions"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 732.56,
+      "end": 734.56,
+      "text": " now suppose I run this code"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 734.56,
+      "end": 736.56,
+      "text": " I wrote first number is 3"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 736.56,
+      "end": 738.56,
+      "text": " second number is 5"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 738.56,
+      "end": 740.56,
+      "text": " error came"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 740.56,
+      "end": 742.56,
+      "text": " and here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 742.56,
+      "end": 744.56,
+      "text": " error came"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 744.56,
+      "end": 746.56,
+      "text": " I will reload it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 746.56,
+      "end": 748.56,
+      "text": " actually it didn't refresh"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 748.56,
+      "end": 750.56,
+      "text": " so error came"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 750.56,
+      "end": 752.56,
+      "text": " files are being closed and db connection is being closed"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 752.56,
+      "end": 754.56,
+      "text": " suppose error doesn't come"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 754.56,
+      "end": 756.56,
+      "text": " I will define this x"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 756.56,
+      "end": 758.56,
+      "text": " let x is equal to 5"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 758.56,
+      "end": 760.56,
+      "text": " or let it be 1"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 760.56,
+      "end": 762.56,
+      "text": " so this error will not come"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 762.56,
+      "end": 764.56,
+      "text": " then will it work"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 764.56,
+      "end": 766.56,
+      "text": " I will refresh it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 766.56,
+      "end": 768.56,
+      "text": " one minute I will refresh it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 768.56,
+      "end": 770.56,
+      "text": " I wrote 1"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 770.56,
+      "end": 772.56,
+      "text": " I wrote 5"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 772.56,
+      "end": 774.56,
+      "text": " sum is 6 files are being closed and db connection is being closed"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 774.56,
+      "end": 776.56,
+      "text": " so finally writing or not is equal"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 776.56,
+      "end": 778.56,
+      "text": " so can't I remove it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 778.56,
+      "end": 780.56,
+      "text": " I should not do this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 780.56,
+      "end": 782.56,
+      "text": " yes it will work"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 782.56,
+      "end": 784.56,
+      "text": " but there is a catch"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 784.56,
+      "end": 786.56,
+      "text": " and this is asked in interview"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 786.56,
+      "end": 788.56,
+      "text": " suppose I wrote 4 in second number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 788.56,
+      "end": 790.56,
+      "text": " 10 is done"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 790.56,
+      "end": 792.56,
+      "text": " so what is the use of writing"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 792.56,
+      "end": 794.56,
+      "text": " the main use of writing is functions"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 794.56,
+      "end": 796.56,
+      "text": " suppose I wrap it in a function"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 796.56,
+      "end": 798.56,
+      "text": " suppose I wrap it in a function of main name"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 798.56,
+      "end": 800.56,
+      "text": " so when I wrap it in a function of main name"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 800.56,
+      "end": 802.56,
+      "text": " and I run the main function"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 802.56,
+      "end": 804.56,
+      "text": " so it may be"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 804.56,
+      "end": 806.56,
+      "text": " that I"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 806.56,
+      "end": 808.56,
+      "text": " let a is equal to main"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 808.56,
+      "end": 810.56,
+      "text": " suppose I do something like this"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 810.56,
+      "end": 812.56,
+      "text": " and this main function"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 812.56,
+      "end": 814.56,
+      "text": " or let b is equal to main"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 814.56,
+      "end": 816.56,
+      "text": " I already defined a or c"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 816.56,
+      "end": 818.56,
+      "text": " so here you see"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 818.56,
+      "end": 820.56,
+      "text": " if I am returning it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 820.56,
+      "end": 822.56,
+      "text": " return true"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 822.56,
+      "end": 824.56,
+      "text": " and suppose I am doing return false"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 824.56,
+      "end": 826.56,
+      "text": " so whenever"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 826.56,
+      "end": 828.56,
+      "text": " we return a function then the code after that doesn't work"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 828.56,
+      "end": 830.56,
+      "text": " so now you see"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 830.56,
+      "end": 832.56,
+      "text": " when I am doing return true"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 832.56,
+      "end": 834.56,
+      "text": " you see I refresh it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 834.56,
+      "end": 836.56,
+      "text": " I am doing return true"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 836.56,
+      "end": 838.56,
+      "text": " so I wrote 1"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 838.56,
+      "end": 840.56,
+      "text": " and here I wrote something else"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 840.56,
+      "end": 842.56,
+      "text": " files are being closed"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 842.56,
+      "end": 844.56,
+      "text": " now if I remove it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 844.56,
+      "end": 846.56,
+      "text": " then you see"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 846.56,
+      "end": 848.56,
+      "text": " so I wrote first and second number"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 848.56,
+      "end": 850.56,
+      "text": " so it didn't come here"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 850.56,
+      "end": 852.56,
+      "text": " so whenever there is return statement in a function"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 852.56,
+      "end": 854.56,
+      "text": " and after that you want"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 854.56,
+      "end": 856.56,
+      "text": " try or catch the code after return"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 856.56,
+      "end": 858.56,
+      "text": " so after return the code doesn't work"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 858.56,
+      "end": 860.56,
+      "text": " but finally your return code works"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 860.56,
+      "end": 862.56,
+      "text": " so that's why it is used mainly"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 862.56,
+      "end": 864.56,
+      "text": " otherwise if you want"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 864.56,
+      "end": 866.56,
+      "text": " try or catch"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 866.56,
+      "end": 868.56,
+      "text": " to work finally then don't write finally"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 868.56,
+      "end": 870.56,
+      "text": " write down the simple line"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 870.56,
+      "end": 872.56,
+      "text": " but sometimes we are in a function"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 872.56,
+      "end": 874.56,
+      "text": " and there we have to return"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 874.56,
+      "end": 876.56,
+      "text": " inside try or catch"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 876.56,
+      "end": 878.56,
+      "text": " and after return function doesn't work"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 878.56,
+      "end": 880.56,
+      "text": " so return means go back"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 880.56,
+      "end": 882.56,
+      "text": " so even after going back"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 882.56,
+      "end": 884.56,
+      "text": " this code works"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 884.56,
+      "end": 886.56,
+      "text": " so we use finally"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 886.56,
+      "end": 888.56,
+      "text": " this question is asked in javascript"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 888.56,
+      "end": 890.56,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 890.56,
+      "end": 892.56,
+      "text": " how strong your javascript is"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 892.56,
+      "end": 894.56,
+      "text": " by interviewers"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 894.56,
+      "end": 896.56,
+      "text": " and if any interviewer"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 896.56,
+      "end": 898.56,
+      "text": " asks you then you can tell them"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 898.56,
+      "end": 900.56,
+      "text": " so this was try catch"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 900.56,
+      "end": 902.56,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 902.56,
+      "end": 904.56,
+      "text": " there are some practice set in notes"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 904.56,
+      "end": 906.56,
+      "text": " solve them, solve questions"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 906.56,
+      "end": 908.56,
+      "text": " and the solution"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 908.56,
+      "end": 910.56,
+      "text": " of this question is very simple"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 910.56,
+      "end": 912.56,
+      "text": " but still nothing happens"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 912.56,
+      "end": 914.56,
+      "text": " so you tell me"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 914.56,
+      "end": 916.56,
+      "text": " so I hope you are enjoying doing this course"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 916.56,
+      "end": 918.56,
+      "text": " if you haven't yet then do access it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 918.56,
+      "end": 920.56,
+      "text": " and along with that I will update the code"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 920.56,
+      "end": 922.56,
+      "text": " of getup"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 922.56,
+      "end": 924.56,
+      "text": " there will be a lot of fun projects"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 924.56,
+      "end": 926.56,
+      "text": " so enjoy this course"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 926.56,
+      "end": 928.56,
+      "text": " I saw many people started enjoying it"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 928.56,
+      "end": 930.56,
+      "text": " there will be a lot of good projects"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 930.56,
+      "end": 932.56,
+      "text": " everything will be implemented"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 932.56,
+      "end": 934.56,
+      "text": " I hope you are enjoying this course"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 934.56,
+      "end": 936.56,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 936.56,
+      "end": 938.56,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "79",
+      "title": "JavaScript try catch & Error Handling \uff5c Sigma Web Development Course",
+      "start": 946.56,
+      "end": 948.56,
+      "text": " Thank you"
+    }
+  ],
+  "text": " we have seen many concepts of JavaScript, in this video I will talk about error handling JavaScript has a mechanism, from which you can handle the error and continue the execution of your program like this video and write sigma batch in the comment section let's go to the computer screen let's roll the intro intro so guys I am here in my computer screen and here I am going to create video no.79 folder named video79 and today I am going to tell you about error handling in JavaScript error handling is very important because because of error handling, we can handle the errors in JavaScript so I am going to add a boilerplate template and write a script named script.js and we will work in this so let's write script.js and handle the errors let's say I tell the user let a is equal to prompt, enter a number let's say I write enter a number and I write let b is equal to prompt and here I write enter second number let me make it enter first number, enter second number and here I simply write console.log or we can also write alert the sum is so I will capitalize t here so I will say the sum is and I will add a plus b here or I will do sum let sum is equal to a plus b let sum is equal to a plus b and I wrote console.log sum is whatever sum of these two numbers should come now this code is correct or wrong many of you might know it but let me tell you that this code is wrong why you will know in a second let me tell you why I am saying this if I preview this code here so you can enter first number let's say I did 12 enter second number, let's say I did 67 67 plus 12 is 79 but see what it wrote on console it wrote 1267 which means it appended this number at the end why it did this? if I write 4 and I write 7 it is writing 47 but it should have written 11 it is not saying 11 it is saying wrong why it is saying wrong? because is this error? no this is not error because fundamentally when you use when you use a plus b it appends plus operation if you do it in two strings it will append it will add this string to this string so what we have to do we have to convert these two in integer so what I will write here I will write here parsent parsent is a function in JavaScript which parses a string in integer and same thing I will do with b and now you guys see when I do first number 5 and second number 3 so 5 and 3 are there pa is not defined let me see what is wrong pa is not defined where did I write pa? pa is not defined where did I write this? oh I wrote pa plus b by mistake let c is equal to a plus b sum is equal to parsent a parsent b let me see what is wrong let me reload this again and see what is happening I wrote 3 and 5 3 and 5 so sum is 8 let me reload this again I wrote 1 and 5 and here you can see 6 I hope you can see the console sum is 6 so basically if you use prompt it will give you a string and you don't want it to give you string when you are dealing with numbers so you used parsent sometimes your user will give you an input that you didn't expect but he is a user he will play around with your application so if I write enter first number I write harry enter second number let me write rohan the sum is nan why is the sum is nan? the sum is nan because when you passent it will not give you a string it will give you a nan not a number and if you do something like add something or subtract something you won't be able to do that because simply this number is not a number it is a string so how can you passent a string? I don't want this behavior to be acceptable because it will introduce bugs in my code I am not getting error message and JavaScript does it intentionally that you don't get error message it is a forgiving nature of JavaScript but you don't want JavaScript to be forgiving because you want to tell me if there is an error then I will fix it so to close the forgiving nature you can throw an error so I will check here if a is equal to nan so we check nan with this nan function in JavaScript we do something like this and I will say or and we will use it for or and we will say if it is bnan we will throw an error and what error we will throw if we want to throw syntax error we will throw syntax error sorry this is not allowed so we can throw many errors like this in JavaScript if you want to list errors in JS MDN so you can go to MDN error reference and you will see many errors of JavaScript which are different like you can throw type error or syntax error or internal error you can throw any error or you can throw a generic error with just error so if I write a string and I reload it any string so here it is writing sorry this is not allowed so you can throw any error in JavaScript you made this error you wanted to tell user that you are doing wrong you are not doing right fix this before moving forward otherwise he will not know where he is doing wrong so errors are good sometimes errors are good so you can know what is it so here we can throw syntax error suppose I write sum is equal to sum into x what is x? I have never defined x suppose I am writing something like this and what I will do I will reload it I wrote 4, then 7 so here x is not defined reference error now I want if any error like this comes I can handle it so I can take some actions based on error thrown by a JavaScript library or any JavaScript error so if I want any kind of error is giving me JavaScript means I am getting it there are two types of errors you will encounter you will say you are doing wrong take this error so you will throw so you will make custom errors so you will handle the errors so if by mistake something like network error and the data came from there and it threw you an error so you can handle that error maybe you want to retry so what you can do console.log this sum is sum into x now you want me to handle it how will it handle? you can handle you can handle the error by using try catch so you will get try catch snippet in JavaScript try catch so you will say try it try to run this and try to run it if it runs then it's ok so here what you can do console.log error came so what we did we handled the error we didn't let the error get through we caught it now we won't get error from red color now we will get this code executed I have written console.log in it so it will come like normal console.log so you see here as I put something here sorry this is not allowed but if I put numbers 1 and 4 then error came why this happened? whenever we throw an error script stops there script says error came stop, it's not working if you threw an error in script but in this case what is happening is because I gave valid numbers it's not going inside if so it's calculating sum finally we are trying a code which is throwing error and we are catching it so it's going in catch code I have explained this thing clearly in notes so if I show you try catch syntax so you can see if I want to tell you an important thing which I have written in notes so I have told you about two main blocks of try catch try to catch the code then I have told you if there is no error then catch is ignored try catch works synchronously if you have an async function like set timeout then script will die and catch won't work so you have to see this and here I have told you about error object which you can see here in this object you can get error name, error message and error stack so you have to try this thing now the final thing which I will tell you is finally clause I have told you to throw custom error you can throw new error and you can throw syntax error and a new syntax error will be thrown so here I will tell you about finally clause in finally clause you use try catch construct and you want to do this whenever you want to clean up so I have written try catch here now finally what will it do it will close your files if you want files are being closed and db connection is being closed now I will explain this to you and this is something you won't get everywhere so try to understand I am telling you this from my experience I don't explain it properly so whenever we have try catch you will say ok you told me try code inside try will be tried then catch code will be used if error comes and finally why are we writing finally people tell us try and catch will be used finally it will work so why I should not do this why I should not do this so this is the main use of writing I will tell you what is the main use if this is the same try and catch will work then finally it will not work this is the main use of functions now suppose I run this code I wrote first number is 3 second number is 5 error came and here error came I will reload it actually it didn't refresh so error came files are being closed and db connection is being closed suppose error doesn't come I will define this x let x is equal to 5 or let it be 1 so this error will not come then will it work I will refresh it one minute I will refresh it I wrote 1 I wrote 5 sum is 6 files are being closed and db connection is being closed so finally writing or not is equal so can't I remove it I should not do this yes it will work but there is a catch and this is asked in interview suppose I wrote 4 in second number 10 is done so what is the use of writing the main use of writing is functions suppose I wrap it in a function suppose I wrap it in a function of main name so when I wrap it in a function of main name and I run the main function so it may be that I let a is equal to main suppose I do something like this and this main function or let b is equal to main I already defined a or c so here you see if I am returning it return true and suppose I am doing return false so whenever we return a function then the code after that doesn't work so now you see when I am doing return true you see I refresh it I am doing return true so I wrote 1 and here I wrote something else files are being closed now if I remove it then you see so I wrote first and second number so it didn't come here so whenever there is return statement in a function and after that you want try or catch the code after return so after return the code doesn't work but finally your return code works so that's why it is used mainly otherwise if you want try or catch to work finally then don't write finally write down the simple line but sometimes we are in a function and there we have to return inside try or catch and after return function doesn't work so return means go back so even after going back this code works so we use finally this question is asked in javascript so you can see how strong your javascript is by interviewers and if any interviewer asks you then you can tell them so this was try catch I hope you understood there are some practice set in notes solve them, solve questions and the solution of this question is very simple but still nothing happens so you tell me so I hope you are enjoying doing this course if you haven't yet then do access it and along with that I will update the code of getup there will be a lot of fun projects so enjoy this course I saw many people started enjoying it there will be a lot of good projects everything will be implemented I hope you are enjoying this course thank you so much for watching this video and I will see you next time Thank you"
+}

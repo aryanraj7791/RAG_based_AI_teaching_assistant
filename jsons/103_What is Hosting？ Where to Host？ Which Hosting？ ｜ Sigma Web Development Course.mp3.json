@@ -1,0 +1,2518 @@
+{
+  "chunks": [
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 14.0,
+      "text": " In today's video, I will tell you how you can host your apps, what is hosting, what kind of hosting you need, how many types of hosting you need, and which hosting will be best for your next application or website."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 14.0,
+      "end": 22.0,
+      "text": " I will not tell you the name of any company here, I will explain the overall structure of the hosting, what is the story, what is the game of hosting."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 22.0,
+      "end": 28.0,
+      "text": " Please like this video and comment below, and also write sigma batch, because a lot of things are going to happen in this video."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 28.0,
+      "end": 32.0,
+      "text": " And you will get to learn a lot in this video. Let's go to the video screen."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 32.0,
+      "end": 34.0,
+      "text": " Let's go to the video screen."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 41.0,
+      "end": 49.0,
+      "text": " So guys, I am taking you to the old days, and I will tell you how you can host your apps."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 49.0,
+      "end": 59.0,
+      "text": " So here, I will take the pen and tell you the story, and I will tell you in an old school fashion."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 59.0,
+      "end": 67.0,
+      "text": " So this is you, and this is your laptop. You are coding on your laptop, and you are watching sigma web development express."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 67.0,
+      "end": 74.0,
+      "text": " Now you have made this app on your computer, and now you want to see your friends."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 74.0,
+      "end": 87.0,
+      "text": " So this is your friend Shivam, and this is your friend Rohan, and this is your friend Shubham."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 87.0,
+      "end": 95.0,
+      "text": " So this is Shubham, and this is your classmate, and her name is Keerti."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 103.0,
+      "text": " Now you have made a very dangerous app, and you are saying that you will show it to Keerti, and you will show it to Shubham and Rohan, but you will show it to Keerti."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 103.0,
+      "end": 113.0,
+      "text": " So how will you show it? Now you have two ways, either you host it, or you send it to Keerti, and you are not sending it to Keerti, nor is Keerti taking your laptop."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 113.0,
+      "end": 120.0,
+      "text": " So what should we do so that many people can see our app?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 131.0,
+      "text": " So what we do is we host it, and here comes an uncle, his name is Vikram, and he says that he will send the app to me."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 131.0,
+      "end": 140.0,
+      "text": " So what is hosting? I have a lot of computers, I have a whole infrastructure, I have a whole building, and I have computers in it."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 155.0,
+      "text": " Now what I will do is I will give you access to this, I will give you access to a small computer, and you can host all your files on it, your website, whatever you want to host, it will be up to you what you want to host."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 173.0,
+      "text": " So you will say that this is a very good thing, that uncle Vikram is giving us, and he is taking care of us, so you will say to uncle Vikram, look uncle Vikram, we will take it from you, you take this $5 note and give me this computer, which computer?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 173.0,
+      "end": 195.0,
+      "text": " So now you will connect to your laptop with this computer, so what is this? This is cloud, and this cloud can be any uncle Vikram, it doesn't have to be this uncle Vikram, it can be anyone."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 195.0,
+      "end": 204.0,
+      "text": " So I give it the name of the cloud, that someone else's computer, which is commercially available in any way, shape or form."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 225.0,
+      "text": " So in this case, what happened is uncle Vikram gave us the terminal, happily, he said that you take the terminal, and in this $5 computer, you take the terminal of one CPU, whatever you want to do in it, you can install anything in it, you can install Node.js, you can also take its IP address, so you will get its IP too."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 243.0,
+      "text": " So you will get IP address, IP looks like this, 88.77.22.11, then its username and password, you will take this, because you have paid, username is usually root, but it can be anything else, but root is made, what does root mean?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 262.0,
+      "text": " So this user can do anything in this computer, so you can understand root as an admin, and whatever password will be, say a complex password, and you can connect to this computer through this information, so what will you do?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 282.0,
+      "text": " So you will connect to this computer, and after connecting to this computer, you will host your Node.js app, whatever kind of app, even if it is your static HTML page, you will host it, so you can get the data to and fro from here to here, and from here to here."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 306.0,
+      "text": " So what you did is you deployed your Node.js app in this computer, and then you made Kirti WhatsApp, so Kirti got your WhatsApp message, Kirti asked who is this, and then she came, and she made an app, so what will you send to Kirti?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 316.0,
+      "text": " So you sent your IP address to Kirti, and she will be impressed, she will be like wow you made a cool app, you are very cool, so what will Shubham do?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 328.0,
+      "text": " Shubham will get angry, he will say I am left, I want to impress Kirti, Shubham will say I want to impress Rohan, he will also come in line, he will say I want to impress him, so what will happen now?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 354.0,
+      "text": " So Shubham will go to Vikram and ask him to give him a more powerful computer, now Kirti lives in Chicago, and Vikram lives in Gujarat, and you live in Delhi, and Shivam lives in Austria, and Shubham lives in India."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 354.0,
+      "end": 362.0,
+      "text": " So what will Shubham do? Shubham will ask Vikram do you have a data center in Chicago, do you have computers like this in Chicago?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 379.0,
+      "text": " Vikram will say yes I have one, I have a friend Ben, I will get you one from him, so Vikram's friend Ben has one, he has one in Chicago, I will make Ben one too, this is Ben, he is a boy, he has many computers,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 394.0,
+      "text": " so what did Shubham do? He rented a $5 PC, he said I will rent a $10 PC, so he rented a $10 PC and took an IP address, so what will Ben do?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 394.0,
+      "end": 412.0,
+      "text": " He will give Shubham an IP address in Chicago, so this is the IP address and you will get the username and password, so now Shubham will get the username and password and Shubham will deploy the app and Kirti will be able to access it very fast."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 412.0,
+      "end": 434.0,
+      "text": " Ok, because Ben is in Chicago, Shubham rented a computer from India, so you can choose regions, here I want to tell you that you can choose regions, you can tell where you want your computer, if you want your computer to be in Chicago, if the data center is available to the hosting people, you will get it in Chicago."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 434.0,
+      "end": 463.0,
+      "text": " So now there are so many websites, so many technologies, you can do this for any technology, you can do this for WordPress websites, you can do the same for a static react app or a static app that we have made for Node.js, express, you will get the database here, you will get MongoDB deployed, you will get everything and your entire process will be in the cloud."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 488.0,
+      "text": " So this is one thing, now I will tell you how this has become a big business, now see what happens, because there are so many websites, we understand the business of hosting, this is a very good business of hosting, you must have seen a lot of ads, you must have seen a lot of people, someone says that buy this VPS hosting, someone says buy managed WordPress, someone says buy this, ok what is all this?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 518.0,
+      "end": 538.0,
+      "text": " People say that they have a PC with a price of 1 dollar, they have a PC with a price of 1 dollar, they give us this PC for 1 dollar per month, and they say that give us money and rent our PC, you can do your work, once you have completed your work then you don't have to do anything, you just have to close the rent once your work is done."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 538.0,
+      "end": 559.0,
+      "text": " So people also say that yes, this is absolutely right, our work is done, we will close the rent after that, so in India there is this company, suppose there is a company XYZ, the name of this company is XYZ Hosting Limited, or its name is Host Harry.com, suppose I don't start a company because I have a lot of money in this business, why shouldn't I earn money?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 588.0,
+      "text": " Ok, so what is Host Harry.com? I have a lot of data centers in India, then what did I do? My business grew, I bought a lot of computers like this in USA, and what did I do? I ran ads, did a lot of marketing, and what did I do after doing marketing? This is my one country, now I will have different ones in this too, suppose one is in Chennai, one is in Bangalore, and I have made my employees sit in Bangalore, I have made my employees sit in Bangalore,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 601.0,
+      "text": " and they are managing their own business, and there will be a lot of customers, they will be in different regions, it doesn't matter where they are, it doesn't matter where they are, it doesn't matter where they are,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 630.0,
+      "text": " I have a lot of data centers in China, and what happened is that these people are very smart and they want to make a lot of money by using this business, so what they do is they don't just give you a Linux PC, they will install a software in it,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 630.0,
+      "end": 641.0,
+      "text": " and they will install a software in it, there is no cheating in this, I am not saying that this is cheating, I am just telling you that suppose you want to host a WordPress website,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 661.0,
+      "text": " and they will say that you give us 10 dollars, and in 10 dollars they will give us managed WordPress hosting, and in that managed hosting they will give you an IP address, and you can log in on it, they will install everything for you,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 671.0,
+      "text": " so what they will do is they will give you a Linux PC and they will install the apps in it, any app can be there and they will charge you for it,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 686.0,
+      "text": " you will get a job, you don't need to learn Linux, because when you get a PC, suppose you get this one, or that one, or any other PC, you won't get any of these at your home,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 686.0,
+      "end": 700.0,
+      "text": " you will get a terminal, a username, a password, you will get three things, you will get IP, username, and password, and you will connect to your PC through these three things,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 700.0,
+      "end": 716.0,
+      "text": " now that computer you have rented, you don't have the hardware, but the hosting company promises you that this computer will always be up 24x7, and you can do anything on it, you can run any script on it, it's up to you which script you want to run,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 716.0,
+      "end": 730.0,
+      "text": " so let's understand this too, so IP, username, and password, so let's see, one will be IP, and I will assume that you are in Windows, one will be IP, one will be username, and one will be password,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 730.0,
+      "end": 747.0,
+      "text": " using these three pieces of information, what will you do, you will connect to your Windows terminal, that is your home, it can be your Windows terminal, it can be your Mac terminal, it can be your Linux PC, if you are using Linux at home, then it can be your Linux terminal,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 762.0,
+      "text": " you will connect to your computer, through SSH, SSH is a technology, through this, you will connect to the cloud PC, which one, this one, the one you have rented, you will connect to this PC, so you will get this PC terminal,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 762.0,
+      "end": 791.0,
+      "text": " so you will say SSH, root at the rate, and you will write the IP address here, then it will ask you to tell password, we will do this now, then it will ask you to tell password, you will enter the password, and once you have entered the password, then what will happen, you will log in to this PC, which you have rented, your PC is yours, no one is taking it from you, you will log in to the PC which the hosting company has given you, now you will say that I have a PC, so why am I taking it from the hosting company, you are taking it because it is 24x7, and you are using it,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 792.0,
+      "end": 819.0,
+      "text": " so your hosting provider will give you 24x7 updates, and you can install updates, depending upon your plan, and hosting, you can keep your laptop safe, you don't need to host apps on it, you will rent a particular computer in a particular region,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 819.0,
+      "end": 842.0,
+      "text": " so once you have entered the password correctly, you will log in to this PC, and you will see something like this, root, root, abc, at the rate local, and you will see a terminal like this, and whatever you write in that terminal, that is the terminal of the computer which you have rented, remember this,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 842.0,
+      "end": 859.0,
+      "text": " so now you can run commands and operate the computer from the terminal, you can create a folder, you can create a file, and now what will you do if you want to transfer the file, there is a command to transfer the file, but there is a utility called Filezilla,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 859.0,
+      "end": 883.0,
+      "text": " Filezilla is a software, we will install it, and after installing it, you can drag and drop files and upload them, so what will you do, leave SSH, username, password, and IP, when you will tell Filezilla these three things, it will say that we are connected,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 883.0,
+      "end": 912.0,
+      "text": " if you have connected all these things correctly, then you can transfer the files of your computer, where can you transfer, you can transfer it to your remote PC using drag and drop, I will show you this too, by dragging and dropping, because it is not necessary that it is a single file, it can be 50 files, 50 GB files, if you have 50 GB space in the computer you rented, then you can do it, you can put 50 GB in it, I just want to tell you,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 912.0,
+      "end": 935.0,
+      "text": " so I will show you all these things, so now you leave everything, see what we did, we bought a hosting, we gave money to hosted.com, we said take money, but give us a PC, it should be 24 hours, it should not be downtime, hosted.com said ok, send the money on time, I will give you a PC for $5 per month,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 935.0,
+      "end": 958.0,
+      "text": " that PC will not reach your house, you will get the username, password, and IP address of that PC, once you have taken these three things, you can connect it using SSH, I will show you by turning on the computer screen, and once you have connected it, you will get the terminal of that PC, which you have rented, once you have got the terminal of that PC, which you have rented, you can do anything in that PC,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 958.0,
+      "end": 975.0,
+      "text": " you can also transfer files, if you want to transfer files, then you have to do it, but if you want to transfer files in bulk, then you can use files, I will show you that too, so we are going to do a lot of work in this video,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 975.0,
+      "end": 996.0,
+      "text": " now you will say that I don't know Linux, you have to learn a little bit of Linux, because if you want to run this terminal, then you have to learn Linux to run this terminal, there are some commands like ls command, and then mkdir command to make a directory, then there is another command cd,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 996.0,
+      "end": 1004.0,
+      "text": " if you want to run a directory, then you have to learn some basic commands, then if you want to run a directory, then you have to learn some basic commands, then you have to learn Linux to run a directory,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1004.0,
+      "end": 1029.0,
+      "text": " so if you want to host, then you have to learn basic commands, I have a video, I will give you a link in the description, otherwise you can search for it, you can watch that video, I have a small video about Linux, you can watch that video, you should learn a basic command, I am not saying that you should learn a course of 50 hours, 20 hours, and then come back to Linux, that is not possible, I know that too, so you should learn these basic commands,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1029.0,
+      "end": 1048.0,
+      "text": " and you will see what I will do, you will see the commands I am running, but you should learn these commands, so let's go to the computer screen and see all these things in action, what is our vps, where will we get it from, we will get it from a company, I am not going to take any hosting from any company,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1048.0,
+      "end": 1069.0,
+      "text": " I will assume that we already have an IP address, username and password, I will tell you how you will get this in the upcoming videos, but I will have an IP username and password, and I want to tell you that you can buy hosting from any company, from where you get cheaper, you can buy it from there, sometimes I get coupon codes, so I will keep giving you that,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1069.0,
+      "end": 1093.0,
+      "text": " so you can buy it from any company, but if you are recommending something, you should be careful, and you should check it yourself, whether it is me or any hosting, you should compare yourself,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1093.0,
+      "end": 1108.0,
+      "text": " I am telling you this, I recommend things, but I am telling you from my mouth, if you want to buy a WordPress hosting or a vps, then compare yourself, there are many companies, I will take their names, there is a company called Hostinger,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1108.0,
+      "end": 1127.0,
+      "text": " then there is a company called Linode, DigitalOcean, Walter, AWS, there are many companies, there are many hosting companies, and you can get it from anywhere, there are many companies that give a trial of 2 months,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1127.0,
+      "end": 1142.0,
+      "text": " you can use that too, Hostinger gives a 30 day money back guarantee, that you have taken the vps, you have done all the work in 30 days, you tell them that you want your money back, they don't ask you any questions,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1142.0,
+      "end": 1166.0,
+      "text": " you just tell them that you have changed your mind, and they will refund you all the money, but again, you can take the 30 day money back guarantee only when you genuinely want it, but it is what it is, I am telling you, don't misuse anything on any platform, you are wise, you know what to do, let's go to the computer screen, and we will see things in action,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1166.0,
+      "end": 1195.0,
+      "text": " so guys, I have come to the computer screen, and I will tell you how we will connect with a server, so here I have taken a vps from Hostinger, and I will tell you about it in the next video, for now, you just understand that I have taken a vps from Hostinger, and it is very easy, you can go to the Hostinger and buy a vps, I have bought a vps, now how will I connect with it, when I made this vps, then they asked me what username and password I want to take, so I selected a username root and password, in fact, the username is root only, something else,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1196.0,
+      "end": 1225.0,
+      "text": " so I will write a command in Hostinger, and I will write root address and IP address, and I will write root address, so I want to connect with this IP address, please give me a connection, please connect me with this computer, so I entered it, and it will say, I will connect with it, but tell me the password, I have put the password while making the hosting, and now I am in this computer,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1225.0,
+      "end": 1244.0,
+      "text": " now this computer is not the terminal of my PC, I have got the terminal of this computer from the Hostinger, remember Vikram brother, now you can control the whole computer through the terminal, and I can do everything here,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1244.0,
+      "end": 1251.0,
+      "text": " so it is a little difficult, you don't get GUI, you have to do it with Windows, computer, mouse and keyboard, or you have to do it by typing the command in the keyboard,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1251.0,
+      "end": 1270.0,
+      "text": " now I will write ls, it lists all commands, I will write pwd, present working directory, cd....slash, now I will write ls, so I can see the folders made one step back, if I want to enter any folder, I can enter home, so I will write cd home,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1270.0,
+      "end": 1280.0,
+      "text": " if I write ls, I can see all the folders in the home folder, if I write cd....slash, I can see the folders made one step back, so I have entered the back button in file explorer, so these are the commands,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1280.0,
+      "end": 1294.0,
+      "text": " now I want to tell you that there are three types of hostings, shared hosting, dedicated hosting and managed hosting, so I will organize the things and make a readme.md, and type types of hosting,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1294.0,
+      "end": 1313.0,
+      "text": " one is shared hosting, one is dedicated hosting, now hostings are explained in different ways, because nowadays hostings are a big business, so I am telling you primarily three types, shared hosting, dedicated hosting and managed hosting,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1313.0,
+      "end": 1324.0,
+      "text": " and I will tell you the difference between the three, in shared hosting, what happens is that Vikram brother took a PC and shared the resources, what does this mean, this means that he made an infrastructure,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1324.0,
+      "end": 1335.0,
+      "text": " like you can think that he made 50 users in one computer, everyone is using their username and password and using the same resources, even in your windows, different users are made, if you don't know,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1335.0,
+      "end": 1351.0,
+      "text": " so you can use multiple users in one computer, so you get a share in one computer and it works well, one thing is that it is slow, relatively, talking about dedicated, in dedicated, a whole computer is given to you, virtual computer,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1351.0,
+      "end": 1366.0,
+      "text": " you can do anything in it, like I have bought this dedicated hosting here, which means that this whole PC is mine, even in shared, the whole PC is yours, that is, your user is made, your computer is yours, but in shared, resources are shared, in dedicated, the whole computer is yours,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1366.0,
+      "end": 1384.0,
+      "text": " then there is managed hosting, like WordPress, WordPress is a big business, yes, WordPress hosting is a big business, so WordPress hosting is done by many people, they don't know much about coding, which is fine, so what happens to them is that the hosting providers give a WordPress dashboard,"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1384.0,
+      "end": 1410.0,
+      "text": " like if we talk about Elementor, then it gives you a WordPress dashboard, let me show you an image of WordPress dashboard, it says that we have installed WordPress for you, you don't have to worry about running WordPress, you don't have to worry about IP, localhost, root, anything, you don't have to learn coding, we will handle everything on your behalf, you just make your own WordPress website, you wanted a WordPress website, right?"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1410.0,
+      "end": 1439.0,
+      "text": " so this is your dashboard, this is your username, this is your password, this is your IP, you go and login and run WordPress on WordPress, just keep that much importance, this is called managed hosting, now managed hosting can't be only of WordPress, it can be of Django, it can be of Flask, it can be even of Node.js, you can be told that don't tell your files here and upload your files, that means a dashboard will give you a hosting provider, that dashboard will obviously be coded and written by their employees, but you will find that dashboard for your convenience, and managed hosting is a bit expensive, nowadays, you would have to pay $5,000,000 for a single file and it is very expensive, you have to pay $9,000,000 for a single file."
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1440.0,
+      "end": 1444.0,
+      "text": " Hosting is such a competitive business that managed hosting is also very good"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1444.0,
+      "end": 1447.0,
+      "text": " and they are pretty much the same"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1447.0,
+      "end": 1450.0,
+      "text": " it's very similar, it's a $1-8 difference"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1450.0,
+      "end": 1453.0,
+      "text": " but hosting companies get a lot of benefits"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1453.0,
+      "end": 1456.0,
+      "text": " I like hosting companies"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1456.0,
+      "end": 1459.0,
+      "text": " I think all the big companies don't care about hosting"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1459.0,
+      "end": 1461.0,
+      "text": " I'll tell you one thing"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1461.0,
+      "end": 1464.0,
+      "text": " every hosting company runs its own campaigns and ads"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1464.0,
+      "end": 1467.0,
+      "text": " don't buy from a company whose name you've never heard of"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1467.0,
+      "end": 1470.0,
+      "text": " or a company that you've opened a month ago"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1470.0,
+      "end": 1473.0,
+      "text": " I discourage that a little bit"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1473.0,
+      "end": 1476.0,
+      "text": " but all the good hosting providers like hostinger"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1476.0,
+      "end": 1479.0,
+      "text": " then there's Linode and AWS"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1479.0,
+      "end": 1482.0,
+      "text": " they are big names"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1482.0,
+      "end": 1485.0,
+      "text": " you can buy from anywhere, from Elementor"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1485.0,
+      "end": 1488.0,
+      "text": " if you're doing WordPress, I recommend Elementor"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1488.0,
+      "end": 1491.0,
+      "text": " but it depends"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1491.0,
+      "end": 1494.0,
+      "text": " if you get it from a cheap hosting company, you can buy from there"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1494.0,
+      "end": 1497.0,
+      "text": " so, moving forward"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1497.0,
+      "end": 1500.0,
+      "text": " we can do whatever we want in this computer"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1500.0,
+      "end": 1503.0,
+      "text": " but how do we transfer files in this computer"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1503.0,
+      "end": 1506.0,
+      "text": " there's a software called FileZilla"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1506.0,
+      "end": 1509.0,
+      "text": " F-I-L-E-Z-I-L-L-A"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1509.0,
+      "end": 1512.0,
+      "text": " click on this link first"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1512.0,
+      "end": 1515.0,
+      "text": " and you'll get two options"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1515.0,
+      "end": 1518.0,
+      "text": " FileZilla client and server"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1518.0,
+      "end": 1521.0,
+      "text": " we'll connect to our server using FileZilla client"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1521.0,
+      "end": 1524.0,
+      "text": " install it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1524.0,
+      "end": 1527.0,
+      "text": " if you're using Mac, then install it for Mac"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1527.0,
+      "end": 1530.0,
+      "text": " I get a lot of comments asking me how to install it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1530.0,
+      "end": 1533.0,
+      "text": " install it like you do with GTA"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1533.0,
+      "end": 1536.0,
+      "text": " now you're saying you don't want to install Opera browser"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1536.0,
+      "end": 1539.0,
+      "text": " this is their promotion campaign"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1539.0,
+      "end": 1542.0,
+      "text": " Opera gave money to FileZilla"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1542.0,
+      "end": 1545.0,
+      "text": " this is how the world works"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1545.0,
+      "end": 1548.0,
+      "text": " if Opera gave money to FileZilla"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1548.0,
+      "end": 1551.0,
+      "text": " then you can decline it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1551.0,
+      "end": 1554.0,
+      "text": " everyone needs funds"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1554.0,
+      "end": 1557.0,
+      "text": " I've already installed it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1557.0,
+      "end": 1560.0,
+      "text": " but I've upgraded it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1560.0,
+      "end": 1563.0,
+      "text": " you can install it in your file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1563.0,
+      "end": 1566.0,
+      "text": " now I'll take this IP address"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1566.0,
+      "end": 1569.0,
+      "text": " and I'll put it here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1569.0,
+      "end": 1572.0,
+      "text": " I'll put root in the username"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1572.0,
+      "end": 1575.0,
+      "text": " and password in the password"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1575.0,
+      "end": 1578.0,
+      "text": " I'll put it in the password"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1578.0,
+      "end": 1581.0,
+      "text": " when I signed up for hosting"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1581.0,
+      "end": 1584.0,
+      "text": " I'll put 22 in the port"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1584.0,
+      "end": 1587.0,
+      "text": " this step is important"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1587.0,
+      "end": 1590.0,
+      "text": " you'll have to put 22 in the port for SFTP"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1590.0,
+      "end": 1593.0,
+      "text": " because you have to write 22 in the port"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1593.0,
+      "end": 1596.0,
+      "text": " now it's asking you if you trust this host"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1596.0,
+      "end": 1599.0,
+      "text": " and you're in the computer"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1599.0,
+      "end": 1602.0,
+      "text": " now you can transfer files by dragging and dropping"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1602.0,
+      "end": 1605.0,
+      "text": " for example I'm in the root"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1605.0,
+      "end": 1608.0,
+      "text": " I want to put a notejs app in it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1608.0,
+      "end": 1611.0,
+      "text": " or maybe in the root or maybe in the home"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1611.0,
+      "end": 1614.0,
+      "text": " I'll click on the home folder"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1614.0,
+      "end": 1617.0,
+      "text": " and I want to tell you that if we want to put it in the home"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1617.0,
+      "end": 1620.0,
+      "text": " we'll double click on it like windows"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1620.0,
+      "end": 1623.0,
+      "text": " I'll create a folder in the home directory"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1623.0,
+      "end": 1626.0,
+      "text": " I'll double click on notejs app"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1626.0,
+      "end": 1629.0,
+      "text": " and I want to deploy my notejs app"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1629.0,
+      "end": 1632.0,
+      "text": " I'll write npm minute"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1632.0,
+      "end": 1635.0,
+      "text": " I'll write npm minute-y"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1635.0,
+      "end": 1638.0,
+      "text": " you can write npm minute and add details"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1638.0,
+      "end": 1641.0,
+      "text": " but I'm doing it fast"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1641.0,
+      "end": 1644.0,
+      "text": " now whenever we deploy our code in a production server"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1644.0,
+      "end": 1647.0,
+      "text": " it's a good practice"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1647.0,
+      "end": 1650.0,
+      "text": " to write it in src folder"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1650.0,
+      "end": 1653.0,
+      "text": " our controllers, our models, our routes"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1653.0,
+      "end": 1656.0,
+      "text": " our views"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1656.0,
+      "end": 1659.0,
+      "text": " and our index files are also in src"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1659.0,
+      "end": 1662.0,
+      "text": " so this is a recommended folder structure"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1662.0,
+      "end": 1665.0,
+      "text": " so we'll create our app"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1665.0,
+      "end": 1668.0,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1668.0,
+      "end": 1671.0,
+      "text": " if we want to transfer"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1671.0,
+      "end": 1674.0,
+      "text": " our files to this folder"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1674.0,
+      "end": 1677.0,
+      "text": " in notejs app"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1677.0,
+      "end": 1680.0,
+      "text": " we'll select not to put note modules"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1680.0,
+      "end": 1683.0,
+      "text": " and drag and drop"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1683.0,
+      "end": 1686.0,
+      "text": " and it'll be uploaded"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1686.0,
+      "end": 1689.0,
+      "text": " now if I come here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1689.0,
+      "end": 1692.0,
+      "text": " and it'll disconnect after some time"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1692.0,
+      "end": 1695.0,
+      "text": " I'll have to login again"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1695.0,
+      "end": 1698.0,
+      "text": " if you can't see it, I'll come here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1698.0,
+      "end": 1701.0,
+      "text": " now you can see it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1701.0,
+      "end": 1704.0,
+      "text": " so after entering this"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1704.0,
+      "end": 1707.0,
+      "text": " I'll do cd.js.ls"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1707.0,
+      "end": 1710.0,
+      "text": " and cd.hom"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1710.0,
+      "end": 1713.0,
+      "text": " and now you can transfer"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1713.0,
+      "end": 1716.0,
+      "text": " now I'll tell you how to install notejs"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1716.0,
+      "end": 1719.0,
+      "text": " in the next video"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1719.0,
+      "end": 1722.0,
+      "text": " but that was about how to deploy a code"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1722.0,
+      "end": 1725.0,
+      "text": " now I'll tell you about a package"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1725.0,
+      "end": 1728.0,
+      "text": " which is .env"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1728.0,
+      "end": 1731.0,
+      "text": " I'll tell you about .env"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1731.0,
+      "end": 1734.0,
+      "text": " first I'll install it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1734.0,
+      "end": 1737.0,
+      "text": " and then I'll write npm i.env"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1737.0,
+      "end": 1740.0,
+      "text": " so I'll show you"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1740.0,
+      "end": 1743.0,
+      "text": " npm i.env"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1743.0,
+      "end": 1746.0,
+      "text": " and I'll tell you what happens"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1746.0,
+      "end": 1749.0,
+      "text": " so we can create a .env file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1749.0,
+      "end": 1752.0,
+      "text": " and what it does is"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1752.0,
+      "end": 1755.0,
+      "text": " if I want to hide my environment variables"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1755.0,
+      "end": 1758.0,
+      "text": " so that I don't see them in src"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1758.0,
+      "end": 1761.0,
+      "text": " because I'll put src in github"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1761.0,
+      "end": 1764.0,
+      "text": " so it's a good practice to put all secrets"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1764.0,
+      "end": 1767.0,
+      "text": " so how do we access these secrets"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1767.0,
+      "end": 1770.0,
+      "text": " we'll run this code"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1770.0,
+      "end": 1773.0,
+      "text": " require.env.config"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1773.0,
+      "end": 1776.0,
+      "text": " and in process.env"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1776.0,
+      "end": 1779.0,
+      "text": " if I run this app"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1779.0,
+      "end": 1782.0,
+      "text": " I'll see all my environment variables"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1782.0,
+      "end": 1785.0,
+      "text": " now what are these environment variables"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1785.0,
+      "end": 1788.0,
+      "text": " we usually put environment variables from here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1788.0,
+      "end": 1791.0,
+      "text": " you can write env"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1791.0,
+      "end": 1794.0,
+      "text": " and edit the system environment variables"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1794.0,
+      "end": 1797.0,
+      "text": " and system environment variables means"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1797.0,
+      "end": 1800.0,
+      "text": " you can save these environment variables in your operating system"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1800.0,
+      "end": 1803.0,
+      "text": " now if you want temporarily"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1803.0,
+      "end": 1806.0,
+      "text": " all these variables in .env"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1806.0,
+      "end": 1809.0,
+      "text": " are in your computer environment variables"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1809.0,
+      "end": 1812.0,
+      "text": " then you use .env package"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1812.0,
+      "end": 1815.0,
+      "text": " so when you'll host"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1815.0,
+      "end": 1818.0,
+      "text": " you'll be able to upload .env file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1818.0,
+      "end": 1821.0,
+      "text": " to any environment variables of your system"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1821.0,
+      "end": 1824.0,
+      "text": " because it's linux machine"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1824.0,
+      "end": 1827.0,
+      "text": " so .env file has all our secrets"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1827.0,
+      "end": 1830.0,
+      "text": " and we'll provide those secrets"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1830.0,
+      "end": 1833.0,
+      "text": " to our hosting provider"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1833.0,
+      "end": 1836.0,
+      "text": " if we're using managed hosting or linux pc"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1836.0,
+      "end": 1839.0,
+      "text": " we can set those"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1839.0,
+      "end": 1842.0,
+      "text": " but during development this .env package is very useful"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1842.0,
+      "end": 1845.0,
+      "text": " because it reads our env file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1845.0,
+      "end": 1848.0,
+      "text": " so this is how we get environment variables in process.env"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1848.0,
+      "end": 1851.0,
+      "text": " so if I write password here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1851.0,
+      "end": 1854.0,
+      "text": " then I'll stop this process.env.password"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1854.0,
+      "end": 1857.0,
+      "text": " I'll stop this process.env.password"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1857.0,
+      "end": 1860.0,
+      "text": " I'll stop this process.env.password"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1860.0,
+      "end": 1863.0,
+      "text": " obviously I don't want to log this"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1863.0,
+      "end": 1866.0,
+      "text": " but you got the point"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1866.0,
+      "end": 1869.0,
+      "text": " if I want to make a video and you don't see my password"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1869.0,
+      "end": 1872.0,
+      "text": " then I'll put password in .env and print process.env.password"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1872.0,
+      "end": 1875.0,
+      "text": " so I hope you got the point"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1875.0,
+      "end": 1878.0,
+      "text": " why we use .env package"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1878.0,
+      "end": 1881.0,
+      "text": " but in summary"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1881.0,
+      "end": 1884.0,
+      "text": " when we'll make production apps"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1884.0,
+      "end": 1887.0,
+      "text": " I'll tell you more about it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1887.0,
+      "end": 1890.0,
+      "text": " so we covered how to host"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1890.0,
+      "end": 1893.0,
+      "text": " how to host, we went into server"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1893.0,
+      "end": 1896.0,
+      "text": " we checked files"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1896.0,
+      "end": 1899.0,
+      "text": " if you want to host an html file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1899.0,
+      "end": 1902.0,
+      "text": " suppose you have a file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1902.0,
+      "end": 1905.0,
+      "text": " demo.html"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1905.0,
+      "end": 1908.0,
+      "text": " I'll put index.html here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1908.0,
+      "end": 1911.0,
+      "text": " so in index.html you have a file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1911.0,
+      "end": 1914.0,
+      "text": " and it's name is my first hosted website"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1914.0,
+      "end": 1917.0,
+      "text": " and here I'll write"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1917.0,
+      "end": 1920.0,
+      "text": " div.container"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1920.0,
+      "end": 1923.0,
+      "text": " this is my first hosted website"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1923.0,
+      "end": 1926.0,
+      "text": " and I'll add some styles"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1926.0,
+      "end": 1929.0,
+      "text": " so you can see here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1929.0,
+      "end": 1932.0,
+      "text": " the background color is red"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1932.0,
+      "end": 1935.0,
+      "text": " and the color is white"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1935.0,
+      "end": 1938.0,
+      "text": " so you can see here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1938.0,
+      "end": 1941.0,
+      "text": " this is my first hosted website"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1941.0,
+      "end": 1944.0,
+      "text": " and if I show you preview of this website"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1944.0,
+      "end": 1947.0,
+      "text": " so if you want to host this website"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1947.0,
+      "end": 1950.0,
+      "text": " then which is the easiest way"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1950.0,
+      "end": 1953.0,
+      "text": " so you can install apache"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1953.0,
+      "end": 1956.0,
+      "text": " so I'll show you"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1956.0,
+      "end": 1959.0,
+      "text": " so you can write apache install"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1959.0,
+      "end": 1962.0,
+      "text": " and then"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1962.0,
+      "end": 1965.0,
+      "text": " install apache web server"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1965.0,
+      "end": 1968.0,
+      "text": " and once you install apache web server"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1968.0,
+      "end": 1971.0,
+      "text": " you'll get a folder"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1971.0,
+      "end": 1974.0,
+      "text": " you can put your index.html file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1974.0,
+      "end": 1977.0,
+      "text": " in that folder"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1977.0,
+      "end": 1980.0,
+      "text": " press spacebar and enter"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1980.0,
+      "end": 1983.0,
+      "text": " and then you can cd"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1983.0,
+      "end": 1986.0,
+      "text": " in slash,var,slash,www,ls"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1986.0,
+      "end": 1989.0,
+      "text": " cd in html folder"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1989.0,
+      "end": 1992.0,
+      "text": " and then you have to drop index.html"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1992.0,
+      "end": 1995.0,
+      "text": " so I'll simply write"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1995.0,
+      "end": 1998.0,
+      "text": " slash,var,slash,www,slash,html"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 1998.0,
+      "end": 2001.0,
+      "text": " and in this folder I'll put index.html"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2001.0,
+      "end": 2004.0,
+      "text": " so I'll put index.html here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2004.0,
+      "end": 2007.0,
+      "text": " it's not open yet"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2007.0,
+      "end": 2010.0,
+      "text": " so I'll drag and drop"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2010.0,
+      "end": 2013.0,
+      "text": " and here I'll overwrite"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2013.0,
+      "end": 2016.0,
+      "text": " so if I go to this ip address"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2016.0,
+      "end": 2019.0,
+      "text": " I'll get"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2019.0,
+      "end": 2022.0,
+      "text": " this website hosted"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2022.0,
+      "end": 2025.0,
+      "text": " so you can see here"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2025.0,
+      "end": 2028.0,
+      "text": " this is my first hosted website"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2028.0,
+      "end": 2031.0,
+      "text": " so you can host a static file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2031.0,
+      "end": 2034.0,
+      "text": " so now I'll tell you about domain"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2034.0,
+      "end": 2037.0,
+      "text": " so when you buy a domain"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2037.0,
+      "end": 2040.0,
+      "text": " it has an A record"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2040.0,
+      "end": 2043.0,
+      "text": " so you can point it to ip address"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2043.0,
+      "end": 2046.0,
+      "text": " so if you point it to this ip address"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2046.0,
+      "end": 2049.0,
+      "text": " then you'll get this file"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2049.0,
+      "end": 2052.0,
+      "text": " so these are some basics of hosting"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2052.0,
+      "end": 2055.0,
+      "text": " so you can do the same thing if you're hosting"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2055.0,
+      "end": 2058.0,
+      "text": " so I'll tell you how to host node.js app"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2058.0,
+      "end": 2061.0,
+      "text": " and how to host it on ip address"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2062.0,
+      "end": 2065.0,
+      "text": " so I hope you understood"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2065.0,
+      "end": 2068.0,
+      "text": " and if you want to buy vps"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2068.0,
+      "end": 2071.0,
+      "text": " I'll give you a link and coupon code in description"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2071.0,
+      "end": 2074.0,
+      "text": " you'll get discount in hostinger"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2074.0,
+      "end": 2077.0,
+      "text": " you can buy it from anywhere you find it cheaper"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2077.0,
+      "end": 2080.0,
+      "text": " but I'll give you a link in description"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2080.0,
+      "end": 2083.0,
+      "text": " and you can compare it with other hosting providers"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2083.0,
+      "end": 2086.0,
+      "text": " but I'm telling you"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2086.0,
+      "end": 2089.0,
+      "text": " if you buy hosting, it'll be cheaper"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2089.0,
+      "end": 2092.0,
+      "text": " so I'll give you a link in description"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2092.0,
+      "end": 2095.0,
+      "text": " and coupon code"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2095.0,
+      "end": 2098.0,
+      "text": " in fact I bought this hosting with my coupon code"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2098.0,
+      "end": 2101.0,
+      "text": " it was very cheap"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2101.0,
+      "end": 2104.0,
+      "text": " so I'll give you all the details in description"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2104.0,
+      "end": 2107.0,
+      "text": " another server is apache enginex"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2107.0,
+      "end": 2110.0,
+      "text": " it's a good server"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2110.0,
+      "end": 2113.0,
+      "text": " so if you're doing apetit install enginex"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2113.0,
+      "end": 2116.0,
+      "text": " then you can use apache enginex"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2116.0,
+      "end": 2119.0,
+      "text": " so enginex works like apache"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2119.0,
+      "end": 2122.0,
+      "text": " it's folder is also made there"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2122.0,
+      "end": 2125.0,
+      "text": " so you can use enginex"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2125.0,
+      "end": 2128.0,
+      "text": " and if you ask me"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2128.0,
+      "end": 2131.0,
+      "text": " I'll say enginex"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2131.0,
+      "end": 2134.0,
+      "text": " but apache is also very good"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2134.0,
+      "end": 2137.0,
+      "text": " their configuration syntax is different"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2137.0,
+      "end": 2140.0,
+      "text": " it's a whole devops story"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2140.0,
+      "end": 2143.0,
+      "text": " but in next video I'll use enginex"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2143.0,
+      "end": 2146.0,
+      "text": " so you'll get both the taste"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2146.0,
+      "end": 2149.0,
+      "text": " I've used apache server to show you how to host"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2149.0,
+      "end": 2152.0,
+      "text": " in next video I'll use apetit install enginex"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2152.0,
+      "end": 2155.0,
+      "text": " so you can see how to use enginex"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2155.0,
+      "end": 2158.0,
+      "text": " if you're a full stack developer"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2158.0,
+      "end": 2161.0,
+      "text": " then we should be able to host"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2161.0,
+      "end": 2164.0,
+      "text": " we should be able to host our website"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2164.0,
+      "end": 2167.0,
+      "text": " in production"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2167.0,
+      "end": 2170.0,
+      "text": " and if heavy traffic comes then our website should not be down"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2170.0,
+      "end": 2173.0,
+      "text": " so we'll use enginex like reverse proxy"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2173.0,
+      "end": 2176.0,
+      "text": " I'll tell you all about this in next video"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2176.0,
+      "end": 2179.0,
+      "text": " reverse proxy means first request will be in enginex"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2179.0,
+      "end": 2182.0,
+      "text": " then it'll go to your node.js app"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2182.0,
+      "end": 2185.0,
+      "text": " so enginex will take a layer of work"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2185.0,
+      "end": 2188.0,
+      "text": " then it'll take the traffic to your app"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2188.0,
+      "end": 2191.0,
+      "text": " so all these things will come with experience"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2191.0,
+      "end": 2194.0,
+      "text": " clearly if I tell you"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2194.0,
+      "end": 2197.0,
+      "text": " if you'll get expert level things"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2197.0,
+      "end": 2200.0,
+      "text": " then you'll be like no I can't do this"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2200.0,
+      "end": 2203.0,
+      "text": " I don't want to lie to you"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2203.0,
+      "end": 2206.0,
+      "text": " I don't want to lie to you that you can do sigma course"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2206.0,
+      "end": 2209.0,
+      "text": " and you'll get deployment"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2209.0,
+      "end": 2212.0,
+      "text": " but yes I'll teach you so much"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2212.0,
+      "end": 2215.0,
+      "text": " I can't promise you to make devops expert"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2215.0,
+      "end": 2218.0,
+      "text": " because it takes years"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2218.0,
+      "end": 2221.0,
+      "text": " to become devops king you need to learn"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2221.0,
+      "end": 2224.0,
+      "text": " one thing you must do is watch my linux video"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2225.0,
+      "end": 2228.0,
+      "text": " I have a linux video"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2228.0,
+      "end": 2231.0,
+      "text": " I'll copy the link"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2231.0,
+      "end": 2234.0,
+      "text": " I'll add the link"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2234.0,
+      "end": 2237.0,
+      "text": " and I'll add the readme"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2237.0,
+      "end": 2240.0,
+      "text": " and linux tutorial"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2240.0,
+      "end": 2243.0,
+      "text": " and you can click on control"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2243.0,
+      "end": 2246.0,
+      "text": " and you'll get it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2246.0,
+      "end": 2249.0,
+      "text": " so you just have to watch this linux tutorial"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2249.0,
+      "end": 2252.0,
+      "text": " and once you watch it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2252.0,
+      "end": 2255.0,
+      "text": " you'll know how to do it"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2255.0,
+      "end": 2258.0,
+      "text": " so with that said"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2258.0,
+      "end": 2261.0,
+      "text": " that's it for this video, please do access sigma playlist"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2261.0,
+      "end": 2264.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2264.0,
+      "end": 2267.0,
+      "text": " and I'll see you next time"
+    },
+    {
+      "tut_num": "103",
+      "title": "What is Hosting\uff1f Where to Host\uff1f Which Hosting\uff1f \uff5c Sigma Web Development Course",
+      "start": 2282.0,
+      "end": 2285.0,
+      "text": " bye"
+    }
+  ],
+  "text": " In today's video, I will tell you how you can host your apps, what is hosting, what kind of hosting you need, how many types of hosting you need, and which hosting will be best for your next application or website. I will not tell you the name of any company here, I will explain the overall structure of the hosting, what is the story, what is the game of hosting. Please like this video and comment below, and also write sigma batch, because a lot of things are going to happen in this video. And you will get to learn a lot in this video. Let's go to the video screen. Let's go to the video screen. So guys, I am taking you to the old days, and I will tell you how you can host your apps. So here, I will take the pen and tell you the story, and I will tell you in an old school fashion. So this is you, and this is your laptop. You are coding on your laptop, and you are watching sigma web development express. Now you have made this app on your computer, and now you want to see your friends. So this is your friend Shivam, and this is your friend Rohan, and this is your friend Shubham. So this is Shubham, and this is your classmate, and her name is Keerti. Now you have made a very dangerous app, and you are saying that you will show it to Keerti, and you will show it to Shubham and Rohan, but you will show it to Keerti. So how will you show it? Now you have two ways, either you host it, or you send it to Keerti, and you are not sending it to Keerti, nor is Keerti taking your laptop. So what should we do so that many people can see our app? So what we do is we host it, and here comes an uncle, his name is Vikram, and he says that he will send the app to me. So what is hosting? I have a lot of computers, I have a whole infrastructure, I have a whole building, and I have computers in it. Now what I will do is I will give you access to this, I will give you access to a small computer, and you can host all your files on it, your website, whatever you want to host, it will be up to you what you want to host. So you will say that this is a very good thing, that uncle Vikram is giving us, and he is taking care of us, so you will say to uncle Vikram, look uncle Vikram, we will take it from you, you take this $5 note and give me this computer, which computer? So now you will connect to your laptop with this computer, so what is this? This is cloud, and this cloud can be any uncle Vikram, it doesn't have to be this uncle Vikram, it can be anyone. So I give it the name of the cloud, that someone else's computer, which is commercially available in any way, shape or form. So in this case, what happened is uncle Vikram gave us the terminal, happily, he said that you take the terminal, and in this $5 computer, you take the terminal of one CPU, whatever you want to do in it, you can install anything in it, you can install Node.js, you can also take its IP address, so you will get its IP too. So you will get IP address, IP looks like this, 88.77.22.11, then its username and password, you will take this, because you have paid, username is usually root, but it can be anything else, but root is made, what does root mean? So this user can do anything in this computer, so you can understand root as an admin, and whatever password will be, say a complex password, and you can connect to this computer through this information, so what will you do? So you will connect to this computer, and after connecting to this computer, you will host your Node.js app, whatever kind of app, even if it is your static HTML page, you will host it, so you can get the data to and fro from here to here, and from here to here. So what you did is you deployed your Node.js app in this computer, and then you made Kirti WhatsApp, so Kirti got your WhatsApp message, Kirti asked who is this, and then she came, and she made an app, so what will you send to Kirti? So you sent your IP address to Kirti, and she will be impressed, she will be like wow you made a cool app, you are very cool, so what will Shubham do? Shubham will get angry, he will say I am left, I want to impress Kirti, Shubham will say I want to impress Rohan, he will also come in line, he will say I want to impress him, so what will happen now? So Shubham will go to Vikram and ask him to give him a more powerful computer, now Kirti lives in Chicago, and Vikram lives in Gujarat, and you live in Delhi, and Shivam lives in Austria, and Shubham lives in India. So what will Shubham do? Shubham will ask Vikram do you have a data center in Chicago, do you have computers like this in Chicago? Vikram will say yes I have one, I have a friend Ben, I will get you one from him, so Vikram's friend Ben has one, he has one in Chicago, I will make Ben one too, this is Ben, he is a boy, he has many computers, so what did Shubham do? He rented a $5 PC, he said I will rent a $10 PC, so he rented a $10 PC and took an IP address, so what will Ben do? He will give Shubham an IP address in Chicago, so this is the IP address and you will get the username and password, so now Shubham will get the username and password and Shubham will deploy the app and Kirti will be able to access it very fast. Ok, because Ben is in Chicago, Shubham rented a computer from India, so you can choose regions, here I want to tell you that you can choose regions, you can tell where you want your computer, if you want your computer to be in Chicago, if the data center is available to the hosting people, you will get it in Chicago. So now there are so many websites, so many technologies, you can do this for any technology, you can do this for WordPress websites, you can do the same for a static react app or a static app that we have made for Node.js, express, you will get the database here, you will get MongoDB deployed, you will get everything and your entire process will be in the cloud. So this is one thing, now I will tell you how this has become a big business, now see what happens, because there are so many websites, we understand the business of hosting, this is a very good business of hosting, you must have seen a lot of ads, you must have seen a lot of people, someone says that buy this VPS hosting, someone says buy managed WordPress, someone says buy this, ok what is all this? People say that they have a PC with a price of 1 dollar, they have a PC with a price of 1 dollar, they give us this PC for 1 dollar per month, and they say that give us money and rent our PC, you can do your work, once you have completed your work then you don't have to do anything, you just have to close the rent once your work is done. So people also say that yes, this is absolutely right, our work is done, we will close the rent after that, so in India there is this company, suppose there is a company XYZ, the name of this company is XYZ Hosting Limited, or its name is Host Harry.com, suppose I don't start a company because I have a lot of money in this business, why shouldn't I earn money? Ok, so what is Host Harry.com? I have a lot of data centers in India, then what did I do? My business grew, I bought a lot of computers like this in USA, and what did I do? I ran ads, did a lot of marketing, and what did I do after doing marketing? This is my one country, now I will have different ones in this too, suppose one is in Chennai, one is in Bangalore, and I have made my employees sit in Bangalore, I have made my employees sit in Bangalore, and they are managing their own business, and there will be a lot of customers, they will be in different regions, it doesn't matter where they are, it doesn't matter where they are, it doesn't matter where they are, I have a lot of data centers in China, and what happened is that these people are very smart and they want to make a lot of money by using this business, so what they do is they don't just give you a Linux PC, they will install a software in it, and they will install a software in it, there is no cheating in this, I am not saying that this is cheating, I am just telling you that suppose you want to host a WordPress website, and they will say that you give us 10 dollars, and in 10 dollars they will give us managed WordPress hosting, and in that managed hosting they will give you an IP address, and you can log in on it, they will install everything for you, so what they will do is they will give you a Linux PC and they will install the apps in it, any app can be there and they will charge you for it, you will get a job, you don't need to learn Linux, because when you get a PC, suppose you get this one, or that one, or any other PC, you won't get any of these at your home, you will get a terminal, a username, a password, you will get three things, you will get IP, username, and password, and you will connect to your PC through these three things, now that computer you have rented, you don't have the hardware, but the hosting company promises you that this computer will always be up 24x7, and you can do anything on it, you can run any script on it, it's up to you which script you want to run, so let's understand this too, so IP, username, and password, so let's see, one will be IP, and I will assume that you are in Windows, one will be IP, one will be username, and one will be password, using these three pieces of information, what will you do, you will connect to your Windows terminal, that is your home, it can be your Windows terminal, it can be your Mac terminal, it can be your Linux PC, if you are using Linux at home, then it can be your Linux terminal, you will connect to your computer, through SSH, SSH is a technology, through this, you will connect to the cloud PC, which one, this one, the one you have rented, you will connect to this PC, so you will get this PC terminal, so you will say SSH, root at the rate, and you will write the IP address here, then it will ask you to tell password, we will do this now, then it will ask you to tell password, you will enter the password, and once you have entered the password, then what will happen, you will log in to this PC, which you have rented, your PC is yours, no one is taking it from you, you will log in to the PC which the hosting company has given you, now you will say that I have a PC, so why am I taking it from the hosting company, you are taking it because it is 24x7, and you are using it, so your hosting provider will give you 24x7 updates, and you can install updates, depending upon your plan, and hosting, you can keep your laptop safe, you don't need to host apps on it, you will rent a particular computer in a particular region, so once you have entered the password correctly, you will log in to this PC, and you will see something like this, root, root, abc, at the rate local, and you will see a terminal like this, and whatever you write in that terminal, that is the terminal of the computer which you have rented, remember this, so now you can run commands and operate the computer from the terminal, you can create a folder, you can create a file, and now what will you do if you want to transfer the file, there is a command to transfer the file, but there is a utility called Filezilla, Filezilla is a software, we will install it, and after installing it, you can drag and drop files and upload them, so what will you do, leave SSH, username, password, and IP, when you will tell Filezilla these three things, it will say that we are connected, if you have connected all these things correctly, then you can transfer the files of your computer, where can you transfer, you can transfer it to your remote PC using drag and drop, I will show you this too, by dragging and dropping, because it is not necessary that it is a single file, it can be 50 files, 50 GB files, if you have 50 GB space in the computer you rented, then you can do it, you can put 50 GB in it, I just want to tell you, so I will show you all these things, so now you leave everything, see what we did, we bought a hosting, we gave money to hosted.com, we said take money, but give us a PC, it should be 24 hours, it should not be downtime, hosted.com said ok, send the money on time, I will give you a PC for $5 per month, that PC will not reach your house, you will get the username, password, and IP address of that PC, once you have taken these three things, you can connect it using SSH, I will show you by turning on the computer screen, and once you have connected it, you will get the terminal of that PC, which you have rented, once you have got the terminal of that PC, which you have rented, you can do anything in that PC, you can also transfer files, if you want to transfer files, then you have to do it, but if you want to transfer files in bulk, then you can use files, I will show you that too, so we are going to do a lot of work in this video, now you will say that I don't know Linux, you have to learn a little bit of Linux, because if you want to run this terminal, then you have to learn Linux to run this terminal, there are some commands like ls command, and then mkdir command to make a directory, then there is another command cd, if you want to run a directory, then you have to learn some basic commands, then if you want to run a directory, then you have to learn some basic commands, then you have to learn Linux to run a directory, so if you want to host, then you have to learn basic commands, I have a video, I will give you a link in the description, otherwise you can search for it, you can watch that video, I have a small video about Linux, you can watch that video, you should learn a basic command, I am not saying that you should learn a course of 50 hours, 20 hours, and then come back to Linux, that is not possible, I know that too, so you should learn these basic commands, and you will see what I will do, you will see the commands I am running, but you should learn these commands, so let's go to the computer screen and see all these things in action, what is our vps, where will we get it from, we will get it from a company, I am not going to take any hosting from any company, I will assume that we already have an IP address, username and password, I will tell you how you will get this in the upcoming videos, but I will have an IP username and password, and I want to tell you that you can buy hosting from any company, from where you get cheaper, you can buy it from there, sometimes I get coupon codes, so I will keep giving you that, so you can buy it from any company, but if you are recommending something, you should be careful, and you should check it yourself, whether it is me or any hosting, you should compare yourself, I am telling you this, I recommend things, but I am telling you from my mouth, if you want to buy a WordPress hosting or a vps, then compare yourself, there are many companies, I will take their names, there is a company called Hostinger, then there is a company called Linode, DigitalOcean, Walter, AWS, there are many companies, there are many hosting companies, and you can get it from anywhere, there are many companies that give a trial of 2 months, you can use that too, Hostinger gives a 30 day money back guarantee, that you have taken the vps, you have done all the work in 30 days, you tell them that you want your money back, they don't ask you any questions, you just tell them that you have changed your mind, and they will refund you all the money, but again, you can take the 30 day money back guarantee only when you genuinely want it, but it is what it is, I am telling you, don't misuse anything on any platform, you are wise, you know what to do, let's go to the computer screen, and we will see things in action, so guys, I have come to the computer screen, and I will tell you how we will connect with a server, so here I have taken a vps from Hostinger, and I will tell you about it in the next video, for now, you just understand that I have taken a vps from Hostinger, and it is very easy, you can go to the Hostinger and buy a vps, I have bought a vps, now how will I connect with it, when I made this vps, then they asked me what username and password I want to take, so I selected a username root and password, in fact, the username is root only, something else, so I will write a command in Hostinger, and I will write root address and IP address, and I will write root address, so I want to connect with this IP address, please give me a connection, please connect me with this computer, so I entered it, and it will say, I will connect with it, but tell me the password, I have put the password while making the hosting, and now I am in this computer, now this computer is not the terminal of my PC, I have got the terminal of this computer from the Hostinger, remember Vikram brother, now you can control the whole computer through the terminal, and I can do everything here, so it is a little difficult, you don't get GUI, you have to do it with Windows, computer, mouse and keyboard, or you have to do it by typing the command in the keyboard, now I will write ls, it lists all commands, I will write pwd, present working directory, cd....slash, now I will write ls, so I can see the folders made one step back, if I want to enter any folder, I can enter home, so I will write cd home, if I write ls, I can see all the folders in the home folder, if I write cd....slash, I can see the folders made one step back, so I have entered the back button in file explorer, so these are the commands, now I want to tell you that there are three types of hostings, shared hosting, dedicated hosting and managed hosting, so I will organize the things and make a readme.md, and type types of hosting, one is shared hosting, one is dedicated hosting, now hostings are explained in different ways, because nowadays hostings are a big business, so I am telling you primarily three types, shared hosting, dedicated hosting and managed hosting, and I will tell you the difference between the three, in shared hosting, what happens is that Vikram brother took a PC and shared the resources, what does this mean, this means that he made an infrastructure, like you can think that he made 50 users in one computer, everyone is using their username and password and using the same resources, even in your windows, different users are made, if you don't know, so you can use multiple users in one computer, so you get a share in one computer and it works well, one thing is that it is slow, relatively, talking about dedicated, in dedicated, a whole computer is given to you, virtual computer, you can do anything in it, like I have bought this dedicated hosting here, which means that this whole PC is mine, even in shared, the whole PC is yours, that is, your user is made, your computer is yours, but in shared, resources are shared, in dedicated, the whole computer is yours, then there is managed hosting, like WordPress, WordPress is a big business, yes, WordPress hosting is a big business, so WordPress hosting is done by many people, they don't know much about coding, which is fine, so what happens to them is that the hosting providers give a WordPress dashboard, like if we talk about Elementor, then it gives you a WordPress dashboard, let me show you an image of WordPress dashboard, it says that we have installed WordPress for you, you don't have to worry about running WordPress, you don't have to worry about IP, localhost, root, anything, you don't have to learn coding, we will handle everything on your behalf, you just make your own WordPress website, you wanted a WordPress website, right? so this is your dashboard, this is your username, this is your password, this is your IP, you go and login and run WordPress on WordPress, just keep that much importance, this is called managed hosting, now managed hosting can't be only of WordPress, it can be of Django, it can be of Flask, it can be even of Node.js, you can be told that don't tell your files here and upload your files, that means a dashboard will give you a hosting provider, that dashboard will obviously be coded and written by their employees, but you will find that dashboard for your convenience, and managed hosting is a bit expensive, nowadays, you would have to pay $5,000,000 for a single file and it is very expensive, you have to pay $9,000,000 for a single file. Hosting is such a competitive business that managed hosting is also very good and they are pretty much the same it's very similar, it's a $1-8 difference but hosting companies get a lot of benefits I like hosting companies I think all the big companies don't care about hosting I'll tell you one thing every hosting company runs its own campaigns and ads don't buy from a company whose name you've never heard of or a company that you've opened a month ago I discourage that a little bit but all the good hosting providers like hostinger then there's Linode and AWS they are big names you can buy from anywhere, from Elementor if you're doing WordPress, I recommend Elementor but it depends if you get it from a cheap hosting company, you can buy from there so, moving forward we can do whatever we want in this computer but how do we transfer files in this computer there's a software called FileZilla F-I-L-E-Z-I-L-L-A click on this link first and you'll get two options FileZilla client and server we'll connect to our server using FileZilla client install it if you're using Mac, then install it for Mac I get a lot of comments asking me how to install it install it like you do with GTA now you're saying you don't want to install Opera browser this is their promotion campaign Opera gave money to FileZilla this is how the world works if Opera gave money to FileZilla then you can decline it everyone needs funds I've already installed it but I've upgraded it you can install it in your file now I'll take this IP address and I'll put it here I'll put root in the username and password in the password I'll put it in the password when I signed up for hosting I'll put 22 in the port this step is important you'll have to put 22 in the port for SFTP because you have to write 22 in the port now it's asking you if you trust this host and you're in the computer now you can transfer files by dragging and dropping for example I'm in the root I want to put a notejs app in it or maybe in the root or maybe in the home I'll click on the home folder and I want to tell you that if we want to put it in the home we'll double click on it like windows I'll create a folder in the home directory I'll double click on notejs app and I want to deploy my notejs app I'll write npm minute I'll write npm minute-y you can write npm minute and add details but I'm doing it fast now whenever we deploy our code in a production server it's a good practice to write it in src folder our controllers, our models, our routes our views and our index files are also in src so this is a recommended folder structure so we'll create our app and after that if we want to transfer our files to this folder in notejs app we'll select not to put note modules and drag and drop and it'll be uploaded now if I come here and it'll disconnect after some time I'll have to login again if you can't see it, I'll come here now you can see it so after entering this I'll do cd.js.ls and cd.hom and now you can transfer now I'll tell you how to install notejs in the next video but that was about how to deploy a code now I'll tell you about a package which is .env I'll tell you about .env first I'll install it and then I'll write npm i.env so I'll show you npm i.env and I'll tell you what happens so we can create a .env file and what it does is if I want to hide my environment variables so that I don't see them in src because I'll put src in github so it's a good practice to put all secrets so how do we access these secrets we'll run this code require.env.config and in process.env if I run this app I'll see all my environment variables now what are these environment variables we usually put environment variables from here you can write env and edit the system environment variables and system environment variables means you can save these environment variables in your operating system now if you want temporarily all these variables in .env are in your computer environment variables then you use .env package so when you'll host you'll be able to upload .env file to any environment variables of your system because it's linux machine so .env file has all our secrets and we'll provide those secrets to our hosting provider if we're using managed hosting or linux pc we can set those but during development this .env package is very useful because it reads our env file so this is how we get environment variables in process.env so if I write password here then I'll stop this process.env.password I'll stop this process.env.password I'll stop this process.env.password obviously I don't want to log this but you got the point if I want to make a video and you don't see my password then I'll put password in .env and print process.env.password so I hope you got the point why we use .env package but in summary when we'll make production apps I'll tell you more about it so we covered how to host how to host, we went into server we checked files if you want to host an html file suppose you have a file demo.html I'll put index.html here so in index.html you have a file and it's name is my first hosted website and here I'll write div.container this is my first hosted website and I'll add some styles so you can see here the background color is red and the color is white so you can see here this is my first hosted website and if I show you preview of this website so if you want to host this website then which is the easiest way so you can install apache so I'll show you so you can write apache install and then install apache web server and once you install apache web server you'll get a folder you can put your index.html file in that folder press spacebar and enter and then you can cd in slash,var,slash,www,ls cd in html folder and then you have to drop index.html so I'll simply write slash,var,slash,www,slash,html and in this folder I'll put index.html so I'll put index.html here it's not open yet so I'll drag and drop and here I'll overwrite so if I go to this ip address I'll get this website hosted so you can see here this is my first hosted website so you can host a static file so now I'll tell you about domain so when you buy a domain it has an A record so you can point it to ip address so if you point it to this ip address then you'll get this file so these are some basics of hosting so you can do the same thing if you're hosting so I'll tell you how to host node.js app and how to host it on ip address so I hope you understood and if you want to buy vps I'll give you a link and coupon code in description you'll get discount in hostinger you can buy it from anywhere you find it cheaper but I'll give you a link in description and you can compare it with other hosting providers but I'm telling you if you buy hosting, it'll be cheaper so I'll give you a link in description and coupon code in fact I bought this hosting with my coupon code it was very cheap so I'll give you all the details in description another server is apache enginex it's a good server so if you're doing apetit install enginex then you can use apache enginex so enginex works like apache it's folder is also made there so you can use enginex and if you ask me I'll say enginex but apache is also very good their configuration syntax is different it's a whole devops story but in next video I'll use enginex so you'll get both the taste I've used apache server to show you how to host in next video I'll use apetit install enginex so you can see how to use enginex if you're a full stack developer then we should be able to host we should be able to host our website in production and if heavy traffic comes then our website should not be down so we'll use enginex like reverse proxy I'll tell you all about this in next video reverse proxy means first request will be in enginex then it'll go to your node.js app so enginex will take a layer of work then it'll take the traffic to your app so all these things will come with experience clearly if I tell you if you'll get expert level things then you'll be like no I can't do this I don't want to lie to you I don't want to lie to you that you can do sigma course and you'll get deployment but yes I'll teach you so much I can't promise you to make devops expert because it takes years to become devops king you need to learn one thing you must do is watch my linux video I have a linux video I'll copy the link I'll add the link and I'll add the readme and linux tutorial and you can click on control and you'll get it so you just have to watch this linux tutorial and once you watch it you'll know how to do it so with that said that's it for this video, please do access sigma playlist thank you so much for watching this video and I'll see you next time bye"
+}

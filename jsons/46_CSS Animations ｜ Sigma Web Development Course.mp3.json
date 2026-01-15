@@ -1,0 +1,3624 @@
+{
+  "chunks": [
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.42,
+      "text": " we saw the transitions in css and it was amazing"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 3.42,
+      "end": 6.7,
+      "text": " our website was looking good with smooth transitions"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 6.7,
+      "end": 8.42,
+      "text": " animations are also similar"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 8.42,
+      "end": 10.42,
+      "text": " the difference between transitions and animation is"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 10.42,
+      "end": 14.88,
+      "text": " that you can change more properties with the help of animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 14.88,
+      "end": 17.34,
+      "text": " you can change more properties in transitions too"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 17.34,
+      "end": 19.68,
+      "text": " but you can define in animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 19.68,
+      "end": 21.96,
+      "text": " which property will go where and how"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 21.96,
+      "end": 23.14,
+      "text": " in how much time"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 23.14,
+      "end": 24.64,
+      "text": " what keyframes will be there"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 24.64,
+      "end": 25.64,
+      "text": " what are keyframes"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 25.64,
+      "end": 27.84,
+      "text": " I am going to tell you everything in this video"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 27.84,
+      "end": 29.84,
+      "text": " so please like this video"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 29.84,
+      "end": 32.64,
+      "text": " and write sigma patch in the comment section below"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 32.64,
+      "end": 35.26,
+      "text": " let's go to the computer screen to understand all these things"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 35.26,
+      "end": 37.26,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 45.260000000000005,
+      "end": 47.260000000000005,
+      "text": " so guys I have come to my computer screen"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 47.260000000000005,
+      "end": 49.260000000000005,
+      "text": " and I have made this folder named video46"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 49.260000000000005,
+      "end": 51.260000000000005,
+      "text": " and I have opened it in VS code"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 51.260000000000005,
+      "end": 54.6,
+      "text": " and I have made a file named index.html here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 55.52,
+      "end": 57.52,
+      "text": " now my hands are running slow"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 57.52,
+      "end": 59.52,
+      "text": " my hands are running fast and my computer is lagging"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 59.52,
+      "end": 62.06,
+      "text": " no worries today we are going to see css animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 62.06,
+      "end": 64.06,
+      "text": " and to see css animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 64.06,
+      "end": 67.4,
+      "text": " I am going to make a container and a box"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 67.4,
+      "end": 68.4,
+      "text": " many people ask me"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 68.4,
+      "end": 70.4,
+      "text": " you have already told me about transitions"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 70.4,
+      "end": 72.4,
+      "text": " what is the need of animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 72.4,
+      "end": 73.4,
+      "text": " there is a need"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 73.4,
+      "end": 75.4,
+      "text": " sometimes some complex things happen"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 75.4,
+      "end": 77.4,
+      "text": " which we have to do through css animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 77.4,
+      "end": 79.4,
+      "text": " let me show you what I am talking about"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 79.4,
+      "end": 81.4,
+      "text": " first of all you have to access this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 81.4,
+      "end": 83.4,
+      "text": " I have also added the source code of the previous videos"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 84.2,
+      "end": 86.2,
+      "text": " so you can access the source code"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 86.2,
+      "end": 88.2,
+      "text": " I am going to write here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 88.2,
+      "end": 92.2,
+      "text": " box and here I am going to add some styles"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 92.2,
+      "end": 94.2,
+      "text": " and I am telling you guys again and again"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 94.2,
+      "end": 96.2,
+      "text": " that I have made style tags"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 96.2,
+      "end": 98.2,
+      "text": " so that I can keep the transparency"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 98.2,
+      "end": 100.2,
+      "text": " some people might be watching this course"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 100.2,
+      "end": 102.2,
+      "text": " and some might be watching this course"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 102.2,
+      "end": 104.2,
+      "text": " only to learn css animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 104.2,
+      "end": 106.2,
+      "text": " so I have to keep in mind both"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 106.2,
+      "end": 108.2,
+      "text": " I hope that makes sense"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 108.2,
+      "end": 110.2,
+      "text": " now I am going to show you guys"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 110.2,
+      "end": 112.2,
+      "text": " this box is here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 113.0,
+      "end": 115.0,
+      "text": " and I am going to add some styles"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 115.0,
+      "end": 117.0,
+      "text": " like I have done here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 117.0,
+      "end": 119.0,
+      "text": " 80vh, 30vw"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 119.0,
+      "end": 121.0,
+      "text": " and this is the box"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 121.0,
+      "end": 123.0,
+      "text": " and this is the parent box"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 123.0,
+      "end": 125.0,
+      "text": " I am going to change the background"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 125.0,
+      "end": 127.0,
+      "text": " now it looks much better"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 129.0,
+      "text": " now you can see I have given the box"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 131.0,
+      "text": " and container"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 131.0,
+      "end": 133.0,
+      "text": " and I want to make some animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 133.0,
+      "end": 135.0,
+      "text": " to make animations in css"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 135.0,
+      "end": 137.0,
+      "text": " you have to use keyframes"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 137.0,
+      "end": 139.0,
+      "text": " here you have to write keyframes"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 139.0,
+      "end": 141.0,
+      "text": " and then you can add the name of the animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 141.0,
+      "end": 143.0,
+      "text": " and I am going to write here harry animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 143.0,
+      "end": 145.0,
+      "text": " so I am going to"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 147.0,
+      "text": " make it readable"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 147.0,
+      "end": 149.0,
+      "text": " I can write anything"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " like a variable"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 153.0,
+      "text": " any name you want to write"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 155.0,
+      "text": " I have written harry animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 157.0,
+      "text": " I can say that"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 159.0,
+      "text": " from here to here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 159.0,
+      "end": 161.0,
+      "text": " and which properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 161.0,
+      "end": 163.0,
+      "text": " I have to change"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 163.0,
+      "end": 165.0,
+      "text": " I will say transform"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 165.0,
+      "end": 167.0,
+      "text": " translate x"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 167.0,
+      "end": 169.0,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 169.0,
+      "end": 171.0,
+      "text": " I have done 10 pixels"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 171.0,
+      "end": 173.0,
+      "text": " from here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 173.0,
+      "end": 175.0,
+      "text": " this animation starts"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 177.0,
+      "text": " or I can leave from here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 177.0,
+      "end": 179.0,
+      "text": " and say that I have to translate it into 1000px"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 179.0,
+      "end": 181.0,
+      "text": " so you see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " as soon as I apply this animation on the box"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 185.0,
+      "text": " how I will apply it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 185.0,
+      "end": 187.0,
+      "text": " first you will add name, duration"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 187.0,
+      "end": 189.0,
+      "text": " timing function, delay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 189.0,
+      "end": 191.0,
+      "text": " iteration count, direction and fill mode"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 191.0,
+      "end": 193.0,
+      "text": " VS code is helping you so much"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 195.0,
+      "text": " it is telling you where to add"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 195.0,
+      "end": 197.0,
+      "text": " you can fill them but for now"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 197.0,
+      "end": 199.0,
+      "text": " I am going to write"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 201.0,
+      "text": " simply harry animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 201.0,
+      "end": 203.0,
+      "text": " here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 203.0,
+      "end": 205.0,
+      "text": " so here you can see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 205.0,
+      "end": 207.0,
+      "text": " this animation didn't work"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 207.0,
+      "end": 209.0,
+      "text": " now what I will do"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 209.0,
+      "end": 211.0,
+      "text": " is that animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 213.0,
+      "text": " has a property called duration"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 213.0,
+      "end": 215.0,
+      "text": " there are many properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 215.0,
+      "end": 217.0,
+      "text": " if we have transition then what is the need for animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 217.0,
+      "end": 219.0,
+      "text": " animation takes things to a different level"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " you can see here duration"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 221.0,
+      "end": 223.0,
+      "text": " timing function, name, delay, fill mode"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " I don't know which properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " you will get for animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " and here all these properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " are useful"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 233.0,
+      "text": " I will set animation duration to 3 seconds"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " I will say I need animation for 3 seconds"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " so as soon as I reload it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " it will translate into 100px"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " and then it will come back"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " can I repeat it?"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " yes I can"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " but I want to tell you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " that I don't have any need"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " I know everything"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " I also refer to"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " I know that documentations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 255.0,
+      "end": 257.0,
+      "text": " these properties won't be remembered"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 259.0,
+      "text": " even after 5 days"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " 99% of you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " see there is an exception of 1%"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " but I am telling you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " that you won't remember this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " and you will have to refer to this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " you will have to refer to this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 273.0,
+      "text": " you will have to see the documentation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " and the best way to see the documentation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " is to do anything pertaining to animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " or hover and click on MDN reference"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " you will reach this page"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " and see all the properties one by one"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " animation duration"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " how long will it run?"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " then you have to repeat the animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " or not"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " and for that"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " what do you use?"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " animation iteration count"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " how many times should the animation run?"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " here you can see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " select account to start"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " animation is finished"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " it runs once"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " then it runs again"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " we also use the iteration count property"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " we will say"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " animation iteration count"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " animation iteration count 3"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " I will say that my animation runs 3 times"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " so when I reload it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " 1"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " then 2"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " then 3"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " so my animation runs 3 times"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " and it runs 3 times as you can see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " I want to tell you one thing"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " if you make the animation iteration count infinite"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " then it will run"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " and it will run again"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " as you can see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " it will run again"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " now I can change its timing function"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " and I can say"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " that you can do the animation timing function"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " we already talked about timing function in the transition"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " but I will tell you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " one is ease in, one is ease out"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " one is ease and one is ease in out"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " suppose I do ease out"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " so by doing ease out, animation will run like this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " as you can see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " I can change this function by clicking here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " and I can make my function"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " so suppose I want to make"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " an aggressive function"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " which runs very fast"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " and slows down at the end"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " like you have played carrom"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " you know how it works"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " how it hits a striker"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " how it hits a goat"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " so if I make it like this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " then you will see how it will work"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " see this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " it looks like someone"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " pushed something on the floor"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " and once this function is done"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " you can copy this cube and bezier"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " like this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " and after copying this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " you can replace this cube and bezier"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " in the animation timing function"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " oops, I will delete this and then replace it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " I hope you got it clear"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " how to use animation timing function"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " see I made my own animation timing function"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " and after this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " I already told you about animation iteration count"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " animation delay means"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " how long the animation will start"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " suppose I make animation delay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " suppose 1 second"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " so as soon as you reload the page"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " it will start after 1 second"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " and it will repeat"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " so how long should the animation delay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " run"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " if I make it 11 seconds"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " it will start after 11 seconds"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " so we have all these properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " related to animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " now what is the need of transition"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " if everyone asks what to use"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " I will say that it will run after 10-11 seconds"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " animation and transition"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " for simple properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " use transition"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " and if you want to make complex animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " which are repeated in different elements"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " then you can make an animation called Harry"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " and use it in multiple places"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " so it's your own use case"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " it doesn't matter if one is fast, other is slow"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " it doesn't matter"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " if you use animation or transition"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " where your use case is needed"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " and your code is getting more maintainable"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " and whatever you are doing is getting easier"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " so you can use it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " if you think your transition is working"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " then use it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " if you think you will use all these properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " like delay, iteration count"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " then use animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " by the way, transition is also animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " but transition property is different"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " I hope you understood this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " and after this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " we saw animation name, iteration count"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " animation direction is very important"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " sometimes you can"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " alternate or alternate reverse"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " so what is this?"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " suppose I did this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " animation direction"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " reverse"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " let me do it for a second"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " otherwise animation will start after 11 seconds"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " if I reverse it, it will start upside down"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " see it's starting upside down"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " and if I do this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " let me do alternate reverse"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " so it will go like this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " and it's very useful"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " once it goes like this, once it comes like this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " and it's obeying timing function"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " so it's going like this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " if I make it linear"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " it will go straight like this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " sometimes"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " we need to make animations like this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " if you know physics"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " then you must have heard of simple harmonic motion"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " so if I want to make animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " then I can do this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " and mathematics is directly related"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " you can write exact function"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " which is doing simple harmonic motion"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " I don't want to go into all that"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " but I am just telling you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " you can make good simulations of physics"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " using only CSS"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " you can make great intros"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " for your videos using only CSS"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " think about it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " you can make it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " you can write code and do things"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " I hope you are getting it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " after this comes animation play start"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " let me comment this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " and let infinite stay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " after this comes"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " animation play state"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " what is animation play state?"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " so if I talk about animation play state"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " you can see the values"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " it's paused and running"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " if you want to pause it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 599.0,
+      "text": " you can do it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 601.0,
+      "text": " ideally we use JavaScript to pause our animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " whenever we need it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " so I paused it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " so you see here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " when I run animation play state"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " and as soon as I pause"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " it will stop there"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " as soon as I remove it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " it will start running"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " so if you want to pause it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " and it will start running"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " you can pause animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " it becomes difficult to do it in transition"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " when you can do it with animation properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " it becomes difficult"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " now I am telling you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " we are lazy"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " and we are people who write"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " lorem 45"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " and we don't write 49"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " so we have made animation short hand"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " for people like us"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 645.0,
+      "text": " that you can set everything in one property"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " set it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 647.0,
+      "end": 649.0,
+      "text": " now I have heard"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " many colleges have this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 653.0,
+      "text": " that you are asked"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 653.0,
+      "end": 655.0,
+      "text": " to remember everything in animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 657.0,
+      "text": " what is in animation short hand"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 657.0,
+      "end": 659.0,
+      "text": " if I write animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " here it gives you a short hand"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 663.0,
+      "text": " people ask you to remember it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 665.0,
+      "text": " I am strongly against learning and memorizing"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 665.0,
+      "end": 667.0,
+      "text": " I am telling you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " use VS code"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 671.0,
+      "text": " tell me what is VS code"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 673.0,
+      "text": " name, duration, timing, delay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " set direction or fill mode"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 675.0,
+      "end": 677.0,
+      "text": " I will tell you about"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 679.0,
+      "text": " animation fill mode"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 681.0,
+      "text": " but you can fill all these"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 681.0,
+      "end": 683.0,
+      "text": " and do everything in one property"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 683.0,
+      "end": 685.0,
+      "text": " so I will set here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 687.0,
+      "text": " harry animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " set duration"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " 1 second"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " set timing"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 693.0,
+      "end": 695.0,
+      "text": " ease in out"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " set delay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 699.0,
+      "text": " 2 seconds"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 699.0,
+      "end": 701.0,
+      "text": " set iteration count"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 703.0,
+      "text": " set infinite"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 705.0,
+      "text": " set direction"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " set reverse"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " I don't want to use direction"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " and no other property"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 711.0,
+      "end": 713.0,
+      "text": " I can leave it empty"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 715.0,
+      "text": " so I will show you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 717.0,
+      "text": " reload"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " harry animation is not defined"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " if you have written wrong"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " it will tell you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " I have not capitalized K"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " and now my animation will work"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 729.0,
+      "text": " and all these things are being applied"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 729.0,
+      "end": 731.0,
+      "text": " now let's say"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 733.0,
+      "text": " I want"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 735.0,
+      "text": " I will do one thing"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 735.0,
+      "end": 737.0,
+      "text": " I will comment on"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " animation short hand"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 741.0,
+      "text": " first name, then duration, timing"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 741.0,
+      "end": 743.0,
+      "text": " and then delay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " I don't want to give delay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " will it work then?"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " yes, it will work"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " if I miss one property"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 753.0,
+      "text": " it will automatically pick all these properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 753.0,
+      "end": 755.0,
+      "text": " I hope you understand"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 755.0,
+      "end": 757.0,
+      "text": " one thing I didn't tell you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 759.0,
+      "text": " that is animation fill mode"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 759.0,
+      "end": 761.0,
+      "text": " let's talk about it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 761.0,
+      "end": 763.0,
+      "text": " I will make animation repeat one"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " and iteration count one"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " so only one animation will work"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 767.0,
+      "end": 769.0,
+      "text": " as you can see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " animation will work only once"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 771.0,
+      "end": 773.0,
+      "text": " and I will"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " make it background color"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " let's say red"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 779.0,
+      "text": " and finally I will make it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 779.0,
+      "end": 781.0,
+      "text": " from red to background color"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 781.0,
+      "end": 783.0,
+      "text": " let's say I make it yellow"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 783.0,
+      "end": 785.0,
+      "text": " so if I"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 785.0,
+      "end": 787.0,
+      "text": " leave animation fill mode"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 787.0,
+      "end": 789.0,
+      "text": " empty"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 789.0,
+      "end": 791.0,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 791.0,
+      "end": 793.0,
+      "text": " my box is starting from here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 793.0,
+      "end": 795.0,
+      "text": " it is red"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 795.0,
+      "end": 797.0,
+      "text": " then it is yellow"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 797.0,
+      "end": 799.0,
+      "text": " and by default it is the same"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 799.0,
+      "end": 801.0,
+      "text": " so it doesn't have background"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 801.0,
+      "end": 803.0,
+      "text": " now what I will do"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 803.0,
+      "end": 805.0,
+      "text": " forward it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 805.0,
+      "end": 807.0,
+      "text": " so it will move forward"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 807.0,
+      "end": 809.0,
+      "text": " and it will stay here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 809.0,
+      "end": 811.0,
+      "text": " so it will retain its final property"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 811.0,
+      "end": 813.0,
+      "text": " it was not retained before"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 813.0,
+      "end": 815.0,
+      "text": " it was returning"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 815.0,
+      "end": 817.0,
+      "text": " so animation was running"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 817.0,
+      "end": 819.0,
+      "text": " and it forgot it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 819.0,
+      "end": 821.0,
+      "text": " so it retained its final property"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 821.0,
+      "end": 823.0,
+      "text": " if I make it backwards"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 823.0,
+      "end": 825.0,
+      "text": " then you will see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 825.0,
+      "end": 827.0,
+      "text": " what will happen"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 827.0,
+      "end": 829.0,
+      "text": " so it came here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 829.0,
+      "end": 831.0,
+      "text": " and as I made it backwards"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 831.0,
+      "end": 833.0,
+      "text": " it retained it from initial style"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 833.0,
+      "end": 835.0,
+      "text": " now I will make"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 835.0,
+      "end": 837.0,
+      "text": " animation delay 3 seconds"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 837.0,
+      "end": 839.0,
+      "text": " so as I make it 3 seconds"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 839.0,
+      "end": 841.0,
+      "text": " so until animation delay is there"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 841.0,
+      "end": 843.0,
+      "text": " it will retain its final property"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 843.0,
+      "end": 845.0,
+      "text": " and it will return to its original style"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 845.0,
+      "end": 847.0,
+      "text": " I hope you are getting it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 847.0,
+      "end": 849.0,
+      "text": " and to be very honest"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 849.0,
+      "end": 851.0,
+      "text": " this property is not used"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 851.0,
+      "end": 853.0,
+      "text": " if I tell you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 853.0,
+      "end": 855.0,
+      "text": " but if I remove animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 855.0,
+      "end": 857.0,
+      "text": " then you will see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 857.0,
+      "end": 859.0,
+      "text": " after 3 seconds animation is there"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 859.0,
+      "end": 861.0,
+      "text": " so it came here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 861.0,
+      "end": 863.0,
+      "text": " and finally it returned"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 863.0,
+      "end": 865.0,
+      "text": " to its original style"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 865.0,
+      "end": 867.0,
+      "text": " now I will remove animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 867.0,
+      "end": 869.0,
+      "text": " and after 3 seconds it will be red"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 869.0,
+      "end": 871.0,
+      "text": " but if I make it backwards"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 871.0,
+      "end": 873.0,
+      "text": " then you will see"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 873.0,
+      "end": 875.0,
+      "text": " that it retained its original style"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 875.0,
+      "end": 877.0,
+      "text": " and it is here"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 877.0,
+      "end": 879.0,
+      "text": " from which I have put it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 879.0,
+      "end": 881.0,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 881.0,
+      "end": 883.0,
+      "text": " it started running"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 883.0,
+      "end": 885.0,
+      "text": " and finally"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 885.0,
+      "end": 887.0,
+      "text": " it returned to its original style"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 887.0,
+      "end": 889.0,
+      "text": " so if I remove it"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 889.0,
+      "end": 891.0,
+      "text": " it will be red immediately"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 891.0,
+      "end": 893.0,
+      "text": " and it will run after animation delay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 893.0,
+      "end": 895.0,
+      "text": " so this is"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 895.0,
+      "end": 897.0,
+      "text": " animation fill mode"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 897.0,
+      "end": 899.0,
+      "text": " it is used in some time but you should know what it is"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 899.0,
+      "end": 901.0,
+      "text": " so you can use forwards and backwards"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 901.0,
+      "end": 903.0,
+      "text": " but you can use any of these"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 903.0,
+      "end": 905.0,
+      "text": " and make animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 905.0,
+      "end": 907.0,
+      "text": " one more thing I would like to tell you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 907.0,
+      "end": 909.0,
+      "text": " that you can make multiple CSS animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 909.0,
+      "end": 911.0,
+      "text": " let's say"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 911.0,
+      "end": 913.0,
+      "text": " I make an animation by doing Harry 2"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 913.0,
+      "end": 915.0,
+      "text": " and I will say"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 915.0,
+      "end": 917.0,
+      "text": " this time I won't tell you from and to"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 917.0,
+      "end": 919.0,
+      "text": " this time I will tell you"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 919.0,
+      "end": 921.0,
+      "text": " what to do when animation is 0%"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 921.0,
+      "end": 923.0,
+      "text": " and what to do when animation is 1%"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 923.0,
+      "end": 925.0,
+      "text": " let's say I want to tell you 0, 20%, 50%, 80%"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 925.0,
+      "end": 927.0,
+      "text": " and 100%"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 929.0,
+      "end": 931.0,
+      "text": " let's say I want to do this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 931.0,
+      "end": 933.0,
+      "text": " and I want this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 933.0,
+      "end": 935.0,
+      "text": " transform"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 935.0,
+      "end": 937.0,
+      "text": " to translate"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 937.0,
+      "end": 939.0,
+      "text": " or let's say I will put rotate"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 939.0,
+      "end": 941.0,
+      "text": " and I will say"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 941.0,
+      "end": 943.0,
+      "text": " 100 degree"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 945.0,
+      "end": 947.0,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 947.0,
+      "end": 949.0,
+      "text": " I want this to be 200%"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 949.0,
+      "end": 951.0,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 951.0,
+      "end": 953.0,
+      "text": " I want"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 953.0,
+      "end": 955.0,
+      "text": " this to be 50%"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 957.0,
+      "end": 959.0,
+      "text": " 220 and 80%"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 959.0,
+      "end": 961.0,
+      "text": " let's say"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 961.0,
+      "end": 963.0,
+      "text": " 500"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 963.0,
+      "end": 965.0,
+      "text": " and it is more than 500"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 965.0,
+      "end": 967.0,
+      "text": " 300 and then 310"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 967.0,
+      "end": 969.0,
+      "text": " let's say I want to do something like this"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 969.0,
+      "end": 971.0,
+      "text": " and I will put"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 971.0,
+      "end": 973.0,
+      "text": " rotate 310 degree"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 973.0,
+      "end": 975.0,
+      "text": " now I will tell you how to make"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 975.0,
+      "end": 977.0,
+      "text": " multiple animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 977.0,
+      "end": 979.0,
+      "text": " if you want to make multiple animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 979.0,
+      "end": 981.0,
+      "text": " you can use comma separated values"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 981.0,
+      "end": 983.0,
+      "text": " you can see I have used comma separated values"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 983.0,
+      "end": 985.0,
+      "text": " and I have"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 985.0,
+      "end": 987.0,
+      "text": " put my first animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 987.0,
+      "end": 989.0,
+      "text": " then its duration, timing function,"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 989.0,
+      "end": 991.0,
+      "text": " delay, iteration count"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 991.0,
+      "end": 993.0,
+      "text": " same I did with other animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 993.0,
+      "end": 995.0,
+      "text": " my first animation which only changes background color"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 995.0,
+      "end": 997.0,
+      "text": " and my second animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 997.0,
+      "end": 999.0,
+      "text": " which changes transform"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 999.0,
+      "end": 1001.0,
+      "text": " from 0% all the way till 100%"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1001.0,
+      "end": 1003.0,
+      "text": " let's see how it looks"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1003.0,
+      "end": 1005.0,
+      "text": " I will reload"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1005.0,
+      "end": 1007.0,
+      "text": " and both animations will run after 3 seconds delay"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1007.0,
+      "end": 1009.0,
+      "text": " as soon as 3 seconds are done, it will rotate"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1009.0,
+      "end": 1011.0,
+      "text": " and it is working according to these timing functions"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1011.0,
+      "end": 1013.0,
+      "text": " and functions"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1013.0,
+      "end": 1015.0,
+      "text": " you can always use one animation"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1015.0,
+      "end": 1017.0,
+      "text": " to animate multiple properties"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1017.0,
+      "end": 1019.0,
+      "text": " but again if you want to make multiple animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1019.0,
+      "end": 1021.0,
+      "text": " for some reason"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1021.0,
+      "end": 1023.0,
+      "text": " let's say you have already made animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1023.0,
+      "end": 1025.0,
+      "text": " then you can use this property"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1025.0,
+      "end": 1027.0,
+      "text": " so this was about CSS animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1027.0,
+      "end": 1029.0,
+      "text": " now you can make multiple animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1029.0,
+      "end": 1031.0,
+      "text": " and work very creatively"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1031.0,
+      "end": 1033.0,
+      "text": " and your imagination"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1033.0,
+      "end": 1035.0,
+      "text": " can take you to the next level"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1035.0,
+      "end": 1037.0,
+      "text": " CSS animations"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1037.0,
+      "end": 1039.0,
+      "text": " are endless"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1039.0,
+      "end": 1041.0,
+      "text": " and we will see it through projects"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1041.0,
+      "end": 1043.0,
+      "text": " you can access this sigma web development"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1043.0,
+      "end": 1045.0,
+      "text": " playlist"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1045.0,
+      "end": 1047.0,
+      "text": " and source code is getting updated"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1047.0,
+      "end": 1049.0,
+      "text": " time to time"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1049.0,
+      "end": 1051.0,
+      "text": " so you should not have any problem"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1051.0,
+      "end": 1053.0,
+      "text": " that's it for this video"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1053.0,
+      "end": 1055.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1055.0,
+      "end": 1057.0,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "46",
+      "title": "CSS Animations \uff5c Sigma Web Development Course",
+      "start": 1067.0,
+      "end": 1069.0,
+      "text": " bye"
+    }
+  ],
+  "text": " we saw the transitions in css and it was amazing our website was looking good with smooth transitions animations are also similar the difference between transitions and animation is that you can change more properties with the help of animation you can change more properties in transitions too but you can define in animation which property will go where and how in how much time what keyframes will be there what are keyframes I am going to tell you everything in this video so please like this video and write sigma patch in the comment section below let's go to the computer screen to understand all these things let's roll the intro so guys I have come to my computer screen and I have made this folder named video46 and I have opened it in VS code and I have made a file named index.html here now my hands are running slow my hands are running fast and my computer is lagging no worries today we are going to see css animations and to see css animations I am going to make a container and a box many people ask me you have already told me about transitions what is the need of animation there is a need sometimes some complex things happen which we have to do through css animations let me show you what I am talking about first of all you have to access this I have also added the source code of the previous videos so you can access the source code I am going to write here box and here I am going to add some styles and I am telling you guys again and again that I have made style tags so that I can keep the transparency some people might be watching this course and some might be watching this course only to learn css animations so I have to keep in mind both I hope that makes sense now I am going to show you guys this box is here and I am going to add some styles like I have done here 80vh, 30vw and this is the box and this is the parent box I am going to change the background now it looks much better now you can see I have given the box and container and I want to make some animations to make animations in css you have to use keyframes here you have to write keyframes and then you can add the name of the animation and I am going to write here harry animation so I am going to make it readable I can write anything like a variable any name you want to write I have written harry animation I can say that from here to here and which properties I have to change I will say transform translate x I will say I have done 10 pixels from here this animation starts or I can leave from here and say that I have to translate it into 1000px so you see as soon as I apply this animation on the box how I will apply it first you will add name, duration timing function, delay iteration count, direction and fill mode VS code is helping you so much it is telling you where to add you can fill them but for now I am going to write simply harry animation here so here you can see this animation didn't work now what I will do is that animation has a property called duration there are many properties if we have transition then what is the need for animation animation takes things to a different level you can see here duration timing function, name, delay, fill mode I don't know which properties you will get for animation and here all these properties are useful I will set animation duration to 3 seconds I will say I need animation for 3 seconds so as soon as I reload it it will translate into 100px and then it will come back can I repeat it? yes I can but I want to tell you that I don't have any need I know everything I also refer to I know that documentations these properties won't be remembered even after 5 days 99% of you see there is an exception of 1% but I am telling you that you won't remember this and you will have to refer to this you will have to refer to this you will have to see the documentation and the best way to see the documentation is to do anything pertaining to animation or hover and click on MDN reference you will reach this page and see all the properties one by one animation duration how long will it run? then you have to repeat the animation or not and for that what do you use? animation iteration count how many times should the animation run? here you can see select account to start animation is finished it runs once then it runs again we also use the iteration count property we will say animation iteration count animation iteration count 3 I will say that my animation runs 3 times so when I reload it 1 then 2 then 3 so my animation runs 3 times and it runs 3 times as you can see I want to tell you one thing if you make the animation iteration count infinite then it will run and it will run again as you can see it will run again now I can change its timing function and I can say that you can do the animation timing function we already talked about timing function in the transition but I will tell you one is ease in, one is ease out one is ease and one is ease in out suppose I do ease out so by doing ease out, animation will run like this as you can see I can change this function by clicking here and I can make my function so suppose I want to make an aggressive function which runs very fast and slows down at the end like you have played carrom you know how it works how it hits a striker how it hits a goat so if I make it like this then you will see how it will work see this it looks like someone pushed something on the floor and once this function is done you can copy this cube and bezier like this and after copying this you can replace this cube and bezier in the animation timing function oops, I will delete this and then replace it I hope you got it clear how to use animation timing function see I made my own animation timing function and after this I already told you about animation iteration count animation delay means how long the animation will start suppose I make animation delay suppose 1 second so as soon as you reload the page it will start after 1 second and it will repeat so how long should the animation delay run if I make it 11 seconds it will start after 11 seconds so we have all these properties related to animation now what is the need of transition if everyone asks what to use I will say that it will run after 10-11 seconds animation and transition for simple properties use transition and if you want to make complex animations which are repeated in different elements then you can make an animation called Harry and use it in multiple places so it's your own use case it doesn't matter if one is fast, other is slow it doesn't matter if you use animation or transition where your use case is needed and your code is getting more maintainable and whatever you are doing is getting easier so you can use it if you think your transition is working then use it if you think you will use all these properties like delay, iteration count then use animation by the way, transition is also animation but transition property is different I hope you understood this and after this we saw animation name, iteration count animation direction is very important sometimes you can alternate or alternate reverse so what is this? suppose I did this animation direction reverse let me do it for a second otherwise animation will start after 11 seconds if I reverse it, it will start upside down see it's starting upside down and if I do this let me do alternate reverse so it will go like this and it's very useful once it goes like this, once it comes like this and it's obeying timing function so it's going like this if I make it linear it will go straight like this sometimes we need to make animations like this if you know physics then you must have heard of simple harmonic motion so if I want to make animations then I can do this and mathematics is directly related you can write exact function which is doing simple harmonic motion I don't want to go into all that but I am just telling you you can make good simulations of physics using only CSS you can make great intros for your videos using only CSS think about it you can make it you can write code and do things I hope you are getting it after this comes animation play start let me comment this and let infinite stay after this comes animation play state what is animation play state? so if I talk about animation play state you can see the values it's paused and running if you want to pause it you can do it ideally we use JavaScript to pause our animations whenever we need it so I paused it so you see here when I run animation play state and as soon as I pause it will stop there as soon as I remove it it will start running so if you want to pause it and it will start running you can pause animation it becomes difficult to do it in transition when you can do it with animation properties it becomes difficult now I am telling you we are lazy and we are people who write lorem 45 and we don't write 49 so we have made animation short hand for people like us that you can set everything in one property set it now I have heard many colleges have this that you are asked to remember everything in animation what is in animation short hand if I write animation here it gives you a short hand people ask you to remember it I am strongly against learning and memorizing I am telling you use VS code tell me what is VS code name, duration, timing, delay set direction or fill mode I will tell you about animation fill mode but you can fill all these and do everything in one property so I will set here harry animation set duration 1 second set timing ease in out set delay 2 seconds set iteration count set infinite set direction set reverse I don't want to use direction and no other property I can leave it empty so I will show you reload harry animation is not defined if you have written wrong it will tell you I have not capitalized K and now my animation will work and all these things are being applied now let's say I want I will do one thing I will comment on animation short hand first name, then duration, timing and then delay I don't want to give delay will it work then? yes, it will work if I miss one property it will automatically pick all these properties I hope you understand one thing I didn't tell you that is animation fill mode let's talk about it I will make animation repeat one and iteration count one so only one animation will work as you can see animation will work only once and I will make it background color let's say red and finally I will make it from red to background color let's say I make it yellow so if I leave animation fill mode empty so what will happen my box is starting from here it is red then it is yellow and by default it is the same so it doesn't have background now what I will do forward it so it will move forward and it will stay here so it will retain its final property it was not retained before it was returning so animation was running and it forgot it so it retained its final property if I make it backwards then you will see what will happen so it came here and as I made it backwards it retained it from initial style now I will make animation delay 3 seconds so as I make it 3 seconds so until animation delay is there it will retain its final property and it will return to its original style I hope you are getting it and to be very honest this property is not used if I tell you but if I remove animation then you will see after 3 seconds animation is there so it came here and finally it returned to its original style now I will remove animation and after 3 seconds it will be red but if I make it backwards then you will see that it retained its original style and it is here from which I have put it and after that it started running and finally it returned to its original style so if I remove it it will be red immediately and it will run after animation delay so this is animation fill mode it is used in some time but you should know what it is so you can use forwards and backwards but you can use any of these and make animations one more thing I would like to tell you that you can make multiple CSS animations let's say I make an animation by doing Harry 2 and I will say this time I won't tell you from and to this time I will tell you what to do when animation is 0% and what to do when animation is 1% let's say I want to tell you 0, 20%, 50%, 80% and 100% let's say I want to do this and I want this transform to translate or let's say I will put rotate and I will say 100 degree and after that I want this to be 200% and after that I want this to be 50% 220 and 80% let's say 500 and it is more than 500 300 and then 310 let's say I want to do something like this and I will put rotate 310 degree now I will tell you how to make multiple animations if you want to make multiple animations you can use comma separated values you can see I have used comma separated values and I have put my first animation then its duration, timing function, delay, iteration count same I did with other animations my first animation which only changes background color and my second animation which changes transform from 0% all the way till 100% let's see how it looks I will reload and both animations will run after 3 seconds delay as soon as 3 seconds are done, it will rotate and it is working according to these timing functions and functions you can always use one animation to animate multiple properties but again if you want to make multiple animations for some reason let's say you have already made animations then you can use this property so this was about CSS animations now you can make multiple animations and work very creatively and your imagination can take you to the next level CSS animations are endless and we will see it through projects you can access this sigma web development playlist and source code is getting updated time to time so you should not have any problem that's it for this video thank you so much for watching this video and I will see you next time bye"
+}

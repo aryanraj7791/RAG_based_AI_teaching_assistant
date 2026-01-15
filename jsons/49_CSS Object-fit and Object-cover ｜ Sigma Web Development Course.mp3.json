@@ -1,0 +1,3057 @@
+{
+  "chunks": [
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.0,
+      "text": " Today we will talk about object fit and object position properties"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 4.0,
+      "end": 7.0,
+      "text": " Sometimes we have to keep an image in a container like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 7.0,
+      "end": 10.0,
+      "text": " Such that it gets covered in its width"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 10.0,
+      "end": 15.0,
+      "text": " Or it gets fit while maintaining its aspect ratio in that box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 15.0,
+      "end": 18.0,
+      "text": " To do such things we use object fit property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 18.0,
+      "end": 21.0,
+      "text": " And object cover property I will tell you in detail in this video"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 21.0,
+      "end": 25.0,
+      "text": " Like this video and write sigma backchop in the comment section"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 25.0,
+      "end": 26.0,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 26.0,
+      "end": 28.0,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 36.0,
+      "text": " Music"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 36.0,
+      "end": 40.0,
+      "text": " This object fit property and object position property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 40.0,
+      "end": 44.0,
+      "text": " Solves a big problem in CSS and web development"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 44.0,
+      "end": 46.0,
+      "text": " Let me show you what happens"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 46.0,
+      "end": 50.0,
+      "text": " So first of all I have already made video on index.html in 49"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 50.0,
+      "end": 52.0,
+      "text": " I will put boilerplate template"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 52.0,
+      "end": 59.0,
+      "text": " And I will tell you about CSS object fit and position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 59.0,
+      "end": 62.0,
+      "text": " And then we will talk about background position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 65.0,
+      "text": " So now I will make a container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 65.0,
+      "end": 71.0,
+      "text": " I will write some styles and in style I will write"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 71.0,
+      "end": 76.0,
+      "text": " The height of this container is say 34 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 76.0,
+      "end": 79.0,
+      "text": " And the width is 88 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 79.0,
+      "end": 82.0,
+      "text": " And I will put a border here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 85.0,
+      "text": " I will write border 2 pixels solid black"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 85.0,
+      "end": 87.0,
+      "text": " Or I will put a background color"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 87.0,
+      "end": 89.0,
+      "text": " And this time I will put your choice of color"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 89.0,
+      "end": 91.0,
+      "text": " So this is a container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 93.0,
+      "text": " I have made a container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 93.0,
+      "end": 96.0,
+      "text": " So after making this container I will put an image in it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 96.0,
+      "end": 98.0,
+      "text": " And I will write image here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 98.0,
+      "end": 100.0,
+      "text": " And I will get an image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 100.0,
+      "end": 101.0,
+      "text": " So I will do one thing"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 101.0,
+      "end": 102.0,
+      "text": " I will open image and tap new"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 102.0,
+      "end": 104.0,
+      "text": " And here I have got an image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 104.0,
+      "end": 106.0,
+      "text": " Which I will copy"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 106.0,
+      "end": 110.0,
+      "text": " And after copying I will use IMG tag and put it here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 116.0,
+      "text": " And I will quickly do word wrap and toggle screencast mode"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 116.0,
+      "end": 118.0,
+      "text": " So that you can see what I am doing"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 120.0,
+      "text": " I will show you its preview"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 122.0,
+      "text": " So you can see something like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 122.0,
+      "end": 125.0,
+      "text": " So this image is coming out of this container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 125.0,
+      "end": 126.0,
+      "text": " Why is it coming out?"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 126.0,
+      "end": 128.0,
+      "text": " Because the image is big and container is small"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 128.0,
+      "end": 129.0,
+      "text": " As simple as that"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 130.0,
+      "text": " There is no big rocket science in it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 131.0,
+      "text": " So what can I do?"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 131.0,
+      "end": 133.0,
+      "text": " I can give width to this image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 133.0,
+      "end": 134.0,
+      "text": " I can say let's do one thing"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 134.0,
+      "end": 135.0,
+      "text": " It is simple"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 135.0,
+      "end": 136.0,
+      "text": " Why are you taking tension?"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 137.0,
+      "text": " Let's give width"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 137.0,
+      "end": 139.0,
+      "text": " If I want it to be inside"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 139.0,
+      "end": 142.0,
+      "text": " Let's give width to 66 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 145.0,
+      "text": " And let's give height"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 146.0,
+      "text": " 88 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 146.0,
+      "end": 148.0,
+      "text": " I gave the height and width as per my wish"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 148.0,
+      "end": 149.0,
+      "text": " But you know what"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " This image is spoiled"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 154.0,
+      "text": " So I am worried about its aspect ratio"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 154.0,
+      "end": 156.0,
+      "text": " What will I do better than this?"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 156.0,
+      "end": 158.0,
+      "text": " Let's say I made it 466 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 158.0,
+      "end": 160.0,
+      "text": " Or 488 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 162.0,
+      "text": " Now see this image is a little bit stuck"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 162.0,
+      "end": 163.0,
+      "text": " Its aspect ratio is not maintained"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 163.0,
+      "end": 164.0,
+      "text": " Listen carefully"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 166.0,
+      "text": " What can I do to fix it?"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 169.0,
+      "text": " Now here I will find its aspect ratio"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 169.0,
+      "end": 170.0,
+      "text": " Its height is this much"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 171.0,
+      "text": " It is a 2-1 image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 171.0,
+      "end": 172.0,
+      "text": " If it is a 2-1 image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 175.0,
+      "text": " So its height is 20 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 177.0,
+      "text": " So I will calculate its width"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 177.0,
+      "end": 179.0,
+      "text": " So I don't want to read all that"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 179.0,
+      "end": 182.0,
+      "text": " I will use only one property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 182.0,
+      "end": 184.0,
+      "text": " Which CSS has provided me"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 184.0,
+      "end": 186.0,
+      "text": " And I respect that property very much"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 187.0,
+      "text": " That is object fit property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 187.0,
+      "end": 189.0,
+      "text": " I will put object fit in it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 189.0,
+      "end": 191.0,
+      "text": " And listen to this carefully"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 191.0,
+      "end": 192.0,
+      "text": " Listen carefully"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " I am showing my finger and telling you to listen carefully"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " Because you won't understand"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 198.0,
+      "text": " If I write object fit here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 198.0,
+      "end": 199.0,
+      "text": " Cover"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 200.0,
+      "text": " This box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " Not this box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " This width and height"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " I am talking about this width and height"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " This image which I have written width and height"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " Cover this much position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " That is 466 pixels and 488 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " Because you won't be able to fit this image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " So I am telling you from the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 217.0,
+      "text": " See this image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 217.0,
+      "end": 219.0,
+      "text": " You won't be able to fit this in this box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " Because your aspect ratio is spoiling"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 221.0,
+      "end": 223.0,
+      "text": " So why don't you cover this box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " Such that your aspect ratio is maintained"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " Do anything and cover it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 228.0,
+      "text": " Width is 466"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 228.0,
+      "end": 230.0,
+      "text": " And height is 488"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 230.0,
+      "end": 232.0,
+      "text": " So here you can see"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 232.0,
+      "end": 234.0,
+      "text": " That I have covered this much portion"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 236.0,
+      "text": " Maintaining the aspect ratio"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 236.0,
+      "end": 238.0,
+      "text": " Now how will I know that it has covered"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 238.0,
+      "end": 240.0,
+      "text": " This much aspect ratio"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 240.0,
+      "end": 242.0,
+      "text": " So I will do one thing"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 242.0,
+      "end": 244.0,
+      "text": " I will make the width and height of the parent same"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 244.0,
+      "end": 246.0,
+      "text": " See there is no meaning in the parent"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 246.0,
+      "end": 248.0,
+      "text": " There is no meaning in the width and height I have given in this container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " Here the width and height I have given"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 252.0,
+      "text": " Will be covered"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 254.0,
+      "text": " Do you understand?"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 256.0,
+      "text": " That is by covering object width"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 258.0,
+      "text": " But still I will make the width and height same"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 258.0,
+      "end": 260.0,
+      "text": " And height 488"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 262.0,
+      "text": " So 488"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 264.0,
+      "text": " And now you see"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 264.0,
+      "end": 266.0,
+      "text": " What happens by covering"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 266.0,
+      "end": 268.0,
+      "text": " It has covered it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 270.0,
+      "text": " Such that the aspect ratio is maintained"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 272.0,
+      "text": " If I inspect and show you"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 274.0,
+      "text": " Then you can see"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 276.0,
+      "text": " That this container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 276.0,
+      "end": 278.0,
+      "text": " It has covered the container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 278.0,
+      "end": 280.0,
+      "text": " And it has kept the image in such a way"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 280.0,
+      "end": 282.0,
+      "text": " That it has covered it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 284.0,
+      "text": " If I show you this image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 284.0,
+      "end": 286.0,
+      "text": " But it has shown only this much portion of the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 288.0,
+      "text": " Now I want"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 290.0,
+      "text": " You have cut the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 292.0,
+      "text": " I will say that you have cut this much portion"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 294.0,
+      "text": " See this much portion has been cut"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 296.0,
+      "text": " So CSS will ask you"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 296.0,
+      "end": 298.0,
+      "text": " Or browser will ask you"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 300.0,
+      "text": " You only said to cover this box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 300.0,
+      "end": 302.0,
+      "text": " I had to cover this box to cover it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 302.0,
+      "end": 304.0,
+      "text": " I will have to cut it from somewhere"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 306.0,
+      "text": " Yes I will say that you have to cut it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " Only then you will be able to cover this box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 310.0,
+      "text": " Ok no problem"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 312.0,
+      "text": " I will say do one thing"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 312.0,
+      "end": 314.0,
+      "text": " Let me save space"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 314.0,
+      "end": 316.0,
+      "text": " For that we use object fit contain"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 318.0,
+      "text": " So if I will contain it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 318.0,
+      "end": 320.0,
+      "text": " Then this width and height will contain the object"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 320.0,
+      "end": 322.0,
+      "text": " That means this image will contain"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " I will see the whole thing"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 326.0,
+      "text": " And see this time it is visible"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 328.0,
+      "text": " But when I have to maintain aspect ratio"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 330.0,
+      "text": " Then from here and from here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 330.0,
+      "end": 332.0,
+      "text": " Space will be saved"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 332.0,
+      "end": 334.0,
+      "text": " Ok great"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 336.0,
+      "text": " So I will say I don't like this space"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 336.0,
+      "end": 338.0,
+      "text": " Let's revert back to"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 338.0,
+      "end": 340.0,
+      "text": " Object fit cover"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 340.0,
+      "end": 342.0,
+      "text": " Ok great"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 342.0,
+      "end": 344.0,
+      "text": " But I will say"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 344.0,
+      "end": 346.0,
+      "text": " I like this space"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 346.0,
+      "end": 348.0,
+      "text": " Even if this portion was cut"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 348.0,
+      "end": 350.0,
+      "text": " But this one should not be cut"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 350.0,
+      "end": 352.0,
+      "text": " So you can tell"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 352.0,
+      "end": 354.0,
+      "text": " Which portion you want to show"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 354.0,
+      "end": 356.0,
+      "text": " You want to show top right"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 356.0,
+      "end": 358.0,
+      "text": " You want to show bottom right"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 358.0,
+      "end": 360.0,
+      "text": " You want to show bottom left"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 360.0,
+      "end": 362.0,
+      "text": " Or you want to show bottom left"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 364.0,
+      "text": " Or you want to show bottom left"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " Or you can decide"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 366.0,
+      "end": 368.0,
+      "text": " Ok"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 368.0,
+      "end": 370.0,
+      "text": " So for that"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 370.0,
+      "end": 372.0,
+      "text": " Object position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 372.0,
+      "end": 374.0,
+      "text": " So I will say"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 374.0,
+      "end": 376.0,
+      "text": " You can do top right"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 376.0,
+      "end": 378.0,
+      "text": " So when I will do top right"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 378.0,
+      "end": 380.0,
+      "text": " See it showed me the top right portion"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 380.0,
+      "end": 382.0,
+      "text": " And cut this part"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 382.0,
+      "end": 384.0,
+      "text": " If I will say bottom right"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 384.0,
+      "end": 386.0,
+      "text": " Then I will see bottom right"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 386.0,
+      "end": 388.0,
+      "text": " This is very simple"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 388.0,
+      "end": 390.0,
+      "text": " Bottom right is visible"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 390.0,
+      "end": 392.0,
+      "text": " And rest you have to cut the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 392.0,
+      "end": 394.0,
+      "text": " So this is how object fit property works"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 394.0,
+      "end": 396.0,
+      "text": " Very simple property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 396.0,
+      "end": 398.0,
+      "text": " Very simple property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 398.0,
+      "end": 400.0,
+      "text": " I hope no one has any problem"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 400.0,
+      "end": 402.0,
+      "text": " And by learning about object fit"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 402.0,
+      "end": 404.0,
+      "text": " And object position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 404.0,
+      "end": 406.0,
+      "text": " And object position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 406.0,
+      "end": 408.0,
+      "text": " And object fit"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 408.0,
+      "end": 410.0,
+      "text": " Your life will be so much easier"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 410.0,
+      "end": 412.0,
+      "text": " When we will make projects"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 412.0,
+      "end": 414.0,
+      "text": " Then how much we will use this property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 414.0,
+      "end": 416.0,
+      "text": " Your life will be so much easier"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 416.0,
+      "end": 418.0,
+      "text": " If you learn this much"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 418.0,
+      "end": 420.0,
+      "text": " Now I will move forward"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 420.0,
+      "end": 422.0,
+      "text": " So object fit by default property is fill"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 422.0,
+      "end": 424.0,
+      "text": " So if I move this and fill"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 424.0,
+      "end": 426.0,
+      "text": " Object fit"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 426.0,
+      "end": 428.0,
+      "text": " Fill"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 428.0,
+      "end": 430.0,
+      "text": " So it will look like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 430.0,
+      "end": 432.0,
+      "text": " Because the width and height"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 432.0,
+      "end": 434.0,
+      "text": " Will be applied to the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 434.0,
+      "end": 436.0,
+      "text": " So it will fill like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 436.0,
+      "end": 438.0,
+      "text": " Whole image will be visible but distorted"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 438.0,
+      "end": 440.0,
+      "text": " After this one property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 440.0,
+      "end": 442.0,
+      "text": " One object fit property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 442.0,
+      "end": 444.0,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 444.0,
+      "end": 446.0,
+      "text": " Scale down"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 446.0,
+      "end": 448.0,
+      "text": " So if I scale down, it will be smaller"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 448.0,
+      "end": 450.0,
+      "text": " And most of the time"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 450.0,
+      "end": 452.0,
+      "text": " This is used to fill and contain"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 452.0,
+      "end": 454.0,
+      "text": " Our object fit"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 454.0,
+      "end": 456.0,
+      "text": " If you want to reset it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 456.0,
+      "end": 458.0,
+      "text": " You can do none"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 458.0,
+      "end": 460.0,
+      "text": " I have set object position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 460.0,
+      "end": 462.0,
+      "text": " Because of that it looks like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 462.0,
+      "end": 464.0,
+      "text": " But if I scale down"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 464.0,
+      "end": 466.0,
+      "text": " I will move this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 466.0,
+      "end": 468.0,
+      "text": " So see"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 468.0,
+      "end": 470.0,
+      "text": " I hope you understood this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 470.0,
+      "end": 472.0,
+      "text": " And you understood object fit"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 472.0,
+      "end": 474.0,
+      "text": " And object position property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 474.0,
+      "end": 476.0,
+      "text": " You can specify this in object fit property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 476.0,
+      "end": 478.0,
+      "text": " How much you want to see the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 478.0,
+      "end": 480.0,
+      "text": " So if I don't write object position here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 480.0,
+      "end": 482.0,
+      "text": " By writing"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 482.0,
+      "end": 484.0,
+      "text": " Like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 484.0,
+      "end": 486.0,
+      "text": " I want 10 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 486.0,
+      "end": 488.0,
+      "text": " And from here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 488.0,
+      "end": 490.0,
+      "text": " I want 20 pixels"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 490.0,
+      "end": 492.0,
+      "text": " So it will obey"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 492.0,
+      "end": 494.0,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 494.0,
+      "end": 496.0,
+      "text": " I will cover it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 496.0,
+      "end": 498.0,
+      "text": " So see here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 498.0,
+      "end": 500.0,
+      "text": " It increased the distance"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 500.0,
+      "end": 502.0,
+      "text": " After covering it, it took the distance"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 502.0,
+      "end": 504.0,
+      "text": " If I say contain"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 504.0,
+      "end": 506.0,
+      "text": " If I say contain"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 506.0,
+      "end": 508.0,
+      "text": " It shifted the image accordingly"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 508.0,
+      "end": 510.0,
+      "text": " So you can change"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 510.0,
+      "end": 512.0,
+      "text": " Object position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 512.0,
+      "end": 514.0,
+      "text": " By using this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 514.0,
+      "end": 516.0,
+      "text": " You can bring the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 516.0,
+      "end": 518.0,
+      "text": " Wherever you want"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 518.0,
+      "end": 520.0,
+      "text": " So you can do it like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 520.0,
+      "end": 522.0,
+      "text": " You can use object position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 522.0,
+      "end": 524.0,
+      "text": " You can use percentage values"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 524.0,
+      "end": 526.0,
+      "text": " If I do 50%"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 526.0,
+      "end": 528.0,
+      "text": " And 50%"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 528.0,
+      "end": 530.0,
+      "text": " It will look like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 530.0,
+      "end": 532.0,
+      "text": " And if I do object fit"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 532.0,
+      "end": 534.0,
+      "text": " Here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 534.0,
+      "end": 536.0,
+      "text": " So see here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 536.0,
+      "end": 538.0,
+      "text": " 50% means it is showing me the center portion"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 538.0,
+      "end": 540.0,
+      "text": " I hope everyone is clear"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 540.0,
+      "end": 542.0,
+      "text": " And we will use it a lot"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 542.0,
+      "end": 544.0,
+      "text": " In the coming videos"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 544.0,
+      "end": 546.0,
+      "text": " Now I want to tell you about background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 546.0,
+      "end": 548.0,
+      "text": " There is a way to do this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 548.0,
+      "end": 550.0,
+      "text": " By keeping an image element"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 550.0,
+      "end": 552.0,
+      "text": " But there is another way"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 552.0,
+      "end": 554.0,
+      "text": " By using this image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 554.0,
+      "end": 556.0,
+      "text": " And the URL"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 556.0,
+      "end": 558.0,
+      "text": " We can give background to this container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 558.0,
+      "end": 560.0,
+      "text": " So I commented this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 560.0,
+      "end": 562.0,
+      "text": " And this image is not existing"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 562.0,
+      "end": 564.0,
+      "text": " So what I will do on this container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 564.0,
+      "end": 566.0,
+      "text": " Instead of giving background color"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 566.0,
+      "end": 568.0,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 568.0,
+      "end": 570.0,
+      "text": " I want to give a background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 570.0,
+      "end": 572.0,
+      "text": " And background image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 572.0,
+      "end": 574.0,
+      "text": " I will give"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 574.0,
+      "end": 576.0,
+      "text": " And I will use the URL"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 576.0,
+      "end": 578.0,
+      "text": " And put the URL in double quotes"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 578.0,
+      "end": 580.0,
+      "text": " So I will say in this container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 580.0,
+      "end": 582.0,
+      "text": " Set this background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 582.0,
+      "end": 584.0,
+      "text": " Now why is this alt is equal to visible"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 584.0,
+      "end": 586.0,
+      "text": " I guess I gave some error"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 586.0,
+      "end": 588.0,
+      "text": " I gave some error while commenting"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 588.0,
+      "end": 590.0,
+      "text": " Which is fine"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 590.0,
+      "end": 592.0,
+      "text": " I will put this here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 592.0,
+      "end": 594.0,
+      "text": " Now it's fine"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 594.0,
+      "end": 596.0,
+      "text": " So see here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 596.0,
+      "end": 598.0,
+      "text": " When I will give background image URL"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 598.0,
+      "end": 600.0,
+      "text": " It's not an element but a background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 600.0,
+      "end": 602.0,
+      "text": " Now suppose I want to see the center portion"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 602.0,
+      "end": 604.0,
+      "text": " Of this image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 604.0,
+      "end": 606.0,
+      "text": " So I want to see the background in this container"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 606.0,
+      "end": 608.0,
+      "text": " Such that I see the center part of the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 608.0,
+      "end": 610.0,
+      "text": " Or let us say top right part of the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 610.0,
+      "end": 612.0,
+      "text": " So what I can do"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 612.0,
+      "end": 614.0,
+      "text": " I can use background position property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 614.0,
+      "end": 616.0,
+      "text": " Suppose I said top right"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 616.0,
+      "end": 618.0,
+      "text": " So I will see the top right portion"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 618.0,
+      "end": 620.0,
+      "text": " Suppose I gave 50%"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 620.0,
+      "end": 622.0,
+      "text": " Or I can call it center-center"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 622.0,
+      "end": 624.0,
+      "text": " Center-center"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 624.0,
+      "end": 626.0,
+      "text": " So now I will see the center portion"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 626.0,
+      "end": 628.0,
+      "text": " Without changing the aspect ratio of the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 628.0,
+      "end": 630.0,
+      "text": " Now this is not an image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 630.0,
+      "end": 632.0,
+      "text": " This is a background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 632.0,
+      "end": 634.0,
+      "text": " Sometimes many people want"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 634.0,
+      "end": 636.0,
+      "text": " Their images to not be downloaded"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 636.0,
+      "end": 638.0,
+      "text": " By inspect element"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 638.0,
+      "end": 640.0,
+      "text": " So they put background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 640.0,
+      "end": 642.0,
+      "text": " But that also gets downloaded"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 642.0,
+      "end": 644.0,
+      "text": " So all those who want to do it do it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 644.0,
+      "end": 646.0,
+      "text": " But I am just telling you"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 646.0,
+      "end": 648.0,
+      "text": " So I have seen that background is put"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 648.0,
+      "end": 650.0,
+      "text": " So that image is not downloaded"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 650.0,
+      "end": 652.0,
+      "text": " So I hope that"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 652.0,
+      "end": 654.0,
+      "text": " And right clicking doesn't make it open image in new tab"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 654.0,
+      "end": 656.0,
+      "text": " When you put background, then there is no option"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 656.0,
+      "end": 658.0,
+      "text": " So whenever you want to save the image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 658.0,
+      "end": 660.0,
+      "text": " From downloading"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 660.0,
+      "end": 662.0,
+      "text": " From noob"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 662.0,
+      "end": 664.0,
+      "text": " You can save it from script kiddies"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 664.0,
+      "end": 666.0,
+      "text": " So you can save it from this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 666.0,
+      "end": 668.0,
+      "text": " So this was about background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 668.0,
+      "end": 670.0,
+      "text": " Now here you have background position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 670.0,
+      "end": 672.0,
+      "text": " I told you the background image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 672.0,
+      "end": 674.0,
+      "text": " Then what happens"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 674.0,
+      "end": 676.0,
+      "text": " If you put a small image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 676.0,
+      "end": 678.0,
+      "text": " In background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 678.0,
+      "end": 680.0,
+      "text": " Suppose I didn't put background position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 680.0,
+      "end": 682.0,
+      "text": " And I put a background image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 682.0,
+      "end": 684.0,
+      "text": " Which is a small image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 684.0,
+      "end": 686.0,
+      "text": " So I will give you an example of a small image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 686.0,
+      "end": 688.0,
+      "text": " I just want a small image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 688.0,
+      "end": 690.0,
+      "text": " I will open the website"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 690.0,
+      "end": 692.0,
+      "text": " I don't know which website is opening"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 692.0,
+      "end": 694.0,
+      "text": " I will open this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 694.0,
+      "end": 696.0,
+      "text": " And I just want a small image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 696.0,
+      "end": 698.0,
+      "text": " Open image in new tab"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 698.0,
+      "end": 700.0,
+      "text": " Now see they have also put background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 700.0,
+      "end": 702.0,
+      "text": " No, this is their image"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 702.0,
+      "end": 704.0,
+      "text": " Let's copy this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 704.0,
+      "end": 706.0,
+      "text": " And if I paste it here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 706.0,
+      "end": 708.0,
+      "text": " So after pasting"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 708.0,
+      "end": 710.0,
+      "text": " I just want to show you that"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 710.0,
+      "end": 712.0,
+      "text": " This image is repeated"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 712.0,
+      "end": 714.0,
+      "text": " So this image is repeated in Y"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 714.0,
+      "end": 716.0,
+      "text": " If this image is small in X, then it is repeated in Y"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 716.0,
+      "end": 718.0,
+      "text": " So background"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 718.0,
+      "end": 720.0,
+      "text": " If you put it, then it is repeated in Y"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 720.0,
+      "end": 722.0,
+      "text": " To remove this repeat property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 722.0,
+      "end": 724.0,
+      "text": " You use background repeat"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 724.0,
+      "end": 726.0,
+      "text": " If you write no repeat, then it will be repeated in X and Y"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 726.0,
+      "end": 728.0,
+      "text": " If you write repeat in X"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 728.0,
+      "end": 730.0,
+      "text": " So if it is small"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 730.0,
+      "end": 732.0,
+      "text": " If the width of background image is small"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 732.0,
+      "end": 734.0,
+      "text": " Then it will be repeated in X"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 734.0,
+      "end": 736.0,
+      "text": " It will not be repeated in Y"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 736.0,
+      "end": 738.0,
+      "text": " So it will be repeated in X and not in Y"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 738.0,
+      "end": 740.0,
+      "text": " Now it doesn't need to be repeated in X"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 740.0,
+      "end": 742.0,
+      "text": " It is being repeated by the way"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 742.0,
+      "end": 744.0,
+      "text": " If you see carefully"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 744.0,
+      "end": 746.0,
+      "text": " It is being repeated from here"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 746.0,
+      "end": 748.0,
+      "text": " But almost its width was covered"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 748.0,
+      "end": 750.0,
+      "text": " So it is not visible"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 750.0,
+      "end": 752.0,
+      "text": " But it was repeated in Y"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 752.0,
+      "end": 754.0,
+      "text": " So if you want it to be repeated, then write no repeat"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 754.0,
+      "end": 756.0,
+      "text": " In most of the cases, you will use no repeat"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 756.0,
+      "end": 758.0,
+      "text": " And if you write no repeat, it will look like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 758.0,
+      "end": 760.0,
+      "text": " So if you want it to be in the center"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 760.0,
+      "end": 762.0,
+      "text": " You can use the background position"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 762.0,
+      "end": 764.0,
+      "text": " So it will be in the center"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 764.0,
+      "end": 766.0,
+      "text": " Sometimes our background image is big"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 766.0,
+      "end": 768.0,
+      "text": " And you want to show only the center part"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 768.0,
+      "end": 770.0,
+      "text": " Or top right part or top left part"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 770.0,
+      "end": 772.0,
+      "text": " So you can show it"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 772.0,
+      "end": 774.0,
+      "text": " By using these properties"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 774.0,
+      "end": 776.0,
+      "text": " So these were some related properties"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 776.0,
+      "end": 778.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 778.0,
+      "end": 780.0,
+      "text": " Then we have"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 780.0,
+      "end": 782.0,
+      "text": " Background repeat"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 782.0,
+      "end": 784.0,
+      "text": " I will tell you about background clip"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 784.0,
+      "end": 786.0,
+      "text": " So in the background clip"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 786.0,
+      "end": 788.0,
+      "text": " You can write border box or padding box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 788.0,
+      "end": 790.0,
+      "text": " And I will show you"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 790.0,
+      "end": 792.0,
+      "text": " What it means by using MDN reference"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 792.0,
+      "end": 794.0,
+      "text": " You will understand it clearly"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 794.0,
+      "end": 796.0,
+      "text": " So when you say background clip is border box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 796.0,
+      "end": 798.0,
+      "text": " Then it is your content"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 798.0,
+      "end": 800.0,
+      "text": " If you do padding box"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 800.0,
+      "end": 802.0,
+      "text": " Then your content is removed"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 802.0,
+      "end": 804.0,
+      "text": " If you do content box, then your content is inside"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 804.0,
+      "end": 806.0,
+      "text": " This padding doesn't come in the count"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 806.0,
+      "end": 808.0,
+      "text": " It is not used much"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 808.0,
+      "end": 810.0,
+      "text": " To be honest, this is background clip property"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 810.0,
+      "end": 812.0,
+      "text": " But it is good to know"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 812.0,
+      "end": 814.0,
+      "text": " And I want to say one more thing"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 814.0,
+      "end": 816.0,
+      "text": " I will tell you that there will be many properties"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 816.0,
+      "end": 818.0,
+      "text": " Which you will explore"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 818.0,
+      "end": 820.0,
+      "text": " But what I am teaching in this course"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 820.0,
+      "end": 822.0,
+      "text": " I have told you everything"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 822.0,
+      "end": 824.0,
+      "text": " 99.9%"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 824.0,
+      "end": 826.0,
+      "text": " And through projects, everything will be covered"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 826.0,
+      "end": 828.0,
+      "text": " So you don't need to worry"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 828.0,
+      "end": 830.0,
+      "text": " So I hope you liked all these properties"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 830.0,
+      "end": 832.0,
+      "text": " I will put the code"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 832.0,
+      "end": 834.0,
+      "text": " On github"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 834.0,
+      "end": 836.0,
+      "text": " It is getting updated"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 836.0,
+      "end": 838.0,
+      "text": " If you haven't accessed the playlist"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 838.0,
+      "end": 840.0,
+      "text": " Click here and save"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 840.0,
+      "end": 842.0,
+      "text": " And I have a request"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 842.0,
+      "end": 844.0,
+      "text": " In the first video, review this course"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 844.0,
+      "end": 846.0,
+      "text": " How many out of 5 stars"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 846.0,
+      "end": 848.0,
+      "text": " Do you want to give this free course"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 848.0,
+      "end": 850.0,
+      "text": " Please tell me in the comments"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 850.0,
+      "end": 852.0,
+      "text": " So that those who are thinking that this is a free course"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 852.0,
+      "end": 854.0,
+      "text": " This course is getting taken very lightly"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 854.0,
+      "end": 856.0,
+      "text": " And I will tell you"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 856.0,
+      "end": 858.0,
+      "text": " That I have put all those things in this course"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 858.0,
+      "end": 860.0,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 860.0,
+      "end": 862.0,
+      "text": " No one gives in any paid course"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 862.0,
+      "end": 864.0,
+      "text": " I will not say that"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 864.0,
+      "end": 866.0,
+      "text": " I can't give, I don't talk like this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 866.0,
+      "end": 868.0,
+      "text": " Everyone can do everything"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 868.0,
+      "end": 870.0,
+      "text": " And only one of you can make a better course"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 870.0,
+      "end": 872.0,
+      "text": " So I don't talk about capabilities"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 872.0,
+      "end": 874.0,
+      "text": " No one can do this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 874.0,
+      "end": 876.0,
+      "text": " But till now"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 876.0,
+      "end": 878.0,
+      "text": " This is the best course of web development"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 878.0,
+      "end": 880.0,
+      "text": " I want you to access this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 880.0,
+      "end": 882.0,
+      "text": " I want more people to access this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 882.0,
+      "end": 884.0,
+      "text": " I have put so much effort in making this"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 884.0,
+      "end": 886.0,
+      "text": " In the first video, tell me"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 886.0,
+      "end": 888.0,
+      "text": " How much knowledge is there in this course"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 888.0,
+      "end": 890.0,
+      "text": " What kind of teaching, what kind of learning"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 890.0,
+      "end": 892.0,
+      "text": " And now best is yet to come"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 892.0,
+      "end": 894.0,
+      "text": " We are going to make very good projects"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 894.0,
+      "end": 896.0,
+      "text": " So my request is"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 896.0,
+      "end": 898.0,
+      "text": " That you go in the first video"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 898.0,
+      "end": 900.0,
+      "text": " Thank you so much guys for watching this video"
+    },
+    {
+      "tut_num": "49",
+      "title": "CSS Object-fit and Object-cover \uff5c Sigma Web Development Course",
+      "start": 900.0,
+      "end": 902.0,
+      "text": " And I will see you next time"
+    }
+  ],
+  "text": " Today we will talk about object fit and object position properties Sometimes we have to keep an image in a container like this Such that it gets covered in its width Or it gets fit while maintaining its aspect ratio in that box To do such things we use object fit property And object cover property I will tell you in detail in this video Like this video and write sigma backchop in the comment section Let's go to the computer screen Let's roll the intro Music This object fit property and object position property Solves a big problem in CSS and web development Let me show you what happens So first of all I have already made video on index.html in 49 I will put boilerplate template And I will tell you about CSS object fit and position And then we will talk about background position So now I will make a container I will write some styles and in style I will write The height of this container is say 34 pixels And the width is 88 pixels And I will put a border here I will write border 2 pixels solid black Or I will put a background color And this time I will put your choice of color So this is a container I have made a container So after making this container I will put an image in it And I will write image here And I will get an image So I will do one thing I will open image and tap new And here I have got an image Which I will copy And after copying I will use IMG tag and put it here And I will quickly do word wrap and toggle screencast mode So that you can see what I am doing I will show you its preview So you can see something like this So this image is coming out of this container Why is it coming out? Because the image is big and container is small As simple as that There is no big rocket science in it So what can I do? I can give width to this image I can say let's do one thing It is simple Why are you taking tension? Let's give width If I want it to be inside Let's give width to 66 pixels And let's give height 88 pixels I gave the height and width as per my wish But you know what This image is spoiled So I am worried about its aspect ratio What will I do better than this? Let's say I made it 466 pixels Or 488 pixels Now see this image is a little bit stuck Its aspect ratio is not maintained Listen carefully What can I do to fix it? Now here I will find its aspect ratio Its height is this much It is a 2-1 image If it is a 2-1 image So its height is 20 pixels So I will calculate its width So I don't want to read all that I will use only one property Which CSS has provided me And I respect that property very much That is object fit property I will put object fit in it And listen to this carefully Listen carefully I am showing my finger and telling you to listen carefully Because you won't understand If I write object fit here Cover This box Not this box This width and height I am talking about this width and height This image which I have written width and height Cover this much position That is 466 pixels and 488 pixels Because you won't be able to fit this image So I am telling you from the image See this image You won't be able to fit this in this box Because your aspect ratio is spoiling So why don't you cover this box Such that your aspect ratio is maintained Do anything and cover it Width is 466 And height is 488 So here you can see That I have covered this much portion Maintaining the aspect ratio Now how will I know that it has covered This much aspect ratio So I will do one thing I will make the width and height of the parent same See there is no meaning in the parent There is no meaning in the width and height I have given in this container Here the width and height I have given Will be covered Do you understand? That is by covering object width But still I will make the width and height same And height 488 So 488 And now you see What happens by covering It has covered it Such that the aspect ratio is maintained If I inspect and show you Then you can see That this container It has covered the container And it has kept the image in such a way That it has covered it If I show you this image But it has shown only this much portion of the image Now I want You have cut the image I will say that you have cut this much portion See this much portion has been cut So CSS will ask you Or browser will ask you You only said to cover this box I had to cover this box to cover it I will have to cut it from somewhere Yes I will say that you have to cut it Only then you will be able to cover this box Ok no problem I will say do one thing Let me save space For that we use object fit contain So if I will contain it Then this width and height will contain the object That means this image will contain I will see the whole thing And see this time it is visible But when I have to maintain aspect ratio Then from here and from here Space will be saved Ok great So I will say I don't like this space Let's revert back to Object fit cover Ok great But I will say I like this space Even if this portion was cut But this one should not be cut So you can tell Which portion you want to show You want to show top right You want to show bottom right You want to show bottom left Or you want to show bottom left Or you want to show bottom left Or you can decide Ok So for that Object position So I will say You can do top right So when I will do top right See it showed me the top right portion And cut this part If I will say bottom right Then I will see bottom right This is very simple Bottom right is visible And rest you have to cut the image So this is how object fit property works Very simple property Very simple property I hope no one has any problem And by learning about object fit And object position And object position And object fit Your life will be so much easier When we will make projects Then how much we will use this property Your life will be so much easier If you learn this much Now I will move forward So object fit by default property is fill So if I move this and fill Object fit Fill So it will look like this Because the width and height Will be applied to the image So it will fill like this Whole image will be visible but distorted After this one property One object fit property I will show you Scale down So if I scale down, it will be smaller And most of the time This is used to fill and contain Our object fit If you want to reset it You can do none I have set object position Because of that it looks like this But if I scale down I will move this So see I hope you understood this And you understood object fit And object position property You can specify this in object fit property How much you want to see the image So if I don't write object position here By writing Like this I want 10 pixels And from here I want 20 pixels So it will obey I will show you I will cover it So see here It increased the distance After covering it, it took the distance If I say contain If I say contain It shifted the image accordingly So you can change Object position By using this You can bring the image Wherever you want So you can do it like this You can use object position You can use percentage values If I do 50% And 50% It will look like this And if I do object fit Here So see here 50% means it is showing me the center portion I hope everyone is clear And we will use it a lot In the coming videos Now I want to tell you about background There is a way to do this By keeping an image element But there is another way By using this image And the URL We can give background to this container So I commented this And this image is not existing So what I will do on this container Instead of giving background color I will say I want to give a background And background image I will give And I will use the URL And put the URL in double quotes So I will say in this container Set this background Now why is this alt is equal to visible I guess I gave some error I gave some error while commenting Which is fine I will put this here Now it's fine So see here When I will give background image URL It's not an element but a background Now suppose I want to see the center portion Of this image So I want to see the background in this container Such that I see the center part of the image Or let us say top right part of the image So what I can do I can use background position property Suppose I said top right So I will see the top right portion Suppose I gave 50% Or I can call it center-center Center-center So now I will see the center portion Without changing the aspect ratio of the image Now this is not an image This is a background Sometimes many people want Their images to not be downloaded By inspect element So they put background But that also gets downloaded So all those who want to do it do it But I am just telling you So I have seen that background is put So that image is not downloaded So I hope that And right clicking doesn't make it open image in new tab When you put background, then there is no option So whenever you want to save the image From downloading From noob You can save it from script kiddies So you can save it from this So this was about background Now here you have background position I told you the background image Then what happens If you put a small image In background Suppose I didn't put background position And I put a background image Which is a small image So I will give you an example of a small image I just want a small image I will open the website I don't know which website is opening I will open this And I just want a small image Open image in new tab Now see they have also put background No, this is their image Let's copy this And if I paste it here So after pasting I just want to show you that This image is repeated So this image is repeated in Y If this image is small in X, then it is repeated in Y So background If you put it, then it is repeated in Y To remove this repeat property You use background repeat If you write no repeat, then it will be repeated in X and Y If you write repeat in X So if it is small If the width of background image is small Then it will be repeated in X It will not be repeated in Y So it will be repeated in X and not in Y Now it doesn't need to be repeated in X It is being repeated by the way If you see carefully It is being repeated from here But almost its width was covered So it is not visible But it was repeated in Y So if you want it to be repeated, then write no repeat In most of the cases, you will use no repeat And if you write no repeat, it will look like this So if you want it to be in the center You can use the background position So it will be in the center Sometimes our background image is big And you want to show only the center part Or top right part or top left part So you can show it By using these properties So these were some related properties I hope you understood Then we have Background repeat I will tell you about background clip So in the background clip You can write border box or padding box And I will show you What it means by using MDN reference You will understand it clearly So when you say background clip is border box Then it is your content If you do padding box Then your content is removed If you do content box, then your content is inside This padding doesn't come in the count It is not used much To be honest, this is background clip property But it is good to know And I want to say one more thing I will tell you that there will be many properties Which you will explore But what I am teaching in this course I have told you everything 99.9% And through projects, everything will be covered So you don't need to worry So I hope you liked all these properties I will put the code On github It is getting updated If you haven't accessed the playlist Click here and save And I have a request In the first video, review this course How many out of 5 stars Do you want to give this free course Please tell me in the comments So that those who are thinking that this is a free course This course is getting taken very lightly And I will tell you That I have put all those things in this course I will say No one gives in any paid course I will not say that I can't give, I don't talk like this Everyone can do everything And only one of you can make a better course So I don't talk about capabilities No one can do this But till now This is the best course of web development I want you to access this I want more people to access this I have put so much effort in making this In the first video, tell me How much knowledge is there in this course What kind of teaching, what kind of learning And now best is yet to come We are going to make very good projects So my request is That you go in the first video Thank you so much guys for watching this video And I will see you next time"
+}

@@ -1,0 +1,4352 @@
+{
+  "chunks": [
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.16,
+      "text": " In this video, we will see how to use template engines in express"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 4.16,
+      "end": 6.16,
+      "text": " I will tell you everything step by step"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 6.16,
+      "end": 8.16,
+      "text": " and how to use EJS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 8.16,
+      "end": 12.64,
+      "text": " Like this video and write Javascript in the comment section"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 12.64,
+      "end": 14.08,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 14.08,
+      "end": 16.080000000000002,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 24.080000000000002,
+      "end": 26.400000000000002,
+      "text": " So in today's video, we will understand with a very cool mind"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 26.400000000000002,
+      "end": 28.16,
+      "text": " what is template engine"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 28.16,
+      "end": 30.16,
+      "text": " So I will make video 92 here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 30.16,
+      "end": 32.16,
+      "text": " and I will make an express app"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 32.16,
+      "end": 35.76,
+      "text": " very fast, I will write whatever commands you don't understand"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 35.76,
+      "end": 38.72,
+      "text": " so you guys can access the sigma playlist"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 38.72,
+      "end": 41.6,
+      "text": " because I will write npm in it minus y"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 41.6,
+      "end": 43.84,
+      "text": " and after that I will write npm i express"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 43.84,
+      "end": 45.84,
+      "text": " and if you say you don't know"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 45.84,
+      "end": 48.96,
+      "text": " and you don't know why express at the rate 4 is written"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 48.96,
+      "end": 51.760000000000005,
+      "text": " then you are better off going to this playlist"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 51.760000000000005,
+      "end": 54.56,
+      "text": " and accessing it and watch it from the starting"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 54.56,
+      "end": 56.08,
+      "text": " because it won't happen like this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 56.08,
+      "end": 59.28,
+      "text": " Now I will make an app"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 59.28,
+      "end": 63.04,
+      "text": " suppose I make index.js or main.js"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 63.04,
+      "end": 65.03999999999999,
+      "text": " and I will bring express boilerplate"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 65.03999999999999,
+      "end": 67.03999999999999,
+      "text": " so I will go to express.js site"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 67.03999999999999,
+      "end": 69.36,
+      "text": " and I will copy the hello word of express"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 69.36,
+      "end": 71.36,
+      "text": " I could have copied all these"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 71.36,
+      "end": 74.72,
+      "text": " but again, some basic things will be there again and again"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 74.72,
+      "end": 75.92,
+      "text": " so it feels good"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 75.92,
+      "end": 78.64,
+      "text": " because repetition is the mother of learning"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 78.64,
+      "end": 79.84,
+      "text": " so we should repeat some things"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 79.84,
+      "end": 81.84,
+      "text": " many people ask why are we repeating these things again and again"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 81.84,
+      "end": 83.84,
+      "text": " repetition is the mother of learning"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 83.92,
+      "end": 85.92,
+      "text": " so if you watch it, you won't waste time"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 85.92,
+      "end": 90.4,
+      "text": " that you will remember npm in it minus y"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 90.4,
+      "end": 92.4,
+      "text": " so we have got hello word on localhost 3000"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 92.4,
+      "end": 94.4,
+      "text": " but today's topic is not about hello word"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 94.4,
+      "end": 96.4,
+      "text": " today's topic is"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 96.4,
+      "end": 98.4,
+      "text": " how to make a website"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 98.4,
+      "end": 100.4,
+      "text": " yes, it's enough, hello word"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 100.4,
+      "end": 102.4,
+      "text": " now we have to make a good website"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 102.4,
+      "end": 104.4,
+      "text": " so if you go to getbootstrap.com"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 104.4,
+      "end": 106.4,
+      "text": " getbootstrap.com"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 106.4,
+      "end": 108.4,
+      "text": " so you should not say it's cheap"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 108.4,
+      "end": 110.4,
+      "text": " it will be too much"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 110.4,
+      "end": 112.4,
+      "text": " but I will say"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 112.4,
+      "end": 114.4,
+      "text": " according to your time"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 114.4,
+      "end": 116.4,
+      "text": " make a website which is cheap"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 116.4,
+      "end": 118.4,
+      "text": " you don't know what's going on"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 118.4,
+      "end": 120.4,
+      "text": " you install bootstrap"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 120.4,
+      "end": 122.4,
+      "text": " and start using it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 122.4,
+      "end": 124.4,
+      "text": " so what you should do"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 124.4,
+      "end": 126.4,
+      "text": " we should do it in a way"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 126.4,
+      "end": 128.4,
+      "text": " npm ibootstrap 5.3"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 128.4,
+      "end": 130.4,
+      "text": " you can go to its docs"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 130.4,
+      "end": 132.4,
+      "text": " and understand how to install it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 132.4,
+      "end": 134.4,
+      "text": " but I recommend"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 134.4,
+      "end": 136.4,
+      "text": " because if you are not using it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 136.4,
+      "end": 138.4,
+      "text": " for long term"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 138.4,
+      "end": 140.4,
+      "text": " you can do it, it's a good thing"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 140.4,
+      "end": 142.4,
+      "text": " so I recommend bootstrap"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 142.4,
+      "end": 144.4,
+      "text": " I am saying it proudly"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 144.4,
+      "end": 146.4,
+      "text": " now go to bootstrap website"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 146.4,
+      "end": 148.4,
+      "text": " and click docs"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 148.4,
+      "end": 150.4,
+      "text": " now you have to copy this code"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 150.4,
+      "end": 152.4,
+      "text": " see which one I am copying"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 152.4,
+      "end": 154.4,
+      "text": " it has bootstrap css"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 154.4,
+      "end": 156.4,
+      "text": " and javascript"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 156.4,
+      "end": 158.4,
+      "text": " I have copied both"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 158.4,
+      "end": 160.4,
+      "text": " and I will make a template"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 160.4,
+      "end": 162.4,
+      "text": " and I will make a file"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 162.4,
+      "end": 164.4,
+      "text": " and I will name it index.html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 164.4,
+      "end": 166.4,
+      "text": " so I will paste this html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 166.4,
+      "end": 168.4,
+      "text": " here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 168.4,
+      "end": 170.4,
+      "text": " just if I want to preview this html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 170.4,
+      "end": 172.4,
+      "text": " see my preview"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 172.4,
+      "end": 174.4,
+      "text": " and it's coming like this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 174.4,
+      "end": 176.4,
+      "text": " slash template slash html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 176.4,
+      "end": 178.4,
+      "text": " so this font you are seeing"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 178.4,
+      "end": 180.4,
+      "text": " is bootstrap"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 180.4,
+      "end": 182.4,
+      "text": " now I will tell you about bootstrap"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 182.4,
+      "end": 184.4,
+      "text": " by the way this is another server"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 184.4,
+      "end": 186.4,
+      "text": " not express server"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 186.4,
+      "end": 188.4,
+      "text": " I have previewed this extension"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 188.4,
+      "end": 190.4,
+      "text": " don't get confused"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 190.4,
+      "end": 192.4,
+      "text": " I will stop it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 192.4,
+      "end": 194.4,
+      "text": " it automatically started using"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 194.4,
+      "end": 196.4,
+      "text": " 3001 port"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 196.4,
+      "end": 198.4,
+      "text": " you can go to its components"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 198.4,
+      "end": 200.4,
+      "text": " you can go to buttons"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 200.4,
+      "end": 202.4,
+      "text": " see there are different components"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 202.4,
+      "end": 204.4,
+      "text": " code, alerts, badges"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 204.4,
+      "end": 206.4,
+      "text": " navbar, navbar, navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 206.4,
+      "end": 208.4,
+      "text": " so if I want to use navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 208.4,
+      "end": 210.4,
+      "text": " I can copy this code"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 210.4,
+      "end": 212.4,
+      "text": " and I will get navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 212.4,
+      "end": 214.4,
+      "text": " so by copy pasting you can make a good website"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 214.4,
+      "end": 216.4,
+      "text": " with bootstrap"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 216.4,
+      "end": 218.4,
+      "text": " I don't recommend it in long term"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 218.4,
+      "end": 220.4,
+      "text": " if you are a web developer"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 220.4,
+      "end": 222.4,
+      "text": " and you want"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 222.4,
+      "end": 224.4,
+      "text": " it to work only with this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 224.4,
+      "end": 226.4,
+      "text": " we will learn more technologies"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 226.4,
+      "end": 228.4,
+      "text": " but it's good for copy pasting"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 228.4,
+      "end": 230.4,
+      "text": " see you have copied navbar code"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 230.4,
+      "end": 232.4,
+      "text": " and now you have navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 232.4,
+      "end": 234.4,
+      "text": " I will reset it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 234.4,
+      "end": 236.4,
+      "text": " so you have navbar for free"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 236.4,
+      "end": 238.4,
+      "text": " we didn't write CSS or code"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 238.4,
+      "end": 240.4,
+      "text": " so we got all these functions"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 240.4,
+      "end": 242.4,
+      "text": " so to make a good website"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 242.4,
+      "end": 244.4,
+      "text": " bootstrap is a good framework"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 244.4,
+      "end": 246.4,
+      "text": " I will use it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 246.4,
+      "end": 248.4,
+      "text": " and I have taken its html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 248.4,
+      "end": 250.4,
+      "text": " and it is doing everything by itself"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 250.4,
+      "end": 252.4,
+      "text": " so I have put it in the templates folder"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 252.4,
+      "end": 254.4,
+      "text": " now I want to"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 254.4,
+      "end": 256.4,
+      "text": " in index.js"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 256.4,
+      "end": 258.4,
+      "text": " when I go to slash"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 258.4,
+      "end": 260.4,
+      "text": " hello word should not come"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 260.4,
+      "end": 262.4,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 262.4,
+      "end": 264.4,
+      "text": " this should come"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 264.4,
+      "end": 266.4,
+      "text": " that too with my index.html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 266.4,
+      "end": 268.4,
+      "text": " do you understand what I am saying"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 268.4,
+      "end": 270.4,
+      "text": " see our folder structure"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 270.4,
+      "end": 272.4,
+      "text": " looks like this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 272.4,
+      "end": 274.4,
+      "text": " that it is a node module"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 274.4,
+      "end": 276.4,
+      "text": " package.json, log"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 276.4,
+      "end": 278.4,
+      "text": " we have made index.js"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 278.4,
+      "end": 280.4,
+      "text": " we have put index.html in templates"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 280.4,
+      "end": 282.4,
+      "text": " now what we are doing"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 282.4,
+      "end": 284.4,
+      "text": " we are saying that when you go to index.js"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 284.4,
+      "end": 286.4,
+      "text": " then serve"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 286.4,
+      "end": 288.4,
+      "text": " what will you serve?"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 288.4,
+      "end": 290.4,
+      "text": " index.html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 290.4,
+      "end": 292.4,
+      "text": " so if I say send file"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 292.4,
+      "end": 294.4,
+      "text": " and I say"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 294.4,
+      "end": 296.4,
+      "text": " templates"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 296.4,
+      "end": 298.4,
+      "text": " I have written the spelling correctly"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 298.4,
+      "end": 300.4,
+      "text": " slash index.html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 300.4,
+      "end": 302.4,
+      "text": " what will happen if I do this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 302.4,
+      "end": 304.4,
+      "text": " I will reload it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 304.4,
+      "end": 306.4,
+      "text": " and why I am not using nodemon"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 306.4,
+      "end": 308.4,
+      "text": " I have to use nodemon today"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 308.4,
+      "end": 310.4,
+      "text": " nodemon"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 310.4,
+      "end": 312.4,
+      "text": " what will happen with nodemon"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 312.4,
+      "end": 314.4,
+      "text": " server will automatically reload"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 314.4,
+      "end": 316.4,
+      "text": " so what will happen if I reload it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 316.4,
+      "end": 318.4,
+      "text": " I will get an error"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 318.4,
+      "end": 320.4,
+      "text": " because it is saying"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 320.4,
+      "end": 322.4,
+      "text": " specify root"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 322.4,
+      "end": 324.4,
+      "text": " why are you not specifying root"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 324.4,
+      "end": 326.4,
+      "text": " so I will say"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 326.4,
+      "end": 328.4,
+      "text": " root is under score under score"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 328.4,
+      "end": 330.4,
+      "text": " and now I will reload it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 330.4,
+      "end": 332.4,
+      "text": " so here bootstrap file is serving"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 332.4,
+      "end": 334.4,
+      "text": " it is a very good thing"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 334.4,
+      "end": 336.4,
+      "text": " now suppose I have a variable"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 336.4,
+      "end": 338.4,
+      "text": " I have taken out something from database"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 338.4,
+      "end": 340.4,
+      "text": " how will I take it out"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 340.4,
+      "end": 342.4,
+      "text": " I will tell you in the coming time"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 342.4,
+      "end": 344.4,
+      "text": " but for now suppose I took out something from database"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 344.4,
+      "end": 346.4,
+      "text": " and here I have it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 346.4,
+      "end": 348.4,
+      "text": " I have a site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 348.4,
+      "end": 350.4,
+      "text": " suppose it is from database"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 350.4,
+      "end": 352.4,
+      "text": " I will write site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 352.4,
+      "end": 354.4,
+      "text": " sitaname"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 354.4,
+      "end": 356.4,
+      "text": " suppose I write its name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 356.4,
+      "end": 358.4,
+      "text": " adidas"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 358.4,
+      "end": 360.4,
+      "text": " suppose I have a site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 360.4,
+      "end": 362.4,
+      "text": " then I have"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 362.4,
+      "end": 364.4,
+      "text": " search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 364.4,
+      "end": 366.4,
+      "text": " search text is equal to"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 366.4,
+      "end": 368.4,
+      "text": " and suppose"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 368.4,
+      "end": 370.4,
+      "text": " it is search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 370.4,
+      "end": 372.4,
+      "text": " search now"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 372.4,
+      "end": 374.4,
+      "text": " what is this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 374.4,
+      "end": 376.4,
+      "text": " suppose I have taken out something from database"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 376.4,
+      "end": 378.4,
+      "text": " how will I put it in this template"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 378.4,
+      "end": 380.4,
+      "text": " because I can"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 380.4,
+      "end": 382.4,
+      "text": " fetch different things"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 382.4,
+      "end": 384.4,
+      "text": " for every route"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 384.4,
+      "end": 386.4,
+      "text": " you can take example of block"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 386.4,
+      "end": 388.4,
+      "text": " suppose I am making same end point"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 388.4,
+      "end": 390.4,
+      "text": " ok"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 390.4,
+      "end": 392.4,
+      "text": " I have told you how"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 392.4,
+      "end": 394.4,
+      "text": " suppose you have a slug"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 394.4,
+      "end": 396.4,
+      "text": " I will say slash block slash slug"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 396.4,
+      "end": 398.4,
+      "text": " and here you have slug"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 398.4,
+      "end": 400.4,
+      "text": " corresponding to blog title"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 400.4,
+      "end": 402.4,
+      "text": " and blog content"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 402.4,
+      "end": 404.4,
+      "text": " suppose you take out blog content"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 404.4,
+      "end": 406.4,
+      "text": " from database"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 406.4,
+      "end": 408.4,
+      "text": " blog title, adidas, why"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 408.4,
+      "end": 410.4,
+      "text": " and when"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 410.4,
+      "end": 412.4,
+      "text": " and this is text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 412.4,
+      "end": 414.4,
+      "text": " it is a very good"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 414.4,
+      "end": 416.4,
+      "text": " brand"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 416.4,
+      "end": 418.4,
+      "text": " suppose I am doing it randomly"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 418.4,
+      "end": 420.4,
+      "text": " so how you"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 420.4,
+      "end": 422.4,
+      "text": " have a blog post.html file"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 422.4,
+      "end": 424.4,
+      "text": " how will you put"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 424.4,
+      "end": 426.4,
+      "text": " variables in it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 426.4,
+      "end": 428.4,
+      "text": " and I want"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 428.4,
+      "end": 430.4,
+      "text": " blog title and blog content"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 430.4,
+      "end": 432.4,
+      "text": " to be populated for different slugs"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 432.4,
+      "end": 434.4,
+      "text": " so if I want to read a blog"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 434.4,
+      "end": 436.4,
+      "text": " then I will get its title and content"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 436.4,
+      "end": 438.4,
+      "text": " and it will go in this template"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 438.4,
+      "end": 440.4,
+      "text": " what are we trying to solve"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 440.4,
+      "end": 442.4,
+      "text": " we want to put these variables"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 442.4,
+      "end": 444.4,
+      "text": " in this template"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 444.4,
+      "end": 446.4,
+      "text": " how will we do it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 446.4,
+      "end": 448.4,
+      "text": " I will not make different index.html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 448.4,
+      "end": 450.4,
+      "text": " for every blog"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 450.4,
+      "end": 452.4,
+      "text": " I will not make 1 lakh blog"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 452.4,
+      "end": 454.4,
+      "text": " how will we do it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 454.4,
+      "end": 456.4,
+      "text": " I will tell you"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 456.4,
+      "end": 458.4,
+      "text": " solution is template engine"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 458.4,
+      "end": 460.4,
+      "text": " and with this name EJS comes"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 460.4,
+      "end": 462.4,
+      "text": " EJS is a template engine"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 462.4,
+      "end": 464.4,
+      "text": " to use"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 464.4,
+      "end": 466.4,
+      "text": " EJS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 466.4,
+      "end": 468.4,
+      "text": " you have to do"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 468.4,
+      "end": 470.4,
+      "text": " npm install EJS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 470.4,
+      "end": 472.4,
+      "text": " let's do it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 472.4,
+      "end": 474.4,
+      "text": " I will do it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 474.4,
+      "end": 476.4,
+      "text": " I will do it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 476.4,
+      "end": 478.4,
+      "text": " it will come in the plugins"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 478.4,
+      "end": 480.4,
+      "text": " package json"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 480.4,
+      "end": 482.4,
+      "text": " it's here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 482.4,
+      "end": 484.4,
+      "text": " it's here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 484.4,
+      "end": 486.4,
+      "text": " you will get confused if you read its documentation"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 486.4,
+      "end": 488.4,
+      "text": " because we are using it with express"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 488.4,
+      "end": 490.4,
+      "text": " so press control F and search express"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 490.4,
+      "end": 492.4,
+      "text": " and see here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 492.4,
+      "end": 494.4,
+      "text": " this github wiki page"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 494.4,
+      "end": 496.4,
+      "text": " explains various ways of passing"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 496.4,
+      "end": 498.4,
+      "text": " EJS to express"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 498.4,
+      "end": 500.4,
+      "text": " so we will open it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 500.4,
+      "end": 502.4,
+      "text": " and here it is told how to use it with express"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 502.4,
+      "end": 504.4,
+      "text": " I will give you this link"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 504.4,
+      "end": 506.4,
+      "text": " I will put index.js here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 506.4,
+      "end": 508.4,
+      "text": " just for your reference"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 508.4,
+      "end": 510.4,
+      "text": " now"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 510.4,
+      "end": 512.4,
+      "text": " what we will do"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 512.4,
+      "end": 514.4,
+      "text": " in this template"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 514.4,
+      "end": 516.4,
+      "text": " we have to pass a variable"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 516.4,
+      "end": 518.4,
+      "text": " so first we will set the view engine"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 518.4,
+      "end": 520.4,
+      "text": " so by setting app."
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 520.4,
+      "end": 522.4,
+      "text": " we can set the view engine"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 522.4,
+      "end": 524.4,
+      "text": " so basically I am saying"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 524.4,
+      "end": 526.4,
+      "text": " I want to use EJS template engine"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 526.4,
+      "end": 528.4,
+      "text": " EJS is a template engine"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 528.4,
+      "end": 530.4,
+      "text": " we will see its syntax"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 530.4,
+      "end": 532.4,
+      "text": " why we use template engines"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 532.4,
+      "end": 534.4,
+      "text": " and what kind of work we do"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 534.4,
+      "end": 536.4,
+      "text": " to make these variables"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 536.4,
+      "end": 538.4,
+      "text": " sit in the template"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 538.4,
+      "end": 540.4,
+      "text": " so this is the work"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 540.4,
+      "end": 542.4,
+      "text": " now you see"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 542.4,
+      "end": 544.4,
+      "text": " I will start my server"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 544.4,
+      "end": 546.4,
+      "text": " from nodemon"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 546.4,
+      "end": 548.4,
+      "text": " where are you nodemon"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 548.4,
+      "end": 550.4,
+      "text": " I want these variables"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 550.4,
+      "end": 552.4,
+      "text": " to go to index.html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 552.4,
+      "end": 554.4,
+      "text": " how will they go?"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 554.4,
+      "end": 556.4,
+      "text": " this is what is told in this wiki page"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 556.4,
+      "end": 558.4,
+      "text": " so it says first set your view engine as EJS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 558.4,
+      "end": 560.4,
+      "text": " are there other types of view engines?"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 560.4,
+      "end": 562.4,
+      "text": " there are several types"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 562.4,
+      "end": 564.4,
+      "text": " one is view engine pug"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 564.4,
+      "end": 566.4,
+      "text": " p-u-g-pug"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 566.4,
+      "end": 568.4,
+      "text": " and other is template engine handlebars"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 568.4,
+      "end": 570.4,
+      "text": " but I have selected EJS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 570.4,
+      "end": 572.4,
+      "text": " because"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 572.4,
+      "end": 574.4,
+      "text": " according to me"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 574.4,
+      "end": 576.4,
+      "text": " your concepts will be more clear"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 576.4,
+      "end": 578.4,
+      "text": " because we will read react"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 578.4,
+      "end": 580.4,
+      "text": " for now you learn EJS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 580.4,
+      "end": 582.4,
+      "text": " you can trust me for that"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 582.4,
+      "end": 584.4,
+      "text": " and learn EJS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 584.4,
+      "end": 586.4,
+      "text": " now what we are doing"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 586.4,
+      "end": 588.4,
+      "text": " after res.render"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 588.4,
+      "end": 590.4,
+      "text": " second argument"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 590.4,
+      "end": 592.4,
+      "text": " what we can do"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 592.4,
+      "end": 594.4,
+      "text": " I just sent file"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 594.4,
+      "end": 596.4,
+      "text": " but we will render"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 596.4,
+      "end": 598.4,
+      "text": " and if you remember"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 598.4,
+      "end": 600.4,
+      "text": " I gave you a screenshot"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 600.4,
+      "end": 602.4,
+      "text": " which one?"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 602.4,
+      "end": 604.4,
+      "text": " let me tell you"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 604.4,
+      "end": 606.4,
+      "text": " where is my screenshot"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 606.4,
+      "end": 608.4,
+      "text": " response-methods.png"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 608.4,
+      "end": 610.4,
+      "text": " with res.render"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 610.4,
+      "end": 612.4,
+      "text": " you render a view template"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 612.4,
+      "end": 614.4,
+      "text": " you send file 6"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 614.4,
+      "end": 616.4,
+      "text": " but we will use res.render"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 616.4,
+      "end": 618.4,
+      "text": " not send file"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 618.4,
+      "end": 620.4,
+      "text": " so first change"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 620.4,
+      "end": 622.4,
+      "text": " second change"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 622.4,
+      "end": 624.4,
+      "text": " we will pass variable like this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 624.4,
+      "end": 626.4,
+      "text": " we will say pass block title"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 626.4,
+      "end": 628.4,
+      "text": " as block title"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 628.4,
+      "end": 630.4,
+      "text": " and pass block content as block content"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 630.4,
+      "end": 632.4,
+      "text": " now what does it mean"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 632.4,
+      "end": 634.4,
+      "text": " it means"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 634.4,
+      "end": 636.4,
+      "text": " I passed an object"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 636.4,
+      "end": 638.4,
+      "text": " and I said that block title"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 638.4,
+      "end": 640.4,
+      "text": " which will be available as block title"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 640.4,
+      "end": 642.4,
+      "text": " send this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 642.4,
+      "end": 644.4,
+      "text": " so I have named them same"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 644.4,
+      "end": 646.4,
+      "text": " I can change them"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 646.4,
+      "end": 648.4,
+      "text": " and it will be available as block"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 648.4,
+      "end": 650.4,
+      "text": " but I don't want to confuse you"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 650.4,
+      "end": 652.4,
+      "text": " I have used the same name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 652.4,
+      "end": 654.4,
+      "text": " now I want to use this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 654.4,
+      "end": 656.4,
+      "text": " I want to say that I passed this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 656.4,
+      "end": 658.4,
+      "text": " now how to use this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 658.4,
+      "end": 660.4,
+      "text": " I want to use this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 660.4,
+      "end": 662.4,
+      "text": " instead of navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 662.4,
+      "end": 664.4,
+      "text": " in fact let's do one thing"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 664.4,
+      "end": 666.4,
+      "text": " why not we"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 666.4,
+      "end": 668.4,
+      "text": " use res.render here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 668.4,
+      "end": 670.4,
+      "text": " first let's do this on index page"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 670.4,
+      "end": 672.4,
+      "text": " and what we will do here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 672.4,
+      "end": 674.4,
+      "text": " we will pass site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 674.4,
+      "end": 676.4,
+      "text": " first we will write site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 676.4,
+      "end": 678.4,
+      "text": " and search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 678.4,
+      "end": 680.4,
+      "text": " what will be search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 680.4,
+      "end": 682.4,
+      "text": " search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 682.4,
+      "end": 684.4,
+      "text": " and I know"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 684.4,
+      "end": 686.4,
+      "text": " that I can write site name, search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 686.4,
+      "end": 688.4,
+      "text": " to write this object"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 688.4,
+      "end": 690.4,
+      "text": " but I don't want to keep it clear"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 690.4,
+      "end": 692.4,
+      "text": " because you must be reading it for the first time"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 692.4,
+      "end": 694.4,
+      "text": " I am assuming that you are reading it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 694.4,
+      "end": 696.4,
+      "text": " assuming that you must be reading it for the first time"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 696.4,
+      "end": 698.4,
+      "text": " so I want to make things as clear as possible"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 698.4,
+      "end": 700.4,
+      "text": " I can write this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 700.4,
+      "end": 702.4,
+      "text": " I can write this only with comma"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 702.4,
+      "end": 704.4,
+      "text": " I can write site name, search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 704.4,
+      "end": 706.4,
+      "text": " but I don't want to write it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 706.4,
+      "end": 708.4,
+      "text": " now I want to add my site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 708.4,
+      "end": 710.4,
+      "text": " here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 710.4,
+      "end": 712.4,
+      "text": " how to add it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 712.4,
+      "end": 714.4,
+      "text": " I want to add my site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 714.4,
+      "end": 716.4,
+      "text": " so I will write site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 716.4,
+      "end": 718.4,
+      "text": " site name passed"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 718.4,
+      "end": 720.4,
+      "text": " here site name is written"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 720.4,
+      "end": 722.4,
+      "text": " nice"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 722.4,
+      "end": 724.4,
+      "text": " now do you understand"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 724.4,
+      "end": 726.4,
+      "text": " will it write site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 726.4,
+      "end": 728.4,
+      "text": " if I reload it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 728.4,
+      "end": 730.4,
+      "text": " find module html"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 730.4,
+      "end": 732.4,
+      "text": " and this error is basically saying"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 732.4,
+      "end": 734.4,
+      "text": " that you can add ejs"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 734.4,
+      "end": 736.4,
+      "text": " you can save it with ejs extension"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 736.4,
+      "end": 738.4,
+      "text": " this is not html, this is ejs"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 738.4,
+      "end": 740.4,
+      "text": " and this folder name is not templates"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 740.4,
+      "end": 742.4,
+      "text": " it is views"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 742.4,
+      "end": 744.4,
+      "text": " so I will correct this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 744.4,
+      "end": 746.4,
+      "text": " and I will name it views"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 746.4,
+      "end": 748.4,
+      "text": " and it's very normal that you won't remember"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 748.4,
+      "end": 750.4,
+      "text": " all these things when you will work for a long time"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 750.4,
+      "end": 752.4,
+      "text": " that's totally normal"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 752.4,
+      "end": 754.4,
+      "text": " and I have reloaded it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 754.4,
+      "end": 756.4,
+      "text": " so I will restart it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 756.4,
+      "end": 758.4,
+      "text": " and after that I will have to remove these templates"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 758.4,
+      "end": 760.4,
+      "text": " and I can write it directly"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 760.4,
+      "end": 762.4,
+      "text": " like this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 762.4,
+      "end": 764.4,
+      "text": " index and blog post"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 764.4,
+      "end": 766.4,
+      "text": " I don't need to add .ejs"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 766.4,
+      "end": 768.4,
+      "text": " so these views have index.ejs"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 768.4,
+      "end": 770.4,
+      "text": " as you can see"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 770.4,
+      "end": 772.4,
+      "text": " and after index.ejs"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 772.4,
+      "end": 774.4,
+      "text": " you can see what I have done"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 774.4,
+      "end": 776.4,
+      "text": " here it's only index"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 776.4,
+      "end": 778.4,
+      "text": " and if I reload it, it will work"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 778.4,
+      "end": 780.4,
+      "text": " one thing you noticed is site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 780.4,
+      "end": 782.4,
+      "text": " here is site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 782.4,
+      "end": 784.4,
+      "text": " and I want to search now"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 784.4,
+      "end": 786.4,
+      "text": " I want to pass the variable"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 786.4,
+      "end": 788.4,
+      "text": " I want to pass the variable"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 788.4,
+      "end": 790.4,
+      "text": " there"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 790.4,
+      "end": 792.4,
+      "text": " how will I pass the variable"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 792.4,
+      "end": 794.4,
+      "text": " I will simply use search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 794.4,
+      "end": 796.4,
+      "text": " instead of saying site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 796.4,
+      "end": 798.4,
+      "text": " here this site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 798.4,
+      "end": 800.4,
+      "text": " is only site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 800.4,
+      "end": 802.4,
+      "text": " it should have been added"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 802.4,
+      "end": 804.4,
+      "text": " what is this?"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 804.4,
+      "end": 806.4,
+      "text": " I can't write site name like this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 806.4,
+      "end": 808.4,
+      "text": " here I wrote site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 808.4,
+      "end": 810.4,
+      "text": " this site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 810.4,
+      "end": 812.4,
+      "text": " variable name, not value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 812.4,
+      "end": 814.4,
+      "text": " you will be tired"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 814.4,
+      "end": 816.4,
+      "text": " how will the value come?"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 816.4,
+      "end": 818.4,
+      "text": " if you ask EJS why you didn't add value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 818.4,
+      "end": 820.4,
+      "text": " EJS will say I don't know"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 820.4,
+      "end": 822.4,
+      "text": " whether you want site name or value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 822.4,
+      "end": 824.4,
+      "text": " tell me separately"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 824.4,
+      "end": 826.4,
+      "text": " so to tell EJS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 826.4,
+      "end": 828.4,
+      "text": " we use this syntax"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 828.4,
+      "end": 830.4,
+      "text": " which syntax we use"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 830.4,
+      "end": 832.4,
+      "text": " we use this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 832.4,
+      "end": 834.4,
+      "text": " we write variable name like this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 834.4,
+      "end": 836.4,
+      "text": " here I will write site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 836.4,
+      "end": 838.4,
+      "text": " and now"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 838.4,
+      "end": 840.4,
+      "text": " site name will not come"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 840.4,
+      "end": 842.4,
+      "text": " so here I will write"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 842.4,
+      "end": 844.4,
+      "text": " less than percent equals to"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 844.4,
+      "end": 846.4,
+      "text": " variable name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 846.4,
+      "end": 848.4,
+      "text": " percent greater than"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 848.4,
+      "end": 850.4,
+      "text": " I am saying by writing this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 850.4,
+      "end": 852.4,
+      "text": " site name variable name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 852.4,
+      "end": 854.4,
+      "text": " its value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 854.4,
+      "end": 856.4,
+      "text": " will be added here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 856.4,
+      "end": 858.4,
+      "text": " so site name variable value will be added"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 858.4,
+      "end": 860.4,
+      "text": " do you understand?"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 860.4,
+      "end": 862.4,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 862.4,
+      "end": 864.4,
+      "text": " now I want this search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 864.4,
+      "end": 866.4,
+      "text": " not search"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 866.4,
+      "end": 868.4,
+      "text": " not search"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 868.4,
+      "end": 870.4,
+      "text": " here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 870.4,
+      "end": 872.4,
+      "text": " this variable value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 872.4,
+      "end": 874.4,
+      "text": " so I will copy this variable name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 874.4,
+      "end": 876.4,
+      "text": " and will bring it here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 876.4,
+      "end": 878.4,
+      "text": " and I have added this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 878.4,
+      "end": 880.4,
+      "text": " I don't want search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 880.4,
+      "end": 882.4,
+      "text": " I want search text value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 882.4,
+      "end": 884.4,
+      "text": " which is search now"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 884.4,
+      "end": 886.4,
+      "text": " it doesn't look good but it is search now"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 886.4,
+      "end": 888.4,
+      "text": " if I want I will leave it as search"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 888.4,
+      "end": 890.4,
+      "text": " here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 890.4,
+      "end": 892.4,
+      "text": " I will leave it as search"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 892.4,
+      "end": 894.4,
+      "text": " here I will add search text"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 894.4,
+      "end": 896.4,
+      "text": " instead of placeholder"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 896.4,
+      "end": 898.4,
+      "text": " so I can put variables"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 898.4,
+      "end": 900.4,
+      "text": " from express"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 900.4,
+      "end": 902.4,
+      "text": " and put them in templates"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 902.4,
+      "end": 904.4,
+      "text": " this is the work of"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 904.4,
+      "end": 906.4,
+      "text": " EGS templates"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 906.4,
+      "end": 908.4,
+      "text": " in fact, this is the work of Vue engine"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 908.4,
+      "end": 910.4,
+      "text": " that you can"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 910.4,
+      "end": 912.4,
+      "text": " render variables"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 912.4,
+      "end": 914.4,
+      "text": " in templates"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 914.4,
+      "end": 916.4,
+      "text": " if you have learned Flask"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 916.4,
+      "end": 918.4,
+      "text": " this is the work of Flask"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 918.4,
+      "end": 920.4,
+      "text": " this is the work of Flask"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 920.4,
+      "end": 922.4,
+      "text": " if you haven't learned it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 922.4,
+      "end": 924.4,
+      "text": " then forget it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 924.4,
+      "end": 926.4,
+      "text": " if you have learned Python Flask or Django"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 926.4,
+      "end": 928.4,
+      "text": " then you can use this kind of concepts"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 928.4,
+      "end": 930.4,
+      "text": " but in express"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 930.4,
+      "end": 932.4,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 932.4,
+      "end": 934.4,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 934.4,
+      "end": 936.4,
+      "text": " now can I pass the whole array"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 936.4,
+      "end": 938.4,
+      "text": " or the whole object"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 938.4,
+      "end": 940.4,
+      "text": " absolutely"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 940.4,
+      "end": 942.4,
+      "text": " and for that in EGS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 942.4,
+      "end": 944.4,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 944.4,
+      "end": 946.4,
+      "text": " in EGS it is written"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 946.4,
+      "end": 948.4,
+      "text": " how you will use for loop"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 948.4,
+      "end": 950.4,
+      "text": " how you will use custom delimiters"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 950.4,
+      "end": 952.4,
+      "text": " how you will use"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 952.4,
+      "end": 954.4,
+      "text": " caching"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 954.4,
+      "end": 956.4,
+      "text": " you can do many things"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 956.4,
+      "end": 958.4,
+      "text": " suppose I have a loop"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 958.4,
+      "end": 960.4,
+      "text": " and I have an array"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 960.4,
+      "end": 962.4,
+      "text": " I will make an array"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 962.4,
+      "end": 964.4,
+      "text": " and it has some numbers"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 964.4,
+      "end": 966.4,
+      "text": " 15465"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 966.4,
+      "end": 968.4,
+      "text": " and I want to pass the array"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 968.4,
+      "end": 970.4,
+      "text": " I can write only the array"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 970.4,
+      "end": 972.4,
+      "text": " this is not a specific syntax of EGS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 972.4,
+      "end": 974.4,
+      "text": " I have used object syntax"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 974.4,
+      "end": 976.4,
+      "text": " if I write the object key"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 976.4,
+      "end": 978.4,
+      "text": " and the key value is same"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 978.4,
+      "end": 980.4,
+      "text": " then it will be the same"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 980.4,
+      "end": 982.4,
+      "text": " I have already told you this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 982.4,
+      "end": 984.4,
+      "text": " so what I will do"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 984.4,
+      "end": 986.4,
+      "text": " I will get ARR"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 986.4,
+      "end": 988.4,
+      "text": " and suppose I want"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 988.4,
+      "end": 990.4,
+      "text": " all the li's in the drop down"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 990.4,
+      "end": 992.4,
+      "text": " are made with array values"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 992.4,
+      "end": 994.4,
+      "text": " now you will ask"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 994.4,
+      "end": 996.4,
+      "text": " what does it mean"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 996.4,
+      "end": 998.4,
+      "text": " so what I will do"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 998.4,
+      "end": 1000.4,
+      "text": " I will see some extension of EGS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1000.4,
+      "end": 1002.4,
+      "text": " I will install"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1002.4,
+      "end": 1004.4,
+      "text": " EGS snippets"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1004.4,
+      "end": 1006.4,
+      "text": " suppose I will install this one"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1006.4,
+      "end": 1008.4,
+      "text": " EGS language support"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1008.4,
+      "end": 1010.4,
+      "text": " now what we can do"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1010.4,
+      "end": 1012.4,
+      "text": " we can use snippets"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1012.4,
+      "end": 1014.4,
+      "text": " and here we have to"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1014.4,
+      "end": 1016.4,
+      "text": " do EGS HTML"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1016.4,
+      "end": 1018.4,
+      "text": " if I write EGS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1018.4,
+      "end": 1020.4,
+      "text": " will it give me the value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1020.4,
+      "end": 1022.4,
+      "text": " yes it will"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1022.4,
+      "end": 1024.4,
+      "text": " if I write EGS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1024.4,
+      "end": 1026.4,
+      "text": " it will give me the opening closing tag"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1026.4,
+      "end": 1028.4,
+      "text": " so if I write ARR 0"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1028.4,
+      "end": 1030.4,
+      "text": " will I get the value of ARR 0"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1030.4,
+      "end": 1032.4,
+      "text": " so here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1032.4,
+      "end": 1034.4,
+      "text": " if I want it to render"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1034.4,
+      "end": 1036.4,
+      "text": " I have to use equals to"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1036.4,
+      "end": 1038.4,
+      "text": " so here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1038.4,
+      "end": 1040.4,
+      "text": " it is written clearly"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1040.4,
+      "end": 1042.4,
+      "text": " if you write equals to"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1042.4,
+      "end": 1044.4,
+      "text": " it will output the value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1044.4,
+      "end": 1046.4,
+      "text": " so you have to remember"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1046.4,
+      "end": 1048.4,
+      "text": " things about syntax"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1048.4,
+      "end": 1050.4,
+      "text": " and if I reload it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1050.4,
+      "end": 1052.4,
+      "text": " it will work"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1052.4,
+      "end": 1054.4,
+      "text": " so I have named it as site value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1054.4,
+      "end": 1056.4,
+      "text": " and if I name it as"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1056.4,
+      "end": 1058.4,
+      "text": " ARR 0"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1058.4,
+      "end": 1060.4,
+      "text": " I will get ARR 0"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1060.4,
+      "end": 1062.4,
+      "text": " so here is the value"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1062.4,
+      "end": 1064.4,
+      "text": " I have named it as 0"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1064.4,
+      "end": 1066.4,
+      "text": " so here I have named it as 64"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1066.4,
+      "end": 1068.4,
+      "text": " so basically"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1068.4,
+      "end": 1070.4,
+      "text": " in EGS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1070.4,
+      "end": 1072.4,
+      "text": " there was a JavaScript variable"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1072.4,
+      "end": 1074.4,
+      "text": " and now it is here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1074.4,
+      "end": 1076.4,
+      "text": " and along with this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1076.4,
+      "end": 1078.4,
+      "text": " there is an advanced syntax"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1078.4,
+      "end": 1080.4,
+      "text": " which you can see"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1080.4,
+      "end": 1082.4,
+      "text": " and that's it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1082.4,
+      "end": 1084.4,
+      "text": " I am not going to tell much about EGS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1084.4,
+      "end": 1086.4,
+      "text": " in this course"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1086.4,
+      "end": 1088.4,
+      "text": " read this page"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1088.4,
+      "end": 1090.4,
+      "text": " there are many examples"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1090.4,
+      "end": 1092.4,
+      "text": " and all these things are very easy"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1092.4,
+      "end": 1094.4,
+      "text": " and there is a concept of partials"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1094.4,
+      "end": 1096.4,
+      "text": " I will tell you about it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1096.4,
+      "end": 1098.4,
+      "text": " if I want to include"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1098.4,
+      "end": 1100.4,
+      "text": " any template"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1100.4,
+      "end": 1102.4,
+      "text": " suppose I have made a header"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1102.4,
+      "end": 1104.4,
+      "text": " like I have made a navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1104.4,
+      "end": 1106.4,
+      "text": " I want to make a component of this navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1106.4,
+      "end": 1108.4,
+      "text": " and I want to separate"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1108.4,
+      "end": 1110.4,
+      "text": " my navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1110.4,
+      "end": 1112.4,
+      "text": " by using navbar.ejs"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1112.4,
+      "end": 1114.4,
+      "text": " so I can separate this navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1114.4,
+      "end": 1116.4,
+      "text": " and then I can use it on every page"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1116.4,
+      "end": 1118.4,
+      "text": " so how will I use it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1118.4,
+      "end": 1120.4,
+      "text": " I will use this include syntax"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1120.4,
+      "end": 1122.4,
+      "text": " so here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1122.4,
+      "end": 1124.4,
+      "text": " I have a navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1124.4,
+      "end": 1126.4,
+      "text": " I will include it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1126.4,
+      "end": 1128.4,
+      "text": " so I will include navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1128.4,
+      "end": 1130.4,
+      "text": " and if I reload it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1130.4,
+      "end": 1132.4,
+      "text": " I will see navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1132.4,
+      "end": 1134.4,
+      "text": " if I remove it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1134.4,
+      "end": 1136.4,
+      "text": " it will not show"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1136.4,
+      "end": 1138.4,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1138.4,
+      "end": 1140.4,
+      "text": " that navbar is showing"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1140.4,
+      "end": 1142.4,
+      "text": " because I have included it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1142.4,
+      "end": 1144.4,
+      "text": " that's it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1144.4,
+      "end": 1146.4,
+      "text": " now suppose I want to customize"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1146.4,
+      "end": 1148.4,
+      "text": " some variables inside navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1148.4,
+      "end": 1150.4,
+      "text": " like I want to customize"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1150.4,
+      "end": 1152.4,
+      "text": " site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1152.4,
+      "end": 1154.4,
+      "text": " so I can override"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1154.4,
+      "end": 1156.4,
+      "text": " site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1156.4,
+      "end": 1158.4,
+      "text": " or suppose"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1158.4,
+      "end": 1160.4,
+      "text": " I will brand this site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1160.4,
+      "end": 1162.4,
+      "text": " so I can send"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1162.4,
+      "end": 1164.4,
+      "text": " brand variable from here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1164.4,
+      "end": 1166.4,
+      "text": " so I can say include navbar"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1166.4,
+      "end": 1168.4,
+      "text": " and it will be branded as Harry"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1168.4,
+      "end": 1170.4,
+      "text": " so if I reload it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1170.4,
+      "end": 1172.4,
+      "text": " it will be Harry"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1172.4,
+      "end": 1174.4,
+      "text": " so I can send my variables"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1174.4,
+      "end": 1176.4,
+      "text": " and override the site name"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1176.4,
+      "end": 1178.4,
+      "text": " so I can write site name like this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1178.4,
+      "end": 1180.4,
+      "text": " and I will try to override it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1180.4,
+      "end": 1182.4,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1182.4,
+      "end": 1184.4,
+      "text": " site name was adidas but I made it Harry"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1184.4,
+      "end": 1186.4,
+      "text": " but if I don't override it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1186.4,
+      "end": 1188.4,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1188.4,
+      "end": 1190.4,
+      "text": " so here site name will be adidas"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1190.4,
+      "end": 1192.4,
+      "text": " so you have to do this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1192.4,
+      "end": 1194.4,
+      "text": " if you are watching"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1194.4,
+      "end": 1196.4,
+      "text": " in your phone"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1196.4,
+      "end": 1198.4,
+      "text": " or if it's hot"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1198.4,
+      "end": 1200.4,
+      "text": " then you will be watching it with AC"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1200.4,
+      "end": 1202.4,
+      "text": " so it won't happen"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1202.4,
+      "end": 1204.4,
+      "text": " you have to do this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1204.4,
+      "end": 1206.4,
+      "text": " so until you don't do this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1206.4,
+      "end": 1208.4,
+      "text": " I guarantee you"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1208.4,
+      "end": 1210.4,
+      "text": " nothing will happen"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1210.4,
+      "end": 1212.4,
+      "text": " so don't say"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1212.4,
+      "end": 1214.4,
+      "text": " I don't understand"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1214.4,
+      "end": 1216.4,
+      "text": " you have to do this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1216.4,
+      "end": 1218.4,
+      "text": " if you are reacting"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1218.4,
+      "end": 1220.4,
+      "text": " you have to do this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1220.4,
+      "end": 1222.4,
+      "text": " so you can do this"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1222.4,
+      "end": 1224.4,
+      "text": " now I can include navbar and footer"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1224.4,
+      "end": 1226.4,
+      "text": " in any page"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1226.4,
+      "end": 1228.4,
+      "text": " like my home page"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1228.4,
+      "end": 1230.4,
+      "text": " about page"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1230.4,
+      "end": 1232.4,
+      "text": " blog page"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1232.4,
+      "end": 1234.4,
+      "text": " so this is the idea of EJS"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1234.4,
+      "end": 1236.4,
+      "text": " so try it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1236.4,
+      "end": 1238.4,
+      "text": " learn how to do stack overflow"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1238.4,
+      "end": 1240.4,
+      "text": " ask chat gpt"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1240.4,
+      "end": 1242.4,
+      "text": " why don't you use chat padya"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1242.4,
+      "end": 1244.4,
+      "text": " ask chat gpt"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1244.4,
+      "end": 1246.4,
+      "text": " if you ask chat gpt"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1246.4,
+      "end": 1248.4,
+      "text": " you will get to know many things"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1248.4,
+      "end": 1250.4,
+      "text": " and it will be fun"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1250.4,
+      "end": 1252.4,
+      "text": " read it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1252.4,
+      "end": 1254.4,
+      "text": " google it"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1254.4,
+      "end": 1256.4,
+      "text": " everything is written here"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1256.4,
+      "end": 1258.4,
+      "text": " EJS is very basic"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1258.4,
+      "end": 1260.4,
+      "text": " you can make your own websites"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1260.4,
+      "end": 1262.4,
+      "text": " so that's it guys"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1262.4,
+      "end": 1264.4,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "92",
+      "title": "ejs Template Engine in Express \uff5c Sigma Web Development Course",
+      "start": 1264.4,
+      "end": 1266.4,
+      "text": " and I will see you next time"
+    }
+  ],
+  "text": " In this video, we will see how to use template engines in express I will tell you everything step by step and how to use EJS Like this video and write Javascript in the comment section Let's go to the computer screen Let's roll the intro So in today's video, we will understand with a very cool mind what is template engine So I will make video 92 here and I will make an express app very fast, I will write whatever commands you don't understand so you guys can access the sigma playlist because I will write npm in it minus y and after that I will write npm i express and if you say you don't know and you don't know why express at the rate 4 is written then you are better off going to this playlist and accessing it and watch it from the starting because it won't happen like this Now I will make an app suppose I make index.js or main.js and I will bring express boilerplate so I will go to express.js site and I will copy the hello word of express I could have copied all these but again, some basic things will be there again and again so it feels good because repetition is the mother of learning so we should repeat some things many people ask why are we repeating these things again and again repetition is the mother of learning so if you watch it, you won't waste time that you will remember npm in it minus y so we have got hello word on localhost 3000 but today's topic is not about hello word today's topic is how to make a website yes, it's enough, hello word now we have to make a good website so if you go to getbootstrap.com getbootstrap.com so you should not say it's cheap it will be too much but I will say according to your time make a website which is cheap you don't know what's going on you install bootstrap and start using it so what you should do we should do it in a way npm ibootstrap 5.3 you can go to its docs and understand how to install it but I recommend because if you are not using it for long term you can do it, it's a good thing so I recommend bootstrap I am saying it proudly now go to bootstrap website and click docs now you have to copy this code see which one I am copying it has bootstrap css and javascript I have copied both and I will make a template and I will make a file and I will name it index.html so I will paste this html here just if I want to preview this html see my preview and it's coming like this slash template slash html so this font you are seeing is bootstrap now I will tell you about bootstrap by the way this is another server not express server I have previewed this extension don't get confused I will stop it it automatically started using 3001 port you can go to its components you can go to buttons see there are different components code, alerts, badges navbar, navbar, navbar so if I want to use navbar I can copy this code and I will get navbar so by copy pasting you can make a good website with bootstrap I don't recommend it in long term if you are a web developer and you want it to work only with this we will learn more technologies but it's good for copy pasting see you have copied navbar code and now you have navbar I will reset it so you have navbar for free we didn't write CSS or code so we got all these functions so to make a good website bootstrap is a good framework I will use it and I have taken its html and it is doing everything by itself so I have put it in the templates folder now I want to in index.js when I go to slash hello word should not come and along with that this should come that too with my index.html do you understand what I am saying see our folder structure looks like this that it is a node module package.json, log we have made index.js we have put index.html in templates now what we are doing we are saying that when you go to index.js then serve what will you serve? index.html so if I say send file and I say templates I have written the spelling correctly slash index.html what will happen if I do this I will reload it and why I am not using nodemon I have to use nodemon today nodemon what will happen with nodemon server will automatically reload so what will happen if I reload it I will get an error because it is saying specify root why are you not specifying root so I will say root is under score under score and now I will reload it so here bootstrap file is serving it is a very good thing now suppose I have a variable I have taken out something from database how will I take it out I will tell you in the coming time but for now suppose I took out something from database and here I have it I have a site name suppose it is from database I will write site name sitaname suppose I write its name adidas suppose I have a site name then I have search text search text is equal to and suppose it is search text search now what is this suppose I have taken out something from database how will I put it in this template because I can fetch different things for every route you can take example of block suppose I am making same end point ok I have told you how suppose you have a slug I will say slash block slash slug and here you have slug corresponding to blog title and blog content suppose you take out blog content from database blog title, adidas, why and when and this is text it is a very good brand suppose I am doing it randomly so how you have a blog post.html file how will you put variables in it and I want blog title and blog content to be populated for different slugs so if I want to read a blog then I will get its title and content and it will go in this template what are we trying to solve we want to put these variables in this template how will we do it I will not make different index.html for every blog I will not make 1 lakh blog how will we do it I will tell you solution is template engine and with this name EJS comes EJS is a template engine to use EJS you have to do npm install EJS let's do it I will do it I will do it it will come in the plugins package json it's here it's here you will get confused if you read its documentation because we are using it with express so press control F and search express and see here this github wiki page explains various ways of passing EJS to express so we will open it and here it is told how to use it with express I will give you this link I will put index.js here just for your reference now what we will do in this template we have to pass a variable so first we will set the view engine so by setting app. we can set the view engine so basically I am saying I want to use EJS template engine EJS is a template engine we will see its syntax why we use template engines and what kind of work we do to make these variables sit in the template so this is the work now you see I will start my server from nodemon where are you nodemon I want these variables to go to index.html how will they go? this is what is told in this wiki page so it says first set your view engine as EJS are there other types of view engines? there are several types one is view engine pug p-u-g-pug and other is template engine handlebars but I have selected EJS because according to me your concepts will be more clear because we will read react for now you learn EJS you can trust me for that and learn EJS now what we are doing after res.render second argument what we can do I just sent file but we will render and if you remember I gave you a screenshot which one? let me tell you where is my screenshot response-methods.png with res.render you render a view template you send file 6 but we will use res.render not send file so first change second change we will pass variable like this we will say pass block title as block title and pass block content as block content now what does it mean it means I passed an object and I said that block title which will be available as block title send this so I have named them same I can change them and it will be available as block but I don't want to confuse you I have used the same name now I want to use this I want to say that I passed this now how to use this I want to use this instead of navbar in fact let's do one thing why not we use res.render here first let's do this on index page and what we will do here we will pass site name first we will write site name and search text what will be search text search text and I know that I can write site name, search text to write this object but I don't want to keep it clear because you must be reading it for the first time I am assuming that you are reading it assuming that you must be reading it for the first time so I want to make things as clear as possible I can write this I can write this only with comma I can write site name, search text but I don't want to write it now I want to add my site name here how to add it I want to add my site name so I will write site name site name passed here site name is written nice now do you understand will it write site name if I reload it find module html and this error is basically saying that you can add ejs you can save it with ejs extension this is not html, this is ejs and this folder name is not templates it is views so I will correct this and I will name it views and it's very normal that you won't remember all these things when you will work for a long time that's totally normal and I have reloaded it so I will restart it and after that I will have to remove these templates and I can write it directly like this index and blog post I don't need to add .ejs so these views have index.ejs as you can see and after index.ejs you can see what I have done here it's only index and if I reload it, it will work one thing you noticed is site name here is site name and I want to search now I want to pass the variable I want to pass the variable there how will I pass the variable I will simply use search text instead of saying site name here this site name is only site name it should have been added what is this? I can't write site name like this here I wrote site name this site name variable name, not value you will be tired how will the value come? if you ask EJS why you didn't add value EJS will say I don't know whether you want site name or value tell me separately so to tell EJS we use this syntax which syntax we use we use this we write variable name like this here I will write site name and now site name will not come so here I will write less than percent equals to variable name percent greater than I am saying by writing this site name variable name its value will be added here so site name variable value will be added do you understand? I hope you understood now I want this search text not search not search here this variable value so I will copy this variable name and will bring it here and I have added this I don't want search text I want search text value which is search now it doesn't look good but it is search now if I want I will leave it as search here I will leave it as search here I will add search text instead of placeholder so I can put variables from express and put them in templates this is the work of EGS templates in fact, this is the work of Vue engine that you can render variables in templates if you have learned Flask this is the work of Flask this is the work of Flask if you haven't learned it then forget it if you have learned Python Flask or Django then you can use this kind of concepts but in express I hope you understood I hope you understood now can I pass the whole array or the whole object absolutely and for that in EGS I will show you in EGS it is written how you will use for loop how you will use custom delimiters how you will use caching you can do many things suppose I have a loop and I have an array I will make an array and it has some numbers 15465 and I want to pass the array I can write only the array this is not a specific syntax of EGS I have used object syntax if I write the object key and the key value is same then it will be the same I have already told you this so what I will do I will get ARR and suppose I want all the li's in the drop down are made with array values now you will ask what does it mean so what I will do I will see some extension of EGS I will install EGS snippets suppose I will install this one EGS language support now what we can do we can use snippets and here we have to do EGS HTML if I write EGS will it give me the value yes it will if I write EGS it will give me the opening closing tag so if I write ARR 0 will I get the value of ARR 0 so here if I want it to render I have to use equals to so here it is written clearly if you write equals to it will output the value so you have to remember things about syntax and if I reload it it will work so I have named it as site value and if I name it as ARR 0 I will get ARR 0 so here is the value I have named it as 0 so here I have named it as 64 so basically in EGS there was a JavaScript variable and now it is here and along with this there is an advanced syntax which you can see and that's it I am not going to tell much about EGS in this course read this page there are many examples and all these things are very easy and there is a concept of partials I will tell you about it if I want to include any template suppose I have made a header like I have made a navbar I want to make a component of this navbar and I want to separate my navbar by using navbar.ejs so I can separate this navbar and then I can use it on every page so how will I use it I will use this include syntax so here I have a navbar I will include it so I will include navbar and if I reload it I will see navbar if I remove it it will not show so you can see that navbar is showing because I have included it that's it now suppose I want to customize some variables inside navbar like I want to customize site name so I can override site name or suppose I will brand this site name so I can send brand variable from here so I can say include navbar and it will be branded as Harry so if I reload it it will be Harry so I can send my variables and override the site name so I can write site name like this and I will try to override it I will show you site name was adidas but I made it Harry but if I don't override it then what will happen so here site name will be adidas so you have to do this if you are watching in your phone or if it's hot then you will be watching it with AC so it won't happen you have to do this so until you don't do this I guarantee you nothing will happen so don't say I don't understand you have to do this if you are reacting you have to do this so you can do this now I can include navbar and footer in any page like my home page about page blog page so this is the idea of EJS so try it learn how to do stack overflow ask chat gpt why don't you use chat padya ask chat gpt if you ask chat gpt you will get to know many things and it will be fun read it google it everything is written here EJS is very basic you can make your own websites so that's it guys thank you so much for watching this video and I will see you next time"
+}

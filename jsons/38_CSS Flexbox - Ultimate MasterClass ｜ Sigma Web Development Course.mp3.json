@@ -1,0 +1,4534 @@
+{
+  "chunks": [
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.5,
+      "text": " after watching this video, you will not have any confusion about flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 4.5,
+      "end": 6.0,
+      "text": " this is my guarantee"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 6.0,
+      "end": 10.0,
+      "text": " in this video, I will tell you everything related to flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 10.0,
+      "end": 13.0,
+      "text": " I will tell you with examples, with practical scenarios"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 13.0,
+      "end": 16.5,
+      "text": " and I will cover the things that are used the most"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 16.5,
+      "end": 21.5,
+      "text": " so that you can easily make layouts through flexbox in your websites"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 21.5,
+      "end": 24.5,
+      "text": " this video is part of my sigma web development course"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 24.5,
+      "end": 28.0,
+      "text": " but if you watch this video independently, you will get the idea"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 28.0,
+      "end": 30.0,
+      "text": " flexbox is the most confusing topic"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 32.0,
+      "text": " in which advanced developers are also confused"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 32.0,
+      "end": 35.0,
+      "text": " so I will make this video so that if you watch it from the beginning to the end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 35.0,
+      "end": 38.0,
+      "text": " then you will get the idea of flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 38.0,
+      "end": 39.0,
+      "text": " please like this video"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 39.0,
+      "end": 43.0,
+      "text": " and if you are watching this video through sigma web development course"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 43.0,
+      "end": 46.0,
+      "text": " then please write sigma batchop in the comment section below"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 46.0,
+      "end": 47.0,
+      "text": " so let's go to the computer screen"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 47.0,
+      "end": 49.0,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 49.0,
+      "end": 57.0,
+      "text": " music"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 57.0,
+      "end": 60.0,
+      "text": " so guys, here I have made a folder named video38"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 60.0,
+      "end": 62.0,
+      "text": " and I will tell you flexbox in such a way that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 66.0,
+      "text": " you will also say that flexbox is so easy"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 66.0,
+      "end": 71.0,
+      "text": " then I will break down the details of all the properties used in flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 71.0,
+      "end": 74.0,
+      "text": " so I will quickly make index.html here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 74.0,
+      "end": 78.0,
+      "text": " and before that, I will tell you a little history of flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 80.0,
+      "text": " see, what used to happen in the past"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 80.0,
+      "end": 82.0,
+      "text": " people used to use float, positioning"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 87.0,
+      "text": " and centering a div was a big problem for web developers"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 87.0,
+      "end": 89.0,
+      "text": " then web developers said that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 89.0,
+      "end": 91.0,
+      "text": " we should introduce a feature in CSS3"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 95.0,
+      "text": " which will make it easy to align the content"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 97.0,
+      "text": " and how will it be easy?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 100.0,
+      "text": " just put some simple things like I want content in the center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 100.0,
+      "end": 103.0,
+      "text": " I want content in the side, I want content in the end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 103.0,
+      "end": 105.0,
+      "text": " there was nothing to define in CSS"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 105.0,
+      "end": 110.0,
+      "text": " there was no need to set a basic layout in CSS"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 113.0,
+      "text": " and to add that, flexbox was made"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 113.0,
+      "end": 115.0,
+      "text": " so what is flexbox?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 115.0,
+      "end": 117.0,
+      "text": " first of all, I will tell you that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 117.0,
+      "end": 119.0,
+      "text": " you will also say that flexbox is so easy"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 119.0,
+      "end": 121.0,
+      "text": " yes, you will say that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 121.0,
+      "end": 124.0,
+      "text": " so I will quickly use this style tag"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 128.0,
+      "text": " and here, suppose I have a main"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 128.0,
+      "end": 130.0,
+      "text": " and suppose I have a container"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 133.0,
+      "text": " and I have some items in this container"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 133.0,
+      "end": 135.0,
+      "text": " so I wrote dip.item here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 135.0,
+      "end": 138.0,
+      "text": " and I have added 5 items here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 140.0,
+      "text": " you can see it clearly"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 142.0,
+      "text": " now listen to me carefully"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 144.0,
+      "text": " I am giving some styling in these items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 144.0,
+      "end": 147.0,
+      "text": " I will say that I will give some styling in the container"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 147.0,
+      "end": 150.0,
+      "text": " and I will give some styling in the item"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 150.0,
+      "end": 153.0,
+      "text": " the height will be 12 pixels"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 155.0,
+      "text": " and the width will be 12 pixels"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 158.0,
+      "text": " and the background color"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 158.0,
+      "end": 160.0,
+      "text": " I will choose red only"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 163.0,
+      "text": " I will choose violet only"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 163.0,
+      "end": 165.0,
+      "text": " there is no problem"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 165.0,
+      "end": 167.0,
+      "text": " and I will preview it and show you"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 167.0,
+      "end": 169.0,
+      "text": " I have set my settings in such a way"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 169.0,
+      "end": 171.0,
+      "text": " that it looks like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 171.0,
+      "end": 173.0,
+      "text": " I will open browser and it will be visible here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 173.0,
+      "end": 175.0,
+      "text": " now see what I will do"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 182.0,
+      "text": " when I will say border, 2 pixels, solid, black"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 182.0,
+      "end": 187.0,
+      "text": " and along with that I will give margin, 4 pixels"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 187.0,
+      "end": 193.0,
+      "text": " now I will give border, 2 pixels, solid, red"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 197.0,
+      "text": " so in this container, these items are laid down"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 197.0,
+      "end": 199.0,
+      "text": " which is a very simple behavior"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 201.0,
+      "text": " now suppose I want to make it straight"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 201.0,
+      "end": 204.0,
+      "text": " I want it to be laid in this direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 207.0,
+      "text": " so that the boxes come in this direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 207.0,
+      "end": 209.0,
+      "text": " from left to right"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 209.0,
+      "end": 211.0,
+      "text": " so this is a big problem in CSS"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 212.0,
+      "text": " how to do it"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " now Flexbox says that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " on the container, not items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 218.0,
+      "text": " on the container"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " what we have to do on the container"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 222.0,
+      "text": " we have to give display flex"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 222.0,
+      "end": 224.0,
+      "text": " so this will become a flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 224.0,
+      "end": 226.0,
+      "text": " display flex means that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 226.0,
+      "end": 228.0,
+      "text": " you can use the properties of flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 228.0,
+      "end": 230.0,
+      "text": " so I have written display flex"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 230.0,
+      "end": 233.0,
+      "text": " and now you can use the property of flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " by default, flexbox automatically"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " makes your items left to right"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " it's logic is that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " you are using flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " maybe you have to do something"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 246.0,
+      "text": " so your items are left to right"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 246.0,
+      "end": 248.0,
+      "text": " I will increase their width"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " I have made it 12-12 pixels"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 252.0,
+      "text": " I will increase its width and height"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 254.0,
+      "text": " to 32-32"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 256.0,
+      "text": " so that it looks a little bigger"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 258.0,
+      "text": " so this is how our container will be"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 258.0,
+      "end": 260.0,
+      "text": " and the items inside it will be like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 262.0,
+      "text": " I can put as many items as I want"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 265.0,
+      "text": " and I can replicate it"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 268.0,
+      "text": " using alt, shift and down arrow keys"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 270.0,
+      "text": " I will quickly open the screencast mode"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 272.0,
+      "text": " and turn on the word wrap"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 274.0,
+      "text": " so now we have so many items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 276.0,
+      "text": " if I increase its size"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 276.0,
+      "end": 279.0,
+      "text": " let's say I make it 62-62"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " then our container will be bigger"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " and it will look like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " I will make it bigger"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " maybe I will make it 92-92"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " so that it will be in the bottom line"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " now it won't be in the bottom line"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " but the most common property"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " that we use in flexbox"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " we put display flex"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " and justify and align these items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " for now I will reduce these items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " so that it takes up more space"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " now by default all these items are left to right"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " if I want all these items to be centered"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " then what will I do"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " and let's say I increase the height of the container"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " I will make it 80 VH"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " so now the container looks like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " these are my items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " and I have only put display flex"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " I haven't done much work in this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " I just put display flex"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " I want these items to be horizontally centered"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " so I don't have to do anything"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " I will write justify content center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " and then I will write align item center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " and then I will write align item center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " align item center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " so these will be vertically centered"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " and let me tell you one thing"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " that this much flexbox is used"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " most of the time"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " I will say 70% of the time"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " you will see yourself doing this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " you will see yourself doing this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " you have put display flex"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " you have put justify content center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " and you have put align content center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " and yes, most of the projects I make"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " I have put them mostly centered"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " but for some reason"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " if you want it to be at the top"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " then you can change the values of align items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " align items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " have some properties"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " and these properties are put on the container"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " not on individual items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " if you go to the container"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " and change the justify content"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " and not center it"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " suppose you will do flex end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " then it will go towards flex end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " if you will do flex start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " if you write this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " then it will do right"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " but if you do space around"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " then space around is a lay"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " and if you do space between"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " then it will make a space between"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " this is the difference between space around"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " and space around"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " if I will do space around"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " so here also space comes"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " and equal spaces it will be part"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " if I will do space between"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " then spaces between"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " will be placed between both"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " This means you have to space it evenly"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " Then start, I told you"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " These are all the properties"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " So by using these properties"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " You can do all the items horizontally"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " Then you can change the align items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " You can write the same things"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " Like flex start, flex end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " Flex start will come up"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " Flex end will come down"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " I told you about the center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " Then in the baseline"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " You get the baseline of all the items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " It looks like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " Suppose you want to mix the centers"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " Then you can do this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " By mixing all the centers"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " And do it on the baseline"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " It is very rarely used"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " Most of the time flex start, flex end and center are used"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " So you can use all these properties"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " And center is used the most"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " So this was just the flex box"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " That your work will be done"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " Even if you leave the video"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " Then your work will be done"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " But don't leave it"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " Because I will tell you that you will enjoy"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " But I still say that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " Everyone should get this much flex box"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " It is better to get this much flex box than not getting flex box"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " It is very good"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " In your 70% projects"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " The things that are used will be used here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " And if something else is used, it will be used very rarely"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " So we understood this much"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " Now here are some concepts of flex box"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " Which I will tell you"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " First concept"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " The items in the flex box are not always left to right"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " They are in the flex direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " You have to understand this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " Flex direction is"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " Where the items are being laid"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " By default it is left to right"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " But this flex direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " Can be changed, you can do it top to bottom"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " If I put a property in my container"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " And I write flex direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " And I write column"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " Then it will be laid from top to bottom"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " Now I will put the number"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " Why are you putting the number"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " Now I will tell you why I am putting the number"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " So I will put 1,2,3,4"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " And leave the rest empty"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " So my first item is number 1"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " And the second one is 2,3,4"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " And I have put the flex direction column"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " So it will not be in the row"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " And will put the items in the column"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " As you can see from top to bottom"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " 1,2,3,4"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " If I change the flex direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " And I put column reverse"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " Then it will put the opposite items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " Now all my items are same"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " Sometimes if I have"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " Such things"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " Like I have some navigation tabs"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " Like home, about, services"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " If I have all these tabs"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " Then what will I do"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " If I do column reverse"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " Then it will be opposite"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " If I want to put the condensate test first"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " And if I want to put home at the end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " Then I will do column reverse"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " Sorry I will do row reverse"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " But you understood"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " If I do row reverse"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " Then it will be 1,2,3,4"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " But if I do row reverse"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " Then it will start laying items from here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " So you have to understand this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " Now let's understand"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " Some more concepts"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " Let's go in depth and clear our understanding"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " How do I tell you"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " Suppose this is my flex box"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " I have made this flex box"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 599.0,
+      "text": " I have put some items in it"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 601.0,
+      "text": " Now if I give display flex to this flex box"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " Then it will be made"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " So by default"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " The items will go in this direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " My items will go in this direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " From here to here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " So this is your flex direction row"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " So if the flex direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " Is row"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " Then the scene will be like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " So if the flex direction is row"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " Then the items will be laid in this direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " This is your first item"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " Then your second item will come here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " Then your third item"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " And so on"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " So like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " Your items will be laid"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " I will show you your items again"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " So like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " So from here to here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " So this axis is called main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 645.0,
+      "text": " What do we call it?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " Main axis and this is cross axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 647.0,
+      "end": 649.0,
+      "text": " If flex direction is row"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " Then the direction in which items are laid"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 653.0,
+      "text": " Is main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 653.0,
+      "end": 655.0,
+      "text": " And the direction in which items are not laid"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 657.0,
+      "text": " Means the perpendicular of items are"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 657.0,
+      "end": 659.0,
+      "text": " Cross axis as you can see here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " Now the main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 663.0,
+      "text": " And cross axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 665.0,
+      "text": " Can be changed"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 665.0,
+      "end": 667.0,
+      "text": " So if I change flex direction to column"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " I mean if flex direction is column"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 671.0,
+      "text": " Then the scene will look like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 673.0,
+      "text": " If flex direction is column"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " If flex direction is column"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 675.0,
+      "end": 677.0,
+      "text": " Then your main axis will be this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 679.0,
+      "text": " And your cross axis will be this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 681.0,
+      "text": " Now what happens is"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 681.0,
+      "end": 683.0,
+      "text": " The justify content and align items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 683.0,
+      "end": 685.0,
+      "text": " Works according to main axis and cross axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 687.0,
+      "text": " When you say justify content center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " Then it means"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " Center in main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " So justify content center will do like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 693.0,
+      "end": 695.0,
+      "text": " So I'll make this box bigger"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " I'll make this box bigger"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 699.0,
+      "text": " So that I can explain you properly"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 699.0,
+      "end": 701.0,
+      "text": " Suppose these items are laid like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 703.0,
+      "text": " Not in center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 705.0,
+      "text": " So what will justify content center do?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " It won't see horizontal vertical"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " It will see main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " And it will say that this is main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 711.0,
+      "end": 713.0,
+      "text": " So let's center it in main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 715.0,
+      "text": " So it will center like this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 717.0,
+      "text": " So many beginners get confused"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " About this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " That I had read justify content center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " I thought it will center horizontally"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " No, it's wrong"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " Justify content center will see flex direction"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 729.0,
+      "text": " Then it will determine main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 729.0,
+      "end": 731.0,
+      "text": " Main axis will be this if it is row"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 733.0,
+      "text": " And column will be this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 735.0,
+      "text": " And it will center in main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 735.0,
+      "end": 737.0,
+      "text": " I hope you understood that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " It will center in main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 741.0,
+      "text": " Or if you call justify content flex start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 741.0,
+      "end": 743.0,
+      "text": " It will bring main start in main axis"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " Now what is main start?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " I am not going to go into terminology"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " But let's go"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " So this is main start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 753.0,
+      "text": " This is main start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 753.0,
+      "end": 755.0,
+      "text": " This is main start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 755.0,
+      "end": 757.0,
+      "text": " And here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 759.0,
+      "text": " This is main end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 759.0,
+      "end": 761.0,
+      "text": " So the main axis is ending"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 761.0,
+      "end": 763.0,
+      "text": " And similarly"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " This is cross start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " And this is cross end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 767.0,
+      "end": 769.0,
+      "text": " So this is cross start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " And this is cross end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 771.0,
+      "end": 773.0,
+      "text": " So let me quickly label this"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " So main start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " Main end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 780.2,
+      "text": " cross start, cross end. Here cross start is cross start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 780.2,
+      "end": 783.24,
+      "text": " and here cross end is cross end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 783.24,
+      "end": 786.24,
+      "text": " and similarly main start and main end"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 786.24,
+      "end": 789.24,
+      "text": " and similarly here main start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 789.24,
+      "end": 792.24,
+      "text": " and here cross start"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 792.24,
+      "end": 795.24,
+      "text": " and here cross end. Here cross end is over"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 795.24,
+      "end": 798.24,
+      "text": " I hope you understood it. It's equal. Write in the comment section below"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 798.24,
+      "end": 801.24,
+      "text": " what will you write? It's equal."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 801.24,
+      "end": 804.24,
+      "text": " Let's move ahead. Now there's another concept"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 804.24,
+      "end": 807.24,
+      "text": " of main size and cross size. What happens is"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 807.24,
+      "end": 810.24,
+      "text": " the distance from here to here is main size"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 810.24,
+      "end": 813.24,
+      "text": " and the distance from here to here is cross size. Similarly"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 813.24,
+      "end": 816.24,
+      "text": " the distance from here to here is cross size"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 816.24,
+      "end": 819.24,
+      "text": " and the distance from here to here is main size. I hope you understood it."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 819.24,
+      "end": 822.24,
+      "text": " Now I'll tell you about flex wrap"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 822.24,
+      "end": 825.24,
+      "text": " what is the concept. Suppose I have so many items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 825.24,
+      "end": 828.24,
+      "text": " that I don't have space to fit them."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 828.24,
+      "end": 831.24,
+      "text": " I'll replicate it and make so many items that there's no space to fit them."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 831.24,
+      "end": 834.24,
+      "text": " and the flex direction. See it's leaking."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 834.24,
+      "end": 837.24,
+      "text": " See it's overflowing."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 837.24,
+      "end": 840.24,
+      "text": " So I'll do the flex direction in row"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 840.24,
+      "end": 843.24,
+      "text": " because in most of the cases we encounter flex direction in row."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 843.24,
+      "end": 846.24,
+      "text": " I've commented this. I keep the align item center"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 846.24,
+      "end": 849.24,
+      "text": " and not the justify center."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 849.24,
+      "end": 852.24,
+      "text": " So it will look like this. It will be vertically centered"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 852.24,
+      "end": 855.24,
+      "text": " and not horizontally centered. Now you see here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 855.24,
+      "end": 858.24,
+      "text": " that I have many boxes but it's overflowing"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 858.24,
+      "end": 861.24,
+      "text": " and I'm facing a problem. So I want it to wrap"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 861.24,
+      "end": 864.24,
+      "text": " and why I want it to wrap is because"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 864.24,
+      "end": 867.24,
+      "text": " think about the content in my phone."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 867.24,
+      "end": 870.24,
+      "text": " Suppose I'm showing you in photo gallery and all the photos are in my computer."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 870.24,
+      "end": 873.24,
+      "text": " So I want it to be visible in my phone."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 873.24,
+      "end": 876.24,
+      "text": " I don't want it to overflow and hide. So what I'll do here"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 876.24,
+      "end": 879.24,
+      "text": " is I'll use the flex wrap property."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 879.24,
+      "end": 882.24,
+      "text": " Where does it apply? All the properties are in the container."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 882.24,
+      "end": 885.24,
+      "text": " And what will be the flex wrap? Wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 885.24,
+      "end": 888.24,
+      "text": " So if I wrap the flex wrap, it will wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 888.24,
+      "end": 891.24,
+      "text": " What does wrap mean? It means it will be wrapped"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 891.24,
+      "end": 894.24,
+      "text": " so that the new content will come down."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 894.24,
+      "end": 897.24,
+      "text": " Then the new content will come down and so on."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 897.24,
+      "end": 900.24,
+      "text": " If I add two more in it, suppose I've"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 900.24,
+      "end": 903.24,
+      "text": " replicated it a little bit more."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 903.24,
+      "end": 906.24,
+      "text": " So it will come down more and it will keep on going."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 906.24,
+      "end": 909.24,
+      "text": " So I've told you about justify content"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 909.24,
+      "end": 912.24,
+      "text": " and I've told you about align items."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 912.24,
+      "end": 915.24,
+      "text": " There's also an align content."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 915.24,
+      "end": 918.24,
+      "text": " What is this align content?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 918.24,
+      "end": 921.24,
+      "text": " When we have more than one line,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 921.24,
+      "end": 924.24,
+      "text": " it looks something like this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 924.24,
+      "end": 927.24,
+      "text": " Now suppose I want this to come in the centre of the multiple lines."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 927.24,
+      "end": 930.24,
+      "text": " So I won't use align items, I'll use align content."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 930.24,
+      "end": 933.24,
+      "text": " So I'll say align content centre and these two lines will come in the centre."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 933.24,
+      "end": 936.24,
+      "text": " So I'll show you by putting it in the container."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 936.24,
+      "end": 939.24,
+      "text": " Align content centre."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 939.24,
+      "end": 942.24,
+      "text": " So here align content centre."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 942.24,
+      "end": 945.24,
+      "text": " When we only have one line,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 945.24,
+      "end": 948.24,
+      "text": " we don't have items in the other line,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 948.24,
+      "end": 951.24,
+      "text": " we use align items and if we have more than one line,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 951.24,
+      "end": 954.24,
+      "text": " we use align content."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 954.24,
+      "end": 957.24,
+      "text": " So if I use align content centre, these multiple lines will come in the centre."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 957.24,
+      "end": 960.24,
+      "text": " I can flex start and end it."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 960.24,
+      "end": 963.24,
+      "text": " And it will come in the centre and at the start or end."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 963.24,
+      "end": 966.24,
+      "text": " Depending upon whether I've used centre, flex start or flex end."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 966.24,
+      "end": 969.24,
+      "text": " So you can see here that this is how align content flex starts."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 969.24,
+      "end": 972.24,
+      "text": " Now listen carefully to this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 972.24,
+      "end": 975.24,
+      "text": " Do we have align items and align content?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 975.24,
+      "end": 978.24,
+      "text": " Do we have justify items?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 978.24,
+      "end": 981.24,
+      "text": " No, we don't have justify items because it's not required in Flexbox."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 981.24,
+      "end": 984.24,
+      "text": " There is no justify items in Flexbox."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 987.24,
+      "end": 990.24,
+      "text": " Flexbox doesn't have justify items"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 990.24,
+      "end": 993.24,
+      "text": " and it's not used at all."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 993.24,
+      "end": 996.24,
+      "text": " There are justify content, align items and align content."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 996.24,
+      "end": 999.24,
+      "text": " When do we use align items?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 999.24,
+      "end": 1002.24,
+      "text": " When we only have one line."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1002.24,
+      "end": 1005.24,
+      "text": " And when do we use align content?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1005.24,
+      "end": 1008.24,
+      "text": " When we have multiple lines."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1008.24,
+      "end": 1011.24,
+      "text": " When we have multiple lines when we wrap our items."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1011.24,
+      "end": 1014.24,
+      "text": " That means they will overflow and come in the other line."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1014.24,
+      "end": 1017.24,
+      "text": " We also have wrap reverse which makes them overlap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1017.24,
+      "end": 1020.24,
+      "text": " Now see this is 1,2,3,4."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1020.24,
+      "end": 1023.24,
+      "text": " When I do wrap reverse, they will be wrapped like this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1023.24,
+      "end": 1026.24,
+      "text": " The bottom line will be first and then the top line will be wrapped."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1026.24,
+      "end": 1029.24,
+      "text": " So wrap reverse makes them overlap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1029.24,
+      "end": 1032.24,
+      "text": " This property is used very rarely."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1032.24,
+      "end": 1035.24,
+      "text": " But in most of the cases, we use wrap no wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1035.24,
+      "end": 1038.24,
+      "text": " No wrap is a default property and it won't wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1038.24,
+      "end": 1041.24,
+      "text": " I hope this is clear to you."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1041.24,
+      "end": 1044.24,
+      "text": " Now we'll talk about flex flow property."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1044.24,
+      "end": 1047.24,
+      "text": " So what happens in flex flow property is that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1047.24,
+      "end": 1050.24,
+      "text": " I'll tell you where to do wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1050.24,
+      "end": 1053.24,
+      "text": " Suppose I want to do column reverse or row reverse."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1053.24,
+      "end": 1056.24,
+      "text": " So first of all I'll tell you flex direction."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1056.24,
+      "end": 1059.24,
+      "text": " I want to do flex direction row."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1059.24,
+      "end": 1062.24,
+      "text": " And then I'll tell you where to do flex wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1062.24,
+      "end": 1065.24,
+      "text": " Suppose I want to do row reverse."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1065.24,
+      "end": 1068.24,
+      "text": " So I've set these two things."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1068.24,
+      "end": 1071.24,
+      "text": " I've set flex direction and then flex wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1071.24,
+      "end": 1074.24,
+      "text": " See here it's telling that this property"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1074.24,
+      "end": 1077.24,
+      "text": " is useful to set flex direction and flex wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1077.24,
+      "end": 1080.24,
+      "text": " So we've done this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1080.24,
+      "end": 1083.24,
+      "text": " Now these properties I've told you about"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1083.24,
+      "end": 1086.24,
+      "text": " were the properties of containers,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1086.24,
+      "end": 1089.24,
+      "text": " some properties are like this which are applied to items."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1089.24,
+      "end": 1092.24,
+      "text": " So now let's talk about items property."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1092.24,
+      "end": 1095.24,
+      "text": " But before that, I'll talk about items property which we'll use here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1095.24,
+      "end": 1098.24,
+      "text": " I want to tell you about gap property."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1098.24,
+      "end": 1101.24,
+      "text": " Suppose I've set gap 30 pixels here and I'll"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1101.24,
+      "end": 1104.24,
+      "text": " finish padding here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1104.24,
+      "end": 1107.24,
+      "text": " I've given margin here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1107.24,
+      "end": 1110.24,
+      "text": " And you can see that this gap property"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1110.24,
+      "end": 1113.24,
+      "text": " is giving me spacing."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1113.24,
+      "end": 1116.24,
+      "text": " And here it's telling me"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1116.24,
+      "end": 1119.24,
+      "text": " invalid property value."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1119.24,
+      "end": 1122.24,
+      "text": " And it's telling me this because I've done a mistake."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1122.24,
+      "end": 1125.24,
+      "text": " First of all I've set flex direction and then flex wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1125.24,
+      "end": 1128.24,
+      "text": " So I should write wrap no wrap or wrap reverse."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1128.24,
+      "end": 1131.24,
+      "text": " So I'll write wrap reverse here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1131.24,
+      "end": 1134.24,
+      "text": " But I don't want this to be wrap reverse."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1134.24,
+      "end": 1137.24,
+      "text": " I want this to be wrap. So I've set row and wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1137.24,
+      "end": 1140.24,
+      "text": " So first of all we have to write flex direction and flex wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1140.24,
+      "end": 1143.24,
+      "text": " Which I've written wrong but that's fine."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1143.24,
+      "end": 1146.24,
+      "text": " Now if I set gap 30 pixels here,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1146.24,
+      "end": 1149.24,
+      "text": " then gap between items will be 30 pixels."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1149.24,
+      "end": 1152.24,
+      "text": " Horizontal and vertical."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1152.24,
+      "end": 1155.24,
+      "text": " If I remove this, then gap property will be"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1155.24,
+      "end": 1158.24,
+      "text": " defined in this way."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1158.24,
+      "end": 1161.24,
+      "text": " Now I'll show you one more thing."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1161.24,
+      "end": 1164.24,
+      "text": " You can also define row gap and column gap separately."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1164.24,
+      "end": 1167.24,
+      "text": " If I write row gap and I write 40 pixels,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1167.24,
+      "end": 1170.24,
+      "text": " then gap between rows will be 40 pixels."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1170.24,
+      "end": 1173.24,
+      "text": " And if I write column gap,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1173.24,
+      "end": 1176.24,
+      "text": " then column gap will be 10 pixels."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1176.24,
+      "end": 1179.24,
+      "text": " So the gap between columns is 10 pixels."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1179.24,
+      "end": 1182.24,
+      "text": " And the gap between rows is increased."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1182.24,
+      "end": 1185.24,
+      "text": " So there is a difference between column gap and column gap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1185.24,
+      "end": 1188.24,
+      "text": " I hope you understood this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1188.24,
+      "end": 1191.24,
+      "text": " Now I can define gap in this way."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1191.24,
+      "end": 1194.24,
+      "text": " I'll bring it here so that you get syntax when I give you the code."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1194.24,
+      "end": 1197.24,
+      "text": " So here you see that I'll document the format."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1197.24,
+      "end": 1200.24,
+      "text": " Now you see that I can write gap like this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1200.24,
+      "end": 1203.24,
+      "text": " If I write 10 pixels and 40 pixels,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1203.24,
+      "end": 1206.24,
+      "text": " then it's a short end of row and column."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1206.24,
+      "end": 1209.24,
+      "text": " So first write row gap and then column gap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1209.24,
+      "end": 1212.24,
+      "text": " If I write 40 pixels, then I'll write 10 pixels later."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1212.24,
+      "end": 1215.24,
+      "text": " Because first comes row gap and then column gap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1215.24,
+      "end": 1218.24,
+      "text": " So if I don't add all these gaps here,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1218.24,
+      "end": 1221.24,
+      "text": " then I'll add only 40-10."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1221.24,
+      "end": 1224.24,
+      "text": " So you will understand that the gap between rows is 40"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1224.24,
+      "end": 1227.24,
+      "text": " and the gap between columns is 10."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1227.24,
+      "end": 1230.24,
+      "text": " I hope you understood this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1230.24,
+      "end": 1233.24,
+      "text": " So in this way, the properties of containers of Flexbox work."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1233.24,
+      "end": 1236.24,
+      "text": " A very common mistake that people make is that"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1236.24,
+      "end": 1239.24,
+      "text": " they put the properties of containers in the item."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1239.24,
+      "end": 1242.24,
+      "text": " They put the property of items in the container."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1242.24,
+      "end": 1245.24,
+      "text": " Don't do this. You have to remember which property is of item"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1245.24,
+      "end": 1248.24,
+      "text": " and which property is of container."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1248.24,
+      "end": 1251.24,
+      "text": " I don't know how to keep it."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1251.24,
+      "end": 1254.24,
+      "text": " You can keep it as you want."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1254.24,
+      "end": 1257.24,
+      "text": " So most of the properties are used in containers."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1257.24,
+      "end": 1260.24,
+      "text": " The container property is the most useful."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1260.24,
+      "end": 1263.24,
+      "text": " Now I'll tell you about the property of item."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1263.24,
+      "end": 1266.24,
+      "text": " The only property that I want to discuss is order."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1266.24,
+      "end": 1269.24,
+      "text": " So suppose I make 3 classes here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1269.24,
+      "end": 1272.24,
+      "text": " Suppose I make 3 classes here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1272.24,
+      "end": 1275.24,
+      "text": " And I say order 1."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1275.24,
+      "end": 1278.24,
+      "text": " This means order 1."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1278.24,
+      "end": 1281.24,
+      "text": " In this way, I say order 2."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1281.24,
+      "end": 1284.24,
+      "text": " And in order 2, the order will be 2."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1284.24,
+      "end": 1287.24,
+      "text": " And what happens by doing order 2 and 3?"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1287.24,
+      "end": 1290.24,
+      "text": " I'll do 3 in order."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1290.24,
+      "end": 1293.24,
+      "text": " So the flex items that are taken by default"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1293.24,
+      "end": 1296.24,
+      "text": " are taken in the order in which you have put them."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1296.24,
+      "end": 1299.24,
+      "text": " So 1, 2, 3 will come here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1299.24,
+      "end": 1302.24,
+      "text": " But if I reduce the order of any item,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1302.24,
+      "end": 1305.24,
+      "text": " then it will come first."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1305.24,
+      "end": 1308.24,
+      "text": " So I'll put class order 1 in this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1308.24,
+      "end": 1311.24,
+      "text": " So the order property will come later."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1311.24,
+      "end": 1314.24,
+      "text": " The order of this item was the most,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1314.24,
+      "end": 1317.24,
+      "text": " so it came last."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1317.24,
+      "end": 1320.24,
+      "text": " So suppose I give this item here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1320.24,
+      "end": 1323.24,
+      "text": " Let's say I give this one."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1323.24,
+      "end": 1326.24,
+      "text": " I'll zoom it so that you can see it."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1326.24,
+      "end": 1329.24,
+      "text": " So the first item is mine."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1329.24,
+      "end": 1332.24,
+      "text": " This one is 1."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1332.24,
+      "end": 1335.24,
+      "text": " If I give it 100, it will come last."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1335.24,
+      "end": 1338.24,
+      "text": " So the more the order, the more items will come."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1338.24,
+      "end": 1341.24,
+      "text": " So you can change the order of an item in a flex box"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1341.24,
+      "end": 1344.24,
+      "text": " by using the CSS property order in that item."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1344.24,
+      "end": 1347.24,
+      "text": " If I want this 2 to come after this box,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1347.24,
+      "end": 1350.24,
+      "text": " then I'll set the order of this item"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1350.24,
+      "end": 1353.24,
+      "text": " such that the least order will come first"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1353.24,
+      "end": 1356.24,
+      "text": " and the most order will come later."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1356.24,
+      "end": 1359.24,
+      "text": " This property is very easy."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1359.24,
+      "end": 1362.24,
+      "text": " So keep in mind that the more the order, the more items will come later."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1362.24,
+      "end": 1365.24,
+      "text": " So by doing order 1, the order of class 1 will come first."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1365.24,
+      "end": 1368.24,
+      "text": " And the order of class 2 will come last."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1368.24,
+      "end": 1371.24,
+      "text": " Suppose I write 66 in this random item"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1371.24,
+      "end": 1374.24,
+      "text": " and I'll write the order of class 1 here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1374.24,
+      "end": 1377.24,
+      "text": " So the less the order, the earlier it will come."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1377.24,
+      "end": 1380.24,
+      "text": " And the more the order, the later it will come."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1380.24,
+      "end": 1383.24,
+      "text": " And the default order is 0."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1383.24,
+      "end": 1386.24,
+      "text": " Now you have to understand that I've put the order of class 1 here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1386.24,
+      "end": 1389.24,
+      "text": " The default order is 0."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1389.24,
+      "end": 1392.24,
+      "text": " So all of them had an order of 0, so they came here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1392.24,
+      "end": 1395.24,
+      "text": " I've put the order of class 1 in this 4."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1395.24,
+      "end": 1398.24,
+      "text": " It also has an order of 1."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1398.24,
+      "end": 1401.24,
+      "text": " So I've put the order of the 66 item here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1401.24,
+      "end": 1404.24,
+      "text": " So both the orders are equal."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1404.24,
+      "end": 1407.24,
+      "text": " So the earlier one came first, the later one will come later."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1407.24,
+      "end": 1410.24,
+      "text": " The more the order, the later it will come."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1410.24,
+      "end": 1413.24,
+      "text": " In the beginning, the default order is 0."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1413.24,
+      "end": 1416.24,
+      "text": " And by setting the order, you can lay your items."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1416.24,
+      "end": 1419.24,
+      "text": " It will be the same if I do the flex direction column."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1419.24,
+      "end": 1422.24,
+      "text": " It will be the same if I do the flex direction column."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1422.24,
+      "end": 1425.24,
+      "text": " In most of the cases, the items you have laid will be left to right."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1425.24,
+      "end": 1428.24,
+      "text": " So I've told you that."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1428.24,
+      "end": 1431.24,
+      "text": " I've changed my HTML so that I have only a few items."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1431.24,
+      "end": 1434.24,
+      "text": " I've kept these items so that I have only one row left."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1434.24,
+      "end": 1437.24,
+      "text": " I want to tell you about a property called flexgrow."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1437.24,
+      "end": 1440.24,
+      "text": " Let's say I set all the items to flexgrow 1."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1440.24,
+      "end": 1443.24,
+      "text": " Let's say I set all the items to flexgrow 1."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1443.24,
+      "end": 1446.24,
+      "text": " I'm saying flexgrow 1."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1446.24,
+      "end": 1449.24,
+      "text": " By default, flexgrow is 0."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1449.24,
+      "end": 1452.24,
+      "text": " By setting 1, we've said that all the items will take equal space"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1452.24,
+      "end": 1455.24,
+      "text": " by taking the full width."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1455.24,
+      "end": 1458.24,
+      "text": " And I'll set the flexgrow of a particular item, which is item 1."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1458.24,
+      "end": 1461.24,
+      "text": " Let's say 2."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1461.24,
+      "end": 1464.24,
+      "text": " So now it will take 2 space."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1464.24,
+      "end": 1467.24,
+      "text": " So it will take 2 space instead of 1 item."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1467.24,
+      "end": 1470.24,
+      "text": " So the space it is taking is double the space of the items."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1470.24,
+      "end": 1473.24,
+      "text": " So the space it is taking is double the space of the items."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1473.24,
+      "end": 1476.24,
+      "text": " Let me show you by inspecting."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1476.24,
+      "end": 1479.24,
+      "text": " And suppose I want to make some good layouts."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1479.24,
+      "end": 1482.24,
+      "text": " So now, the more I increase the value of this item,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1482.24,
+      "end": 1485.24,
+      "text": " the more space it will take relative to other items."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1485.24,
+      "end": 1488.24,
+      "text": " So here, all the items will be in one row."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1488.24,
+      "end": 1491.24,
+      "text": " So here, all the items will be in one row."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1491.24,
+      "end": 1494.24,
+      "text": " And this particular item will grow as necessary."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1494.24,
+      "end": 1497.24,
+      "text": " Now let me tell you about flex shrink property."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1497.24,
+      "end": 1500.24,
+      "text": " So let's say I've written flex shrink."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1500.24,
+      "end": 1503.24,
+      "text": " Let's write flex shrink."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1503.24,
+      "end": 1506.24,
+      "text": " And I'll write flex shrink 2."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1506.24,
+      "end": 1509.24,
+      "text": " So let me remove this item as well."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1509.24,
+      "end": 1512.24,
+      "text": " So you can see that flex shrink is the ability"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1512.24,
+      "end": 1515.24,
+      "text": " of a flex item to shrink if necessary."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1515.24,
+      "end": 1518.24,
+      "text": " Now when it will be necessary to shrink,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1518.24,
+      "end": 1521.24,
+      "text": " you can see I've put flex shrink on this item."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1521.24,
+      "end": 1524.24,
+      "text": " So let's say I reduce the layout and remove the wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1524.24,
+      "end": 1527.24,
+      "text": " I'll remove the flex wrap from the container."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1527.24,
+      "end": 1530.24,
+      "text": " And you can see that as I reduce it,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1530.24,
+      "end": 1533.24,
+      "text": " you can see that which item is getting reduced."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1533.24,
+      "end": 1536.24,
+      "text": " So let me remove the wrap from here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1536.24,
+      "end": 1539.24,
+      "text": " So I've removed the wrap."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1539.24,
+      "end": 1542.24,
+      "text": " And you can see that item is getting reduced."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1542.24,
+      "end": 1545.24,
+      "text": " It's ability to shrink."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1545.24,
+      "end": 1548.24,
+      "text": " It can shrink to half."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1548.24,
+      "end": 1551.24,
+      "text": " So flex shrink 2 means that it will shrink"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1551.24,
+      "end": 1554.24,
+      "text": " at double speed."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1554.24,
+      "end": 1557.24,
+      "text": " These properties are rarely used."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1557.24,
+      "end": 1560.24,
+      "text": " But you should know about them."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1560.24,
+      "end": 1563.24,
+      "text": " And the last but not the least property"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1563.24,
+      "end": 1566.24,
+      "text": " which I want to tell you about is align self."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1566.24,
+      "end": 1569.24,
+      "text": " And align self will align this particular element."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1569.24,
+      "end": 1572.24,
+      "text": " Let's say I say flex start or flex end."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1572.24,
+      "end": 1575.24,
+      "text": " And to do this, I'll have to remove"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1575.24,
+      "end": 1578.24,
+      "text": " the align content which I've put."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1578.24,
+      "end": 1581.24,
+      "text": " So I'll remove the align content as I have only"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1581.24,
+      "end": 1584.24,
+      "text": " one line. I'll keep align items."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1584.24,
+      "end": 1587.24,
+      "text": " And you can see that align item was at the center."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1587.24,
+      "end": 1590.24,
+      "text": " Similarly, if I want to align this particular element"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1590.24,
+      "end": 1593.24,
+      "text": " as flex start, I'll say align self."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1593.24,
+      "end": 1596.24,
+      "text": " And I'll say flex start."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1596.24,
+      "end": 1599.24,
+      "text": " And it goes up."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1599.24,
+      "end": 1602.24,
+      "text": " So if you want to override a particular item's"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1602.24,
+      "end": 1605.24,
+      "text": " configuration, such that it's position changes,"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1605.24,
+      "end": 1608.24,
+      "text": " align itself, then you can use align self property."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1608.24,
+      "end": 1611.24,
+      "text": " So this was flex box in nutshell."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1611.24,
+      "end": 1614.24,
+      "text": " This much will be used."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1614.24,
+      "end": 1617.24,
+      "text": " So this was comprehensive flex box."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1617.24,
+      "end": 1620.24,
+      "text": " I've covered 99% of the properties here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1620.24,
+      "end": 1623.24,
+      "text": " And it's not used much."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1623.24,
+      "end": 1626.24,
+      "text": " So I hope you understood this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1626.24,
+      "end": 1629.24,
+      "text": " I'll export this diagram as a PDF."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1629.24,
+      "end": 1632.24,
+      "text": " So I'll export it as an image."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1632.24,
+      "end": 1635.24,
+      "text": " And I've exported this diagram here."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1635.24,
+      "end": 1638.24,
+      "text": " And you can see that it looks like this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1638.24,
+      "end": 1641.24,
+      "text": " And with this, you'll understand"
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1641.24,
+      "end": 1644.24,
+      "text": " how I've done this."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1644.24,
+      "end": 1647.24,
+      "text": " I hope you liked this video."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1647.24,
+      "end": 1650.24,
+      "text": " And keep writing sigma batch op."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1650.24,
+      "end": 1653.24,
+      "text": " Bookmark and save this playlist."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1653.24,
+      "end": 1656.24,
+      "text": " Thank you so much for watching this video."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1656.24,
+      "end": 1659.24,
+      "text": " And I'll see you next time."
+    },
+    {
+      "tut_num": "38",
+      "title": "CSS Flexbox - Ultimate MasterClass \uff5c Sigma Web Development Course",
+      "start": 1659.24,
+      "end": 1662.24,
+      "text": " Bye."
+    }
+  ],
+  "text": " after watching this video, you will not have any confusion about flexbox this is my guarantee in this video, I will tell you everything related to flexbox I will tell you with examples, with practical scenarios and I will cover the things that are used the most so that you can easily make layouts through flexbox in your websites this video is part of my sigma web development course but if you watch this video independently, you will get the idea flexbox is the most confusing topic in which advanced developers are also confused so I will make this video so that if you watch it from the beginning to the end then you will get the idea of flexbox please like this video and if you are watching this video through sigma web development course then please write sigma batchop in the comment section below so let's go to the computer screen let's roll the intro music so guys, here I have made a folder named video38 and I will tell you flexbox in such a way that you will also say that flexbox is so easy then I will break down the details of all the properties used in flexbox so I will quickly make index.html here and before that, I will tell you a little history of flexbox see, what used to happen in the past people used to use float, positioning and centering a div was a big problem for web developers then web developers said that we should introduce a feature in CSS3 which will make it easy to align the content and how will it be easy? just put some simple things like I want content in the center I want content in the side, I want content in the end there was nothing to define in CSS there was no need to set a basic layout in CSS and to add that, flexbox was made so what is flexbox? first of all, I will tell you that you will also say that flexbox is so easy yes, you will say that so I will quickly use this style tag and here, suppose I have a main and suppose I have a container and I have some items in this container so I wrote dip.item here and I have added 5 items here you can see it clearly now listen to me carefully I am giving some styling in these items I will say that I will give some styling in the container and I will give some styling in the item the height will be 12 pixels and the width will be 12 pixels and the background color I will choose red only I will choose violet only there is no problem and I will preview it and show you I have set my settings in such a way that it looks like this I will open browser and it will be visible here now see what I will do when I will say border, 2 pixels, solid, black and along with that I will give margin, 4 pixels now I will give border, 2 pixels, solid, red so in this container, these items are laid down which is a very simple behavior now suppose I want to make it straight I want it to be laid in this direction so that the boxes come in this direction from left to right so this is a big problem in CSS how to do it now Flexbox says that on the container, not items on the container what we have to do on the container we have to give display flex so this will become a flexbox display flex means that you can use the properties of flexbox so I have written display flex and now you can use the property of flexbox by default, flexbox automatically makes your items left to right it's logic is that you are using flexbox maybe you have to do something so your items are left to right I will increase their width I have made it 12-12 pixels I will increase its width and height to 32-32 so that it looks a little bigger so this is how our container will be and the items inside it will be like this I can put as many items as I want and I can replicate it using alt, shift and down arrow keys I will quickly open the screencast mode and turn on the word wrap so now we have so many items if I increase its size let's say I make it 62-62 then our container will be bigger and it will look like this I will make it bigger maybe I will make it 92-92 so that it will be in the bottom line now it won't be in the bottom line but the most common property that we use in flexbox we put display flex and justify and align these items for now I will reduce these items so that it takes up more space now by default all these items are left to right if I want all these items to be centered then what will I do and let's say I increase the height of the container I will make it 80 VH so now the container looks like this these are my items and I have only put display flex I haven't done much work in this I just put display flex I want these items to be horizontally centered so I don't have to do anything I will write justify content center and then I will write align item center and then I will write align item center align item center so these will be vertically centered and let me tell you one thing that this much flexbox is used most of the time I will say 70% of the time you will see yourself doing this you will see yourself doing this you have put display flex you have put justify content center and you have put align content center and yes, most of the projects I make I have put them mostly centered but for some reason if you want it to be at the top then you can change the values of align items align items have some properties and these properties are put on the container not on individual items if you go to the container and change the justify content and not center it suppose you will do flex end then it will go towards flex end if you will do flex start if you write this then it will do right but if you do space around then space around is a lay and if you do space between then it will make a space between this is the difference between space around and space around if I will do space around so here also space comes and equal spaces it will be part if I will do space between then spaces between will be placed between both This means you have to space it evenly Then start, I told you These are all the properties So by using these properties You can do all the items horizontally Then you can change the align items You can write the same things Like flex start, flex end Flex start will come up Flex end will come down I told you about the center Then in the baseline You get the baseline of all the items It looks like this Suppose you want to mix the centers Then you can do this By mixing all the centers And do it on the baseline It is very rarely used Most of the time flex start, flex end and center are used So you can use all these properties And center is used the most So this was just the flex box That your work will be done Even if you leave the video Then your work will be done But don't leave it Because I will tell you that you will enjoy But I still say that Everyone should get this much flex box It is better to get this much flex box than not getting flex box It is very good In your 70% projects The things that are used will be used here And if something else is used, it will be used very rarely So we understood this much Now here are some concepts of flex box Which I will tell you First concept The items in the flex box are not always left to right They are in the flex direction You have to understand this Flex direction is Where the items are being laid By default it is left to right But this flex direction Can be changed, you can do it top to bottom If I put a property in my container And I write flex direction And I write column Then it will be laid from top to bottom Now I will put the number Why are you putting the number Now I will tell you why I am putting the number So I will put 1,2,3,4 And leave the rest empty So my first item is number 1 And the second one is 2,3,4 And I have put the flex direction column So it will not be in the row And will put the items in the column As you can see from top to bottom 1,2,3,4 If I change the flex direction And I put column reverse Then it will put the opposite items Now all my items are same Sometimes if I have Such things Like I have some navigation tabs Like home, about, services If I have all these tabs Then what will I do If I do column reverse Then it will be opposite If I want to put the condensate test first And if I want to put home at the end Then I will do column reverse Sorry I will do row reverse But you understood If I do row reverse Then it will be 1,2,3,4 But if I do row reverse Then it will start laying items from here So you have to understand this I hope you understood Now let's understand Some more concepts Let's go in depth and clear our understanding How do I tell you Suppose this is my flex box I have made this flex box I have put some items in it Now if I give display flex to this flex box Then it will be made So by default The items will go in this direction My items will go in this direction From here to here So this is your flex direction row So if the flex direction Is row Then the scene will be like this So if the flex direction is row Then the items will be laid in this direction This is your first item Then your second item will come here Then your third item And so on So like this Your items will be laid I will show you your items again So like this So from here to here So this axis is called main axis What do we call it? Main axis and this is cross axis If flex direction is row Then the direction in which items are laid Is main axis And the direction in which items are not laid Means the perpendicular of items are Cross axis as you can see here Now the main axis And cross axis Can be changed So if I change flex direction to column I mean if flex direction is column Then the scene will look like this If flex direction is column If flex direction is column Then your main axis will be this And your cross axis will be this Now what happens is The justify content and align items Works according to main axis and cross axis When you say justify content center Then it means Center in main axis So justify content center will do like this So I'll make this box bigger I'll make this box bigger So that I can explain you properly Suppose these items are laid like this Not in center So what will justify content center do? It won't see horizontal vertical It will see main axis And it will say that this is main axis So let's center it in main axis So it will center like this So many beginners get confused About this That I had read justify content center I thought it will center horizontally No, it's wrong Justify content center will see flex direction Then it will determine main axis Main axis will be this if it is row And column will be this And it will center in main axis I hope you understood that It will center in main axis Or if you call justify content flex start It will bring main start in main axis Now what is main start? I am not going to go into terminology But let's go So this is main start This is main start This is main start And here This is main end So the main axis is ending And similarly This is cross start And this is cross end So this is cross start And this is cross end So let me quickly label this So main start Main end cross start, cross end. Here cross start is cross start and here cross end is cross end and similarly main start and main end and similarly here main start and here cross start and here cross end. Here cross end is over I hope you understood it. It's equal. Write in the comment section below what will you write? It's equal. Let's move ahead. Now there's another concept of main size and cross size. What happens is the distance from here to here is main size and the distance from here to here is cross size. Similarly the distance from here to here is cross size and the distance from here to here is main size. I hope you understood it. Now I'll tell you about flex wrap what is the concept. Suppose I have so many items that I don't have space to fit them. I'll replicate it and make so many items that there's no space to fit them. and the flex direction. See it's leaking. See it's overflowing. So I'll do the flex direction in row because in most of the cases we encounter flex direction in row. I've commented this. I keep the align item center and not the justify center. So it will look like this. It will be vertically centered and not horizontally centered. Now you see here that I have many boxes but it's overflowing and I'm facing a problem. So I want it to wrap and why I want it to wrap is because think about the content in my phone. Suppose I'm showing you in photo gallery and all the photos are in my computer. So I want it to be visible in my phone. I don't want it to overflow and hide. So what I'll do here is I'll use the flex wrap property. Where does it apply? All the properties are in the container. And what will be the flex wrap? Wrap. So if I wrap the flex wrap, it will wrap. What does wrap mean? It means it will be wrapped so that the new content will come down. Then the new content will come down and so on. If I add two more in it, suppose I've replicated it a little bit more. So it will come down more and it will keep on going. So I've told you about justify content and I've told you about align items. There's also an align content. What is this align content? When we have more than one line, it looks something like this. Now suppose I want this to come in the centre of the multiple lines. So I won't use align items, I'll use align content. So I'll say align content centre and these two lines will come in the centre. So I'll show you by putting it in the container. Align content centre. So here align content centre. When we only have one line, we don't have items in the other line, we use align items and if we have more than one line, we use align content. So if I use align content centre, these multiple lines will come in the centre. I can flex start and end it. And it will come in the centre and at the start or end. Depending upon whether I've used centre, flex start or flex end. So you can see here that this is how align content flex starts. Now listen carefully to this. Do we have align items and align content? Do we have justify items? No, we don't have justify items because it's not required in Flexbox. There is no justify items in Flexbox. Flexbox doesn't have justify items and it's not used at all. There are justify content, align items and align content. When do we use align items? When we only have one line. And when do we use align content? When we have multiple lines. When we have multiple lines when we wrap our items. That means they will overflow and come in the other line. We also have wrap reverse which makes them overlap. Now see this is 1,2,3,4. When I do wrap reverse, they will be wrapped like this. The bottom line will be first and then the top line will be wrapped. So wrap reverse makes them overlap. This property is used very rarely. But in most of the cases, we use wrap no wrap. No wrap is a default property and it won't wrap. I hope this is clear to you. Now we'll talk about flex flow property. So what happens in flex flow property is that I'll tell you where to do wrap. Suppose I want to do column reverse or row reverse. So first of all I'll tell you flex direction. I want to do flex direction row. And then I'll tell you where to do flex wrap. Suppose I want to do row reverse. So I've set these two things. I've set flex direction and then flex wrap. See here it's telling that this property is useful to set flex direction and flex wrap. So we've done this. Now these properties I've told you about were the properties of containers, some properties are like this which are applied to items. So now let's talk about items property. But before that, I'll talk about items property which we'll use here. I want to tell you about gap property. Suppose I've set gap 30 pixels here and I'll finish padding here. I've given margin here. And you can see that this gap property is giving me spacing. And here it's telling me invalid property value. And it's telling me this because I've done a mistake. First of all I've set flex direction and then flex wrap. So I should write wrap no wrap or wrap reverse. So I'll write wrap reverse here. But I don't want this to be wrap reverse. I want this to be wrap. So I've set row and wrap. So first of all we have to write flex direction and flex wrap. Which I've written wrong but that's fine. Now if I set gap 30 pixels here, then gap between items will be 30 pixels. Horizontal and vertical. If I remove this, then gap property will be defined in this way. Now I'll show you one more thing. You can also define row gap and column gap separately. If I write row gap and I write 40 pixels, then gap between rows will be 40 pixels. And if I write column gap, then column gap will be 10 pixels. So the gap between columns is 10 pixels. And the gap between rows is increased. So there is a difference between column gap and column gap. I hope you understood this. Now I can define gap in this way. I'll bring it here so that you get syntax when I give you the code. So here you see that I'll document the format. Now you see that I can write gap like this. If I write 10 pixels and 40 pixels, then it's a short end of row and column. So first write row gap and then column gap. If I write 40 pixels, then I'll write 10 pixels later. Because first comes row gap and then column gap. So if I don't add all these gaps here, then I'll add only 40-10. So you will understand that the gap between rows is 40 and the gap between columns is 10. I hope you understood this. So in this way, the properties of containers of Flexbox work. A very common mistake that people make is that they put the properties of containers in the item. They put the property of items in the container. Don't do this. You have to remember which property is of item and which property is of container. I don't know how to keep it. You can keep it as you want. So most of the properties are used in containers. The container property is the most useful. Now I'll tell you about the property of item. The only property that I want to discuss is order. So suppose I make 3 classes here. Suppose I make 3 classes here. And I say order 1. This means order 1. In this way, I say order 2. And in order 2, the order will be 2. And what happens by doing order 2 and 3? I'll do 3 in order. So the flex items that are taken by default are taken in the order in which you have put them. So 1, 2, 3 will come here. But if I reduce the order of any item, then it will come first. So I'll put class order 1 in this. So the order property will come later. The order of this item was the most, so it came last. So suppose I give this item here. Let's say I give this one. I'll zoom it so that you can see it. So the first item is mine. This one is 1. If I give it 100, it will come last. So the more the order, the more items will come. So you can change the order of an item in a flex box by using the CSS property order in that item. If I want this 2 to come after this box, then I'll set the order of this item such that the least order will come first and the most order will come later. This property is very easy. So keep in mind that the more the order, the more items will come later. So by doing order 1, the order of class 1 will come first. And the order of class 2 will come last. Suppose I write 66 in this random item and I'll write the order of class 1 here. So the less the order, the earlier it will come. And the more the order, the later it will come. And the default order is 0. Now you have to understand that I've put the order of class 1 here. The default order is 0. So all of them had an order of 0, so they came here. I've put the order of class 1 in this 4. It also has an order of 1. So I've put the order of the 66 item here. So both the orders are equal. So the earlier one came first, the later one will come later. The more the order, the later it will come. In the beginning, the default order is 0. And by setting the order, you can lay your items. It will be the same if I do the flex direction column. It will be the same if I do the flex direction column. In most of the cases, the items you have laid will be left to right. So I've told you that. I've changed my HTML so that I have only a few items. I've kept these items so that I have only one row left. I want to tell you about a property called flexgrow. Let's say I set all the items to flexgrow 1. Let's say I set all the items to flexgrow 1. I'm saying flexgrow 1. By default, flexgrow is 0. By setting 1, we've said that all the items will take equal space by taking the full width. And I'll set the flexgrow of a particular item, which is item 1. Let's say 2. So now it will take 2 space. So it will take 2 space instead of 1 item. So the space it is taking is double the space of the items. So the space it is taking is double the space of the items. Let me show you by inspecting. And suppose I want to make some good layouts. So now, the more I increase the value of this item, the more space it will take relative to other items. So here, all the items will be in one row. So here, all the items will be in one row. And this particular item will grow as necessary. Now let me tell you about flex shrink property. So let's say I've written flex shrink. Let's write flex shrink. And I'll write flex shrink 2. So let me remove this item as well. So you can see that flex shrink is the ability of a flex item to shrink if necessary. Now when it will be necessary to shrink, you can see I've put flex shrink on this item. So let's say I reduce the layout and remove the wrap. I'll remove the flex wrap from the container. And you can see that as I reduce it, you can see that which item is getting reduced. So let me remove the wrap from here. So I've removed the wrap. And you can see that item is getting reduced. It's ability to shrink. It can shrink to half. So flex shrink 2 means that it will shrink at double speed. These properties are rarely used. But you should know about them. And the last but not the least property which I want to tell you about is align self. And align self will align this particular element. Let's say I say flex start or flex end. And to do this, I'll have to remove the align content which I've put. So I'll remove the align content as I have only one line. I'll keep align items. And you can see that align item was at the center. Similarly, if I want to align this particular element as flex start, I'll say align self. And I'll say flex start. And it goes up. So if you want to override a particular item's configuration, such that it's position changes, align itself, then you can use align self property. So this was flex box in nutshell. This much will be used. So this was comprehensive flex box. I've covered 99% of the properties here. And it's not used much. So I hope you understood this. I'll export this diagram as a PDF. So I'll export it as an image. And I've exported this diagram here. And you can see that it looks like this. And with this, you'll understand how I've done this. I hope you liked this video. And keep writing sigma batch op. Bookmark and save this playlist. Thank you so much for watching this video. And I'll see you next time. Bye."
+}

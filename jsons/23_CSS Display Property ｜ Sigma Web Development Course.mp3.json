@@ -1,0 +1,2329 @@
+{
+  "chunks": [
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 5.5,
+      "text": " If you remember we saw in html that there are some inline elements and some block elements"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 5.5,
+      "end": 9.200000000000001,
+      "text": " there we talked about how we can change this property"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 9.200000000000001,
+      "end": 15.0,
+      "text": " in today's video I will tell you how to change display property with the help of css"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 15.0,
+      "end": 17.5,
+      "text": " and what is display property in css"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 17.5,
+      "end": 20.7,
+      "text": " there are some default values of the elements and how to change them"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 20.7,
+      "end": 25.3,
+      "text": " and by changing them we will get to see the changes in their appearance"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 25.3,
+      "end": 31.700000000000003,
+      "text": " what is inline, block, flex and all these things I will tell you in this video"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 31.700000000000003,
+      "end": 35.0,
+      "text": " let's go to the computer screen and do write sigma batch op in the comment"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 35.0,
+      "end": 36.5,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 45.0,
+      "end": 48.6,
+      "text": " so guys I have come to my computer screen and today we will talk about display property"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 48.6,
+      "end": 50.1,
+      "text": " it's a very important property"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 50.1,
+      "end": 54.5,
+      "text": " I already told you in the tutorial that there are some elements inline"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 54.5,
+      "end": 56.5,
+      "text": " and some block elements"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 56.5,
+      "end": 59.0,
+      "text": " now I will tell you some more things"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 59.0,
+      "end": 60.8,
+      "text": " there will be some details in this video"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 60.8,
+      "end": 62.8,
+      "text": " about inline and block properties"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 62.8,
+      "end": 65.3,
+      "text": " and you can think of something else"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 65.3,
+      "end": 68.3,
+      "text": " now I will make a folder here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 68.3,
+      "end": 70.3,
+      "text": " I will name it video23"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 70.3,
+      "end": 74.0,
+      "text": " and after video23 I will open with code by clicking shift right"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 74.0,
+      "end": 79.3,
+      "text": " and after opening with code I will put my exclamation mark on index.html"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 79.3,
+      "end": 82.3,
+      "text": " and I will write in the document"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 82.3,
+      "end": 85.3,
+      "text": " css display property"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 85.3,
+      "end": 89.3,
+      "text": " and if you want I will turn on the screencast mode"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 89.3,
+      "end": 93.3,
+      "text": " so here we have to see the css display property"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 93.3,
+      "end": 95.3,
+      "text": " I will make a style deck here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 95.3,
+      "end": 97.3,
+      "text": " and as I already told you"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 97.3,
+      "end": 101.8,
+      "text": " there are some elements which are inline elements"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 101.8,
+      "end": 106.3,
+      "text": " like if I write a div and preview it"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 106.3,
+      "end": 108.8,
+      "text": " you will know that the ima box display will be done"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 108.8,
+      "end": 110.8,
+      "text": " nothing new in that"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 110.8,
+      "end": 112.8,
+      "text": " but if I tell you that"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 112.8,
+      "end": 117.3,
+      "text": " actually you can convert it into an inline element"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 117.3,
+      "end": 118.8,
+      "text": " and it will be a div"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 118.8,
+      "end": 120.3,
+      "text": " what does that even mean?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 120.3,
+      "end": 121.8,
+      "text": " let's do one thing"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 121.8,
+      "end": 124.3,
+      "text": " I will call it class is equal to box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 124.3,
+      "end": 126.8,
+      "text": " and I will put a css here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 126.8,
+      "end": 128.8,
+      "text": " .box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 128.8,
+      "end": 130.8,
+      "text": " now I will give you a pro tip"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 130.8,
+      "end": 135.8,
+      "text": " many people are worried about indenting their code"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 135.8,
+      "end": 139.8,
+      "text": " I will tell you to indent it in the opposite place"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 139.8,
+      "end": 141.8,
+      "text": " don't listen to Adi"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 141.8,
+      "end": 143.8,
+      "text": " indent it in the opposite place"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 143.8,
+      "end": 145.8,
+      "text": " I have written box here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 145.8,
+      "end": 149.8,
+      "text": " border, 2px, solid, blue"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 149.8,
+      "end": 151.8,
+      "text": " and if you write it in the right place"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 151.8,
+      "end": 154.8,
+      "text": " then automatically your code will be beautified"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 154.8,
+      "end": 156.8,
+      "text": " by vs code"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 156.8,
+      "end": 158.8,
+      "text": " so if your vs code is already working for you"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 158.8,
+      "end": 160.8,
+      "text": " then why should you do it?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 160.8,
+      "end": 163.8,
+      "text": " so here the content is only ima box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 163.8,
+      "end": 165.8,
+      "text": " but it took the width"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 165.8,
+      "end": 167.8,
+      "text": " I will also put a universal selector"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 167.8,
+      "end": 171.8,
+      "text": " I will tell it to zero the margin"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 171.8,
+      "end": 173.8,
+      "text": " and zero the padding"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 173.8,
+      "end": 175.8,
+      "text": " thank you"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 175.8,
+      "end": 177.8,
+      "text": " and it will go up"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 177.8,
+      "end": 179.8,
+      "text": " and it has given a blue border"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 179.8,
+      "end": 181.8,
+      "text": " which I have requested"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 181.8,
+      "end": 183.8,
+      "text": " give me a 2px border"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 183.8,
+      "end": 187.8,
+      "text": " now I want it to work like an inline element"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 187.8,
+      "end": 188.8,
+      "text": " can I do it?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 188.8,
+      "end": 189.8,
+      "text": " yes I can"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 189.8,
+      "end": 190.8,
+      "text": " how will I tell you?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 190.8,
+      "end": 192.8,
+      "text": " suppose I have written span"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 192.8,
+      "end": 194.8,
+      "text": " I am a good and then another span"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 194.8,
+      "end": 196.8,
+      "text": " and then I have written boy"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 196.8,
+      "end": 199.8,
+      "text": " so span is an inline element"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 199.8,
+      "end": 201.8,
+      "text": " it is a block level element"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 201.8,
+      "end": 202.8,
+      "text": " so what will happen?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 202.8,
+      "end": 204.8,
+      "text": " it will come in one line"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 204.8,
+      "end": 205.8,
+      "text": " like this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 205.8,
+      "end": 206.8,
+      "text": " I am a good boy"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 206.8,
+      "end": 207.8,
+      "text": " it didn't break"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 207.8,
+      "end": 210.8,
+      "text": " but if I write another div after div"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 210.8,
+      "end": 212.8,
+      "text": " and also a nice box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 212.8,
+      "end": 213.8,
+      "text": " ok"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 213.8,
+      "end": 216.8,
+      "text": " so you see also a nice box came down"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 216.8,
+      "end": 217.8,
+      "text": " ok"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 217.8,
+      "end": 219.8,
+      "text": " it didn't come in one line"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 219.8,
+      "end": 221.8,
+      "text": " it took its full width"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 221.8,
+      "end": 223.8,
+      "text": " now I want this ima box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 223.8,
+      "end": 225.8,
+      "text": " to become an inline element"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 225.8,
+      "end": 228.8,
+      "text": " so I can set its display property"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 228.8,
+      "end": 230.8,
+      "text": " I can say display inline"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 230.8,
+      "end": 232.8,
+      "text": " and as soon as I do display inline"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 232.8,
+      "end": 233.8,
+      "text": " you see here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 233.8,
+      "end": 234.8,
+      "text": " this is an inline element"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 234.8,
+      "end": 236.8,
+      "text": " means if I put another box after this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 236.8,
+      "end": 238.8,
+      "text": " suppose I give class is equal to box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 238.8,
+      "end": 239.8,
+      "text": " this too"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 239.8,
+      "end": 241.8,
+      "text": " then this will also become an inline element"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 241.8,
+      "end": 247.8,
+      "text": " because I have set the display property inline in the class box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 247.8,
+      "end": 250.8,
+      "text": " now because I have set the inline element"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 250.8,
+      "end": 252.8,
+      "text": " that's why"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 252.8,
+      "end": 254.8,
+      "text": " it has become something like this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 254.8,
+      "end": 255.8,
+      "text": " and this is inline thigh"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 255.8,
+      "end": 258.8,
+      "text": " so these line elements come in one line"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 258.8,
+      "end": 259.8,
+      "text": " ok"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 259.8,
+      "end": 260.8,
+      "text": " let's do one thing"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 260.8,
+      "end": 262.8,
+      "text": " let's give padding inside this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 262.8,
+      "end": 263.8,
+      "text": " it will be fun"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 263.8,
+      "end": 264.8,
+      "text": " let's give padding"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 264.8,
+      "end": 265.8,
+      "text": " it will be fun"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 265.8,
+      "end": 266.8,
+      "text": " I will give padding"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 266.8,
+      "end": 267.8,
+      "text": " my box will be awesome"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 267.8,
+      "end": 268.8,
+      "text": " I will give padding"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 268.8,
+      "end": 269.8,
+      "text": " how much padding should I give?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 269.8,
+      "end": 271.8,
+      "text": " I will give padding inside this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 271.8,
+      "end": 272.8,
+      "text": " I will give padding"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 272.8,
+      "end": 273.8,
+      "text": " which one is the padding?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 273.8,
+      "end": 274.8,
+      "text": " I have 45 pixels"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 274.8,
+      "end": 275.8,
+      "text": " wow"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 275.8,
+      "end": 277.8,
+      "text": " padding will look great from all sides"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 277.8,
+      "end": 278.8,
+      "text": " it will be fun"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 278.8,
+      "end": 279.8,
+      "text": " what is this?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 279.8,
+      "end": 280.8,
+      "text": " why didn't padding come from the top?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 280.8,
+      "end": 281.8,
+      "text": " why didn't padding come from the top?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 281.8,
+      "end": 283.8,
+      "text": " did I make a mistake?"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 283.8,
+      "end": 284.8,
+      "text": " no, I didn't make a mistake"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 284.8,
+      "end": 287.8,
+      "text": " actually the padding top doesn't respect this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 287.8,
+      "end": 289.8,
+      "text": " if your element is inline"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 289.8,
+      "end": 291.8,
+      "text": " so what you have to do"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 291.8,
+      "end": 294.8,
+      "text": " if you add margin in this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 294.8,
+      "end": 296.8,
+      "text": " it will also behave in the same way"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 296.8,
+      "end": 298.8,
+      "text": " if you add margin, say 34 pixels"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 298.8,
+      "end": 299.8,
+      "text": " then margin will be applied from all sides"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 299.8,
+      "end": 300.8,
+      "text": " but not from the top"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 300.8,
+      "end": 301.8,
+      "text": " you can see"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 301.8,
+      "end": 303.8,
+      "text": " if you want this behavior to be fine"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 303.8,
+      "end": 305.8,
+      "text": " then you can block it inline"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 305.8,
+      "end": 306.8,
+      "text": " as you can see here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 306.8,
+      "end": 308.8,
+      "text": " I have done this inline block here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 308.8,
+      "end": 310.8,
+      "text": " along with that if I remove the inline block"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 310.8,
+      "end": 312.8,
+      "text": " and try to set its width"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 312.8,
+      "end": 316.8,
+      "text": " suppose I want to set its width to 344 pixels"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 316.8,
+      "end": 318.8,
+      "text": " it doesn't make any difference"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 318.8,
+      "end": 320.8,
+      "text": " I will increase its width"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 320.8,
+      "end": 322.8,
+      "text": " if I increase its width"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 322.8,
+      "end": 324.8,
+      "text": " it doesn't make any difference"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 324.8,
+      "end": 326.8,
+      "text": " and here Google Chrome is also telling me"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 326.8,
+      "end": 328.8,
+      "text": " Google Chrome is telling me"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 328.8,
+      "end": 329.8,
+      "text": " oh brother"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 329.8,
+      "end": 332.8,
+      "text": " display inline block already prevents width from having an effect"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 332.8,
+      "end": 334.8,
+      "text": " so you can't do this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 334.8,
+      "end": 335.8,
+      "text": " Google Chrome is telling me"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 335.8,
+      "end": 336.8,
+      "text": " now I will say"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 336.8,
+      "end": 337.8,
+      "text": " I have to set its width"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 337.8,
+      "end": 340.8,
+      "text": " I have promised my client that I will increase its width"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 340.8,
+      "end": 344.8,
+      "text": " then you will have to use inline block property"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 344.8,
+      "end": 348.8,
+      "text": " if you want your width and margins to be OBE"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 348.8,
+      "end": 350.8,
+      "text": " then you have to do something like this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 350.8,
+      "end": 351.8,
+      "text": " you can see here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 351.8,
+      "end": 354.8,
+      "text": " I have set its width and its margin padding"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 354.8,
+      "end": 355.8,
+      "text": " so you can see here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 355.8,
+      "end": 357.8,
+      "text": " this is its padding"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 357.8,
+      "end": 359.8,
+      "text": " the box is taking its width"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 359.8,
+      "end": 361.8,
+      "text": " and the padding is also set properly"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 361.8,
+      "end": 363.8,
+      "text": " I have also given its border"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 363.8,
+      "end": 365.8,
+      "text": " so everything is done in your pantheon"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 365.8,
+      "end": 369.8,
+      "text": " so inline block property is useful for you"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 369.8,
+      "end": 373.8,
+      "text": " now I will tell you about display none and display block"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 373.8,
+      "end": 376.8,
+      "text": " and I will do one thing"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 376.8,
+      "end": 378.8,
+      "text": " I will go to settings"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 378.8,
+      "end": 380.8,
+      "text": " and you will say what are you doing"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 380.8,
+      "end": 382.8,
+      "text": " I will show you what I am doing"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 382.8,
+      "end": 383.8,
+      "text": " I will go to settings"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 383.8,
+      "end": 385.8,
+      "text": " and I have made my face disappear"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 385.8,
+      "end": 387.8,
+      "text": " so that you don't have any problem"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 387.8,
+      "end": 389.8,
+      "text": " and I will do live preview"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 389.8,
+      "end": 392.8,
+      "text": " this setting is live preview open preview target"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 392.8,
+      "end": 394.8,
+      "text": " I will do embedded preview"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 394.8,
+      "end": 396.8,
+      "text": " and after doing embedded preview"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 396.8,
+      "end": 397.8,
+      "text": " after doing this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 397.8,
+      "end": 399.8,
+      "text": " I will do preview"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 399.8,
+      "end": 401.8,
+      "text": " and you can see preview here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 401.8,
+      "end": 402.8,
+      "text": " why did I do this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 402.8,
+      "end": 404.8,
+      "text": " I want to tell you some properties"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 404.8,
+      "end": 405.8,
+      "text": " now see here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 405.8,
+      "end": 407.8,
+      "text": " if I don't do inline block to display"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 407.8,
+      "end": 410.8,
+      "text": " and I will do its display none"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 410.8,
+      "end": 412.8,
+      "text": " if I do none to its display"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 412.8,
+      "end": 413.8,
+      "text": " then it will disappear"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 413.8,
+      "end": 415.8,
+      "text": " and I will do one thing"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 415.8,
+      "end": 418.8,
+      "text": " this box is my first one"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 418.8,
+      "end": 420.8,
+      "text": " I will add another class in it"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 420.8,
+      "end": 421.8,
+      "text": " box1"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 421.8,
+      "end": 423.8,
+      "text": " and after adding box1"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 423.8,
+      "end": 425.8,
+      "text": " what I will do after that"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 425.8,
+      "end": 426.8,
+      "text": " here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 426.8,
+      "end": 428.8,
+      "text": " I will do in fact"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 428.8,
+      "end": 429.8,
+      "text": " here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 429.8,
+      "end": 431.8,
+      "text": " I will do dot box1"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 431.8,
+      "end": 433.8,
+      "text": " and I will do its display none"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 433.8,
+      "end": 435.8,
+      "text": " so as I did display none"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 435.8,
+      "end": 437.8,
+      "text": " it made the space disappear"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 437.8,
+      "end": 439.8,
+      "text": " and if I remove it"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 439.8,
+      "end": 440.8,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 440.8,
+      "end": 441.8,
+      "text": " IMO box will appear here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 441.8,
+      "end": 443.8,
+      "text": " so I did display none"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 443.8,
+      "end": 445.8,
+      "text": " and removed it"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 445.8,
+      "end": 447.8,
+      "text": " so as I do display none"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 447.8,
+      "end": 449.8,
+      "text": " the space that I wanted to give will disappear"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 449.8,
+      "end": 451.8,
+      "text": " and this box will disappear"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 451.8,
+      "end": 453.8,
+      "text": " so this is a visibility property"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 453.8,
+      "end": 455.8,
+      "text": " if I do visibility hidden"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 455.8,
+      "end": 457.8,
+      "text": " then box will disappear"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 457.8,
+      "end": 459.8,
+      "text": " but its space will be left"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 459.8,
+      "end": 461.8,
+      "text": " so you use visibility hidden"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 461.8,
+      "end": 463.8,
+      "text": " when you want to save space"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 463.8,
+      "end": 465.8,
+      "text": " and as you will put it"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 465.8,
+      "end": 467.8,
+      "text": " space will be intact"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 467.8,
+      "end": 469.8,
+      "text": " but if you will put display none"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 469.8,
+      "end": 471.8,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 471.8,
+      "end": 473.8,
+      "text": " the space that you wanted to give will also disappear"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 473.8,
+      "end": 475.8,
+      "text": " so this display none is used here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 475.8,
+      "end": 477.8,
+      "text": " I hope you understood something"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 477.8,
+      "end": 479.8,
+      "text": " now if you want to remove display none"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 479.8,
+      "end": 481.8,
+      "text": " and if you want to set display again"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 481.8,
+      "end": 483.8,
+      "text": " then you can set inline blocks"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 483.8,
+      "end": 485.8,
+      "text": " now in flexbox and grid"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 485.8,
+      "end": 487.8,
+      "text": " we will read what is display flex"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 487.8,
+      "end": 489.8,
+      "text": " and what is display grid"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 489.8,
+      "end": 491.8,
+      "text": " but I want to show you a great example"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 491.8,
+      "end": 493.8,
+      "text": " of flexbox"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 493.8,
+      "end": 495.8,
+      "text": " suppose I want this to be my box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 495.8,
+      "end": 497.8,
+      "text": " this is my box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 497.8,
+      "end": 499.8,
+      "text": " in flexbox you can make anything flexbox"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 499.8,
+      "end": 501.8,
+      "text": " and I will say 70-80% of the time"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 501.8,
+      "end": 503.8,
+      "text": " you will be using flexbox to center things"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 503.8,
+      "end": 505.8,
+      "text": " or you will be using it to scratch one side"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 505.8,
+      "end": 507.8,
+      "text": " so here you will see"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 507.8,
+      "end": 509.8,
+      "text": " here also a box is written"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 509.8,
+      "end": 511.8,
+      "text": " suppose I want to center this box"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 511.8,
+      "end": 513.8,
+      "text": " its contents"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 513.8,
+      "end": 515.8,
+      "text": " so I will say display flex"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 515.8,
+      "end": 517.8,
+      "text": " justify content center"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 517.8,
+      "end": 519.8,
+      "text": " now it is centered"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 519.8,
+      "end": 521.8,
+      "text": " but I will tell you flex in the upcoming videos"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 521.8,
+      "end": 523.8,
+      "text": " so don't worry"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 523.8,
+      "end": 525.8,
+      "text": " display flexed, justify content center"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 525.8,
+      "end": 527.8,
+      "text": " so it is centered"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 527.8,
+      "end": 529.8,
+      "text": " I hope you understood things"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 529.8,
+      "end": 531.8,
+      "text": " and inline flex"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 531.8,
+      "end": 533.8,
+      "text": " if I flex it inline"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 533.8,
+      "end": 535.8,
+      "text": " then it will be in one line"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 535.8,
+      "end": 537.8,
+      "text": " so I was flexing it"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 537.8,
+      "end": 539.8,
+      "text": " so I didn't move down"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 539.8,
+      "end": 541.8,
+      "text": " but by flexing inline"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 541.8,
+      "end": 543.8,
+      "text": " it will not move down"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 543.8,
+      "end": 545.8,
+      "text": " I will tell you flex"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 545.8,
+      "end": 547.8,
+      "text": " don't worry"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 547.8,
+      "end": 549.8,
+      "text": " after this display is grid"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 549.8,
+      "end": 551.8,
+      "text": " and here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 551.8,
+      "end": 553.8,
+      "text": " you can change flex direction"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 553.8,
+      "end": 555.8,
+      "text": " and then flex wrap"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 555.8,
+      "end": 557.8,
+      "text": " I will tell you all these things in the upcoming videos"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 557.8,
+      "end": 559.8,
+      "text": " don't worry"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 559.8,
+      "end": 561.8,
+      "text": " if I grid display"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 561.8,
+      "end": 563.8,
+      "text": " it will tell you about grid properties"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 563.8,
+      "end": 565.8,
+      "text": " I will tell you all these things in the upcoming videos"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 565.8,
+      "end": 567.8,
+      "text": " but for now"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 567.8,
+      "end": 569.8,
+      "text": " you should understand that grid is also a display property"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 569.8,
+      "end": 571.8,
+      "text": " we can do display grid"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 571.8,
+      "end": 573.8,
+      "text": " and I have curated"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 573.8,
+      "end": 575.8,
+      "text": " MDN link for you"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 575.8,
+      "end": 577.8,
+      "text": " I will copy and paste it"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 577.8,
+      "end": 579.8,
+      "text": " where you will see all the properties"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 579.8,
+      "end": 581.8,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 581.8,
+      "end": 583.8,
+      "text": " they told me that this is inline block"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 583.8,
+      "end": 585.8,
+      "text": " display flex is gone"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 585.8,
+      "end": 587.8,
+      "text": " display flex is gone"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 587.8,
+      "end": 589.8,
+      "text": " but I am telling you"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 589.8,
+      "end": 591.8,
+      "text": " that these are all properties"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 591.8,
+      "end": 593.8,
+      "text": " you can use"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 593.8,
+      "end": 595.8,
+      "text": " but again"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 595.8,
+      "end": 597.8,
+      "text": " 99% of the websites"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 597.8,
+      "end": 599.8,
+      "text": " you can use"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 599.8,
+      "end": 601.8,
+      "text": " so I will give you"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 601.8,
+      "end": 603.8,
+      "text": " its link"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 603.8,
+      "end": 605.8,
+      "text": " I will close it"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 605.8,
+      "end": 607.8,
+      "text": " and I will give you the link"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 607.8,
+      "end": 609.8,
+      "text": " of the exhaustive list"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 609.8,
+      "end": 611.8,
+      "text": " if you want to know"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 611.8,
+      "end": 613.8,
+      "text": " what other properties are there"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 613.8,
+      "end": 615.8,
+      "text": " but again"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 615.8,
+      "end": 617.8,
+      "text": " we are going to learn that matters"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 617.8,
+      "end": 619.8,
+      "text": " and I told you that we will learn only that"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 619.8,
+      "end": 621.8,
+      "text": " our time is very limited"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 621.8,
+      "end": 623.8,
+      "text": " we have to learn things in very less time"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 623.8,
+      "end": 625.8,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 625.8,
+      "end": 627.8,
+      "text": " if you haven't accessed the playlist"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 627.8,
+      "end": 629.8,
+      "text": " then do it fast"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 629.8,
+      "end": 631.8,
+      "text": " click here and save"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 631.8,
+      "end": 633.8,
+      "text": " and I would like to request you"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 633.8,
+      "end": 635.8,
+      "text": " if you have watched the videos till here"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 635.8,
+      "end": 637.8,
+      "text": " then in the first video"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 637.8,
+      "end": 639.8,
+      "text": " please give me a review"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 639.8,
+      "end": 641.8,
+      "text": " of a course"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 641.8,
+      "end": 643.8,
+      "text": " so that those who are underestimating this free course"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 643.8,
+      "end": 645.8,
+      "text": " I got many comments"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 645.8,
+      "end": 647.8,
+      "text": " that this course is free"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 647.8,
+      "end": 649.8,
+      "text": " I want to tell you that"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 649.8,
+      "end": 651.8,
+      "text": " I had planned to keep this course as a paid course"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 651.8,
+      "end": 653.8,
+      "text": " but I have made it free"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 653.8,
+      "end": 655.8,
+      "text": " later on"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 655.8,
+      "end": 657.8,
+      "text": " as many people might know"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 657.8,
+      "end": 659.8,
+      "text": " I want you to tell me in the first video"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 659.8,
+      "end": 661.8,
+      "text": " not based on"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 661.8,
+      "end": 663.8,
+      "text": " what I am saying"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 663.8,
+      "end": 665.8,
+      "text": " and you don't have to influence yourself"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 665.8,
+      "end": 667.8,
+      "text": " based on your learnings"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 667.8,
+      "end": 669.8,
+      "text": " comment in the first video"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 669.8,
+      "end": 671.8,
+      "text": " that did this course help you"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 671.8,
+      "end": 673.8,
+      "text": " did this course make you a better developer"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 673.8,
+      "end": 675.8,
+      "text": " and as you have learned"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 675.8,
+      "end": 677.8,
+      "text": " you might have understood"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 677.8,
+      "end": 679.8,
+      "text": " what kind of a developer you will be"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 679.8,
+      "end": 681.8,
+      "text": " after the coming videos"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 681.8,
+      "end": 683.8,
+      "text": " so in the first video"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 683.8,
+      "end": 685.8,
+      "text": " please give me a 5 out of 10"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 685.8,
+      "end": 687.8,
+      "text": " that I will give this course 5 out of 10"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 687.8,
+      "end": 689.8,
+      "text": " what kind of course is this"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 689.8,
+      "end": 691.8,
+      "text": " please write in the comments"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 691.8,
+      "end": 693.8,
+      "text": " I will be happy to hear your comments"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 693.8,
+      "end": 695.8,
+      "text": " I hope you are enjoying this video"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 695.8,
+      "end": 697.8,
+      "text": " and the source code"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 697.8,
+      "end": 699.8,
+      "text": " I have given you the link of cheat sheets"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 699.8,
+      "end": 701.8,
+      "text": " you have accessed all of them"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 701.8,
+      "end": 703.8,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "23",
+      "title": "CSS Display Property \uff5c Sigma Web Development Course",
+      "start": 703.8,
+      "end": 705.8,
+      "text": " see you next time"
+    }
+  ],
+  "text": " If you remember we saw in html that there are some inline elements and some block elements there we talked about how we can change this property in today's video I will tell you how to change display property with the help of css and what is display property in css there are some default values of the elements and how to change them and by changing them we will get to see the changes in their appearance what is inline, block, flex and all these things I will tell you in this video let's go to the computer screen and do write sigma batch op in the comment let's roll the intro so guys I have come to my computer screen and today we will talk about display property it's a very important property I already told you in the tutorial that there are some elements inline and some block elements now I will tell you some more things there will be some details in this video about inline and block properties and you can think of something else now I will make a folder here I will name it video23 and after video23 I will open with code by clicking shift right and after opening with code I will put my exclamation mark on index.html and I will write in the document css display property and if you want I will turn on the screencast mode so here we have to see the css display property I will make a style deck here and as I already told you there are some elements which are inline elements like if I write a div and preview it you will know that the ima box display will be done nothing new in that but if I tell you that actually you can convert it into an inline element and it will be a div what does that even mean? let's do one thing I will call it class is equal to box and I will put a css here .box now I will give you a pro tip many people are worried about indenting their code I will tell you to indent it in the opposite place don't listen to Adi indent it in the opposite place I have written box here border, 2px, solid, blue and if you write it in the right place then automatically your code will be beautified by vs code so if your vs code is already working for you then why should you do it? so here the content is only ima box but it took the width I will also put a universal selector I will tell it to zero the margin and zero the padding thank you and it will go up and it has given a blue border which I have requested give me a 2px border now I want it to work like an inline element can I do it? yes I can how will I tell you? suppose I have written span I am a good and then another span and then I have written boy so span is an inline element it is a block level element so what will happen? it will come in one line like this I am a good boy it didn't break but if I write another div after div and also a nice box ok so you see also a nice box came down ok it didn't come in one line it took its full width now I want this ima box to become an inline element so I can set its display property I can say display inline and as soon as I do display inline you see here this is an inline element means if I put another box after this suppose I give class is equal to box this too then this will also become an inline element because I have set the display property inline in the class box now because I have set the inline element that's why it has become something like this and this is inline thigh so these line elements come in one line ok let's do one thing let's give padding inside this it will be fun let's give padding it will be fun I will give padding my box will be awesome I will give padding how much padding should I give? I will give padding inside this I will give padding which one is the padding? I have 45 pixels wow padding will look great from all sides it will be fun what is this? why didn't padding come from the top? why didn't padding come from the top? did I make a mistake? no, I didn't make a mistake actually the padding top doesn't respect this if your element is inline so what you have to do if you add margin in this it will also behave in the same way if you add margin, say 34 pixels then margin will be applied from all sides but not from the top you can see if you want this behavior to be fine then you can block it inline as you can see here I have done this inline block here along with that if I remove the inline block and try to set its width suppose I want to set its width to 344 pixels it doesn't make any difference I will increase its width if I increase its width it doesn't make any difference and here Google Chrome is also telling me Google Chrome is telling me oh brother display inline block already prevents width from having an effect so you can't do this Google Chrome is telling me now I will say I have to set its width I have promised my client that I will increase its width then you will have to use inline block property if you want your width and margins to be OBE then you have to do something like this you can see here I have set its width and its margin padding so you can see here this is its padding the box is taking its width and the padding is also set properly I have also given its border so everything is done in your pantheon so inline block property is useful for you now I will tell you about display none and display block and I will do one thing I will go to settings and you will say what are you doing I will show you what I am doing I will go to settings and I have made my face disappear so that you don't have any problem and I will do live preview this setting is live preview open preview target I will do embedded preview and after doing embedded preview after doing this I will do preview and you can see preview here why did I do this I want to tell you some properties now see here if I don't do inline block to display and I will do its display none if I do none to its display then it will disappear and I will do one thing this box is my first one I will add another class in it box1 and after adding box1 what I will do after that here I will do in fact here I will do dot box1 and I will do its display none so as I did display none it made the space disappear and if I remove it then what will happen IMO box will appear here so I did display none and removed it so as I do display none the space that I wanted to give will disappear and this box will disappear so this is a visibility property if I do visibility hidden then box will disappear but its space will be left so you use visibility hidden when you want to save space and as you will put it space will be intact but if you will put display none then what will happen the space that you wanted to give will also disappear so this display none is used here I hope you understood something now if you want to remove display none and if you want to set display again then you can set inline blocks now in flexbox and grid we will read what is display flex and what is display grid but I want to show you a great example of flexbox suppose I want this to be my box this is my box in flexbox you can make anything flexbox and I will say 70-80% of the time you will be using flexbox to center things or you will be using it to scratch one side so here you will see here also a box is written suppose I want to center this box its contents so I will say display flex justify content center now it is centered but I will tell you flex in the upcoming videos so don't worry display flexed, justify content center so it is centered I hope you understood things and inline flex if I flex it inline then it will be in one line so I was flexing it so I didn't move down but by flexing inline it will not move down I will tell you flex don't worry after this display is grid and here you can change flex direction and then flex wrap I will tell you all these things in the upcoming videos don't worry if I grid display it will tell you about grid properties I will tell you all these things in the upcoming videos but for now you should understand that grid is also a display property we can do display grid and I have curated MDN link for you I will copy and paste it where you will see all the properties and you can see here they told me that this is inline block display flex is gone display flex is gone but I am telling you that these are all properties you can use but again 99% of the websites you can use so I will give you its link I will close it and I will give you the link of the exhaustive list if you want to know what other properties are there but again we are going to learn that matters and I told you that we will learn only that our time is very limited we have to learn things in very less time I hope you understood if you haven't accessed the playlist then do it fast click here and save and I would like to request you if you have watched the videos till here then in the first video please give me a review of a course so that those who are underestimating this free course I got many comments that this course is free I want to tell you that I had planned to keep this course as a paid course but I have made it free later on as many people might know I want you to tell me in the first video not based on what I am saying and you don't have to influence yourself based on your learnings comment in the first video that did this course help you did this course make you a better developer and as you have learned you might have understood what kind of a developer you will be after the coming videos so in the first video please give me a 5 out of 10 that I will give this course 5 out of 10 what kind of course is this please write in the comments I will be happy to hear your comments I hope you are enjoying this video and the source code I have given you the link of cheat sheets you have accessed all of them thank you so much for watching this video see you next time"
+}

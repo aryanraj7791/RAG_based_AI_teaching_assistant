@@ -1,0 +1,5584 @@
+{
+  "chunks": [
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.8000000000000003,
+      "text": " Guys, in this video, we are officially going to start React"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 3.8000000000000003,
+      "end": 6.16,
+      "text": " We'll see what are the components, what are the props"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 6.16,
+      "end": 9.0,
+      "text": " and how JSX syntax is written in React"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 9.0,
+      "end": 13.16,
+      "text": " Just like this video and write React in the comment section below"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 13.16,
+      "end": 14.6,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 14.6,
+      "end": 16.2,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 24.6,
+      "end": 27.48,
+      "text": " So guys, in the last video, we made our first React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 27.48,
+      "end": 29.560000000000002,
+      "text": " using the Create React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 29.56,
+      "end": 34.28,
+      "text": " We saw why React is used and you all liked it a lot"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 34.28,
+      "end": 36.96,
+      "text": " Today we'll move forward with our React discussion"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 36.96,
+      "end": 39.16,
+      "text": " and I want to introduce you to VEET"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 39.16,
+      "end": 41.32,
+      "text": " We talked about the Create React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 41.32,
+      "end": 44.96,
+      "text": " We used it but it was used before"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 44.96,
+      "end": 48.12,
+      "text": " Now this Create React app, VEET, what are all these things"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 48.12,
+      "end": 51.56,
+      "text": " They provide you with a folder structure of React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 51.56,
+      "end": 54.36,
+      "text": " You can make this folder structure file by file"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 54.36,
+      "end": 55.84,
+      "text": " But there is no need for this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 55.92,
+      "end": 57.6,
+      "text": " Now modern tool is VEET"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 57.6,
+      "end": 61.120000000000005,
+      "text": " So we'll use VEET to make our React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 61.120000000000005,
+      "end": 63.92,
+      "text": " If you go to the Create React app, there is a website"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 63.92,
+      "end": 67.04,
+      "text": " and if you go to its GitHub, you'll see that it's still working"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 67.04,
+      "end": 69.04,
+      "text": " People are discussing about it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 69.04,
+      "end": 70.32000000000001,
+      "text": " But I recommend VEET"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 70.32000000000001,
+      "end": 72.04,
+      "text": " So let's move to VEET now"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 72.04,
+      "end": 78.44,
+      "text": " And we'll see how we can use VEET to make a basic React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 78.44,
+      "end": 80.84,
+      "text": " So we'll click on get started"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 80.84,
+      "end": 83.64,
+      "text": " And here we have to make a React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 83.64,
+      "end": 85.64,
+      "text": " We're not using JavaScript yet"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 85.64,
+      "end": 87.04,
+      "text": " So we'll click on React"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 87.04,
+      "end": 91.04,
+      "text": " And you'll see that they have made an app step by step"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 91.04,
+      "end": 91.84,
+      "text": " called StackBlitz"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 91.84,
+      "end": 92.84,
+      "text": " But we don't want this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 92.84,
+      "end": 95.24,
+      "text": " So we'll run these commands"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 95.24,
+      "end": 96.44,
+      "text": " So let's do one thing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 96.44,
+      "end": 100.03999999999999,
+      "text": " We'll say npm create VEET at latest"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 100.03999999999999,
+      "end": 102.24000000000001,
+      "text": " So I'll open the folder in VS code"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 102.24000000000001,
+      "end": 105.24000000000001,
+      "text": " By the way, I want to tell you that if you've heard the name of Vue.js"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 105.24000000000001,
+      "end": 106.24000000000001,
+      "text": " which is a framework"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 106.24000000000001,
+      "end": 109.24000000000001,
+      "text": " Even you made it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 109.24000000000001,
+      "end": 111.44,
+      "text": " who made VEET"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 111.44,
+      "end": 114.24,
+      "text": " So VEET and Vue.js were made by the same creator"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 114.24,
+      "end": 116.03999999999999,
+      "text": " Now it's asking me the project name"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 116.03999999999999,
+      "end": 118.64,
+      "text": " So I'll name it React FirstApp"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 118.64,
+      "end": 120.64,
+      "text": " I'll name it as FirstApp"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 120.64,
+      "end": 121.84,
+      "text": " Because it's our first React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 121.84,
+      "end": 124.44,
+      "text": " It's asking me what I want to make"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 124.44,
+      "end": 125.84,
+      "text": " I want to make React"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 125.84,
+      "end": 127.03999999999999,
+      "text": " So I chose React"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 127.03999999999999,
+      "end": 128.44,
+      "text": " Now it's asking me JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 128.44,
+      "end": 129.24,
+      "text": " Yes JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 129.24,
+      "end": 130.64,
+      "text": " I made it using arrow keys"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 130.64,
+      "end": 132.24,
+      "text": " You saw how fast was that"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 132.24,
+      "end": 134.84,
+      "text": " How fast was our first app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 134.84,
+      "end": 136.04,
+      "text": " It's made here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 136.04,
+      "end": 137.84,
+      "text": " And a folder structure is made in it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 137.84,
+      "end": 139.04,
+      "text": " So let's close VS code"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 139.04,
+      "end": 140.64,
+      "text": " And let's come to this first app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 140.64,
+      "end": 142.64,
+      "text": " I'll open this folder by right clicking on shift"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 142.64,
+      "end": 143.83999999999997,
+      "text": " In my VS code"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 143.83999999999997,
+      "end": 145.23999999999998,
+      "text": " And we'll start from here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 145.23999999999998,
+      "end": 147.23999999999998,
+      "text": " So if you go to package.json"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 147.23999999999998,
+      "end": 149.04,
+      "text": " You'll get a command"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 149.04,
+      "end": 149.64,
+      "text": " dev"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 149.64,
+      "end": 152.23999999999998,
+      "text": " Which means if I write npm run dev here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 152.23999999999998,
+      "end": 153.83999999999997,
+      "text": " Then a dev server will start"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 153.83999999999997,
+      "end": 155.44,
+      "text": " Now it's asking me if VEET is not defined"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 155.44,
+      "end": 158.04,
+      "text": " So we'll have to do npm i"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 158.04,
+      "end": 160.04,
+      "text": " Which is full form for npm install"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 160.04,
+      "end": 162.64,
+      "text": " I should say shortcut for npm install"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 162.64,
+      "end": 164.64,
+      "text": " Now if you come back here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 164.64,
+      "end": 169.44,
+      "text": " We've made React app through VEET"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 169.44,
+      "end": 171.04,
+      "text": " So we'll have to install npm"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 171.04,
+      "end": 172.64,
+      "text": " And once node modules folder is made"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 172.64,
+      "end": 175.24,
+      "text": " We'll run npm dev"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 175.24,
+      "end": 176.84,
+      "text": " And our server will start"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 176.84,
+      "end": 180.44,
+      "text": " VEET is relatively faster than React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 180.44,
+      "end": 183.44,
+      "text": " Thanks to the modern tools and technologies it uses"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 183.44,
+      "end": 186.44,
+      "text": " I'll click control on localhost 5173"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 186.44,
+      "end": 189.64,
+      "text": " So you can see here VEET plus React is made"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 189.64,
+      "end": 191.44,
+      "text": " And a basic app is made here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 191.44,
+      "end": 194.04,
+      "text": " And a counter app which we made in the last video"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 194.04,
+      "end": 195.44,
+      "text": " Is made here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 195.44,
+      "end": 198.44,
+      "text": " So now it's asking me to go to src.app.jsx"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 198.44,
+      "end": 201.44,
+      "text": " And create an app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 201.44,
+      "end": 202.44,
+      "text": " This app is yours"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 202.44,
+      "end": 205.44,
+      "text": " So we have an app.jsx in src folder"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 205.44,
+      "end": 207.44,
+      "text": " And there's a lot of work going on here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 207.44,
+      "end": 208.44,
+      "text": " So what I'll do is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 208.44,
+      "end": 210.44,
+      "text": " First of all I'll delete everything"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 210.44,
+      "end": 211.44,
+      "text": " And I'll delete this too"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 211.44,
+      "end": 212.44,
+      "text": " You'll say what are you doing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 212.44,
+      "end": 213.44,
+      "text": " I'll delete everything"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 213.44,
+      "end": 215.44,
+      "text": " I'll delete all the users"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 215.44,
+      "end": 216.44,
+      "text": " I'll just leave this much"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 216.44,
+      "end": 217.44,
+      "text": " Look at this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 217.44,
+      "end": 218.44,
+      "text": " I'll delete this too"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 218.44,
+      "end": 220.44,
+      "text": " I don't even want app.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 220.44,
+      "end": 222.44,
+      "text": " Now you'll see in React"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 222.44,
+      "end": 224.44,
+      "text": " Every component has a function"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 224.44,
+      "end": 225.44,
+      "text": " There are class based components too"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 225.44,
+      "end": 228.44,
+      "text": " But we'll deal with function components only"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 228.44,
+      "end": 229.44,
+      "text": " When we make our apps"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 229.44,
+      "end": 231.44,
+      "text": " So here function app is written"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 231.44,
+      "end": 233.44,
+      "text": " This is our app function"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 233.44,
+      "end": 234.44,
+      "text": " Now at this point"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 234.44,
+      "end": 235.44,
+      "text": " I need your attention"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 235.44,
+      "end": 238.44,
+      "text": " You guys focus and look at this function"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 238.44,
+      "end": 241.44,
+      "text": " This function which is our app component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 241.44,
+      "end": 242.44,
+      "text": " This is our"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 242.44,
+      "end": 244.44,
+      "text": " Like index.html is our entry point"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 244.44,
+      "end": 246.44,
+      "text": " This is our entry point of React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 246.44,
+      "end": 248.44,
+      "text": " Whatever will happen here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 248.44,
+      "end": 250.44,
+      "text": " Will be visible here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 250.44,
+      "end": 251.44,
+      "text": " If you see nothing is visible here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 251.44,
+      "end": 253.44,
+      "text": " If I write a here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 253.44,
+      "end": 254.44,
+      "text": " You'll see this here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 254.44,
+      "end": 255.44,
+      "text": " See this is visible here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 255.44,
+      "end": 256.44,
+      "text": " Can you see it?"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 256.44,
+      "end": 258.44,
+      "text": " So whatever we have written here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 258.44,
+      "end": 259.44,
+      "text": " Will be visible here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 259.44,
+      "end": 261.44,
+      "text": " Now I want to tell you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 261.44,
+      "end": 263.44,
+      "text": " That React is a library"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 263.44,
+      "end": 264.44,
+      "text": " Not a framework"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 264.44,
+      "end": 266.44,
+      "text": " You guys have to remember this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 266.44,
+      "end": 267.44,
+      "text": " Why is it a library"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 267.44,
+      "end": 268.44,
+      "text": " Not a framework"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 268.44,
+      "end": 269.44,
+      "text": " What's the difference between"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 269.44,
+      "end": 270.44,
+      "text": " Library and framework"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 270.44,
+      "end": 271.44,
+      "text": " What happens is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 271.44,
+      "end": 274.44,
+      "text": " Library targets a specific functionality"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 274.44,
+      "end": 276.44,
+      "text": " And the framework"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 276.44,
+      "end": 279.44,
+      "text": " All that is required to create an app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 279.44,
+      "end": 280.44,
+      "text": " It provides it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 280.44,
+      "end": 282.44,
+      "text": " Like Next.js is a framework"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 282.44,
+      "end": 285.44,
+      "text": " It provides you with a lot of built-in things"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 285.44,
+      "end": 287.44,
+      "text": " Like SEO"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 287.44,
+      "end": 289.44,
+      "text": " We'll see that too"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 289.44,
+      "end": 291.44,
+      "text": " We'll see it some day"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 291.44,
+      "end": 293.44,
+      "text": " But now we'll focus on"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 293.44,
+      "end": 295.44,
+      "text": " How this React app works"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 295.44,
+      "end": 298.44,
+      "text": " Whenever we return anything from this function component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 298.44,
+      "end": 300.44,
+      "text": " This is a rule"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 300.44,
+      "end": 301.44,
+      "text": " Consider it as a rule"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 301.44,
+      "end": 304.44,
+      "text": " That we can only import one tag"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 304.44,
+      "end": 306.44,
+      "text": " This is not a basic HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 306.44,
+      "end": 307.44,
+      "text": " This is JSX"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 307.44,
+      "end": 308.44,
+      "text": " This is JSX"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 308.44,
+      "end": 310.44,
+      "text": " So if I write here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 310.44,
+      "end": 311.44,
+      "text": " div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 311.44,
+      "end": 313.44,
+      "text": " This div is not HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 313.44,
+      "end": 314.44,
+      "text": " This is JSX"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 314.44,
+      "end": 316.44,
+      "text": " I can't use class here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 316.44,
+      "end": 317.44,
+      "text": " If I write here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 317.44,
+      "end": 318.44,
+      "text": " div.hari"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 318.44,
+      "end": 319.44,
+      "text": " Then div class name is equal to"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 319.44,
+      "end": 321.44,
+      "text": " It'll be resolved in hari"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 321.44,
+      "end": 322.44,
+      "text": " Because this is JSX"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 322.44,
+      "end": 324.44,
+      "text": " What's the difference between JSX and HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 324.44,
+      "end": 326.44,
+      "text": " Consider JSX as HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 326.44,
+      "end": 328.44,
+      "text": " In which we can use JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 328.44,
+      "end": 331.44,
+      "text": " Meaning we can use JavaScript and HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 331.44,
+      "end": 332.44,
+      "text": " You can use both"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 332.44,
+      "end": 333.44,
+      "text": " Now just understand this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 333.44,
+      "end": 334.44,
+      "text": " It's very basic"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 334.44,
+      "end": 337.44,
+      "text": " But JSX is a bit strict from HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 337.44,
+      "end": 339.44,
+      "text": " You have to close all tags"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 339.44,
+      "end": 341.44,
+      "text": " You have to write it to the point"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 341.44,
+      "end": 343.44,
+      "text": " Otherwise you'll get an error"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 343.44,
+      "end": 345.44,
+      "text": " Like if I put an img tag here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 345.44,
+      "end": 347.44,
+      "text": " I'll write hari.jpg"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 347.44,
+      "end": 349.44,
+      "text": " If I don't close it like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 349.44,
+      "end": 351.44,
+      "text": " It'll be fine in HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 351.44,
+      "end": 353.44,
+      "text": " But it'll give an error"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 353.44,
+      "end": 354.44,
+      "text": " It'll stop here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 354.44,
+      "end": 356.44,
+      "text": " So you have to close every component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 356.44,
+      "end": 358.44,
+      "text": " Every tag like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 358.44,
+      "end": 360.44,
+      "text": " So this is one rule you should know"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 360.44,
+      "end": 362.44,
+      "text": " Second rule I've already told you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 362.44,
+      "end": 364.44,
+      "text": " When you return a function component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 364.44,
+      "end": 366.44,
+      "text": " You have to only import one tag"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 366.44,
+      "end": 369.44,
+      "text": " Either you return this empty wrapper"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 369.44,
+      "end": 372.44,
+      "text": " Or you return some div or doof"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 372.44,
+      "end": 373.44,
+      "text": " Whatever it is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 373.44,
+      "end": 375.44,
+      "text": " If I do something like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 375.44,
+      "end": 376.44,
+      "text": " Let me show you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 376.44,
+      "end": 377.44,
+      "text": " Whose am I talking about"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 377.44,
+      "end": 378.44,
+      "text": " This will work"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 378.44,
+      "end": 379.44,
+      "text": " I wrote div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 379.44,
+      "end": 382.44,
+      "text": " And I'll write it like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 382.44,
+      "end": 384.44,
+      "text": " Closing tag div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 384.44,
+      "end": 386.44,
+      "text": " If I put another div in it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 386.44,
+      "end": 387.44,
+      "text": " It'll give an error"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 387.44,
+      "end": 389.44,
+      "text": " Because you can only return one div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 389.44,
+      "end": 391.44,
+      "text": " You can't return two divs separately"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 391.44,
+      "end": 393.44,
+      "text": " Either you wrap it in one wrapper"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 393.44,
+      "end": 394.44,
+      "text": " You understand?"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 394.44,
+      "end": 395.44,
+      "text": " So this is the rule"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 395.44,
+      "end": 397.44,
+      "text": " Now you know why it happens"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 397.44,
+      "end": 398.44,
+      "text": " For now, forget it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 398.44,
+      "end": 399.44,
+      "text": " This is what happens"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 399.44,
+      "end": 401.44,
+      "text": " For now, you just have to know this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 401.44,
+      "end": 403.44,
+      "text": " Second thing I've already told you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 403.44,
+      "end": 405.44,
+      "text": " You have to use class name"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 405.44,
+      "end": 408.44,
+      "text": " Because class is already in JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 408.44,
+      "end": 410.44,
+      "text": " This is HTML and JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 410.44,
+      "end": 411.44,
+      "text": " It's not HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 411.44,
+      "end": 413.44,
+      "text": " So if I use class"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 413.44,
+      "end": 415.44,
+      "text": " It'll be confusing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 415.44,
+      "end": 417.44,
+      "text": " That is it JavaScript class"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 417.44,
+      "end": 419.44,
+      "text": " Or HTML class"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 419.44,
+      "end": 421.44,
+      "text": " So we use class name in this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 421.44,
+      "end": 423.44,
+      "text": " So suppose you're in two classes"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 423.44,
+      "end": 425.44,
+      "text": " One is Shubham in your class"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 425.44,
+      "end": 427.44,
+      "text": " So you can call someone Shubham1"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 427.44,
+      "end": 429.44,
+      "text": " Or Shubham2"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 429.44,
+      "end": 431.44,
+      "text": " Suppose one is Shubham Joshi"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 431.44,
+      "end": 433.44,
+      "text": " And the other is Shubham Agarwal"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 433.44,
+      "end": 435.44,
+      "text": " So you can call one of them Golu"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 435.44,
+      "end": 437.44,
+      "text": " And the other one Sonu"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 437.44,
+      "end": 439.44,
+      "text": " Because you don't want to create more confusion"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 439.44,
+      "end": 441.44,
+      "text": " between Shubham and Shubham"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 441.44,
+      "end": 442.44,
+      "text": " So here it's the same"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 442.44,
+      "end": 443.44,
+      "text": " Class name is equal to"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 443.44,
+      "end": 445.44,
+      "text": " In some places, Shubham1, Shubham2, Shubham3 are used"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 445.44,
+      "end": 447.44,
+      "text": " But it depends"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 447.44,
+      "end": 449.44,
+      "text": " If I write Harry here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 449.44,
+      "end": 450.44,
+      "text": " It'll reflect here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 450.44,
+      "end": 452.44,
+      "text": " Because this is my entry point"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 452.44,
+      "end": 455.44,
+      "text": " Now I'll tell you why it's vertically centered"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 455.44,
+      "end": 457.44,
+      "text": " This index.jss"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 457.44,
+      "end": 459.44,
+      "text": " This global CSS is applied"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 459.44,
+      "end": 461.44,
+      "text": " It's applied everywhere"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 461.44,
+      "end": 462.44,
+      "text": " So this CSS is reset"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 462.44,
+      "end": 463.44,
+      "text": " Which I just removed"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 463.44,
+      "end": 465.44,
+      "text": " So you can see Harry is here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 465.44,
+      "end": 467.44,
+      "text": " It's acting like a basic app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 467.44,
+      "end": 469.44,
+      "text": " So let's do one thing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 469.44,
+      "end": 470.44,
+      "text": " Let's forget all this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 470.44,
+      "end": 471.44,
+      "text": " Let's remove everything"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 471.44,
+      "end": 472.44,
+      "text": " And create an app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 472.44,
+      "end": 474.44,
+      "text": " Let's create an app which we'll use"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 474.44,
+      "end": 477.44,
+      "text": " So in SRC, I'll create a components folder"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 477.44,
+      "end": 479.44,
+      "text": " In which I'll create a component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 479.44,
+      "end": 481.44,
+      "text": " I'll create a component called es"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 481.44,
+      "end": 483.44,
+      "text": " I'll write RAFCE"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 483.44,
+      "end": 485.44,
+      "text": " If you don't know what RAFCE is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 485.44,
+      "end": 487.44,
+      "text": " It's a boilerplate function component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 487.44,
+      "end": 489.44,
+      "text": " And you get this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 489.44,
+      "end": 491.44,
+      "text": " Once you install this extension"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 491.44,
+      "end": 495.44,
+      "text": " It's called es7-react-redux-graphql-react-native-snapits"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 495.44,
+      "end": 497.44,
+      "text": " You can install both of them"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 497.44,
+      "end": 499.44,
+      "text": " This is from dsz-najdar"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 499.44,
+      "end": 501.44,
+      "text": " And this is from them"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 501.44,
+      "end": 503.44,
+      "text": " You can see their names now"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 503.44,
+      "end": 505.44,
+      "text": " And these are all the extensions"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 505.44,
+      "end": 507.44,
+      "text": " I'll show you all the extensions"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 507.44,
+      "end": 509.44,
+      "text": " You don't have to install all of them"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 509.44,
+      "end": 511.44,
+      "text": " I'm just showing you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 511.44,
+      "end": 513.44,
+      "text": " I'll show you what I use"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 513.44,
+      "end": 515.44,
+      "text": " So I'll write a navbar"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 515.44,
+      "end": 517.44,
+      "text": " A basic navbar"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 517.44,
+      "end": 519.44,
+      "text": " And I'll explain you in the process"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 519.44,
+      "end": 521.44,
+      "text": " How things work"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 521.44,
+      "end": 523.44,
+      "text": " So I want to create a navbar"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 523.44,
+      "end": 525.44,
+      "text": " So what do I do?"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 525.44,
+      "end": 527.44,
+      "text": " I'll create a UL"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 527.44,
+      "end": 529.44,
+      "text": " First I'll create a nav tag"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 529.44,
+      "end": 531.44,
+      "text": " And I'll write JSX"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 531.44,
+      "end": 533.44,
+      "text": " I'll write nav"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 533.44,
+      "end": 535.44,
+      "text": " And after writing nav"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 535.44,
+      "end": 537.44,
+      "text": " I'll write li"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 537.44,
+      "end": 539.44,
+      "text": " And here I'll write home"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 539.44,
+      "end": 541.44,
+      "text": " And after that I'll write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 541.44,
+      "end": 543.44,
+      "text": " About contact"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 543.44,
+      "end": 545.44,
+      "text": " About and contact"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 545.44,
+      "end": 547.44,
+      "text": " And I'll write some css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 547.44,
+      "end": 549.44,
+      "text": " So I'll create a css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 549.44,
+      "end": 551.44,
+      "text": " With navbar.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 551.44,
+      "end": 553.44,
+      "text": " navbar.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 553.44,
+      "end": 555.44,
+      "text": " And here I'll write css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 555.44,
+      "end": 557.44,
+      "text": " Of this component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 557.44,
+      "end": 559.44,
+      "text": " I'll write import."
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 559.44,
+      "end": 561.44,
+      "text": " Navbar.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 561.44,
+      "end": 563.44,
+      "text": " Now in navbar.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 563.44,
+      "end": 565.44,
+      "text": " I'll write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 565.44,
+      "end": 567.44,
+      "text": " Body background color red"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 567.44,
+      "end": 569.44,
+      "text": " And I'll include"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 569.44,
+      "end": 571.44,
+      "text": " Navbar in navbar.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 571.44,
+      "end": 573.44,
+      "text": " So I'll import it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 573.44,
+      "end": 575.44,
+      "text": " And I'll show you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 575.44,
+      "end": 577.44,
+      "text": " Navbar.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 577.44,
+      "end": 579.44,
+      "text": " So it's telling me"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 579.44,
+      "end": 581.44,
+      "text": " Do one thing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 581.44,
+      "end": 583.44,
+      "text": " Install it with .jsx extension"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 583.44,
+      "end": 585.44,
+      "text": " .jsx extension won't work"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 585.44,
+      "end": 587.44,
+      "text": " So let's install it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 587.44,
+      "end": 589.44,
+      "text": " With .jsx extension"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 589.44,
+      "end": 591.44,
+      "text": " And when I'll reload it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 591.44,
+      "end": 593.44,
+      "text": " You can see my navbar should have come"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 593.44,
+      "end": 595.44,
+      "text": " But it's not coming"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 595.44,
+      "end": 597.44,
+      "text": " Let me see what's wrong"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 597.44,
+      "end": 599.44,
+      "text": " So I'll write it here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 599.44,
+      "end": 601.44,
+      "text": " . navbar.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 601.44,
+      "end": 603.44,
+      "text": " And now you can see"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 603.44,
+      "end": 605.44,
+      "text": " This jsx extension"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 605.44,
+      "end": 607.44,
+      "text": " Is installed"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 607.44,
+      "end": 609.44,
+      "text": " So now I want to show you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 609.44,
+      "end": 611.44,
+      "text": " That once I write my css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 611.44,
+      "end": 613.44,
+      "text": " In navbar"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 613.44,
+      "end": 615.44,
+      "text": " So I'll write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 615.44,
+      "end": 617.44,
+      "text": " I want to flex the display in nav"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 617.44,
+      "end": 619.44,
+      "text": " And I'll remove all this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 619.44,
+      "end": 621.44,
+      "text": " And I'll say my ul is also display flex"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 621.44,
+      "end": 623.44,
+      "text": " So I want to flex navbar"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 623.44,
+      "end": 625.44,
+      "text": " And ul"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 625.44,
+      "end": 627.44,
+      "text": " So it'll look like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 627.44,
+      "end": 629.44,
+      "text": " Then I'll say I want to"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 629.44,
+      "end": 631.44,
+      "text": " None list tile in my li"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 631.44,
+      "end": 633.44,
+      "text": " And"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 633.44,
+      "end": 635.44,
+      "text": " So that these points will be removed"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 635.44,
+      "end": 637.44,
+      "text": " Then I'll say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 637.44,
+      "end": 639.44,
+      "text": " In ul"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 639.44,
+      "end": 641.44,
+      "text": " I want to add a gap"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 641.44,
+      "end": 643.44,
+      "text": " Of 34 pixels"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 643.44,
+      "end": 645.44,
+      "text": " So I can make navbar like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 645.44,
+      "end": 647.44,
+      "text": " And suppose I"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 647.44,
+      "end": 649.44,
+      "text": " I want to"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 649.44,
+      "end": 651.44,
+      "text": " Be able to"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 651.44,
+      "end": 653.44,
+      "text": " Be able to"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 653.44,
+      "end": 655.44,
+      "text": " So I'll add a css reset"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 655.44,
+      "end": 657.44,
+      "text": " For everything"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 657.44,
+      "end": 659.44,
+      "text": " For the whole app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 659.44,
+      "end": 661.44,
+      "text": " So I'll write index.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 661.44,
+      "end": 663.44,
+      "text": " And I'll write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 663.44,
+      "end": 665.44,
+      "text": " Margin 0"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 665.44,
+      "end": 667.44,
+      "text": " And padding 0"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 667.44,
+      "end": 669.44,
+      "text": " So by doing this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 669.44,
+      "end": 671.44,
+      "text": " The gap is gone"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 671.44,
+      "end": 673.44,
+      "text": " And I'll have to add a gap"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 673.44,
+      "end": 675.44,
+      "text": " In navbar"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 675.44,
+      "end": 677.44,
+      "text": " Suppose I want to add a gap"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 677.44,
+      "end": 679.44,
+      "text": " In navbar"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 679.44,
+      "end": 681.44,
+      "text": " And I'll have to add padding"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 681.44,
+      "end": 683.44,
+      "text": " Because gap is for items"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 683.44,
+      "end": 685.44,
+      "text": " So I'll write in padding"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 685.44,
+      "end": 687.44,
+      "text": " 23 pixels and it's done"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 687.44,
+      "end": 689.44,
+      "text": " Not the best navbar out there"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 689.44,
+      "end": 691.44,
+      "text": " But it's done"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 691.44,
+      "end": 693.44,
+      "text": " So I made a navbar component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 693.44,
+      "end": 695.44,
+      "text": " I made my css of this navbar component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 695.44,
+      "end": 697.44,
+      "text": " And then I"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 697.44,
+      "end": 699.44,
+      "text": " Included it in app.gsx"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 699.44,
+      "end": 701.44,
+      "text": " Which is the entry point"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 701.44,
+      "end": 703.44,
+      "text": " So we have included navbar"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 703.44,
+      "end": 705.44,
+      "text": " But let's make a footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 705.44,
+      "end": 707.44,
+      "text": " Now I want to make a footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 707.44,
+      "end": 709.44,
+      "text": " So what I'll do to make a footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 709.44,
+      "end": 711.44,
+      "text": " I'll make footer.jsx"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 711.44,
+      "end": 713.44,
+      "text": " And write a new component rafce"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 713.44,
+      "end": 715.44,
+      "text": " And suppose I want to write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 715.44,
+      "end": 717.44,
+      "text": " Copyright code with"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 717.44,
+      "end": 719.44,
+      "text": " Harry.com"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 719.44,
+      "end": 721.44,
+      "text": " And suppose I want to write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 721.44,
+      "end": 723.44,
+      "text": " All rights reserved"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 723.44,
+      "end": 725.44,
+      "text": " And I want to center this div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 725.44,
+      "end": 727.44,
+      "text": " So what I'll do is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 727.44,
+      "end": 729.44,
+      "text": " I'll make footer.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 729.44,
+      "end": 731.44,
+      "text": " And I'll write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 731.44,
+      "end": 733.44,
+      "text": " And I'll do one thing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 733.44,
+      "end": 735.44,
+      "text": " Center text align in div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 735.44,
+      "end": 737.44,
+      "text": " So that everything is centered"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 737.44,
+      "end": 739.44,
+      "text": " And now I'll show you this footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 739.44,
+      "end": 741.44,
+      "text": " So it won't be seen here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 741.44,
+      "end": 743.44,
+      "text": " Why won't it be seen? I didn't include it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 743.44,
+      "end": 745.44,
+      "text": " So what I'll do is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 745.44,
+      "end": 747.44,
+      "text": " I'll write footer like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 747.44,
+      "end": 749.44,
+      "text": " And as soon as I"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 749.44,
+      "end": 751.44,
+      "text": " Sorry, not like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 751.44,
+      "end": 753.44,
+      "text": " I have to close the component like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 753.44,
+      "end": 755.44,
+      "text": " And as soon as I write footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 755.44,
+      "end": 757.44,
+      "text": " It will automatically import it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 757.44,
+      "end": 759.44,
+      "text": " And my footer is also here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 759.44,
+      "end": 761.44,
+      "text": " Text align center didn't happen because"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 761.44,
+      "end": 763.44,
+      "text": " Because"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 763.44,
+      "end": 765.44,
+      "text": " This div didn't have css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 765.44,
+      "end": 767.44,
+      "text": " Supplied"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 767.44,
+      "end": 769.44,
+      "text": " Didn't I import it? Yes, I didn't import it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 769.44,
+      "end": 771.44,
+      "text": " So what I'll do is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 771.44,
+      "end": 773.44,
+      "text": " I'll import footer.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 773.44,
+      "end": 775.44,
+      "text": " And this will be centered"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 775.44,
+      "end": 777.44,
+      "text": " Now what I can do is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 777.44,
+      "end": 779.44,
+      "text": " I can make position sticky"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 779.44,
+      "end": 781.44,
+      "text": " Position sticky"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 781.44,
+      "end": 783.44,
+      "text": " Or I can fix it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 783.44,
+      "end": 785.44,
+      "text": " And bottom zero"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 785.44,
+      "end": 787.44,
+      "text": " I'll make bottom zero"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 787.44,
+      "end": 789.44,
+      "text": " So if I want I can do this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 789.44,
+      "end": 791.44,
+      "text": " Position sticky"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 791.44,
+      "end": 793.44,
+      "text": " Or bottom zero"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 793.44,
+      "end": 795.44,
+      "text": " So if I do this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 795.44,
+      "end": 797.44,
+      "text": " I'll come to footer.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 797.44,
+      "end": 799.44,
+      "text": " And I'll put this too"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 799.44,
+      "end": 801.44,
+      "text": " Position fixed and bottom zero"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 801.44,
+      "end": 803.44,
+      "text": " But the problem is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 803.44,
+      "end": 805.44,
+      "text": " I've put it in footer.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 805.44,
+      "end": 807.44,
+      "text": " And because I've put it on div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 807.44,
+      "end": 809.44,
+      "text": " So this is my footer.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 809.44,
+      "end": 811.44,
+      "text": " Because it's targeting the div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 811.44,
+      "end": 813.44,
+      "text": " So it's a little difficult"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 813.44,
+      "end": 815.44,
+      "text": " So I'll give class name is equal to footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 815.44,
+      "end": 817.44,
+      "text": " I'll give class name is equal to div.footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 817.44,
+      "end": 819.44,
+      "text": " Just forgive this div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 819.44,
+      "end": 821.44,
+      "text": " So you can see"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 821.44,
+      "end": 823.44,
+      "text": " Position sticky"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 823.44,
+      "end": 825.44,
+      "text": " And bottom zero"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 825.44,
+      "end": 827.44,
+      "text": " So let's not do this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 827.44,
+      "end": 829.44,
+      "text": " I don't want to do this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 829.44,
+      "end": 831.44,
+      "text": " So I'll simply put this div"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 831.44,
+      "end": 833.44,
+      "text": " In fact I should do .footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 833.44,
+      "end": 835.44,
+      "text": " In this .footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 835.44,
+      "end": 837.44,
+      "text": " I'll simply center text lines"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 837.44,
+      "end": 839.44,
+      "text": " I'll make background black"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 839.44,
+      "end": 841.44,
+      "text": " And color white"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 841.44,
+      "end": 843.44,
+      "text": " In fact not exactly black"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 843.44,
+      "end": 845.44,
+      "text": " I'll keep it grayish"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 845.44,
+      "end": 847.44,
+      "text": " And I'll show you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 847.44,
+      "end": 849.44,
+      "text": " How it looks"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 849.44,
+      "end": 851.44,
+      "text": " And I'll set its width to 100%"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 851.44,
+      "end": 853.44,
+      "text": " So I'll set its width to 100%"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 853.44,
+      "end": 855.44,
+      "text": " Or I can also set it to 100vw"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 855.44,
+      "end": 857.44,
+      "text": " See here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 857.44,
+      "end": 859.44,
+      "text": " Copyright code withery.com all rights reserved"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 859.44,
+      "end": 861.44,
+      "text": " And I can write my other components"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 861.44,
+      "end": 863.44,
+      "text": " Or whatever JSX I want to write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 863.44,
+      "end": 865.44,
+      "text": " Directly here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 865.44,
+      "end": 867.44,
+      "text": " So I can make a main tag here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 867.44,
+      "end": 869.44,
+      "text": " And I can write this is my site's"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 869.44,
+      "end": 871.44,
+      "text": " Main content"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 871.44,
+      "end": 873.44,
+      "text": " And I can also make div.cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 873.44,
+      "end": 875.44,
+      "text": " And I can also make"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 875.44,
+      "end": 877.44,
+      "text": " Card component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 877.44,
+      "end": 879.44,
+      "text": " So I want to show you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 879.44,
+      "end": 881.44,
+      "text": " How we use components"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 881.44,
+      "end": 883.44,
+      "text": " So now we have"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 883.44,
+      "end": 885.44,
+      "text": " This entry point which is app.jsx"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 885.44,
+      "end": 887.44,
+      "text": " In this entry point we have put a footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 887.44,
+      "end": 889.44,
+      "text": " And we have started writing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 889.44,
+      "end": 891.44,
+      "text": " Our main site"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 891.44,
+      "end": 893.44,
+      "text": " Now what I'll do is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 893.44,
+      "end": 895.44,
+      "text": " I'll make a card component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 895.44,
+      "end": 897.44,
+      "text": " And I'll remove this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 897.44,
+      "end": 899.44,
+      "text": " This is my site's main content"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 899.44,
+      "end": 901.44,
+      "text": " And if you want I can also make the footer sticky"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 901.44,
+      "end": 903.44,
+      "text": " So if I"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 903.44,
+      "end": 905.44,
+      "text": " Fix the position"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 905.44,
+      "end": 907.44,
+      "text": " And I say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 907.44,
+      "end": 909.44,
+      "text": " Bottom 0"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 909.44,
+      "end": 911.44,
+      "text": " And left"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 911.44,
+      "end": 913.44,
+      "text": " 50vw"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 913.44,
+      "end": 915.44,
+      "text": " So I'll make left 50vw"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 915.44,
+      "end": 917.44,
+      "text": " So it's here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 917.44,
+      "end": 919.44,
+      "text": " But one problem is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 919.44,
+      "end": 921.44,
+      "text": " It's 50vw"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 921.44,
+      "end": 923.44,
+      "text": " Which I don't want actually"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 923.44,
+      "end": 925.44,
+      "text": " I don't need to do this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 925.44,
+      "end": 927.44,
+      "text": " So I'll do bottom 0"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 927.44,
+      "end": 929.44,
+      "text": " And you can see"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 929.44,
+      "end": 931.44,
+      "text": " If I want to make it better"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 931.44,
+      "end": 933.44,
+      "text": " I'll copy right"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 933.44,
+      "end": 935.44,
+      "text": " And write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 935.44,
+      "end": 937.44,
+      "text": " Ampercent copy"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 937.44,
+      "end": 939.44,
+      "text": " So I'll write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 939.44,
+      "end": 941.44,
+      "text": " Ampercent copy semicolon"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 941.44,
+      "end": 943.44,
+      "text": " And it will look like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 943.44,
+      "end": 945.44,
+      "text": " I can write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 945.44,
+      "end": 947.44,
+      "text": " So this is my footer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 947.44,
+      "end": 949.44,
+      "text": " And this is my app.jsx"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 949.44,
+      "end": 951.44,
+      "text": " Now we'll make a new component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 951.44,
+      "end": 953.44,
+      "text": " Which we'll write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 953.44,
+      "end": 955.44,
+      "text": " Card.jsx"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 955.44,
+      "end": 957.44,
+      "text": " I'll write e and hit enter"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 957.44,
+      "end": 959.44,
+      "text": " So it'll be a card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 959.44,
+      "end": 961.44,
+      "text": " Now I can make a card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 961.44,
+      "end": 963.44,
+      "text": " This is my card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 963.44,
+      "end": 965.44,
+      "text": " And I can say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 965.44,
+      "end": 967.44,
+      "text": " Class name is equal to card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 967.44,
+      "end": 969.44,
+      "text": " And here I can"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 969.44,
+      "end": 971.44,
+      "text": " Add h1 and say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 971.44,
+      "end": 973.44,
+      "text": " Title of the card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 973.44,
+      "end": 975.44,
+      "text": " And I'll make a paragraph"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 975.44,
+      "end": 977.44,
+      "text": " And I'll write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 977.44,
+      "end": 979.44,
+      "text": " Description"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 979.44,
+      "end": 981.44,
+      "text": " Of the"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 981.44,
+      "end": 983.44,
+      "text": " Card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 983.44,
+      "end": 985.44,
+      "text": " And I'll use this card component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 985.44,
+      "end": 987.44,
+      "text": " I'll say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 987.44,
+      "end": 989.44,
+      "text": " This is my card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 989.44,
+      "end": 991.44,
+      "text": " And I'll put it in self-closing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 991.44,
+      "end": 993.44,
+      "text": " And I'll put it in format"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 993.44,
+      "end": 995.44,
+      "text": " So it'll look like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 995.44,
+      "end": 997.44,
+      "text": " And you can see"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 997.44,
+      "end": 999.44,
+      "text": " As I did"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 999.44,
+      "end": 1001.44,
+      "text": " My card should be"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1001.44,
+      "end": 1003.44,
+      "text": " Visible"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1003.44,
+      "end": 1005.44,
+      "text": " But my card is not visible"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1005.44,
+      "end": 1007.44,
+      "text": " So I'll have to import the card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1007.44,
+      "end": 1009.44,
+      "text": " So if I write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1009.44,
+      "end": 1011.44,
+      "text": " Card, it'll be imported"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1011.44,
+      "end": 1013.44,
+      "text": " So now I have a card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1013.44,
+      "end": 1015.44,
+      "text": " I can make width of this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1015.44,
+      "end": 1017.44,
+      "text": " Say 22 pixels"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1017.44,
+      "end": 1019.44,
+      "text": " I can make it 22 pixels"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1019.44,
+      "end": 1021.44,
+      "text": " By using card.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1021.44,
+      "end": 1023.44,
+      "text": " I can say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1023.44,
+      "end": 1025.44,
+      "text": " Card.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1025.44,
+      "end": 1027.44,
+      "text": " And here I can write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1027.44,
+      "end": 1029.44,
+      "text": " Width in .card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1029.44,
+      "end": 1031.44,
+      "text": " 100 pixels"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1031.44,
+      "end": 1033.44,
+      "text": " Or I can do one thing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1033.44,
+      "end": 1035.44,
+      "text": " I'll make it 20 vw"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1035.44,
+      "end": 1037.44,
+      "text": " And here I've written"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1037.44,
+      "end": 1039.44,
+      "text": " .card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1039.44,
+      "end": 1041.44,
+      "text": " And I'll put"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1041.44,
+      "end": 1043.44,
+      "text": " Border"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1043.44,
+      "end": 1045.44,
+      "text": " 2 pixels"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1045.44,
+      "end": 1047.44,
+      "text": " Solid"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1047.44,
+      "end": 1049.44,
+      "text": " Black"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1049.44,
+      "end": 1051.44,
+      "text": " And here border is not visible"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1051.44,
+      "end": 1053.44,
+      "text": " But let me see what's wrong"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1053.44,
+      "end": 1055.44,
+      "text": " I didn't import the card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1055.44,
+      "end": 1057.44,
+      "text": " So I'll import"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1057.44,
+      "end": 1059.44,
+      "text": " .card.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1059.44,
+      "end": 1061.44,
+      "text": " So I made this card component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1061.44,
+      "end": 1063.44,
+      "text": " And here it is"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1063.44,
+      "end": 1065.44,
+      "text": " I can also give margin"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1065.44,
+      "end": 1067.44,
+      "text": " So I can say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1067.44,
+      "end": 1069.44,
+      "text": " It might be a lot but that should be fine"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1069.44,
+      "end": 1071.44,
+      "text": " So I put this card here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1071.44,
+      "end": 1073.44,
+      "text": " So now what I can do"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1073.44,
+      "end": 1075.44,
+      "text": " I can duplicate"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1075.44,
+      "end": 1077.44,
+      "text": " These card components"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1077.44,
+      "end": 1079.44,
+      "text": " In app.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1079.44,
+      "end": 1081.44,
+      "text": " I can say I want 4 cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1081.44,
+      "end": 1083.44,
+      "text": " So I got 4 cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1083.44,
+      "end": 1085.44,
+      "text": " I can put display flex"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1085.44,
+      "end": 1087.44,
+      "text": " In this cards class"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1087.44,
+      "end": 1089.44,
+      "text": " So I'll see all cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1089.44,
+      "end": 1091.44,
+      "text": " Horizontally"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1091.44,
+      "end": 1093.44,
+      "text": " So we can do one thing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1093.44,
+      "end": 1095.44,
+      "text": " In app.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1095.44,
+      "end": 1097.44,
+      "text": " I'll come to index.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1097.44,
+      "end": 1099.44,
+      "text": " And I'll say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1099.44,
+      "end": 1101.44,
+      "text": " display flex"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1101.44,
+      "end": 1103.44,
+      "text": " In .cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1103.44,
+      "end": 1105.44,
+      "text": " So this will be display flex"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1105.44,
+      "end": 1107.44,
+      "text": " And these cards will look like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1107.44,
+      "end": 1109.44,
+      "text": " So I reused 4 cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1109.44,
+      "end": 1111.44,
+      "text": " But I want"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1111.44,
+      "end": 1113.44,
+      "text": " I can pass the title of card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1113.44,
+      "end": 1115.44,
+      "text": " And the description"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1119.44,
+      "end": 1121.44,
+      "text": " I can pass it like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1121.44,
+      "end": 1123.44,
+      "text": " So can I do this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1123.44,
+      "end": 1125.44,
+      "text": " In app.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1125.44,
+      "end": 1127.44,
+      "text": " And we call it props"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1127.44,
+      "end": 1129.44,
+      "text": " Title is a prop and description is a prop"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1129.44,
+      "end": 1131.44,
+      "text": " So we are asking card component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1131.44,
+      "end": 1133.44,
+      "text": " To do this and description"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1133.44,
+      "end": 1135.44,
+      "text": " But we have to accept props in card component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1135.44,
+      "end": 1137.44,
+      "text": " As an object called props"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1137.44,
+      "end": 1139.44,
+      "text": " You can give it any name but generally"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1139.44,
+      "end": 1141.44,
+      "text": " Props are given because they are props"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1141.44,
+      "end": 1143.44,
+      "text": " So here I wrote props"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1143.44,
+      "end": 1145.44,
+      "text": " Now what I'll do"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1145.44,
+      "end": 1147.44,
+      "text": " I'll write props.title"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1147.44,
+      "end": 1149.44,
+      "text": " So whenever we want to write JavaScript in JSX"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1149.44,
+      "end": 1151.44,
+      "text": " Then we use curly brackets like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1151.44,
+      "end": 1153.44,
+      "text": " And as soon as we open these curly brackets"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1153.44,
+      "end": 1155.44,
+      "text": " JSX understands"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1155.44,
+      "end": 1157.44,
+      "text": " That yes, JavaScript is being written"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1157.44,
+      "end": 1159.44,
+      "text": " So interpret it like JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1159.44,
+      "end": 1161.44,
+      "text": " So what I'll do"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1161.44,
+      "end": 1163.44,
+      "text": " I'll write props.title"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1163.44,
+      "end": 1165.44,
+      "text": " So what will it do"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1165.44,
+      "end": 1167.44,
+      "text": " If the title is in props object"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1167.44,
+      "end": 1169.44,
+      "text": " Then it will put the title"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1169.44,
+      "end": 1171.44,
+      "text": " Is the title coming in props"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1171.44,
+      "end": 1173.44,
+      "text": " We are passing title card1 and description card2"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1173.44,
+      "end": 1175.44,
+      "text": " So in this component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1175.44,
+      "end": 1177.44,
+      "text": " Props as an object"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1177.44,
+      "end": 1179.44,
+      "text": " Will be found"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1179.44,
+      "end": 1181.44,
+      "text": " Understand again"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1181.44,
+      "end": 1183.44,
+      "text": " Whatever I'll pass title is equal to this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1183.44,
+      "end": 1185.44,
+      "text": " Description is equal to this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1185.44,
+      "end": 1187.44,
+      "text": " That here, in this component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1187.44,
+      "end": 1189.44,
+      "text": " You can even control click"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1189.44,
+      "end": 1191.44,
+      "text": " By clicking control"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1191.44,
+      "end": 1193.44,
+      "text": " As props will be found in this component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1193.44,
+      "end": 1195.44,
+      "text": " And here I can say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1195.44,
+      "end": 1197.44,
+      "text": " Props.description"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1199.44,
+      "end": 1201.44,
+      "text": " And here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1201.44,
+      "end": 1203.44,
+      "text": " Description will be found"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1203.44,
+      "end": 1205.44,
+      "text": " So you see card1, card2, yes"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1205.44,
+      "end": 1207.44,
+      "text": " Why nothing is coming here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1207.44,
+      "end": 1209.44,
+      "text": " Come here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1209.44,
+      "end": 1211.44,
+      "text": " I'll remove these cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1211.44,
+      "end": 1213.44,
+      "text": " And I'll replicate them"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1213.44,
+      "end": 1215.44,
+      "text": " And here I'll put card2, card3"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1215.44,
+      "end": 1217.44,
+      "text": " And here I'll put card4"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1217.44,
+      "end": 1219.44,
+      "text": " Same here also"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1219.44,
+      "end": 1221.44,
+      "text": " Card1 DESC, card2 DESC, card3 DESC"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1221.44,
+      "end": 1223.44,
+      "text": " And card4 DESC"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1223.44,
+      "end": 1225.44,
+      "text": " And you see I'm using"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1225.44,
+      "end": 1227.44,
+      "text": " My card component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1227.44,
+      "end": 1229.44,
+      "text": " So I can reuse it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1229.44,
+      "end": 1231.44,
+      "text": " As much as I want"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1231.44,
+      "end": 1233.44,
+      "text": " And I want the card height"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1233.44,
+      "end": 1235.44,
+      "text": " I'll have to change this card and JSX"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1235.44,
+      "end": 1237.44,
+      "text": " And all this will be found"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1237.44,
+      "end": 1239.44,
+      "text": " Card height"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1239.44,
+      "end": 1241.44,
+      "text": " So I'll write the card height in card.css"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1241.44,
+      "end": 1243.44,
+      "text": " That I want height"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1243.44,
+      "end": 1245.44,
+      "text": " I want height of 10vh"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1245.44,
+      "end": 1247.44,
+      "text": " And here it has height"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1247.44,
+      "end": 1249.44,
+      "text": " If I don't want 10vh"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1249.44,
+      "end": 1251.44,
+      "text": " I'll give 300 pixels"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1251.44,
+      "end": 1253.44,
+      "text": " So you'll get that too"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1253.44,
+      "end": 1255.44,
+      "text": " In all cards this height will be found"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1255.44,
+      "end": 1257.44,
+      "text": " How awesome is that?"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1257.44,
+      "end": 1259.44,
+      "text": " Means we can make cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1259.44,
+      "end": 1261.44,
+      "text": " Suppose I want"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1261.44,
+      "end": 1263.44,
+      "text": " If I had image on card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1263.44,
+      "end": 1265.44,
+      "text": " I'll have to put"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1265.44,
+      "end": 1267.44,
+      "text": " Any image"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1267.44,
+      "end": 1269.44,
+      "text": " Suppose I want to put this image"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1269.44,
+      "end": 1271.44,
+      "text": " It's looking awesome"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1271.44,
+      "end": 1273.44,
+      "text": " So I'll copy this image"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1273.44,
+      "end": 1275.44,
+      "text": " And come to card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1275.44,
+      "end": 1277.44,
+      "text": " And here I'll write IMG"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1277.44,
+      "end": 1279.44,
+      "text": " SRC is equal to this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1279.44,
+      "end": 1281.44,
+      "text": " And you see in all cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1281.44,
+      "end": 1283.44,
+      "text": " It's found"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1283.44,
+      "end": 1285.44,
+      "text": " But obviously I'll have to change its width"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1285.44,
+      "end": 1287.44,
+      "text": " So what can I do"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1287.44,
+      "end": 1289.44,
+      "text": " I can do its width"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1289.44,
+      "end": 1291.44,
+      "text": " How much width I'll do"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1291.44,
+      "end": 1293.44,
+      "text": " I can pass width"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1293.44,
+      "end": 1295.44,
+      "text": " Like a number"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1295.44,
+      "end": 1297.44,
+      "text": " Suppose I'll do 233"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1297.44,
+      "end": 1299.44,
+      "text": " So 233 is done"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1299.44,
+      "end": 1301.44,
+      "text": " And I can enter it too"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1301.44,
+      "end": 1303.44,
+      "text": " You can put it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1303.44,
+      "end": 1305.44,
+      "text": " But I can pass it as a string"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1305.44,
+      "end": 1307.44,
+      "text": " Or I can say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1307.44,
+      "end": 1309.44,
+      "text": " I want to write this as a JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1309.44,
+      "end": 1311.44,
+      "text": " So I'll do this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1311.44,
+      "end": 1313.44,
+      "text": " Or I'll write JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1313.44,
+      "end": 1315.44,
+      "text": " So I'll write 233"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1315.44,
+      "end": 1317.44,
+      "text": " So it'll be as an integer"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1317.44,
+      "end": 1319.44,
+      "text": " And the width will be found"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1319.44,
+      "end": 1321.44,
+      "text": " So this is important"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1321.44,
+      "end": 1323.44,
+      "text": " So here I did 233"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1323.44,
+      "end": 1325.44,
+      "text": " So I can increase it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1325.44,
+      "end": 1327.44,
+      "text": " I can do it as 333"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1327.44,
+      "end": 1329.44,
+      "text": " So it's like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1329.44,
+      "end": 1331.44,
+      "text": " And I can say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1331.44,
+      "end": 1333.44,
+      "text": " Overflow hidden"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1333.44,
+      "end": 1335.44,
+      "text": " Now I want to put inline CSS"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1335.44,
+      "end": 1337.44,
+      "text": " How will I do that"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1337.44,
+      "end": 1339.44,
+      "text": " I'll write style"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1339.44,
+      "end": 1341.44,
+      "text": " I'll write style is equal to"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1341.44,
+      "end": 1343.44,
+      "text": " Now I can write JavaScript in brackets"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1343.44,
+      "end": 1345.44,
+      "text": " I can't put as string"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1345.44,
+      "end": 1347.44,
+      "text": " I'll put as JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1347.44,
+      "end": 1349.44,
+      "text": " So I got a curly bracket of JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1349.44,
+      "end": 1351.44,
+      "text": " Which means I'll write JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1351.44,
+      "end": 1353.44,
+      "text": " Now this curly bracket"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1353.44,
+      "end": 1355.44,
+      "text": " I've put as an object"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1355.44,
+      "end": 1357.44,
+      "text": " Suppose I write background color"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1357.44,
+      "end": 1359.44,
+      "text": " Now I wrote this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1359.44,
+      "end": 1361.44,
+      "text": " So when we put CSS in JSX"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1361.44,
+      "end": 1363.44,
+      "text": " We use it like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1363.44,
+      "end": 1365.44,
+      "text": " Background color"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1365.44,
+      "end": 1367.44,
+      "text": " And I'll write it as colon"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1367.44,
+      "end": 1369.44,
+      "text": " So you can see"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1369.44,
+      "end": 1371.44,
+      "text": " Its background color will be red"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1371.44,
+      "end": 1373.44,
+      "text": " But it's not visible"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1373.44,
+      "end": 1375.44,
+      "text": " So I'll write border"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1375.44,
+      "end": 1377.44,
+      "text": " 2px solid black"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1377.44,
+      "end": 1379.44,
+      "text": " So this border will be applied here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1379.44,
+      "end": 1381.44,
+      "text": " You can see"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1381.44,
+      "end": 1383.44,
+      "text": " So I can say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1383.44,
+      "end": 1385.44,
+      "text": " What should I do with overflow"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1385.44,
+      "end": 1387.44,
+      "text": " I'll hide it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1387.44,
+      "end": 1389.44,
+      "text": " Overflow hidden"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1389.44,
+      "end": 1391.44,
+      "text": " And when I did overflow hidden"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1391.44,
+      "end": 1393.44,
+      "text": " So why overflow hidden"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1393.44,
+      "end": 1395.44,
+      "text": " Let me see"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1395.44,
+      "end": 1397.44,
+      "text": " Overflow should be hidden"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1397.44,
+      "end": 1399.44,
+      "text": " I want this overflow hidden"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1399.44,
+      "end": 1401.44,
+      "text": " But I want to hide overflow in card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1401.44,
+      "end": 1403.44,
+      "text": " That's why"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1403.44,
+      "end": 1405.44,
+      "text": " Let's put overflow hidden in container"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1405.44,
+      "end": 1407.44,
+      "text": " That's why I did this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1407.44,
+      "end": 1409.44,
+      "text": " Overflow hidden is already visible"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1409.44,
+      "end": 1411.44,
+      "text": " But I don't want to put this here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1411.44,
+      "end": 1413.44,
+      "text": " I want to put it in card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1413.44,
+      "end": 1415.44,
+      "text": " So I'll do that"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1415.44,
+      "end": 1417.44,
+      "text": " Here I'll write style"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1417.44,
+      "end": 1419.44,
+      "text": " Or I'll write overflow hidden in card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1419.44,
+      "end": 1421.44,
+      "text": " That will also work"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1421.44,
+      "end": 1423.44,
+      "text": " It will hide"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1423.44,
+      "end": 1425.44,
+      "text": " Or if I write inline CSS"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1425.44,
+      "end": 1427.44,
+      "text": " Which I'll show you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1427.44,
+      "end": 1429.44,
+      "text": " I'll write it like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1429.44,
+      "end": 1431.44,
+      "text": " I've put this curly bracket"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1431.44,
+      "end": 1433.44,
+      "text": " It means I'm using JavaScript"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1433.44,
+      "end": 1435.44,
+      "text": " Now I'm making a JavaScript object"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1435.44,
+      "end": 1437.44,
+      "text": " In which I'll write overflow"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1437.44,
+      "end": 1439.44,
+      "text": " VS code is with you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1439.44,
+      "end": 1441.44,
+      "text": " It'll keep suggesting you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1441.44,
+      "end": 1443.44,
+      "text": " As you write"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1443.44,
+      "end": 1445.44,
+      "text": " And I'll say hidden"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1445.44,
+      "end": 1447.44,
+      "text": " And as I do this overflow hidden"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1447.44,
+      "end": 1449.44,
+      "text": " And it's applied in all cards"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1449.44,
+      "end": 1451.44,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1451.44,
+      "end": 1453.44,
+      "text": " How to use React"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1453.44,
+      "end": 1455.44,
+      "text": " So we've made a basic React app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1455.44,
+      "end": 1457.44,
+      "text": " And understood all concepts"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1457.44,
+      "end": 1459.44,
+      "text": " What are props?"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1459.44,
+      "end": 1461.44,
+      "text": " Like we've given title and description to card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1461.44,
+      "end": 1463.44,
+      "text": " We want to tell card skeleton"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1463.44,
+      "end": 1465.44,
+      "text": " That this is our title"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1465.44,
+      "end": 1467.44,
+      "text": " And how will card skeleton look like"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1467.44,
+      "end": 1469.44,
+      "text": " By clicking control"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1469.44,
+      "end": 1471.44,
+      "text": " This is how card skeleton looks like"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1471.44,
+      "end": 1473.44,
+      "text": " In which we've passed like data props"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1473.44,
+      "end": 1475.44,
+      "text": " And here we've received it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1475.44,
+      "end": 1477.44,
+      "text": " Like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1477.44,
+      "end": 1479.44,
+      "text": " Props.title, props.description"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1479.44,
+      "end": 1481.44,
+      "text": " You can pass any big data"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1481.44,
+      "end": 1483.44,
+      "text": " From one component to another"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1483.44,
+      "end": 1485.44,
+      "text": " And you can also pass objects"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1485.44,
+      "end": 1487.44,
+      "text": " You can do many things here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1487.44,
+      "end": 1489.44,
+      "text": " So it's up to you"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1489.44,
+      "end": 1491.44,
+      "text": " So here I've accepted props.description"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1491.44,
+      "end": 1493.44,
+      "text": " Props.title"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1493.44,
+      "end": 1495.44,
+      "text": " And here is my card component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1495.44,
+      "end": 1497.44,
+      "text": " So this is how we use React"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1497.44,
+      "end": 1499.44,
+      "text": " So let's recap"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1499.44,
+      "end": 1501.44,
+      "text": " In case you are lost"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1501.44,
+      "end": 1503.44,
+      "text": " I'll tell you what we did in this video"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1503.44,
+      "end": 1505.44,
+      "text": " First we made a new app through wheat"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1505.44,
+      "end": 1507.44,
+      "text": " Then we said app.jsx"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1507.44,
+      "end": 1509.44,
+      "text": " Is the entry point"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1509.44,
+      "end": 1511.44,
+      "text": " So our app will start from here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1511.44,
+      "end": 1513.44,
+      "text": " The control"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1513.44,
+      "end": 1515.44,
+      "text": " Will start from here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1515.44,
+      "end": 1517.44,
+      "text": " In HTML, your HTML website"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1517.44,
+      "end": 1519.44,
+      "text": " Is the entry point"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1519.44,
+      "end": 1521.44,
+      "text": " In index.html"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1521.44,
+      "end": 1523.44,
+      "text": " Here is the entry point app"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1523.44,
+      "end": 1525.44,
+      "text": " App.jsx will see"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1525.44,
+      "end": 1527.44,
+      "text": " That a navbar component is used"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1527.44,
+      "end": 1529.44,
+      "text": " It will pick up this navbar component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1529.44,
+      "end": 1531.44,
+      "text": " Then it will say"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1531.44,
+      "end": 1533.44,
+      "text": " You've written some JSX"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1533.44,
+      "end": 1535.44,
+      "text": " Which looks like HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1535.44,
+      "end": 1537.44,
+      "text": " And is HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1537.44,
+      "end": 1539.44,
+      "text": " But it will notice"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1539.44,
+      "end": 1541.44,
+      "text": " That you've used a card"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1541.44,
+      "end": 1543.44,
+      "text": " Which is not in HTML"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1543.44,
+      "end": 1545.44,
+      "text": " Let's see what's in your card component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1545.44,
+      "end": 1547.44,
+      "text": " Which has title and description"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1547.44,
+      "end": 1549.44,
+      "text": " So it rendered all the card components"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1549.44,
+      "end": 1551.44,
+      "text": " With appropriate data"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1551.44,
+      "end": 1553.44,
+      "text": " And then it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1553.44,
+      "end": 1555.44,
+      "text": " Rendered this footer component"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1555.44,
+      "end": 1557.44,
+      "text": " As it is here"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1557.44,
+      "end": 1559.44,
+      "text": " And your app looks like this"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1559.44,
+      "end": 1561.44,
+      "text": " Now how we'll make more pages"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1561.44,
+      "end": 1563.44,
+      "text": " How will be the navigation"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1563.44,
+      "end": 1565.44,
+      "text": " I'll tell you in the upcoming videos"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1565.44,
+      "end": 1567.44,
+      "text": " Please write sigma batch op in the comment"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1567.44,
+      "end": 1569.44,
+      "text": " Because very few people are writing"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1569.44,
+      "end": 1571.44,
+      "text": " Everyone's energy level has become very low"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1571.44,
+      "end": 1573.44,
+      "text": " I don't know why"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1573.44,
+      "end": 1575.44,
+      "text": " But I'll keep my energy level high"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1575.44,
+      "end": 1577.44,
+      "text": " And complete this playlist"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1577.44,
+      "end": 1579.44,
+      "text": " I'll keep my promise"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1579.44,
+      "end": 1581.44,
+      "text": " You can bookmark this playlist"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1581.44,
+      "end": 1583.44,
+      "text": " If you haven't access it yet"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1583.44,
+      "end": 1585.44,
+      "text": " And if you haven't left the review"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1585.44,
+      "end": 1587.44,
+      "text": " Then do it"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1587.44,
+      "end": 1589.44,
+      "text": " That's it for now"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1589.44,
+      "end": 1591.44,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1591.44,
+      "end": 1593.44,
+      "text": " And I'll see you next time"
+    },
+    {
+      "tut_num": "106",
+      "title": "Components, Props and JSX in React \uff5c Sigma Web Development Course",
+      "start": 1601.44,
+      "end": 1603.44,
+      "text": " Thank you"
+    }
+  ],
+  "text": " Guys, in this video, we are officially going to start React We'll see what are the components, what are the props and how JSX syntax is written in React Just like this video and write React in the comment section below Let's go to the computer screen Let's roll the intro So guys, in the last video, we made our first React app using the Create React app We saw why React is used and you all liked it a lot Today we'll move forward with our React discussion and I want to introduce you to VEET We talked about the Create React app We used it but it was used before Now this Create React app, VEET, what are all these things They provide you with a folder structure of React app You can make this folder structure file by file But there is no need for this Now modern tool is VEET So we'll use VEET to make our React app If you go to the Create React app, there is a website and if you go to its GitHub, you'll see that it's still working People are discussing about it But I recommend VEET So let's move to VEET now And we'll see how we can use VEET to make a basic React app So we'll click on get started And here we have to make a React app We're not using JavaScript yet So we'll click on React And you'll see that they have made an app step by step called StackBlitz But we don't want this So we'll run these commands So let's do one thing We'll say npm create VEET at latest So I'll open the folder in VS code By the way, I want to tell you that if you've heard the name of Vue.js which is a framework Even you made it who made VEET So VEET and Vue.js were made by the same creator Now it's asking me the project name So I'll name it React FirstApp I'll name it as FirstApp Because it's our first React app It's asking me what I want to make I want to make React So I chose React Now it's asking me JavaScript Yes JavaScript I made it using arrow keys You saw how fast was that How fast was our first app It's made here And a folder structure is made in it So let's close VS code And let's come to this first app I'll open this folder by right clicking on shift In my VS code And we'll start from here So if you go to package.json You'll get a command dev Which means if I write npm run dev here Then a dev server will start Now it's asking me if VEET is not defined So we'll have to do npm i Which is full form for npm install I should say shortcut for npm install Now if you come back here We've made React app through VEET So we'll have to install npm And once node modules folder is made We'll run npm dev And our server will start VEET is relatively faster than React app Thanks to the modern tools and technologies it uses I'll click control on localhost 5173 So you can see here VEET plus React is made And a basic app is made here And a counter app which we made in the last video Is made here So now it's asking me to go to src.app.jsx And create an app This app is yours So we have an app.jsx in src folder And there's a lot of work going on here So what I'll do is First of all I'll delete everything And I'll delete this too You'll say what are you doing I'll delete everything I'll delete all the users I'll just leave this much Look at this I'll delete this too I don't even want app.css Now you'll see in React Every component has a function There are class based components too But we'll deal with function components only When we make our apps So here function app is written This is our app function Now at this point I need your attention You guys focus and look at this function This function which is our app component This is our Like index.html is our entry point This is our entry point of React app Whatever will happen here Will be visible here If you see nothing is visible here If I write a here You'll see this here See this is visible here Can you see it? So whatever we have written here Will be visible here Now I want to tell you That React is a library Not a framework You guys have to remember this Why is it a library Not a framework What's the difference between Library and framework What happens is Library targets a specific functionality And the framework All that is required to create an app It provides it Like Next.js is a framework It provides you with a lot of built-in things Like SEO We'll see that too We'll see it some day But now we'll focus on How this React app works Whenever we return anything from this function component This is a rule Consider it as a rule That we can only import one tag This is not a basic HTML This is JSX This is JSX So if I write here div This div is not HTML This is JSX I can't use class here If I write here div.hari Then div class name is equal to It'll be resolved in hari Because this is JSX What's the difference between JSX and HTML Consider JSX as HTML In which we can use JavaScript Meaning we can use JavaScript and HTML You can use both Now just understand this It's very basic But JSX is a bit strict from HTML You have to close all tags You have to write it to the point Otherwise you'll get an error Like if I put an img tag here I'll write hari.jpg If I don't close it like this It'll be fine in HTML But it'll give an error It'll stop here So you have to close every component Every tag like this So this is one rule you should know Second rule I've already told you When you return a function component You have to only import one tag Either you return this empty wrapper Or you return some div or doof Whatever it is If I do something like this Let me show you Whose am I talking about This will work I wrote div And I'll write it like this Closing tag div If I put another div in it It'll give an error Because you can only return one div You can't return two divs separately Either you wrap it in one wrapper You understand? So this is the rule Now you know why it happens For now, forget it This is what happens For now, you just have to know this Second thing I've already told you You have to use class name Because class is already in JavaScript This is HTML and JavaScript It's not HTML So if I use class It'll be confusing That is it JavaScript class Or HTML class So we use class name in this So suppose you're in two classes One is Shubham in your class So you can call someone Shubham1 Or Shubham2 Suppose one is Shubham Joshi And the other is Shubham Agarwal So you can call one of them Golu And the other one Sonu Because you don't want to create more confusion between Shubham and Shubham So here it's the same Class name is equal to In some places, Shubham1, Shubham2, Shubham3 are used But it depends If I write Harry here It'll reflect here Because this is my entry point Now I'll tell you why it's vertically centered This index.jss This global CSS is applied It's applied everywhere So this CSS is reset Which I just removed So you can see Harry is here It's acting like a basic app So let's do one thing Let's forget all this Let's remove everything And create an app Let's create an app which we'll use So in SRC, I'll create a components folder In which I'll create a component I'll create a component called es I'll write RAFCE If you don't know what RAFCE is It's a boilerplate function component And you get this Once you install this extension It's called es7-react-redux-graphql-react-native-snapits You can install both of them This is from dsz-najdar And this is from them You can see their names now And these are all the extensions I'll show you all the extensions You don't have to install all of them I'm just showing you I'll show you what I use So I'll write a navbar A basic navbar And I'll explain you in the process How things work So I want to create a navbar So what do I do? I'll create a UL First I'll create a nav tag And I'll write JSX I'll write nav And after writing nav I'll write li And here I'll write home And after that I'll write About contact About and contact And I'll write some css So I'll create a css With navbar.css navbar.css And here I'll write css Of this component I'll write import. Navbar.css Now in navbar.css I'll write Body background color red And I'll include Navbar in navbar.css So I'll import it And I'll show you Navbar.css So it's telling me Do one thing Install it with .jsx extension .jsx extension won't work So let's install it With .jsx extension And when I'll reload it You can see my navbar should have come But it's not coming Let me see what's wrong So I'll write it here . navbar.css And now you can see This jsx extension Is installed So now I want to show you That once I write my css In navbar So I'll write I want to flex the display in nav And I'll remove all this And I'll say my ul is also display flex So I want to flex navbar And ul So it'll look like this Then I'll say I want to None list tile in my li And So that these points will be removed Then I'll say In ul I want to add a gap Of 34 pixels So I can make navbar like this And suppose I I want to Be able to Be able to So I'll add a css reset For everything For the whole app So I'll write index.css And I'll write Margin 0 And padding 0 So by doing this The gap is gone And I'll have to add a gap In navbar Suppose I want to add a gap In navbar And I'll have to add padding Because gap is for items So I'll write in padding 23 pixels and it's done Not the best navbar out there But it's done So I made a navbar component I made my css of this navbar component And then I Included it in app.gsx Which is the entry point So we have included navbar But let's make a footer Now I want to make a footer So what I'll do to make a footer I'll make footer.jsx And write a new component rafce And suppose I want to write Copyright code with Harry.com And suppose I want to write All rights reserved And I want to center this div So what I'll do is I'll make footer.css And I'll write And I'll do one thing Center text align in div So that everything is centered And now I'll show you this footer So it won't be seen here Why won't it be seen? I didn't include it So what I'll do is I'll write footer like this And as soon as I Sorry, not like this I have to close the component like this And as soon as I write footer It will automatically import it And my footer is also here Text align center didn't happen because Because This div didn't have css Supplied Didn't I import it? Yes, I didn't import it So what I'll do is I'll import footer.css And this will be centered Now what I can do is I can make position sticky Position sticky Or I can fix it And bottom zero I'll make bottom zero So if I want I can do this Position sticky Or bottom zero So if I do this I'll come to footer.css And I'll put this too Position fixed and bottom zero But the problem is I've put it in footer.css And because I've put it on div So this is my footer.css Because it's targeting the div So it's a little difficult So I'll give class name is equal to footer I'll give class name is equal to div.footer Just forgive this div So you can see Position sticky And bottom zero So let's not do this I don't want to do this So I'll simply put this div In fact I should do .footer In this .footer I'll simply center text lines I'll make background black And color white In fact not exactly black I'll keep it grayish And I'll show you How it looks And I'll set its width to 100% So I'll set its width to 100% Or I can also set it to 100vw See here Copyright code withery.com all rights reserved And I can write my other components Or whatever JSX I want to write Directly here So I can make a main tag here And I can write this is my site's Main content And I can also make div.cards And I can also make Card component So I want to show you How we use components So now we have This entry point which is app.jsx In this entry point we have put a footer And we have started writing Our main site Now what I'll do is I'll make a card component And I'll remove this This is my site's main content And if you want I can also make the footer sticky So if I Fix the position And I say Bottom 0 And left 50vw So I'll make left 50vw So it's here But one problem is It's 50vw Which I don't want actually I don't need to do this So I'll do bottom 0 And you can see If I want to make it better I'll copy right And write Ampercent copy So I'll write Ampercent copy semicolon And it will look like this I can write So this is my footer And this is my app.jsx Now we'll make a new component Which we'll write Card.jsx I'll write e and hit enter So it'll be a card Now I can make a card This is my card And I can say Class name is equal to card And here I can Add h1 and say Title of the card And I'll make a paragraph And I'll write Description Of the Card And I'll use this card component I'll say This is my card And I'll put it in self-closing And I'll put it in format So it'll look like this And you can see As I did My card should be Visible But my card is not visible So I'll have to import the card So if I write Card, it'll be imported So now I have a card I can make width of this Say 22 pixels I can make it 22 pixels By using card.css I can say Card.css And here I can write Width in .card 100 pixels Or I can do one thing I'll make it 20 vw And here I've written .card And I'll put Border 2 pixels Solid Black And here border is not visible But let me see what's wrong I didn't import the card So I'll import .card.css So I made this card component And here it is I can also give margin So I can say It might be a lot but that should be fine So I put this card here So now what I can do I can duplicate These card components In app.css I can say I want 4 cards So I got 4 cards I can put display flex In this cards class So I'll see all cards Horizontally So we can do one thing In app.css I'll come to index.css And I'll say display flex In .cards So this will be display flex And these cards will look like this So I reused 4 cards But I want I can pass the title of card And the description I can pass it like this So can I do this In app.css And we call it props Title is a prop and description is a prop So we are asking card component To do this and description But we have to accept props in card component As an object called props You can give it any name but generally Props are given because they are props So here I wrote props Now what I'll do I'll write props.title So whenever we want to write JavaScript in JSX Then we use curly brackets like this And as soon as we open these curly brackets JSX understands That yes, JavaScript is being written So interpret it like JavaScript So what I'll do I'll write props.title So what will it do If the title is in props object Then it will put the title Is the title coming in props We are passing title card1 and description card2 So in this component Props as an object Will be found Understand again Whatever I'll pass title is equal to this Description is equal to this That here, in this component You can even control click By clicking control As props will be found in this component And here I can say Props.description And here Description will be found So you see card1, card2, yes Why nothing is coming here Come here I'll remove these cards And I'll replicate them And here I'll put card2, card3 And here I'll put card4 Same here also Card1 DESC, card2 DESC, card3 DESC And card4 DESC And you see I'm using My card component So I can reuse it As much as I want And I want the card height I'll have to change this card and JSX And all this will be found Card height So I'll write the card height in card.css That I want height I want height of 10vh And here it has height If I don't want 10vh I'll give 300 pixels So you'll get that too In all cards this height will be found How awesome is that? Means we can make cards Suppose I want If I had image on card I'll have to put Any image Suppose I want to put this image It's looking awesome So I'll copy this image And come to card And here I'll write IMG SRC is equal to this And you see in all cards It's found But obviously I'll have to change its width So what can I do I can do its width How much width I'll do I can pass width Like a number Suppose I'll do 233 So 233 is done And I can enter it too You can put it But I can pass it as a string Or I can say I want to write this as a JavaScript So I'll do this Or I'll write JavaScript So I'll write 233 So it'll be as an integer And the width will be found So this is important So here I did 233 So I can increase it I can do it as 333 So it's like this And I can say Overflow hidden Now I want to put inline CSS How will I do that I'll write style I'll write style is equal to Now I can write JavaScript in brackets I can't put as string I'll put as JavaScript So I got a curly bracket of JavaScript Which means I'll write JavaScript Now this curly bracket I've put as an object Suppose I write background color Now I wrote this So when we put CSS in JSX We use it like this Background color And I'll write it as colon So you can see Its background color will be red But it's not visible So I'll write border 2px solid black So this border will be applied here You can see So I can say What should I do with overflow I'll hide it Overflow hidden And when I did overflow hidden So why overflow hidden Let me see Overflow should be hidden I want this overflow hidden But I want to hide overflow in card That's why Let's put overflow hidden in container That's why I did this Overflow hidden is already visible But I don't want to put this here I want to put it in card So I'll do that Here I'll write style Or I'll write overflow hidden in card That will also work It will hide Or if I write inline CSS Which I'll show you I'll write it like this I've put this curly bracket It means I'm using JavaScript Now I'm making a JavaScript object In which I'll write overflow VS code is with you It'll keep suggesting you As you write And I'll say hidden And as I do this overflow hidden And it's applied in all cards I hope you understood How to use React So we've made a basic React app And understood all concepts What are props? Like we've given title and description to card We want to tell card skeleton That this is our title And how will card skeleton look like By clicking control This is how card skeleton looks like In which we've passed like data props And here we've received it Like this Props.title, props.description You can pass any big data From one component to another And you can also pass objects You can do many things here So it's up to you So here I've accepted props.description Props.title And here is my card component So this is how we use React So let's recap In case you are lost I'll tell you what we did in this video First we made a new app through wheat Then we said app.jsx Is the entry point So our app will start from here The control Will start from here In HTML, your HTML website Is the entry point In index.html Here is the entry point app App.jsx will see That a navbar component is used It will pick up this navbar component Then it will say You've written some JSX Which looks like HTML And is HTML But it will notice That you've used a card Which is not in HTML Let's see what's in your card component Which has title and description So it rendered all the card components With appropriate data And then it Rendered this footer component As it is here And your app looks like this Now how we'll make more pages How will be the navigation I'll tell you in the upcoming videos Please write sigma batch op in the comment Because very few people are writing Everyone's energy level has become very low I don't know why But I'll keep my energy level high And complete this playlist I'll keep my promise You can bookmark this playlist If you haven't access it yet And if you haven't left the review Then do it That's it for now Thank you so much for watching this video And I'll see you next time Thank you"
+}

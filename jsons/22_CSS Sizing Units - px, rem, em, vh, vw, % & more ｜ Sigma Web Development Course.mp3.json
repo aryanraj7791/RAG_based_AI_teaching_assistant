@@ -1,0 +1,3547 @@
+{
+  "chunks": [
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.2,
+      "text": " In CSS you will get to see different types of sizing units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 3.2,
+      "end": 6.76,
+      "text": " Sometimes you will get to see Pixel, sometimes you will get to see VH"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 6.76,
+      "end": 9.76,
+      "text": " Sometimes you will get to see VW, sometimes you will get to see RAM"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 9.76,
+      "end": 10.76,
+      "text": " You will get to see M"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 10.76,
+      "end": 13.76,
+      "text": " Which unit to use, which is the best one"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 13.76,
+      "end": 16.76,
+      "text": " Which one to avoid, and what is the meaning of these units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 16.76,
+      "end": 19.76,
+      "text": " This will be the topic of this video, let's go to the computer screen"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 19.76,
+      "end": 22.76,
+      "text": " I am really very excited, let's roll the intro"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 30.76,
+      "end": 33.76,
+      "text": " So guys I am here in my computer screen"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 33.76,
+      "end": 36.76,
+      "text": " And the thing I am going to tell you today is very dangerous"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 36.76,
+      "end": 38.76,
+      "text": " And you will enjoy it after learning it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 38.76,
+      "end": 41.76,
+      "text": " Because it's use is so much of sizing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 41.76,
+      "end": 44.76,
+      "text": " It's so much of use that you guys should make a website"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 44.76,
+      "end": 47.760000000000005,
+      "text": " And it will be always good to know about sizing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 47.760000000000005,
+      "end": 49.760000000000005,
+      "text": " Here I will do shift right click"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 49.760000000000005,
+      "end": 52.760000000000005,
+      "text": " And after doing shift right click I will create a new folder"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 52.760000000000005,
+      "end": 55.760000000000005,
+      "text": " In fact, to create a new folder I will do something like this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 55.760000000000005,
+      "end": 58.760000000000005,
+      "text": " And after doing shift right click, open with code"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 59.519999999999996,
+      "end": 62.519999999999996,
+      "text": " I will create a file named index.html"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 62.519999999999996,
+      "end": 65.52,
+      "text": " And here I will tell you guys"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 65.52,
+      "end": 68.52,
+      "text": " So guys, if you have a box, I have written div.box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 68.52,
+      "end": 71.52,
+      "text": " And here it is written this is a box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 71.52,
+      "end": 74.52,
+      "text": " And I have given a basic style"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 74.52,
+      "end": 77.52,
+      "text": " I have given the border of this box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 77.52,
+      "end": 80.52,
+      "text": " 2 pixels solid black and its width is 233 pixels"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 80.52,
+      "end": 83.52,
+      "text": " So what is pixels, pixels is a unit"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 83.52,
+      "end": 86.52,
+      "text": " Which I have used here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 87.28,
+      "end": 90.28,
+      "text": " We have many units to use in CSS"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 90.28,
+      "end": 93.28,
+      "text": " You can use any type of unit"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 93.28,
+      "end": 96.28,
+      "text": " And which unit you have to use"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 96.28,
+      "end": 99.28,
+      "text": " It will depend on what you are doing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 99.28,
+      "end": 102.28,
+      "text": " For example, if you want to set your height according to viewport height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 102.28,
+      "end": 105.28,
+      "text": " Then you can do that"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 105.28,
+      "end": 108.28,
+      "text": " And I will tell you this thing here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 108.28,
+      "end": 111.28,
+      "text": " So first of all if you are not accessing the playlist, then do it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 111.28,
+      "end": 114.28,
+      "text": " Very few people have accessed the playlist"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 115.04,
+      "end": 118.04,
+      "text": " And many people write source code"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 118.04,
+      "end": 121.04,
+      "text": " I am telling you guys by saying it again and again"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 121.04,
+      "end": 124.04,
+      "text": " I hope you guys have got the source code"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 124.04,
+      "end": 127.04,
+      "text": " So this is the box I have written"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 127.04,
+      "end": 130.04,
+      "text": " I have given the width of this box to 200 pixels"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 130.04,
+      "end": 133.04,
+      "text": " You can also add background black"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 133.04,
+      "end": 136.04,
+      "text": " I have added aquamarine"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 136.04,
+      "end": 139.04,
+      "text": " Now there is one unit which is pixels"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 139.04,
+      "end": 142.04,
+      "text": " I will tell you about some other units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 142.79999999999998,
+      "end": 145.79999999999998,
+      "text": " It is 196 of an inch"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 145.79999999999998,
+      "end": 148.79999999999998,
+      "text": " If I write 233 pixels here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 148.79999999999998,
+      "end": 151.79999999999998,
+      "text": " Then you can see that its width will be set according to that"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 151.79999999999998,
+      "end": 154.79999999999998,
+      "text": " Now I will add a universal selector"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 154.79999999999998,
+      "end": 157.79999999999998,
+      "text": " And I will write M0 here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 157.79999999999998,
+      "end": 160.79999999999998,
+      "text": " M0 will make margin 0"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 160.79999999999998,
+      "end": 163.79999999999998,
+      "text": " And P0 will make padding 0"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 163.79999999999998,
+      "end": 166.79999999999998,
+      "text": " So margin padding by default will be 0"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 166.79999999999998,
+      "end": 169.79999999999998,
+      "text": " Now my monitor is 2K monitor"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 170.56,
+      "end": 173.56,
+      "text": " If I check the resolution of 2K monitor"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 173.56,
+      "end": 176.56,
+      "text": " Its width is 2048 pixels"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 176.56,
+      "end": 179.56,
+      "text": " So if I set it to 2048 pixels"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 179.56,
+      "end": 182.56,
+      "text": " So you can see that it has taken the full width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 182.56,
+      "end": 185.56,
+      "text": " And a little scroll bar has also come"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 185.56,
+      "end": 188.56,
+      "text": " Maybe because of its border"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 188.56,
+      "end": 191.56,
+      "text": " If I set it to box sizing border box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 191.56,
+      "end": 194.56,
+      "text": " And if I show you"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 194.56,
+      "end": 197.56,
+      "text": " Then you can see that the horizontal scroll bar has also gone"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 198.32,
+      "end": 201.32,
+      "text": " If I show you right click and inspect"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 201.32,
+      "end": 204.32,
+      "text": " And increase it by 1 pixel"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 204.32,
+      "end": 207.32,
+      "text": " Then you can see that a horizontal scroll bar has come"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 207.32,
+      "end": 210.32,
+      "text": " So my width is exactly 2048 pixels"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 210.32,
+      "end": 213.32,
+      "text": " I hope you understood this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 213.32,
+      "end": 216.32,
+      "text": " So pixel means"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 216.32,
+      "end": 219.32,
+      "text": " If you set it to 2048 pixels"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 219.32,
+      "end": 222.32,
+      "text": " And you go to a small device which doesn't have a big monitor"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 222.32,
+      "end": 225.32,
+      "text": " Suppose you have a 1080p monitor"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 226.07999999999998,
+      "end": 229.07999999999998,
+      "text": " Its height is 1080 and width is 1920"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 229.07999999999998,
+      "end": 232.07999999999998,
+      "text": " In this case"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 232.07999999999998,
+      "end": 235.07999999999998,
+      "text": " Your website code will be broken"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 235.07999999999998,
+      "end": 238.07999999999998,
+      "text": " So you won't want your website code to be broken"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 238.07999999999998,
+      "end": 241.07999999999998,
+      "text": " So you will use a responsive unit"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 241.07999999999998,
+      "end": 244.07999999999998,
+      "text": " So I told you a pixel unit"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 244.07999999999998,
+      "end": 247.07999999999998,
+      "text": " We will use this unit and set its width to 100 VW"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 247.07999999999998,
+      "end": 250.07999999999998,
+      "text": " VW means viewport width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 250.07999999999998,
+      "end": 253.07999999999998,
+      "text": " It will take the width of your viewport"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 253.84,
+      "end": 256.84000000000003,
+      "text": " If I increase it then you can see a horizontal scroll bar"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 256.84000000000003,
+      "end": 259.84000000000003,
+      "text": " And I will show you one thing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 259.84000000000003,
+      "end": 262.84000000000003,
+      "text": " As I told you in the beginning videos"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 262.84000000000003,
+      "end": 265.84000000000003,
+      "text": " You can right click and inspect and click here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 265.84000000000003,
+      "end": 268.84000000000003,
+      "text": " And if you click on it and select responsive"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 268.84000000000003,
+      "end": 271.84000000000003,
+      "text": " Then you won't see the scroll bar"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 271.84000000000003,
+      "end": 274.84000000000003,
+      "text": " Because its width has been measured in VH unit"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 274.84000000000003,
+      "end": 277.84000000000003,
+      "text": " Because its width has been measured in VH unit"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 277.84000000000003,
+      "end": 280.84000000000003,
+      "text": " So you won't see a horizontal scroll bar"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 281.59999999999997,
+      "end": 284.59999999999997,
+      "text": " So you can do this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 284.59999999999997,
+      "end": 287.59999999999997,
+      "text": " If I don't want to use VH"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 287.59999999999997,
+      "end": 290.59999999999997,
+      "text": " Then you can see a big advantage of using VH"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 290.59999999999997,
+      "end": 293.59999999999997,
+      "text": " Sometimes you want your viewport width to be equal"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 293.59999999999997,
+      "end": 296.59999999999997,
+      "text": " Or suppose you want to set it to 80 VW"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 296.59999999999997,
+      "end": 299.59999999999997,
+      "text": " So you can see here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 299.59999999999997,
+      "end": 302.59999999999997,
+      "text": " Your container will be like this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 302.59999999999997,
+      "end": 305.59999999999997,
+      "text": " Many times you have to center a particular thing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 305.59999999999997,
+      "end": 308.59999999999997,
+      "text": " Like I want to center this div"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 309.36,
+      "end": 312.36,
+      "text": " And I want to set it to 80 VW"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 312.36,
+      "end": 315.36,
+      "text": " So I will auto its margin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 315.36,
+      "end": 318.36,
+      "text": " Margin auto means"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 318.36,
+      "end": 321.36,
+      "text": " Margin auto means"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 321.36,
+      "end": 324.36,
+      "text": " I want to set margin automatically from left and right"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 324.36,
+      "end": 327.36,
+      "text": " And from margin auto"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 327.36,
+      "end": 330.36,
+      "text": " Because you will automatically set margin from left and right"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 330.36,
+      "end": 333.36,
+      "text": " So your div will be centered"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 333.36,
+      "end": 336.36,
+      "text": " But you have to remember one thing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 337.12,
+      "end": 340.12,
+      "text": " If you set margin auto on this div"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 340.12,
+      "end": 343.12,
+      "text": " It will be centered only when it is block level"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 343.12,
+      "end": 346.12,
+      "text": " If it is inline element, then it won't be centered"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 346.12,
+      "end": 349.12,
+      "text": " Suppose this box is a span"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 349.12,
+      "end": 352.12,
+      "text": " Suppose it is a span"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 352.12,
+      "end": 355.12,
+      "text": " So you can't set width on this div"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 355.12,
+      "end": 358.12,
+      "text": " And you can't do anything like this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 358.12,
+      "end": 361.12,
+      "text": " You can't say its margin auto"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 361.12,
+      "end": 364.12,
+      "text": " So I will tell you the solution of this problem in the upcoming videos"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 364.88,
+      "end": 367.88,
+      "text": " Suppose I want to make another box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 367.88,
+      "end": 370.88,
+      "text": " And I want to make a container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 370.88,
+      "end": 373.88,
+      "text": " And I want to give the same width to this container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 373.88,
+      "end": 376.88,
+      "text": " And I want to give the same width to this container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 376.88,
+      "end": 379.88,
+      "text": " So if I want to give the same width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 379.88,
+      "end": 382.88,
+      "text": " I will apply the same thing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 382.88,
+      "end": 385.88,
+      "text": " And I will give 23 pixels margin top"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 385.88,
+      "end": 388.88,
+      "text": " And I will give 23 pixels margin top"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 388.88,
+      "end": 391.88,
+      "text": " So if you want to separate horizontal and vertical margin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 392.64,
+      "end": 395.64,
+      "text": " You can use margin shorthand property"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 395.64,
+      "end": 398.64,
+      "text": " Here 23 pixels is the top bottom margin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 398.64,
+      "end": 401.64,
+      "text": " And auto is from left to right"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 401.64,
+      "end": 404.64,
+      "text": " So you can see 23 pixels is in top bottom"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 404.64,
+      "end": 407.64,
+      "text": " Now I will write 56 pixels"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 407.64,
+      "end": 410.64,
+      "text": " And you can tell me in the comments"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 410.64,
+      "end": 413.64,
+      "text": " Why did I write 56 pixels"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 413.64,
+      "end": 416.64,
+      "text": " And I will do it in format document"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 416.64,
+      "end": 419.64,
+      "text": " And you can see I have made two boxes"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 420.4,
+      "end": 423.4,
+      "text": " I have a new iPhone 12 Pro"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 423.4,
+      "end": 426.4,
+      "text": " I have 13 Pro"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 426.4,
+      "end": 429.4,
+      "text": " And I will update the iPhone 15 Pro"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 429.4,
+      "end": 432.4,
+      "text": " But they are not giving it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 432.4,
+      "end": 435.4,
+      "text": " I am waiting for it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 435.4,
+      "end": 438.4,
+      "text": " Now you can see it on the phone"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 438.4,
+      "end": 441.4,
+      "text": " If I make it responsive it will adapt"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 441.4,
+      "end": 444.4,
+      "text": " So we have seen a small taste of responsive design"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 444.4,
+      "end": 447.4,
+      "text": " But a lot is yet to come"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 448.15999999999997,
+      "end": 451.15999999999997,
+      "text": " So this is not all"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 451.15999999999997,
+      "end": 454.15999999999997,
+      "text": " Now I want to tell you about VH"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 454.15999999999997,
+      "end": 457.15999999999997,
+      "text": " If I want its height to be 80% of height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 457.15999999999997,
+      "end": 460.15999999999997,
+      "text": " of my viewport"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 460.15999999999997,
+      "end": 463.15999999999997,
+      "text": " So I will do 80 VH"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 463.15999999999997,
+      "end": 466.15999999999997,
+      "text": " And if I want it to be 10% of the height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 466.15999999999997,
+      "end": 469.15999999999997,
+      "text": " So I will do 10 VH"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 469.15999999999997,
+      "end": 472.15999999999997,
+      "text": " So this is 10 VH"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 472.15999999999997,
+      "end": 475.15999999999997,
+      "text": " And this is 80% of the viewport height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 475.92,
+      "end": 478.92,
+      "text": " If I change the height of viewport"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 478.92,
+      "end": 481.92,
+      "text": " I will make it smaller"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 481.92,
+      "end": 484.92,
+      "text": " So it will take 10% of viewport height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 484.92,
+      "end": 487.92,
+      "text": " And the bottom one will take 80% of viewport height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 487.92,
+      "end": 490.92,
+      "text": " So VH and VW are very important units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 490.92,
+      "end": 493.92,
+      "text": " Pixel is a universal unit"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 493.92,
+      "end": 496.92,
+      "text": " And you have to use it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 496.92,
+      "end": 499.92,
+      "text": " Then RAM and M are very important units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 499.92,
+      "end": 502.92,
+      "text": " So M is EM and 1 is RAM"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 503.68,
+      "end": 506.68,
+      "text": " Now I will tell you about EM"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 506.68,
+      "end": 509.68,
+      "text": " Now let's say its font size"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 509.68,
+      "end": 512.6800000000001,
+      "text": " font size is 1M"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 512.6800000000001,
+      "end": 515.6800000000001,
+      "text": " Now let's say its font size is 16px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 515.6800000000001,
+      "end": 518.6800000000001,
+      "text": " which is default"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 518.6800000000001,
+      "end": 521.6800000000001,
+      "text": " I will make it more interesting"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 521.6800000000001,
+      "end": 524.6800000000001,
+      "text": " I will put a paragraph in it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 524.6800000000001,
+      "end": 527.6800000000001,
+      "text": " And I will put this lorem in this paragraph"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 527.6800000000001,
+      "end": 530.6800000000001,
+      "text": " Now I will put font size in paragraph"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 531.4399999999999,
+      "end": 534.4399999999999,
+      "text": " I will say font size of paragraph"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 534.4399999999999,
+      "end": 537.4399999999999,
+      "text": " is 1M"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 537.4399999999999,
+      "end": 540.4399999999999,
+      "text": " And I will make font size 16px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 540.4399999999999,
+      "end": 543.4399999999999,
+      "text": " Now you have to see carefully"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 543.4399999999999,
+      "end": 546.4399999999999,
+      "text": " Now font size is 16px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 546.4399999999999,
+      "end": 549.4399999999999,
+      "text": " So paragraph will inherit font size"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 549.4399999999999,
+      "end": 552.4399999999999,
+      "text": " If I don't write this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 552.4399999999999,
+      "end": 555.4399999999999,
+      "text": " So font size is 16px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 555.4399999999999,
+      "end": 558.4399999999999,
+      "text": " If I make it 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 559.2,
+      "end": 562.2,
+      "text": " Now it's size is little bigger"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 562.2,
+      "end": 565.2,
+      "text": " So I changed its size"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 565.2,
+      "end": 568.2,
+      "text": " Now I will make font size 1M"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 568.2,
+      "end": 571.2,
+      "text": " What will be its computed font size"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 571.2,
+      "end": 574.2,
+      "text": " It's important to understand both"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 574.2,
+      "end": 577.2,
+      "text": " So I will search font size in computer"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 577.2,
+      "end": 580.2,
+      "text": " Now it's 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 580.2,
+      "end": 583.2,
+      "text": " Because it will inherit from container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 583.2,
+      "end": 586.2,
+      "text": " Some properties inherit in CSS"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 586.96,
+      "end": 589.96,
+      "text": " So this property will inherit"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 589.96,
+      "end": 592.96,
+      "text": " And you can see here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 592.96,
+      "end": 595.96,
+      "text": " Font size is 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 595.96,
+      "end": 598.96,
+      "text": " So far so good"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 598.96,
+      "end": 601.96,
+      "text": " Now I will tell you"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 601.96,
+      "end": 604.96,
+      "text": " What will be the difference if I write 1M"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 604.96,
+      "end": 607.96,
+      "text": " Now if I make it 1.2M"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 607.96,
+      "end": 610.96,
+      "text": " So font size will be 1.5x"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 610.96,
+      "end": 613.96,
+      "text": " So font size will be 1.5x"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 614.72,
+      "end": 617.72,
+      "text": " So you can see here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 617.72,
+      "end": 620.72,
+      "text": " 1.5x is 18x and 1.5x is 27"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 620.72,
+      "end": 623.72,
+      "text": " Now I will make it 2"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 623.72,
+      "end": 626.72,
+      "text": " So you can see the calculation"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 626.72,
+      "end": 629.72,
+      "text": " So I will make it 2"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 629.72,
+      "end": 632.72,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 632.72,
+      "end": 635.72,
+      "text": " What will be the font size of container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 635.72,
+      "end": 638.72,
+      "text": " Font size of container will be same as 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 638.72,
+      "end": 641.72,
+      "text": " So what does M mean"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 642.48,
+      "end": 645.48,
+      "text": " So font size will be same as 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 645.48,
+      "end": 648.48,
+      "text": " So if I make it 1.5M"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 648.48,
+      "end": 651.48,
+      "text": " So it will be same as 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 651.48,
+      "end": 654.48,
+      "text": " So it will be same as 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 654.48,
+      "end": 657.48,
+      "text": " So if I remove 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 657.48,
+      "end": 660.48,
+      "text": " So it will be same as 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 660.48,
+      "end": 663.48,
+      "text": " So it will be same as 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 663.48,
+      "end": 666.48,
+      "text": " So if you see the value in computer"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 666.48,
+      "end": 669.48,
+      "text": " So you will see 32px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 670.24,
+      "end": 673.24,
+      "text": " Now let me tell you about RAM"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 673.24,
+      "end": 676.24,
+      "text": " For some weird reason"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 676.24,
+      "end": 679.24,
+      "text": " I am making my website"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 679.24,
+      "end": 682.24,
+      "text": " So let us say"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 682.24,
+      "end": 685.24,
+      "text": " Let us say I make my font size"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 685.24,
+      "end": 688.24,
+      "text": " 12px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 688.24,
+      "end": 691.24,
+      "text": " So what will happen"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 691.24,
+      "end": 694.24,
+      "text": " So everything will be 12px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 694.24,
+      "end": 697.24,
+      "text": " So this is the box font size"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 698.0,
+      "end": 701.0,
+      "text": " So I want to make it 2 times"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 704.0,
+      "text": " So I want to make it 2 times"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 704.0,
+      "end": 707.0,
+      "text": " So how will I do this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 710.0,
+      "text": " So I will write RAM"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 710.0,
+      "end": 713.0,
+      "text": " RAM means the amount of root"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 716.0,
+      "text": " So if I make it 2 RAM"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 716.0,
+      "end": 719.0,
+      "text": " So what will happen"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 722.0,
+      "text": " So if I make it 2 RAM"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 722.0,
+      "end": 725.0,
+      "text": " So it will get 24px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 725.76,
+      "end": 728.76,
+      "text": " So RAM means the amount of root font size"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 728.76,
+      "end": 731.76,
+      "text": " EM means the amount of font size"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 731.76,
+      "end": 734.76,
+      "text": " So I hope you understood"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 734.76,
+      "end": 737.76,
+      "text": " So I asked paragraph"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 737.76,
+      "end": 740.76,
+      "text": " So I asked paragraph"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 740.76,
+      "end": 743.76,
+      "text": " So it will be 12px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 743.76,
+      "end": 746.76,
+      "text": " So it will be 12px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 746.76,
+      "end": 749.76,
+      "text": " So it will be 24px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 749.76,
+      "end": 752.76,
+      "text": " So if I make it 2 RAM"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 753.52,
+      "end": 756.52,
+      "text": " So please keep the interaction"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 756.52,
+      "end": 759.52,
+      "text": " You have to comment below"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 759.52,
+      "end": 762.52,
+      "text": " So all of you commented 24px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 762.52,
+      "end": 765.52,
+      "text": " So I told you to raise the bar"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 765.52,
+      "end": 768.52,
+      "text": " So I will tell you"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 768.52,
+      "end": 771.52,
+      "text": " So what is front size property"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 771.52,
+      "end": 774.52,
+      "text": " So first of all"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 774.52,
+      "end": 777.52,
+      "text": " Head will be obtained from html"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 777.52,
+      "end": 780.52,
+      "text": " Body will be obtained from html"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 781.28,
+      "end": 784.28,
+      "text": " Font size of this font is 12px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 784.28,
+      "end": 787.28,
+      "text": " So what is this paragraph"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 787.28,
+      "end": 790.28,
+      "text": " Because font size was 12px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 790.28,
+      "end": 793.28,
+      "text": " So if I make it 2M"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 793.28,
+      "end": 796.28,
+      "text": " So it will be 24px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 796.28,
+      "end": 799.28,
+      "text": " So if I make it 18px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 799.28,
+      "end": 802.28,
+      "text": " So what will be its font size"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 802.28,
+      "end": 805.28,
+      "text": " So I am telling you answer"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 805.28,
+      "end": 808.28,
+      "text": " So it will be 18x36"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 809.04,
+      "end": 812.04,
+      "text": " So if you still don't understand"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 812.04,
+      "end": 815.04,
+      "text": " So watch the video"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 815.04,
+      "end": 818.04,
+      "text": " So you will understand the difference"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 818.04,
+      "end": 821.04,
+      "text": " So these are the units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 821.04,
+      "end": 824.04,
+      "text": " But these are the most used units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 824.04,
+      "end": 827.04,
+      "text": " And I personally use these units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 827.04,
+      "end": 830.04,
+      "text": " And make my website"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 830.04,
+      "end": 833.04,
+      "text": " Vmin and Vmax"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 833.04,
+      "end": 836.04,
+      "text": " You must have known from their name"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 836.8,
+      "end": 839.8,
+      "text": " So I will tell you what is Vmin and Vmax"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 839.8,
+      "end": 842.8,
+      "text": " Sometimes your width will be bigger"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 842.8,
+      "end": 845.8,
+      "text": " But your height in phone is bigger"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 845.8,
+      "end": 848.8,
+      "text": " So if you are in phone"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 848.8,
+      "end": 851.8,
+      "text": " So your Vmin will be width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 851.8,
+      "end": 854.8,
+      "text": " But if you are in computer"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 854.8,
+      "end": 857.8,
+      "text": " So your Vmin will be height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 857.8,
+      "end": 860.8,
+      "text": " Because height of monitor is small"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 860.8,
+      "end": 863.8,
+      "text": " But phone's width is small"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 864.56,
+      "end": 867.56,
+      "text": " So if I say 100 Vmin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 867.56,
+      "end": 870.56,
+      "text": " So it means 100 of"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 870.56,
+      "end": 873.56,
+      "text": " Height and width minimum"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 873.56,
+      "end": 876.56,
+      "text": " So if this is minimum, then this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 876.56,
+      "end": 879.56,
+      "text": " And if this is minimum, then this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 879.56,
+      "end": 882.56,
+      "text": " So I will make another container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 882.56,
+      "end": 885.56,
+      "text": " I will write div.mycont"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 885.56,
+      "end": 888.56,
+      "text": " I will write another container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 888.56,
+      "end": 891.56,
+      "text": " And I will style mycont"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 892.3199999999999,
+      "end": 895.3199999999999,
+      "text": " I will give background color red"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 895.3199999999999,
+      "end": 898.3199999999999,
+      "text": " And color yellow"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 898.3199999999999,
+      "end": 901.3199999999999,
+      "text": " Font size 22px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 901.3199999999999,
+      "end": 904.3199999999999,
+      "text": " And you can see I made another container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 904.3199999999999,
+      "end": 907.3199999999999,
+      "text": " Now I want to give width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 907.3199999999999,
+      "end": 910.3199999999999,
+      "text": " Vmin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 910.3199999999999,
+      "end": 913.3199999999999,
+      "text": " So I will say width is 100 Vmin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 913.3199999999999,
+      "end": 916.3199999999999,
+      "text": " So how much will be 100 Vmin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 916.3199999999999,
+      "end": 919.3199999999999,
+      "text": " What is Vmin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 920.08,
+      "end": 923.08,
+      "text": " So for this device"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 923.08,
+      "end": 926.08,
+      "text": " I am making a video on this device"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 926.08,
+      "end": 929.08,
+      "text": " Vmin is height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 929.08,
+      "end": 932.08,
+      "text": " So it will be equal to Vh"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 932.08,
+      "end": 935.08,
+      "text": " So 100 Vmin means 100 Vh"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 935.08,
+      "end": 938.08,
+      "text": " So you can see here it is 100 Vh"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 938.08,
+      "end": 941.08,
+      "text": " So should I write 100 Vmin or 100 Vh"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 941.08,
+      "end": 944.08,
+      "text": " Not always, in this device"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 944.08,
+      "end": 947.08,
+      "text": " Now if you want"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 947.84,
+      "end": 950.84,
+      "text": " If you want to write Vh in phone and Vw in computer"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 950.84,
+      "end": 953.84,
+      "text": " So you are looking for Vmax"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 953.84,
+      "end": 956.84,
+      "text": " It is used in complex scenarios"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 956.84,
+      "end": 959.84,
+      "text": " It is used in complex scenarios"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 959.84,
+      "end": 962.84,
+      "text": " So if I"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 962.84,
+      "end": 965.84,
+      "text": " Here I have given width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 965.84,
+      "end": 968.84,
+      "text": " 100 Vmin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 968.84,
+      "end": 971.84,
+      "text": " If I write 100 Vh, will it make any difference"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 971.84,
+      "end": 974.84,
+      "text": " No, it will not make any difference"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 975.6,
+      "end": 978.6,
+      "text": " So I will write Vmin in this device"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 978.6,
+      "end": 981.6,
+      "text": " And what will be Vmin in my phone"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 981.6,
+      "end": 984.6,
+      "text": " Vh or Vw"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 984.6,
+      "end": 987.6,
+      "text": " In this case"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 987.6,
+      "end": 990.6,
+      "text": " Vmin will be height or width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 990.6,
+      "end": 993.6,
+      "text": " What will be Vmin in phone"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 993.6,
+      "end": 996.6,
+      "text": " And what will be Vmin in device"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 996.6,
+      "end": 999.6,
+      "text": " So this was about Vmin and Vmax"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 999.6,
+      "end": 1002.6,
+      "text": " There are many more complex units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1003.36,
+      "end": 1006.36,
+      "text": " I am using complex word because it is not used much"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1006.36,
+      "end": 1009.36,
+      "text": " Your websites will be made with these units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1009.36,
+      "end": 1012.36,
+      "text": " And rest if I open MDN docs"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1012.36,
+      "end": 1015.36,
+      "text": " CSS MDN docs"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1015.36,
+      "end": 1018.36,
+      "text": " Reference for units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1018.36,
+      "end": 1021.36,
+      "text": " So you will see many units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1021.36,
+      "end": 1024.3600000000001,
+      "text": " Now see here Q, IN, PC, PT"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1024.3600000000001,
+      "end": 1027.3600000000001,
+      "text": " You will not remember all these units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1027.3600000000001,
+      "end": 1030.3600000000001,
+      "text": " But in this video I have told you that matters"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1031.12,
+      "end": 1034.12,
+      "text": " You need reference for all units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1034.12,
+      "end": 1037.12,
+      "text": " So here is the reference"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1037.12,
+      "end": 1040.12,
+      "text": " You can screenshot it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1040.12,
+      "end": 1043.12,
+      "text": " You can screenshot it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1043.12,
+      "end": 1046.12,
+      "text": " There are many more units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1046.12,
+      "end": 1049.12,
+      "text": " But the most important is that"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1049.12,
+      "end": 1052.12,
+      "text": " But in case you are looking for a comprehensive list"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1052.12,
+      "end": 1055.12,
+      "text": " Here is the comprehensive list for you"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1055.12,
+      "end": 1058.12,
+      "text": " And I will give you the link of MDN in this source code"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1058.8799999999999,
+      "end": 1061.8799999999999,
+      "text": " So you have the comprehensive list"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1061.8799999999999,
+      "end": 1064.8799999999999,
+      "text": " But don't read this comprehensive list"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1064.8799999999999,
+      "end": 1067.8799999999999,
+      "text": " I will recommend it to you"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1067.8799999999999,
+      "end": 1070.8799999999999,
+      "text": " My suggestion is that"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1070.8799999999999,
+      "end": 1073.8799999999999,
+      "text": " Do as much as I have told you in this video"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1073.8799999999999,
+      "end": 1076.8799999999999,
+      "text": " Remembering so many units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1076.8799999999999,
+      "end": 1079.8799999999999,
+      "text": " Is not possible for a normal person"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1079.8799999999999,
+      "end": 1082.8799999999999,
+      "text": " If you take a challenge, you can do it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1082.8799999999999,
+      "end": 1085.8799999999999,
+      "text": " People comment on me"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1086.64,
+      "end": 1089.64,
+      "text": " But you got the point"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1089.64,
+      "end": 1092.64,
+      "text": " So this was all about units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1092.64,
+      "end": 1095.64,
+      "text": " I hope you are enjoying this sigma web development course"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1095.64,
+      "end": 1098.64,
+      "text": " I want to tell you about max width and min width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1098.64,
+      "end": 1101.64,
+      "text": " I want to tell you about max height and min height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1101.64,
+      "end": 1104.64,
+      "text": " So if I come here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1104.64,
+      "end": 1107.64,
+      "text": " And I want to make this container beautiful"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1107.64,
+      "end": 1110.64,
+      "text": " First I want to remove background color from red"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1110.64,
+      "end": 1113.64,
+      "text": " And I will do box sizing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1114.4,
+      "end": 1117.4,
+      "text": " I will do border box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1117.4,
+      "end": 1120.4,
+      "text": " And I will put this border here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1120.4,
+      "end": 1123.4,
+      "text": " And I will put margin here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1123.4,
+      "end": 1126.4,
+      "text": " So that it will be centered"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1126.4,
+      "end": 1129.4,
+      "text": " And it looks like this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1129.4,
+      "end": 1132.4,
+      "text": " I will put border here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1132.4,
+      "end": 1135.4,
+      "text": " And I will make it darker"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1135.4,
+      "end": 1138.4,
+      "text": " So I will make it black"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1138.4,
+      "end": 1141.4,
+      "text": " And I will copy this border"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1142.16,
+      "end": 1145.16,
+      "text": " And I will give border to this mycont container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1145.16,
+      "end": 1148.16,
+      "text": " So I have given this border"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1148.16,
+      "end": 1151.16,
+      "text": " I don't have to do it evenly"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1151.16,
+      "end": 1154.16,
+      "text": " But I have done 100Vmin"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1154.16,
+      "end": 1157.16,
+      "text": " If I do 100Vmax"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1157.16,
+      "end": 1160.16,
+      "text": " It will go out a little"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1160.16,
+      "end": 1163.16,
+      "text": " I will do 80VW"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1163.16,
+      "end": 1166.16,
+      "text": " So that there is no confusion"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1166.16,
+      "end": 1169.16,
+      "text": " And let me do one more thing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1169.92,
+      "end": 1172.92,
+      "text": " So this is how the scene is made"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1172.92,
+      "end": 1175.92,
+      "text": " We have made a very basic website"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1175.92,
+      "end": 1178.92,
+      "text": " You can see here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1178.92,
+      "end": 1181.92,
+      "text": " This is the footer and this is the main content"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1181.92,
+      "end": 1184.92,
+      "text": " This is your website"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1184.92,
+      "end": 1187.92,
+      "text": " Now you can see here that I am another container"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1187.92,
+      "end": 1190.92,
+      "text": " I want to tell you that"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1190.92,
+      "end": 1193.92,
+      "text": " This container should have some height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1193.92,
+      "end": 1196.92,
+      "text": " Or I will do the same thing in this div"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1197.68,
+      "end": 1200.68,
+      "text": " This is our main content"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1200.68,
+      "end": 1203.68,
+      "text": " Suppose you are putting some content here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1203.68,
+      "end": 1206.68,
+      "text": " So your website will look like this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1206.68,
+      "end": 1209.68,
+      "text": " If I remove the height from this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1209.68,
+      "end": 1212.68,
+      "text": " So you want your website to look like this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1212.68,
+      "end": 1215.68,
+      "text": " So you want this box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1215.68,
+      "end": 1218.68,
+      "text": " To have minimum height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1218.68,
+      "end": 1221.68,
+      "text": " And if I put more content"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1221.68,
+      "end": 1224.68,
+      "text": " Then more height will be adjusted"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1225.44,
+      "end": 1228.44,
+      "text": " So I will say that"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1228.44,
+      "end": 1231.44,
+      "text": " The minimum height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1231.44,
+      "end": 1234.44,
+      "text": " Min height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1234.44,
+      "end": 1237.44,
+      "text": " Keep at least 80VH"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1237.44,
+      "end": 1240.44,
+      "text": " We have to keep 80VH"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1240.44,
+      "end": 1243.44,
+      "text": " But there is no limit"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1243.44,
+      "end": 1246.44,
+      "text": " Maximum content will increase"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1246.44,
+      "end": 1249.44,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1249.44,
+      "end": 1252.44,
+      "text": " If I put a lot of lorems"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1253.2,
+      "end": 1256.2,
+      "text": " I will put lorem122"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1256.2,
+      "end": 1259.2,
+      "text": " It's a very less text"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1259.2,
+      "end": 1262.2,
+      "text": " I want to fill it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1262.2,
+      "end": 1265.2,
+      "text": " I will do this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1265.2,
+      "end": 1268.2,
+      "text": " I know it's a lot of text"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1268.2,
+      "end": 1271.2,
+      "text": " And you can see that our website is adjusted"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1271.2,
+      "end": 1274.2,
+      "text": " Our website is adjusted"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1274.2,
+      "end": 1277.2,
+      "text": " And you can see that our box's height is adjusted"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1277.2,
+      "end": 1280.2,
+      "text": " And the content I will keep putting"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1280.96,
+      "end": 1283.96,
+      "text": " I have set the minimum height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1283.96,
+      "end": 1286.96,
+      "text": " And same goes for min width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1286.96,
+      "end": 1289.96,
+      "text": " I can say that keep minimum width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1289.96,
+      "end": 1292.96,
+      "text": " And give maximum width to the content"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1292.96,
+      "end": 1295.96,
+      "text": " I hope you are enjoying"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1295.96,
+      "end": 1298.96,
+      "text": " I will reduce the text"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1298.96,
+      "end": 1301.96,
+      "text": " I think I have done more than this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1301.96,
+      "end": 1304.96,
+      "text": " I could have done it with 999"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1304.96,
+      "end": 1307.96,
+      "text": " I could have done it with 999"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1308.72,
+      "end": 1311.72,
+      "text": " And if I want to do more"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1311.72,
+      "end": 1314.72,
+      "text": " I will keep it like this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1314.72,
+      "end": 1317.72,
+      "text": " I will keep lorem999"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1317.72,
+      "end": 1320.72,
+      "text": " If you see lorem999"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1320.72,
+      "end": 1323.72,
+      "text": " Expand"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1323.72,
+      "end": 1326.72,
+      "text": " To see that"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1326.72,
+      "end": 1329.72,
+      "text": " This container will adjust"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1329.72,
+      "end": 1332.72,
+      "text": " Its height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1332.72,
+      "end": 1335.72,
+      "text": " I will put a comment here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1336.48,
+      "end": 1339.48,
+      "text": " You will see that its height is increasing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1339.48,
+      "end": 1342.48,
+      "text": " And it is adjusting"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1342.48,
+      "end": 1345.48,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1345.48,
+      "end": 1348.48,
+      "text": " About sizing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1348.48,
+      "end": 1351.48,
+      "text": " I have shown you the list of units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1351.48,
+      "end": 1354.48,
+      "text": " I will tell you one more thing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1354.48,
+      "end": 1357.48,
+      "text": " Percentage units are very important"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1357.48,
+      "end": 1360.48,
+      "text": " Percentage units means"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1360.48,
+      "end": 1363.48,
+      "text": " If you did 50% width in a particular box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1364.24,
+      "end": 1367.24,
+      "text": " If I give paragraph 50% width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1367.24,
+      "end": 1370.24,
+      "text": " If I give paragraph 50% width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1370.24,
+      "end": 1373.24,
+      "text": " It means 50% width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1373.24,
+      "end": 1376.24,
+      "text": " It means 50% width of parent"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1376.24,
+      "end": 1379.24,
+      "text": " It means 50% width of parent"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1379.24,
+      "end": 1382.24,
+      "text": " 50% width means 50% width of parent"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1382.24,
+      "end": 1385.24,
+      "text": " 50% width means 50% width of parent"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1385.24,
+      "end": 1388.24,
+      "text": " Percentage unit is not applied everywhere"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1388.24,
+      "end": 1391.24,
+      "text": " You have to keep this in mind"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1392.0,
+      "end": 1395.0,
+      "text": " People use this in containers where height is not set"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1395.0,
+      "end": 1398.0,
+      "text": " They apply 100% height"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1398.0,
+      "end": 1401.0,
+      "text": " But if parent's height is not set"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1401.0,
+      "end": 1404.0,
+      "text": " They face problems"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1404.0,
+      "end": 1407.0,
+      "text": " So always use VH and VW units"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1407.0,
+      "end": 1410.0,
+      "text": " You can use percentage if you know what you are doing"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1410.0,
+      "end": 1413.0,
+      "text": " You can give half or 25% width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1413.0,
+      "end": 1416.0,
+      "text": " For example, in this case"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1416.0,
+      "end": 1419.0,
+      "text": " I am giving 50% width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1419.76,
+      "end": 1422.76,
+      "text": " I am applying solid red here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1422.76,
+      "end": 1425.76,
+      "text": " It took 50% of parent"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1425.76,
+      "end": 1428.76,
+      "text": " If I add something in it"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1428.76,
+      "end": 1431.76,
+      "text": " I will add span"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1431.76,
+      "end": 1434.76,
+      "text": " In the container, add border 2px"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1434.76,
+      "end": 1437.76,
+      "text": " Solid blue"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1437.76,
+      "end": 1440.76,
+      "text": " And width 50%"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1440.76,
+      "end": 1443.76,
+      "text": " It will be 50% width"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1443.76,
+      "end": 1446.76,
+      "text": " If I add span in a paragraph"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1447.52,
+      "end": 1450.52,
+      "text": " If I add spand and write lorem23"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1450.52,
+      "end": 1453.52,
+      "text": " I have added span here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1453.52,
+      "end": 1456.52,
+      "text": " I didn't want to add span"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1456.52,
+      "end": 1459.52,
+      "text": " I wanted to add div"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1459.52,
+      "end": 1462.52,
+      "text": " Why am I adding div?"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1462.52,
+      "end": 1465.52,
+      "text": " Because span is inline element"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1465.52,
+      "end": 1468.52,
+      "text": " If I add any div in p"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1468.52,
+      "end": 1471.52,
+      "text": " It will look like this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1471.52,
+      "end": 1474.52,
+      "text": " I had to write it like this"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1475.28,
+      "end": 1478.28,
+      "text": " Why will I write like this?"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1478.28,
+      "end": 1481.28,
+      "text": " Because it will look like immediate child"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1481.28,
+      "end": 1484.28,
+      "text": " I have written border 2px solid blue"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1484.28,
+      "end": 1487.28,
+      "text": " Actually we can't add div in paragraph"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1487.28,
+      "end": 1490.28,
+      "text": " So I will make it div"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1490.28,
+      "end": 1493.28,
+      "text": " And make it div inside"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1493.28,
+      "end": 1496.28,
+      "text": " I will make it div instead of para"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1496.28,
+      "end": 1499.28,
+      "text": " And let's make it div"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1499.28,
+      "end": 1502.28,
+      "text": " Now you can see what I am trying to say"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1503.04,
+      "end": 1506.04,
+      "text": " 50% of parent and 50% of parent"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1506.04,
+      "end": 1509.04,
+      "text": " What is parent of this box?"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1509.04,
+      "end": 1512.04,
+      "text": " Red box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1512.04,
+      "end": 1515.04,
+      "text": " And what is parent of red box?"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1515.04,
+      "end": 1518.04,
+      "text": " This is the outer black border box"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1518.04,
+      "end": 1521.04,
+      "text": " I hope you know everything about percentage"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1521.04,
+      "end": 1524.04,
+      "text": " You can check the link in the description"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1524.04,
+      "end": 1527.04,
+      "text": " And as I told you in this video"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1527.04,
+      "end": 1530.04,
+      "text": " All you need to know"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1530.8,
+      "end": 1533.8,
+      "text": " Is that percentage of the websites"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1533.8,
+      "end": 1536.8,
+      "text": " Which are used in 1-2% of websites"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1536.8,
+      "end": 1539.8,
+      "text": " So you are safe"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1539.8,
+      "end": 1542.8,
+      "text": " And as you improve your CSS skills"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1542.8,
+      "end": 1545.8,
+      "text": " I hope you are enjoying this course"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1545.8,
+      "end": 1548.8,
+      "text": " And if you haven't accessed the playlist yet"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1548.8,
+      "end": 1551.8,
+      "text": " Then click here"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1551.8,
+      "end": 1554.8,
+      "text": " And save"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1554.8,
+      "end": 1557.8,
+      "text": " And access the source code"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1558.56,
+      "end": 1561.56,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "tut_num": "22",
+      "title": "CSS Sizing Units - px, rem, em, vh, vw, % & more \uff5c Sigma Web Development Course",
+      "start": 1561.56,
+      "end": 1564.56,
+      "text": " And I will see you next time"
+    }
+  ],
+  "text": " In CSS you will get to see different types of sizing units Sometimes you will get to see Pixel, sometimes you will get to see VH Sometimes you will get to see VW, sometimes you will get to see RAM You will get to see M Which unit to use, which is the best one Which one to avoid, and what is the meaning of these units This will be the topic of this video, let's go to the computer screen I am really very excited, let's roll the intro So guys I am here in my computer screen And the thing I am going to tell you today is very dangerous And you will enjoy it after learning it Because it's use is so much of sizing It's so much of use that you guys should make a website And it will be always good to know about sizing Here I will do shift right click And after doing shift right click I will create a new folder In fact, to create a new folder I will do something like this And after doing shift right click, open with code I will create a file named index.html And here I will tell you guys So guys, if you have a box, I have written div.box And here it is written this is a box And I have given a basic style I have given the border of this box 2 pixels solid black and its width is 233 pixels So what is pixels, pixels is a unit Which I have used here We have many units to use in CSS You can use any type of unit And which unit you have to use It will depend on what you are doing For example, if you want to set your height according to viewport height Then you can do that And I will tell you this thing here So first of all if you are not accessing the playlist, then do it Very few people have accessed the playlist And many people write source code I am telling you guys by saying it again and again I hope you guys have got the source code So this is the box I have written I have given the width of this box to 200 pixels You can also add background black I have added aquamarine Now there is one unit which is pixels I will tell you about some other units It is 196 of an inch If I write 233 pixels here Then you can see that its width will be set according to that Now I will add a universal selector And I will write M0 here M0 will make margin 0 And P0 will make padding 0 So margin padding by default will be 0 Now my monitor is 2K monitor If I check the resolution of 2K monitor Its width is 2048 pixels So if I set it to 2048 pixels So you can see that it has taken the full width And a little scroll bar has also come Maybe because of its border If I set it to box sizing border box And if I show you Then you can see that the horizontal scroll bar has also gone If I show you right click and inspect And increase it by 1 pixel Then you can see that a horizontal scroll bar has come So my width is exactly 2048 pixels I hope you understood this So pixel means If you set it to 2048 pixels And you go to a small device which doesn't have a big monitor Suppose you have a 1080p monitor Its height is 1080 and width is 1920 In this case Your website code will be broken So you won't want your website code to be broken So you will use a responsive unit So I told you a pixel unit We will use this unit and set its width to 100 VW VW means viewport width It will take the width of your viewport If I increase it then you can see a horizontal scroll bar And I will show you one thing As I told you in the beginning videos You can right click and inspect and click here And if you click on it and select responsive Then you won't see the scroll bar Because its width has been measured in VH unit Because its width has been measured in VH unit So you won't see a horizontal scroll bar So you can do this If I don't want to use VH Then you can see a big advantage of using VH Sometimes you want your viewport width to be equal Or suppose you want to set it to 80 VW So you can see here Your container will be like this Many times you have to center a particular thing Like I want to center this div And I want to set it to 80 VW So I will auto its margin Margin auto means Margin auto means I want to set margin automatically from left and right And from margin auto Because you will automatically set margin from left and right So your div will be centered But you have to remember one thing If you set margin auto on this div It will be centered only when it is block level If it is inline element, then it won't be centered Suppose this box is a span Suppose it is a span So you can't set width on this div And you can't do anything like this You can't say its margin auto So I will tell you the solution of this problem in the upcoming videos Suppose I want to make another box And I want to make a container And I want to give the same width to this container And I want to give the same width to this container So if I want to give the same width I will apply the same thing And I will give 23 pixels margin top And I will give 23 pixels margin top So if you want to separate horizontal and vertical margin You can use margin shorthand property Here 23 pixels is the top bottom margin And auto is from left to right So you can see 23 pixels is in top bottom Now I will write 56 pixels And you can tell me in the comments Why did I write 56 pixels And I will do it in format document And you can see I have made two boxes I have a new iPhone 12 Pro I have 13 Pro And I will update the iPhone 15 Pro But they are not giving it I am waiting for it Now you can see it on the phone If I make it responsive it will adapt So we have seen a small taste of responsive design But a lot is yet to come So this is not all Now I want to tell you about VH If I want its height to be 80% of height of my viewport So I will do 80 VH And if I want it to be 10% of the height So I will do 10 VH So this is 10 VH And this is 80% of the viewport height If I change the height of viewport I will make it smaller So it will take 10% of viewport height And the bottom one will take 80% of viewport height So VH and VW are very important units Pixel is a universal unit And you have to use it Then RAM and M are very important units So M is EM and 1 is RAM Now I will tell you about EM Now let's say its font size font size is 1M Now let's say its font size is 16px which is default I will make it more interesting I will put a paragraph in it And I will put this lorem in this paragraph Now I will put font size in paragraph I will say font size of paragraph is 1M And I will make font size 16px Now you have to see carefully Now font size is 16px So paragraph will inherit font size If I don't write this So font size is 16px If I make it 18px Now it's size is little bigger So I changed its size Now I will make font size 1M What will be its computed font size It's important to understand both So I will search font size in computer Now it's 18px Because it will inherit from container Some properties inherit in CSS So this property will inherit And you can see here Font size is 18px So far so good Now I will tell you What will be the difference if I write 1M Now if I make it 1.2M So font size will be 1.5x So font size will be 1.5x So you can see here 1.5x is 18x and 1.5x is 27 Now I will make it 2 So you can see the calculation So I will make it 2 I hope you understood What will be the font size of container Font size of container will be same as 18px So what does M mean So font size will be same as 18px So if I make it 1.5M So it will be same as 18px So it will be same as 18px So if I remove 18px So it will be same as 18px So it will be same as 18px So if you see the value in computer So you will see 32px Now let me tell you about RAM For some weird reason I am making my website So let us say Let us say I make my font size 12px So what will happen So everything will be 12px So this is the box font size So I want to make it 2 times So I want to make it 2 times So how will I do this So I will write RAM RAM means the amount of root So if I make it 2 RAM So what will happen So if I make it 2 RAM So it will get 24px So RAM means the amount of root font size EM means the amount of font size So I hope you understood So I asked paragraph So I asked paragraph So it will be 12px So it will be 12px So it will be 24px So if I make it 2 RAM So please keep the interaction You have to comment below So all of you commented 24px So I told you to raise the bar So I will tell you So what is front size property So first of all Head will be obtained from html Body will be obtained from html Font size of this font is 12px So what is this paragraph Because font size was 12px So if I make it 2M So it will be 24px So if I make it 18px So what will be its font size So I am telling you answer So it will be 18x36 So if you still don't understand So watch the video So you will understand the difference So these are the units But these are the most used units And I personally use these units And make my website Vmin and Vmax You must have known from their name So I will tell you what is Vmin and Vmax Sometimes your width will be bigger But your height in phone is bigger So if you are in phone So your Vmin will be width But if you are in computer So your Vmin will be height Because height of monitor is small But phone's width is small So if I say 100 Vmin So it means 100 of Height and width minimum So if this is minimum, then this And if this is minimum, then this So I will make another container I will write div.mycont I will write another container And I will style mycont I will give background color red And color yellow Font size 22px And you can see I made another container Now I want to give width Vmin So I will say width is 100 Vmin So how much will be 100 Vmin What is Vmin So for this device I am making a video on this device Vmin is height So it will be equal to Vh So 100 Vmin means 100 Vh So you can see here it is 100 Vh So should I write 100 Vmin or 100 Vh Not always, in this device Now if you want If you want to write Vh in phone and Vw in computer So you are looking for Vmax It is used in complex scenarios It is used in complex scenarios So if I Here I have given width 100 Vmin If I write 100 Vh, will it make any difference No, it will not make any difference So I will write Vmin in this device And what will be Vmin in my phone Vh or Vw In this case Vmin will be height or width What will be Vmin in phone And what will be Vmin in device So this was about Vmin and Vmax There are many more complex units I am using complex word because it is not used much Your websites will be made with these units And rest if I open MDN docs CSS MDN docs Reference for units So you will see many units Now see here Q, IN, PC, PT You will not remember all these units But in this video I have told you that matters You need reference for all units So here is the reference You can screenshot it You can screenshot it There are many more units But the most important is that But in case you are looking for a comprehensive list Here is the comprehensive list for you And I will give you the link of MDN in this source code So you have the comprehensive list But don't read this comprehensive list I will recommend it to you My suggestion is that Do as much as I have told you in this video Remembering so many units Is not possible for a normal person If you take a challenge, you can do it People comment on me But you got the point So this was all about units I hope you are enjoying this sigma web development course I want to tell you about max width and min width I want to tell you about max height and min height So if I come here And I want to make this container beautiful First I want to remove background color from red And I will do box sizing I will do border box And I will put this border here And I will put margin here So that it will be centered And it looks like this I will put border here And I will make it darker So I will make it black And I will copy this border And I will give border to this mycont container So I have given this border I don't have to do it evenly But I have done 100Vmin If I do 100Vmax It will go out a little I will do 80VW So that there is no confusion And let me do one more thing So this is how the scene is made We have made a very basic website You can see here This is the footer and this is the main content This is your website Now you can see here that I am another container I want to tell you that This container should have some height Or I will do the same thing in this div This is our main content Suppose you are putting some content here So your website will look like this If I remove the height from this So you want your website to look like this So you want this box To have minimum height And if I put more content Then more height will be adjusted So I will say that The minimum height Min height Keep at least 80VH We have to keep 80VH But there is no limit Maximum content will increase I will show you If I put a lot of lorems I will put lorem122 It's a very less text I want to fill it I will do this I know it's a lot of text And you can see that our website is adjusted Our website is adjusted And you can see that our box's height is adjusted And the content I will keep putting I have set the minimum height And same goes for min width I can say that keep minimum width And give maximum width to the content I hope you are enjoying I will reduce the text I think I have done more than this I could have done it with 999 I could have done it with 999 And if I want to do more I will keep it like this I will keep lorem999 If you see lorem999 Expand To see that This container will adjust Its height I will put a comment here You will see that its height is increasing And it is adjusting I hope you understood About sizing I have shown you the list of units I will tell you one more thing Percentage units are very important Percentage units means If you did 50% width in a particular box If I give paragraph 50% width If I give paragraph 50% width It means 50% width It means 50% width of parent It means 50% width of parent 50% width means 50% width of parent 50% width means 50% width of parent Percentage unit is not applied everywhere You have to keep this in mind People use this in containers where height is not set They apply 100% height But if parent's height is not set They face problems So always use VH and VW units You can use percentage if you know what you are doing You can give half or 25% width For example, in this case I am giving 50% width I am applying solid red here It took 50% of parent If I add something in it I will add span In the container, add border 2px Solid blue And width 50% It will be 50% width If I add span in a paragraph If I add spand and write lorem23 I have added span here I didn't want to add span I wanted to add div Why am I adding div? Because span is inline element If I add any div in p It will look like this I had to write it like this Why will I write like this? Because it will look like immediate child I have written border 2px solid blue Actually we can't add div in paragraph So I will make it div And make it div inside I will make it div instead of para And let's make it div Now you can see what I am trying to say 50% of parent and 50% of parent What is parent of this box? Red box And what is parent of red box? This is the outer black border box I hope you know everything about percentage You can check the link in the description And as I told you in this video All you need to know Is that percentage of the websites Which are used in 1-2% of websites So you are safe And as you improve your CSS skills I hope you are enjoying this course And if you haven't accessed the playlist yet Then click here And save And access the source code Thank you so much for watching this video And I will see you next time"
+}

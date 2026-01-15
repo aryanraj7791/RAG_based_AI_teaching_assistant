@@ -1,0 +1,2658 @@
+{
+  "chunks": [
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 2.0,
+      "text": " we talked about selectors in css"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 2.0,
+      "end": 5.0,
+      "text": " in today's video we will see selectors more closely"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 5.0,
+      "end": 8.0,
+      "text": " and i will tell you some things about selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 8.0,
+      "end": 11.0,
+      "text": " which we will use in real life when we will build websites"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 11.0,
+      "end": 13.0,
+      "text": " so with high energy please like this video"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 13.0,
+      "end": 15.0,
+      "text": " and write sigma batch in the comment section below"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 15.0,
+      "end": 17.0,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 17.0,
+      "end": 19.0,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 26.0,
+      "end": 28.0,
+      "text": " so before i move ahead in this video"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 28.0,
+      "end": 30.0,
+      "text": " i want to take you to the github"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 33.0,
+      "text": " where i gave you the source code"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 33.0,
+      "end": 36.0,
+      "text": " and this time i won't ask you to access the source code"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 36.0,
+      "end": 38.0,
+      "text": " but i will show you the selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 38.0,
+      "end": 40.0,
+      "text": " which we have already talked about"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 40.0,
+      "end": 46.0,
+      "text": " here i have made a folder named video3735"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 46.0,
+      "end": 50.0,
+      "text": " and i will type more on selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 50.0,
+      "end": 53.0,
+      "text": " and let's make it more on css selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 53.0,
+      "end": 54.0,
+      "text": " it will be better"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 54.0,
+      "end": 57.0,
+      "text": " now i will tell you some important things about selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 57.0,
+      "end": 59.0,
+      "text": " so let's start"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 59.0,
+      "end": 65.0,
+      "text": " so here i will write dev.box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 65.0,
+      "end": 67.0,
+      "text": " and after that i will write dev.box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 67.0,
+      "end": 70.0,
+      "text": " and here i will write heyimabox"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 70.0,
+      "end": 73.0,
+      "text": " and suppose i want to replicate this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 73.0,
+      "end": 75.0,
+      "text": " and after that let's say"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 75.0,
+      "end": 78.0,
+      "text": " i want to see how it will look like"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 80.0,
+      "text": " and i will open it and browse it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 80.0,
+      "end": 82.0,
+      "text": " and it will look like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 85.0,
+      "text": " if i want to select the first element"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 85.0,
+      "end": 87.0,
+      "text": " i can select the first element"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 87.0,
+      "end": 89.0,
+      "text": " so if i write dot boxes"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 89.0,
+      "end": 91.0,
+      "text": " and i write first child"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 93.0,
+      "text": " so i can select the first child"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 93.0,
+      "end": 95.0,
+      "text": " and make the background color red"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 97.0,
+      "text": " and i have to do dot box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 99.0,
+      "text": " so basically what happens"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 99.0,
+      "end": 101.0,
+      "text": " it means dot box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 101.0,
+      "end": 103.0,
+      "text": " if it is the first child of the parent"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 103.0,
+      "end": 105.0,
+      "text": " then background color will be red"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 105.0,
+      "end": 107.0,
+      "text": " and it will be the same as the first one"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 107.0,
+      "end": 109.0,
+      "text": " and i wrote boxes before"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 109.0,
+      "end": 111.0,
+      "text": " so it was written on this box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 111.0,
+      "end": 113.0,
+      "text": " because boxes is the first child of the parent"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 113.0,
+      "end": 115.0,
+      "text": " so it will look like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 115.0,
+      "end": 117.0,
+      "text": " many people get confused"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 117.0,
+      "end": 119.0,
+      "text": " but i hope you understood it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 119.0,
+      "end": 121.0,
+      "text": " after that i will say"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 121.0,
+      "end": 123.0,
+      "text": " i can select the first letter of dot box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 123.0,
+      "end": 125.0,
+      "text": " infact i can select the first line"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 125.0,
+      "end": 127.0,
+      "text": " if it has a lot of say text"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 129.0,
+      "text": " and i can say"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 131.0,
+      "text": " color it yellow"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 131.0,
+      "end": 133.0,
+      "text": " and for that i will comment this one"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 133.0,
+      "end": 135.0,
+      "text": " and maybe i will have to add a big lorem here"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 135.0,
+      "end": 137.0,
+      "text": " lorem 455"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 137.0,
+      "end": 139.0,
+      "text": " i know it's a lot of text"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 139.0,
+      "end": 141.0,
+      "text": " now see the first line"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 141.0,
+      "end": 143.0,
+      "text": " is yellow"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 143.0,
+      "end": 145.0,
+      "text": " and rest of the lines are"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 147.0,
+      "text": " default black"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 147.0,
+      "end": 149.0,
+      "text": " so i can select the first line from css"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " and if i make it smaller"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 153.0,
+      "text": " see the first line is rendered"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 155.0,
+      "text": " and it doesn't mean"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 157.0,
+      "text": " that first line has so many words"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 159.0,
+      "text": " or characters"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 159.0,
+      "end": 161.0,
+      "text": " or let us say not so much width"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 161.0,
+      "end": 163.0,
+      "text": " your device's first line"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 163.0,
+      "end": 165.0,
+      "text": " now see it's color is yellow"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 165.0,
+      "end": 167.0,
+      "text": " but you got the point"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 167.0,
+      "end": 169.0,
+      "text": " i am trying to"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 169.0,
+      "end": 171.0,
+      "text": " make it black"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 171.0,
+      "end": 173.0,
+      "text": " and see"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 173.0,
+      "end": 175.0,
+      "text": " it's changed to red"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 177.0,
+      "text": " see it's changing to red"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 177.0,
+      "end": 179.0,
+      "text": " if you can see"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 179.0,
+      "end": 181.0,
+      "text": " so you can select the first line like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " if i come back"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 185.0,
+      "text": " we talked about element selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 185.0,
+      "end": 187.0,
+      "text": " class selector, id selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 187.0,
+      "end": 189.0,
+      "text": " child selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 189.0,
+      "end": 191.0,
+      "text": " if it's a direct child"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 191.0,
+      "end": 193.0,
+      "text": " it will be selected like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 195.0,
+      "text": " descendant selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 195.0,
+      "end": 197.0,
+      "text": " if there is a P in div"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 197.0,
+      "end": 199.0,
+      "text": " then we will select all the elements"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 201.0,
+      "text": " then universal selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 201.0,
+      "end": 203.0,
+      "text": " i want to show you one more thing"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 203.0,
+      "end": 205.0,
+      "text": " related to universal selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 205.0,
+      "end": 207.0,
+      "text": " if i want to"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 207.0,
+      "end": 209.0,
+      "text": " i will make it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 209.0,
+      "end": 211.0,
+      "text": " ctrl z"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 213.0,
+      "text": " and make the text smaller"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 213.0,
+      "end": 215.0,
+      "text": " i am first box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 215.0,
+      "end": 217.0,
+      "text": " and i will comment this too"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 217.0,
+      "end": 219.0,
+      "text": " and i will say"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " that today"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 221.0,
+      "end": 223.0,
+      "text": " i will write"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " all elements"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " and what you do with all elements"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " color it blue"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 233.0,
+      "text": " dot box star means"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " it will apply on all elements"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " and let's say i say border"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " 2 pixels solid black"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " do like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " so you see here it will apply"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " border 2 pixels solid black"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " so to select all elements"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " in boxes"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " you can do like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " dot box star"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " so i can say many selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 255.0,
+      "end": 257.0,
+      "text": " but i want to"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 259.0,
+      "text": " teach you as much as is necessary"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " and to do this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " i will choose only"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " selectors which will be"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " used the most when we make"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " real world websites"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " now i will tell you about attribute selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 273.0,
+      "text": " i told you in between the quotes"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " but let's say i put"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " let's say i put"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " data color is equal to"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " primary"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " now i want that"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " where data color is primary"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " margin top will apply"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " so i can use attribute selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " and i can say"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " data color"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " is equal to primary"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " so what you do"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " let's say margin top"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " 45 pixels"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " and where data color is"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " primary, margin top will apply"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " you can see here"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " if i see this, data color was primary"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " so margin top is applied"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " and"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " here border is also applied"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " so i have applied margin and border"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " if i do padding, it will apply from inside"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " let me tell you this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " so you can see border from inside"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " so margin top is applied in this element"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " because data color was primary"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " you can do this for any attribute"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " not necessary for data"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " you can do it for classes, id"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " whatever attribute is applied in html element"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " you can group"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " so if i want to group all"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " paragraphs, all a's"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " all box classes"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " and all data color primaries"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " so i can group them"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " so this is group of selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " and it will affect all"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " because i have selected all"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " a's and p's"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " so this is group of selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " now i want to show you"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " i will comment this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " i don't want you to get confused"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " by its effect"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " so in boxes"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " or i write"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " in the box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " i say"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " nth child"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " if nth child is even"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " then make background color blue"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " so if nth child is even"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " then make background color blue"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " so this count starts from 1"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " 1,2,3, if 2 is even"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " then it is blue, if 1 and 3 are odd"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " you can do it like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " you can write even or odd directly"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " so this is our nth child"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " now what you can do"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " in dot box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " you can put a number"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " 1,2,3,4 and nth last child"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " i write 1"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " and after that i write background color red"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " the first one will be red"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " and if you do 2"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " then the second one will be red"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " and it means"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " top from bottom"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " so this is the same thing"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " people used to say"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " when we were in school"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " we did top but from bottom"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " so you can do this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " then when you write nth"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " you will see"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " more such pseudo-selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " so you can explore them"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " and here as you will take arrow keys"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " it is written"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " that don't use"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " key properties experimental"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " then it represents an element that has"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " been used by everyone"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " nth last child"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " and some experimental properties"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " which i want you to stay away from"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " so these are nth child properties"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " which you can use"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " i don't want to make videos"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " too bloated"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " in fact useless is nothing"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " i will say that if you are a beginner"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " and you are doing web development"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " then relatively"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " i am not discussing"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " less useful properties"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " i want to make a 10-20 minutes video"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " in which i will talk about"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " the topic instead of talking about everything"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " i don't want to make a documentation video"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " so i want to tell you about before and after"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " if i write boxes here"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " and here before"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " then after doing this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " i can put content"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " and i can say in content Harry is good"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " so what is the point of putting content"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " by doing these boxes before"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " now when i will inspect it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " i will do it here"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " now when i write boxes here"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " then here before element is inserted"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " means in boxes"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " before the main content of boxes"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " he put an element"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " and his content is done"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " so in this way element"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " can be dynamically inserted"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " through CSS"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " what can be done?"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " dynamically insert element through CSS"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " and this is done by before and after"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " very important point"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " what is used?"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " before will be"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " before main content"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " you can put content"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " after will be"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " i will show you after"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " can we use both before and after?"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " yes we can"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " and i will write after"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " sigma course is also good"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " and if i show you"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " here Harry is good"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " sigma course is also good"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " i can also style it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " i can change its color"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " i can do all that"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " so i can do styling"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " i can do blue"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " after is also good"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " and here you can see"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " before will be inserted"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " after will be inserted"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " sometimes content has to be put dynamically"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " then before and after"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " pseudo elements are used"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " they are called pseudo elements"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " not selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " and you can write CSS in it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " i have told you about list markers"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " now i will tell you about selection"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " so i will say"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " dot boxes selection"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 599.0,
+      "text": " if someone has selected"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 601.0,
+      "text": " then let us say i want"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " color to be aqua"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " and i will not write"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " in any element conjunction"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " i will write it like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " so it will work for all page selection"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " so i will select"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " color aqua selected text"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " i can add background"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " background color is black"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " and color aqua"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " and you can see it will be selected like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " so our selector"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " will select selected elements"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " and apply style on it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " so you can do this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " now i will tell you about first letter"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " so if i want"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " my dot box"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " and its first letter"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " its color"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " what will happen"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 645.0,
+      "text": " suppose its color will be"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " let me scroll it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 647.0,
+      "end": 649.0,
+      "text": " suppose it will be purple"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " or it will be peru"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 653.0,
+      "text": " i will add semicolon"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 653.0,
+      "end": 655.0,
+      "text": " and show you"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 657.0,
+      "text": " so our first letter color"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 657.0,
+      "end": 659.0,
+      "text": " will be purple"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " you can also do transform uppercase"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 663.0,
+      "text": " as i told you before"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 665.0,
+      "text": " but you can select first letter like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 665.0,
+      "end": 667.0,
+      "text": " and obviously you can increase font font"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " if i increase font size to 45 pixels"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 671.0,
+      "text": " which is ridiculously"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 673.0,
+      "text": " large font size"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " so you can see it like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 675.0,
+      "end": 677.0,
+      "text": " now i will tell you about input element"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 679.0,
+      "text": " suppose i have a form"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 681.0,
+      "text": " input type is equal to text"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 681.0,
+      "end": 683.0,
+      "text": " and suppose i write"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 683.0,
+      "end": 685.0,
+      "text": " placeholder is equal to type"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 687.0,
+      "text": " or name here"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " suppose i wrote this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " now i can target input"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " and say that"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 693.0,
+      "end": 695.0,
+      "text": " i want to target its placeholder"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " and i want to blue"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 699.0,
+      "text": " its color"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 699.0,
+      "end": 701.0,
+      "text": " so i can change its placeholder color"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 703.0,
+      "text": " i can change its size"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 705.0,
+      "text": " i can do many things"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " in its placeholder"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " suppose i want to increase its font size"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " i want it to be 56 pixels"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 711.0,
+      "end": 713.0,
+      "text": " which is ridiculously large font size"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 715.0,
+      "text": " so it will overflow"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 717.0,
+      "text": " and it will look like this"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " sometimes you need this effect circle"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " so i will correct the placeholder"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " of input"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " what is this behavior of mine"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " that i am doing it in blue color"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 729.0,
+      "text": " lets show it better"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 729.0,
+      "end": 731.0,
+      "text": " so you can see that"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 733.0,
+      "text": " some website is being created"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 735.0,
+      "text": " its not just demo"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 735.0,
+      "end": 737.0,
+      "text": " i know that you are waiting for"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " beautiful websites"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 741.0,
+      "text": " so i hope this thing is clear"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 741.0,
+      "end": 743.0,
+      "text": " so these were some"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " pseudo selectors"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " which i wanted to tell you"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " and in my opinion"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " this is enough"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 753.0,
+      "text": " if anything else is needed"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 753.0,
+      "end": 755.0,
+      "text": " i will tell you"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 755.0,
+      "end": 757.0,
+      "text": " i just hope that"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 759.0,
+      "text": " you are enjoying this video"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 759.0,
+      "end": 761.0,
+      "text": " i will write something in the comment section"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 761.0,
+      "end": 763.0,
+      "text": " if you have not yet"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " access the sigma web development playlist"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " click here and bookmark it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 767.0,
+      "end": 769.0,
+      "text": " click here and save it"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " and i am also adding the get up code"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 771.0,
+      "end": 773.0,
+      "text": " so you will get all the get up code"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " and i hope you are enjoying this video"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " i want everyone's comment section"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 779.0,
+      "text": " so that's it for this video"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 779.0,
+      "end": 781.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 781.0,
+      "end": 783.0,
+      "text": " and i will see you next time"
+    },
+    {
+      "tut_num": "35",
+      "title": "More on CSS Selectors \uff5c Sigma Web Development Course",
+      "start": 787.0,
+      "end": 789.0,
+      "text": " bye"
+    }
+  ],
+  "text": " we talked about selectors in css in today's video we will see selectors more closely and i will tell you some things about selectors which we will use in real life when we will build websites so with high energy please like this video and write sigma batch in the comment section below let's go to the computer screen let's roll the intro so before i move ahead in this video i want to take you to the github where i gave you the source code and this time i won't ask you to access the source code but i will show you the selectors which we have already talked about here i have made a folder named video3735 and i will type more on selectors and let's make it more on css selectors it will be better now i will tell you some important things about selectors so let's start so here i will write dev.box and after that i will write dev.box and here i will write heyimabox and suppose i want to replicate this and after that let's say i want to see how it will look like and i will open it and browse it and it will look like this if i want to select the first element i can select the first element so if i write dot boxes and i write first child so i can select the first child and make the background color red and i have to do dot box so basically what happens it means dot box if it is the first child of the parent then background color will be red and it will be the same as the first one and i wrote boxes before so it was written on this box because boxes is the first child of the parent so it will look like this many people get confused but i hope you understood it after that i will say i can select the first letter of dot box infact i can select the first line if it has a lot of say text and i can say color it yellow and for that i will comment this one and maybe i will have to add a big lorem here lorem 455 i know it's a lot of text now see the first line is yellow and rest of the lines are default black so i can select the first line from css and if i make it smaller see the first line is rendered and it doesn't mean that first line has so many words or characters or let us say not so much width your device's first line now see it's color is yellow but you got the point i am trying to make it black and see it's changed to red see it's changing to red if you can see so you can select the first line like this if i come back we talked about element selector class selector, id selector child selector if it's a direct child it will be selected like this descendant selector if there is a P in div then we will select all the elements then universal selector i want to show you one more thing related to universal selector if i want to i will make it ctrl z and make the text smaller i am first box and i will comment this too and i will say that today i will write all elements and what you do with all elements color it blue so what will happen dot box star means it will apply on all elements and let's say i say border 2 pixels solid black do like this so you see here it will apply border 2 pixels solid black so to select all elements in boxes you can do like this dot box star so i can say many selectors but i want to teach you as much as is necessary and to do this i will choose only selectors which will be used the most when we make real world websites now i will tell you about attribute selector i told you in between the quotes but let's say i put let's say i put data color is equal to primary now i want that where data color is primary margin top will apply so i can use attribute selector and i can say data color is equal to primary so what you do let's say margin top 45 pixels and where data color is primary, margin top will apply you can see here if i see this, data color was primary so margin top is applied and here border is also applied so i have applied margin and border if i do padding, it will apply from inside let me tell you this so you can see border from inside so margin top is applied in this element because data color was primary you can do this for any attribute not necessary for data you can do it for classes, id whatever attribute is applied in html element you can group so if i want to group all paragraphs, all a's all box classes and all data color primaries so i can group them so this is group of selector and it will affect all because i have selected all a's and p's so this is group of selectors now i want to show you i will comment this i don't want you to get confused by its effect so in boxes or i write in the box i say nth child if nth child is even then make background color blue so if nth child is even then make background color blue so this count starts from 1 1,2,3, if 2 is even then it is blue, if 1 and 3 are odd you can do it like this you can write even or odd directly so this is our nth child selector now what you can do in dot box you can put a number 1,2,3,4 and nth last child i write 1 and after that i write background color red so you can see the first one will be red and if you do 2 then the second one will be red and it means top from bottom so this is the same thing people used to say when we were in school we did top but from bottom so you can do this then when you write nth you will see more such pseudo-selectors so you can explore them and here as you will take arrow keys it is written that don't use key properties experimental then it represents an element that has been used by everyone nth last child and some experimental properties which i want you to stay away from so these are nth child properties which you can use i don't want to make videos too bloated in fact useless is nothing i will say that if you are a beginner and you are doing web development then relatively i am not discussing less useful properties i want to make a 10-20 minutes video in which i will talk about the topic instead of talking about everything i don't want to make a documentation video so i want to tell you about before and after if i write boxes here and here before then after doing this i can put content and i can say in content Harry is good so what is the point of putting content by doing these boxes before now when i will inspect it i will do it here now when i write boxes here then here before element is inserted means in boxes before the main content of boxes he put an element and his content is done so in this way element can be dynamically inserted through CSS what can be done? dynamically insert element through CSS and this is done by before and after very important point what is used? before will be before main content you can put content after will be i will show you after can we use both before and after? yes we can and i will write after sigma course is also good and if i show you like this here Harry is good sigma course is also good i can also style it i can change its color i can do all that so i can do styling i can do blue after is also good and here you can see before will be inserted after will be inserted sometimes content has to be put dynamically then before and after pseudo elements are used they are called pseudo elements not selectors and you can write CSS in it i have told you about list markers now i will tell you about selection so i will say dot boxes selection if someone has selected then let us say i want color to be aqua and i will not write in any element conjunction i will write it like this so it will work for all page selection so i will select color aqua selected text i can add background background color is black and color aqua and you can see it will be selected like this so our selector will select selected elements and apply style on it so you can do this now i will tell you about first letter so if i want my dot box and its first letter its color what will happen suppose its color will be let me scroll it suppose it will be purple or it will be peru i will add semicolon and show you so our first letter color will be purple you can also do transform uppercase as i told you before but you can select first letter like this and obviously you can increase font font if i increase font size to 45 pixels which is ridiculously large font size so you can see it like this now i will tell you about input element suppose i have a form input type is equal to text and suppose i write placeholder is equal to type or name here suppose i wrote this now i can target input and say that i want to target its placeholder and i want to blue its color so i can change its placeholder color i can change its size i can do many things in its placeholder suppose i want to increase its font size i want it to be 56 pixels which is ridiculously large font size so it will overflow and it will look like this sometimes you need this effect circle so i will correct the placeholder of input what is this behavior of mine that i am doing it in blue color lets show it better so you can see that some website is being created its not just demo i know that you are waiting for beautiful websites so i hope this thing is clear so these were some pseudo selectors which i wanted to tell you and in my opinion this is enough if anything else is needed i will tell you i just hope that you are enjoying this video i will write something in the comment section if you have not yet access the sigma web development playlist click here and bookmark it click here and save it and i am also adding the get up code so you will get all the get up code and i hope you are enjoying this video i want everyone's comment section so that's it for this video thank you so much for watching this video and i will see you next time bye"
+}

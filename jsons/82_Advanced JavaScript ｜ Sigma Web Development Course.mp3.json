@@ -1,0 +1,2728 @@
+{
+  "chunks": [
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.0,
+      "text": " There are some concepts in JavaScript that will be very useful for you"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 4.0,
+      "end": 7.0,
+      "text": " For example, there is a concept of destructuring which will be very useful for you"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 7.0,
+      "end": 10.0,
+      "text": " There is a spread operator which is very useful"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 10.0,
+      "end": 13.0,
+      "text": " There is IIFE in JavaScript"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 13.0,
+      "end": 16.0,
+      "text": " There is a concept of hosting which I am going to tell you all"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 16.0,
+      "end": 20.0,
+      "text": " Like this video and write sigma batch in the comment section"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 20.0,
+      "end": 22.0,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 22.0,
+      "end": 24.0,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 31.0,
+      "end": 34.0,
+      "text": " So guys, I am here in my computer screen"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 34.0,
+      "end": 38.0,
+      "text": " I have made an index.html and a script.jsv"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 38.0,
+      "end": 39.0,
+      "text": " I am going to make a script.jsv"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 39.0,
+      "end": 42.0,
+      "text": " And what I am going to tell you all is very important"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 42.0,
+      "end": 44.0,
+      "text": " And that is our advanced JavaScript"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 44.0,
+      "end": 47.0,
+      "text": " So let's go, we are going to learn advanced JavaScript"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 47.0,
+      "end": 50.0,
+      "text": " So the most important topic in advanced JavaScript is"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 50.0,
+      "end": 53.0,
+      "text": " Spread operator"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 53.0,
+      "end": 55.0,
+      "text": " Then I have to tell you about destructuring"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 55.0,
+      "end": 58.0,
+      "text": " Then I have to tell you about many other things"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 67.0,
+      "text": " So I am referring to these notes because I have written only what you need for projects"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 67.0,
+      "end": 68.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 70.0,
+      "text": " So with that said"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 70.0,
+      "end": 74.0,
+      "text": " Here is our advanced JavaScript chapter"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 74.0,
+      "end": 76.0,
+      "text": " Which I want to tell you all"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 76.0,
+      "end": 78.0,
+      "text": " So the first concept is IIFE"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 82.0,
+      "text": " If you have seen it, then we try to commit async"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 87.0,
+      "text": " Suppose I have an async function which gets sleep for a few seconds"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 87.0,
+      "end": 92.0,
+      "text": " And I say here that it will return new promise"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 95.0,
+      "text": " And resolve reject"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 95.0,
+      "end": 96.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 96.0,
+      "end": 99.0,
+      "text": " And I make it like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 99.0,
+      "end": 101.0,
+      "text": " And I say that nothing will happen in this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 101.0,
+      "end": 105.0,
+      "text": " We just have to set timeout"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 105.0,
+      "end": 109.0,
+      "text": " And we have to set timeout for 1000 seconds"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 109.0,
+      "end": 110.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 112.0,
+      "text": " So here we have set timeout like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 112.0,
+      "end": 115.0,
+      "text": " And we will return"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 115.0,
+      "end": 117.0,
+      "text": " Sorry, we will resolve"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 117.0,
+      "end": 119.0,
+      "text": " Okay"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 119.0,
+      "end": 121.0,
+      "text": " After 45 seconds"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 121.0,
+      "end": 124.0,
+      "text": " And suppose I write here let A is equal to"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 127.0,
+      "text": " And I await sleep"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 129.0,
+      "text": " So I am awaiting sleep"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 132.0,
+      "text": " And suppose I await sleep as well as B"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 134.0,
+      "text": " So here we will see an error"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 134.0,
+      "end": 136.0,
+      "text": " I will include this script here before the body"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 138.0,
+      "text": " We will see an error"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 139.0,
+      "text": " What will be that error?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 139.0,
+      "end": 141.0,
+      "text": " That error will be that you"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 141.0,
+      "end": 145.0,
+      "text": " Script colon src and here script.js"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 148.0,
+      "text": " That error will be that you can't use it"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 148.0,
+      "end": 149.0,
+      "text": " Why you can't use it?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " Because you have to make an async function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 155.0,
+      "text": " But we don't want to use async function every time"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 157.0,
+      "text": " The reason for that is"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 160.0,
+      "text": " We want to do everything there"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 162.0,
+      "text": " For that we use IIFE"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 162.0,
+      "end": 164.0,
+      "text": " What is IIFE?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 166.0,
+      "text": " Make a function and invoke it immediately"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 168.0,
+      "text": " So suppose I make a function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 168.0,
+      "end": 170.0,
+      "text": " And I will put it in main function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " And then invoke it"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 173.0,
+      "text": " What will I do here?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 173.0,
+      "end": 175.0,
+      "text": " I will say that this is a function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 177.0,
+      "text": " And we will keep the name of this function as main"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 177.0,
+      "end": 181.0,
+      "text": " And this function will go inside this function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " And it will be immediately invoked"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 185.0,
+      "text": " And this function will be an async function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 185.0,
+      "end": 188.0,
+      "text": " So we have made it an immediately invoked function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 190.0,
+      "text": " It is a function that is immediately invoked"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 190.0,
+      "end": 192.0,
+      "text": " So you see here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " We call it IIFE"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " Immediately invoked function expression"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 198.0,
+      "text": " This is the immediate invoked function expression"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 198.0,
+      "end": 200.0,
+      "text": " Now that error will not come"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " So if I do console.log"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " Suppose I do console.log here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 208.0,
+      "text": " And suppose I do console.log here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 211.0,
+      "text": " So console.log a console.log b"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 213.0,
+      "text": " And here we have 4545"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 213.0,
+      "end": 216.0,
+      "text": " We are not getting the error we were getting before"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 218.0,
+      "text": " So this was our IIFE"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " Next concept is destructuring"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 223.0,
+      "text": " I will tell you about destructuring according to me"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " Suppose I have an array"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " Let x y is equal to"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " I will write it like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " And suppose I write"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 233.0,
+      "text": " Let x, y is equal to"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " And I write 1,5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " Now if I write console.log here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " And I write x and y here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " So will I get 1 and 5?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " The answer is no I will not get 1 and 5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " So here we have to get the first undefined"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " And then we get 1 and 5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " But if I tell this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " That I will remove x and 5 from this array"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " Then I will have to make an array like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " So I will tell this that"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 255.0,
+      "end": 257.0,
+      "text": " If x and 5 are equal to 1 and 5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 257.0,
+      "end": 259.0,
+      "text": " Then it will understand that"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " Yes, x is 1 and y is 5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " If I write 1,5,7 here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " Then what will happen?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " x will be 1 and y will be 5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " And after this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " 7 will not be assigned to anything"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 273.0,
+      "text": " So what will it do?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " It will assign x and y to 1 and 5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " So this is a very simple thing"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " Which is used a lot in JavaScript"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " Now suppose I want"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " So x becomes 7"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " And y becomes 20"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " And after 20 if some numbers are written"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " I want to keep it in a third array"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " So if I write something like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " 10x and triple dot"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " I will write rest here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " Suppose I write x,y"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " And I write rest here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " Or I can write anything"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " Rest is a variable"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " And I write 7,8,9,10"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " So I will write"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " x,y and rest"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " So x will be 1, y will be 5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " And rest will be 7 to 10"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " So x,y will be 1 and 5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " And rest will be 7 to 10"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " So 7,8,9,10"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " So here you should know"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " How this thing works"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " So we have seen this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " Now what we will do"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " 7,8,9,10"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " We have already taken rest"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " This is destructuring"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " If I had not written rest"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " Then nothing would have happened"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " So here you can see"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " 1,5 and 7 are there"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " It's very simple"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " Many people comment and ask me"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " Why are you showing notes"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " Show me slides"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " But I can convey notes"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " And you can understand"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " As long as things are going well"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " So here I wrote"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " x,y,c"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " And rest will be 7,11,21"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " And 8,8"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " Similarly"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " We can do 3D destructuring"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " If I have"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " A1"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " I will comment this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " And I will make an object"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " Let obj is equal to"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " A1,B2"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " And C is 3"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " Now suppose I want to"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " Take out A and B from this object"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " So I will put"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " This object here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " And I will put it in curly bracket"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " It means"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " 1 and 2 will come out"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " And I will"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " Lock console.A and B"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " So I will get 1 and 2"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " Now you can say"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " Why did we do this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " Sometimes we have a big object"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " And we need 3-4 things"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " So we can pull out"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " And A and B will be the variable"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " And A and B will come out"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " We need to do this in projects"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " And when you learn"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " React"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " And you will make projects in this course"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " Then you will know"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " What is the need of this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " And why"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " Now here is spread syntax"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " Spread syntax is very simple"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " What we can do here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " Suppose I have a function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " And I will make"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " Function sum"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " And I will write"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " A,B and C"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " So it is giving 3 numbers"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " And it is returning A,B and C"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " And I want"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " To use this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " With some numbers of my array"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " 1,4 and 6 and I want to sum these three"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " So how will you do this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " You will say sum is"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " Arr0 plus"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " Arr1"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " And plus Arr2"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " And 0,1 and 2"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " Arr0,Arr1,Arr2"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " So here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " 1,4 and 6 will be summed"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " And 11 will be seen"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " And no surprises"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " But"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " There was a simple way"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " I will say"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " Console.logsum"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " And here I will open"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " Arr"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " And I can give this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " To sum"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " In case you get confused"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " I will tell you that I can use sum function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " If I use sum function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " Then 11 will come but I can take 11"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " So this and this are identical"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " This function is giving sum"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " To arr0,1 and 2"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " This function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " When I write triple.arr"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " I say open arr"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " It is spread operator"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " It means open and spread its values"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " So it will give its values"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " 1,4 and 6 to sum"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " So both will come 11"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " So spread operator does this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " We have a special case"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " If we make an arr"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " And we make obj is equal to arr"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " It will make something like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " 0,1,1,7,2,11"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " It means it will map first value of array"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " From 0,2,1,3"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " From 2"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " Basically index colon value"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " So index colon value"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " If you want to do it, you can do it"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " So here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " I have done the same thing"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " And I have given a quick quiz"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " Which you can see"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " After this global,local"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " And there is a block scope in javascript"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " Let and cons give block levels"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " So if you have made a block"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " It will have let"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " If you have written let a is equal to 27"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " It won't be available outside"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " But if you have written let a"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " And have updated the same value inside"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " It will be same value update"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " Listen to me again if you didn't understand"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " A variable declared within a javascript"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " Function becomes local to the function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " So you should know this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " And variable declared outside a function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " So this thing should be clear"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " After this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " There is a concept of hosting"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " What is hosting?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " Now what happens if you are"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " Defining a variable"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " Using var"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " This is not in letter const"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " If you are doing it through var"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " If you have written console.log a"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " Let me write console.log"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " console.log a1"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " And here I will write"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " var a1 is equal to 5"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " Or I will write 6"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " So you guys see"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " Here console.log a1"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " Which is undefined"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " I can see it here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " But if I write let"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " It will say"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " What is this?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " A1 is nothing"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " Now you see one thing"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 645.0,
+      "text": " I didn't see 6, I saw undefined"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " So if you write var a1 is equal to 6"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 647.0,
+      "end": 649.0,
+      "text": " So this var a1 part"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " Looks like it is up"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 653.0,
+      "text": " It will do something like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 653.0,
+      "end": 655.0,
+      "text": " It won't do this literally"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 657.0,
+      "text": " But after writing var a1"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 657.0,
+      "end": 659.0,
+      "text": " This a1 is equal to 6 will stay here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " And var a1 will do it"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 663.0,
+      "text": " So declarations will go at the top"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 665.0,
+      "text": " And you won't see error here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 665.0,
+      "end": 667.0,
+      "text": " If you have declared it below var"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " But I recommend you to use"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 671.0,
+      "text": " Letter const"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 673.0,
+      "text": " So the concept of hosting is quite asked"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " So the hosting is just that"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 675.0,
+      "end": 677.0,
+      "text": " If you have written var a1 is equal to 6"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 679.0,
+      "text": " You can use var up here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 681.0,
+      "text": " But it will be undefined"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 681.0,
+      "end": 683.0,
+      "text": " Because only var a1 will go up"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 683.0,
+      "end": 685.0,
+      "text": " A1 is equal to 6 will not go up"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 687.0,
+      "text": " It will stay here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " So var a1 will take javascript interpreter"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " And put it here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " Now I want to tell you that"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 693.0,
+      "end": 695.0,
+      "text": " This a1 will host at the top of the block"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " Which is inside this block"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 699.0,
+      "text": " So if I write console.log a1 here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 699.0,
+      "end": 701.0,
+      "text": " I will see error"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 703.0,
+      "text": " So if I have done var a1 is equal to 6"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 705.0,
+      "text": " So a1 is only in this function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " Here I will still see error"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " a1 is not defined"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " But if I remove this a1"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 711.0,
+      "end": 713.0,
+      "text": " Then I will see"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 715.0,
+      "text": " A1 undefined"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 717.0,
+      "text": " So this is hosting"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " So I will explain hosting again"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " So hosting refers to the process"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " Whereby the interpreter appears to move"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " The declarations to the top of the code"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " Before execution"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 729.0,
+      "text": " Variables can thus be referenced before they are declared in javascript"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 729.0,
+      "end": 731.0,
+      "text": " So here you can see"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 733.0,
+      "text": " I have run hello harry"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 735.0,
+      "text": " If I am making a function below"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 735.0,
+      "end": 737.0,
+      "text": " It will work because function is also hosted"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " So if you have made a function below"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 741.0,
+      "text": " Then you can use it"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 741.0,
+      "end": 743.0,
+      "text": " But if you have made a function with const"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " Then you can't do it"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " So I will show you this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " So what if I make a function below"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " And I have to put semicolon here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 753.0,
+      "text": " Because I am using IIFE"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 753.0,
+      "end": 755.0,
+      "text": " So you have to put semicolon"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 755.0,
+      "end": 757.0,
+      "text": " So you can see if it will work"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 759.0,
+      "text": " So if I make a function like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 759.0,
+      "end": 761.0,
+      "text": " I will make a function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 761.0,
+      "end": 763.0,
+      "text": " const sleep equal to"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " and I will write async"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " and I will make a function"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 767.0,
+      "end": 769.0,
+      "text": " like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " and I will make a function like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 771.0,
+      "end": 773.0,
+      "text": " So will it work?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " Will it give error?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " I will do the same thing here"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 779.0,
+      "text": " I will sum instead of sleep"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 779.0,
+      "end": 781.0,
+      "text": " and I will do it like this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 781.0,
+      "end": 783.0,
+      "text": " and I will cut it"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 783.0,
+      "end": 785.0,
+      "text": " and I will sum it"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 785.0,
+      "end": 787.0,
+      "text": " So actually"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 787.0,
+      "end": 789.0,
+      "text": " we are not using this"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 789.0,
+      "end": 791.0,
+      "text": " We are not using sleep"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 791.0,
+      "end": 793.0,
+      "text": " because I have commented out the code"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 793.0,
+      "end": 795.0,
+      "text": " But will it give error?"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 795.0,
+      "end": 797.0,
+      "text": " Yes it will give error"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 797.0,
+      "end": 799.0,
+      "text": " It says I cannot access some before initialization"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 799.0,
+      "end": 801.0,
+      "text": " because there is no hosting in let and const"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 801.0,
+      "end": 803.0,
+      "text": " So this is a simple concept"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 803.0,
+      "end": 805.0,
+      "text": " You should come"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 805.0,
+      "end": 807.0,
+      "text": " And this is advanced javascript"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 807.0,
+      "end": 809.0,
+      "text": " Which I will recommend you to download"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 809.0,
+      "end": 811.0,
+      "text": " and read"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 811.0,
+      "end": 813.0,
+      "text": " In upcoming videos we will make projects"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 813.0,
+      "end": 815.0,
+      "text": " We will see full back end"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 815.0,
+      "end": 817.0,
+      "text": " and things will be interesting"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 817.0,
+      "end": 819.0,
+      "text": " But I will suggest you to solve"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 819.0,
+      "end": 821.0,
+      "text": " the exercises in notes"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 821.0,
+      "end": 823.0,
+      "text": " before watching the next video"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 823.0,
+      "end": 825.0,
+      "text": " Because I want you to do something seriously"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 825.0,
+      "end": 827.0,
+      "text": " and you will be able to do it"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 827.0,
+      "end": 829.0,
+      "text": " when you practice"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 829.0,
+      "end": 831.0,
+      "text": " So I will update the source code"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 831.0,
+      "end": 833.0,
+      "text": " and in upcoming videos"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 833.0,
+      "end": 835.0,
+      "text": " we will make great projects"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 835.0,
+      "end": 837.0,
+      "text": " So be ready for them"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 837.0,
+      "end": 839.0,
+      "text": " Thank you so much for watching this video"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 839.0,
+      "end": 841.0,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "82",
+      "title": "Advanced JavaScript \uff5c Sigma Web Development Course",
+      "start": 843.0,
+      "end": 845.0,
+      "text": " Outro Music"
+    }
+  ],
+  "text": " There are some concepts in JavaScript that will be very useful for you For example, there is a concept of destructuring which will be very useful for you There is a spread operator which is very useful There is IIFE in JavaScript There is a concept of hosting which I am going to tell you all Like this video and write sigma batch in the comment section Let's go to the computer screen Let's roll the intro So guys, I am here in my computer screen I have made an index.html and a script.jsv I am going to make a script.jsv And what I am going to tell you all is very important And that is our advanced JavaScript So let's go, we are going to learn advanced JavaScript So the most important topic in advanced JavaScript is Spread operator Then I have to tell you about destructuring Then I have to tell you about many other things So I am referring to these notes because I have written only what you need for projects Okay So with that said Here is our advanced JavaScript chapter Which I want to tell you all So the first concept is IIFE If you have seen it, then we try to commit async Suppose I have an async function which gets sleep for a few seconds And I say here that it will return new promise And resolve reject Okay And I make it like this And I say that nothing will happen in this We just have to set timeout And we have to set timeout for 1000 seconds Okay So here we have set timeout like this And we will return Sorry, we will resolve Okay After 45 seconds And suppose I write here let A is equal to And I await sleep So I am awaiting sleep And suppose I await sleep as well as B So here we will see an error I will include this script here before the body We will see an error What will be that error? That error will be that you Script colon src and here script.js That error will be that you can't use it Why you can't use it? Because you have to make an async function But we don't want to use async function every time The reason for that is We want to do everything there For that we use IIFE What is IIFE? Make a function and invoke it immediately So suppose I make a function And I will put it in main function And then invoke it What will I do here? I will say that this is a function And we will keep the name of this function as main And this function will go inside this function And it will be immediately invoked And this function will be an async function So we have made it an immediately invoked function It is a function that is immediately invoked So you see here We call it IIFE Immediately invoked function expression This is the immediate invoked function expression Now that error will not come So if I do console.log Suppose I do console.log here And suppose I do console.log here So console.log a console.log b And here we have 4545 We are not getting the error we were getting before So this was our IIFE Next concept is destructuring I will tell you about destructuring according to me Suppose I have an array Let x y is equal to I will write it like this And suppose I write Let x, y is equal to And I write 1,5 Now if I write console.log here And I write x and y here So will I get 1 and 5? The answer is no I will not get 1 and 5 So here we have to get the first undefined And then we get 1 and 5 But if I tell this That I will remove x and 5 from this array Then I will have to make an array like this So I will tell this that If x and 5 are equal to 1 and 5 Then it will understand that Yes, x is 1 and y is 5 If I write 1,5,7 here Then what will happen? x will be 1 and y will be 5 And after this 7 will not be assigned to anything So what will it do? It will assign x and y to 1 and 5 So this is a very simple thing Which is used a lot in JavaScript Now suppose I want So x becomes 7 And y becomes 20 And after 20 if some numbers are written I want to keep it in a third array So if I write something like this 10x and triple dot I will write rest here Suppose I write x,y And I write rest here Or I can write anything Rest is a variable And I write 7,8,9,10 So I will write x,y and rest So x will be 1, y will be 5 And rest will be 7 to 10 So x,y will be 1 and 5 And rest will be 7 to 10 So 7,8,9,10 So here you should know How this thing works So we have seen this Now what we will do 7,8,9,10 We have already taken rest This is destructuring If I had not written rest Then nothing would have happened So here you can see 1,5 and 7 are there It's very simple Many people comment and ask me Why are you showing notes Show me slides But I can convey notes And you can understand As long as things are going well So here I wrote x,y,c And rest will be 7,11,21 And 8,8 Similarly We can do 3D destructuring If I have A1 I will comment this And I will make an object Let obj is equal to A1,B2 And C is 3 Now suppose I want to Take out A and B from this object So I will put This object here And I will put it in curly bracket It means 1 and 2 will come out And I will Lock console.A and B So I will get 1 and 2 Now you can say Why did we do this Sometimes we have a big object And we need 3-4 things So we can pull out And A and B will be the variable And A and B will come out We need to do this in projects And when you learn React And you will make projects in this course Then you will know What is the need of this And why Now here is spread syntax Spread syntax is very simple What we can do here Suppose I have a function And I will make Function sum And I will write A,B and C So it is giving 3 numbers And it is returning A,B and C And I want To use this With some numbers of my array 1,4 and 6 and I want to sum these three So how will you do this You will say sum is Arr0 plus Arr1 And plus Arr2 And 0,1 and 2 Arr0,Arr1,Arr2 So here 1,4 and 6 will be summed And 11 will be seen And no surprises But There was a simple way I will say Console.logsum And here I will open Arr And I can give this To sum In case you get confused I will tell you that I can use sum function If I use sum function Then 11 will come but I can take 11 So this and this are identical This function is giving sum To arr0,1 and 2 This function When I write triple.arr I say open arr It is spread operator It means open and spread its values So it will give its values 1,4 and 6 to sum So both will come 11 So spread operator does this We have a special case If we make an arr And we make obj is equal to arr It will make something like this 0,1,1,7,2,11 It means it will map first value of array From 0,2,1,3 From 2 Basically index colon value So index colon value If you want to do it, you can do it So here I have done the same thing And I have given a quick quiz Which you can see After this global,local And there is a block scope in javascript Let and cons give block levels So if you have made a block It will have let If you have written let a is equal to 27 It won't be available outside But if you have written let a And have updated the same value inside It will be same value update Listen to me again if you didn't understand A variable declared within a javascript Function becomes local to the function So you should know this And variable declared outside a function So this thing should be clear After this There is a concept of hosting What is hosting? Now what happens if you are Defining a variable Using var This is not in letter const If you are doing it through var If you have written console.log a Let me write console.log console.log a1 And here I will write var a1 is equal to 5 Or I will write 6 So you guys see Here console.log a1 Which is undefined I can see it here But if I write let It will say What is this? A1 is nothing Now you see one thing I didn't see 6, I saw undefined So if you write var a1 is equal to 6 So this var a1 part Looks like it is up It will do something like this It won't do this literally But after writing var a1 This a1 is equal to 6 will stay here And var a1 will do it So declarations will go at the top And you won't see error here If you have declared it below var But I recommend you to use Letter const So the concept of hosting is quite asked So the hosting is just that If you have written var a1 is equal to 6 You can use var up here But it will be undefined Because only var a1 will go up A1 is equal to 6 will not go up It will stay here So var a1 will take javascript interpreter And put it here Now I want to tell you that This a1 will host at the top of the block Which is inside this block So if I write console.log a1 here I will see error So if I have done var a1 is equal to 6 So a1 is only in this function Here I will still see error a1 is not defined But if I remove this a1 Then I will see A1 undefined So this is hosting So I will explain hosting again So hosting refers to the process Whereby the interpreter appears to move The declarations to the top of the code Before execution Variables can thus be referenced before they are declared in javascript So here you can see I have run hello harry If I am making a function below It will work because function is also hosted So if you have made a function below Then you can use it But if you have made a function with const Then you can't do it So I will show you this So what if I make a function below And I have to put semicolon here Because I am using IIFE So you have to put semicolon So you can see if it will work So if I make a function like this I will make a function const sleep equal to and I will write async and I will make a function like this and I will make a function like this So will it work? Will it give error? I will do the same thing here I will sum instead of sleep and I will do it like this and I will cut it and I will sum it So actually we are not using this We are not using sleep because I have commented out the code But will it give error? Yes it will give error It says I cannot access some before initialization because there is no hosting in let and const So this is a simple concept You should come And this is advanced javascript Which I will recommend you to download and read In upcoming videos we will make projects We will see full back end and things will be interesting But I will suggest you to solve the exercises in notes before watching the next video Because I want you to do something seriously and you will be able to do it when you practice So I will update the source code and in upcoming videos we will make great projects So be ready for them Thank you so much for watching this video and I will see you next time Outro Music"
+}

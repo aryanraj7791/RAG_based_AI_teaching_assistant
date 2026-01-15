@@ -1,0 +1,3470 @@
+{
+  "chunks": [
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.0,
+      "text": " In JavaScript, the concept of Async-Await is very important"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 4.0,
+      "end": 10.0,
+      "text": " If you look at any big code base, you will definitely see the implementation of Async-Await"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 10.0,
+      "end": 18.0,
+      "text": " In this video, we will see why Async-Await is so important and why it makes things easier when it comes to dealing with promises"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 18.0,
+      "end": 22.0,
+      "text": " And why we prefer Async-Await in our projects"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 22.0,
+      "end": 26.0,
+      "text": " Just like this video and write JavaScript OP in the comment section"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 26.0,
+      "end": 27.0,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 27.0,
+      "end": 29.0,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 37.0,
+      "text": " Intro"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 37.0,
+      "end": 39.0,
+      "text": " There is a speciality in this video"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 39.0,
+      "end": 42.0,
+      "text": " I will explain all the concepts in this video"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 42.0,
+      "end": 47.0,
+      "text": " If you watched this video, you will know that if you had any problem in the previous video, it will be solved"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 47.0,
+      "end": 49.0,
+      "text": " I guarantee you this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 49.0,
+      "end": 52.0,
+      "text": " But you will have to listen to me carefully"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 52.0,
+      "end": 55.0,
+      "text": " With this guarantee and with all the efforts, I will start the video"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 55.0,
+      "end": 61.0,
+      "text": " I will create a folder here and I will open with code and create an index.html"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 61.0,
+      "end": 63.0,
+      "text": " So, what is a promise?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 63.0,
+      "end": 65.0,
+      "text": " We have understood the callback"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 65.0,
+      "end": 69.0,
+      "text": " We pass a function in a function and then it is called from there"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 69.0,
+      "end": 71.0,
+      "text": " This is a callback"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 71.0,
+      "end": 73.0,
+      "text": " What is a promise?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 73.0,
+      "end": 75.0,
+      "text": " Promise is the promise of code execution"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 75.0,
+      "end": 80.0,
+      "text": " So, I will quickly toggle the word wrap and show you what a promise is"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 80.0,
+      "end": 89.0,
+      "text": " I will put a script.js here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 89.0,
+      "end": 91.0,
+      "text": " Suppose I have a function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 93.0,
+      "text": " And that is getData"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 93.0,
+      "end": 97.0,
+      "text": " Will this function bring data from the server or not?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 102.0,
+      "text": " And how will it take me to bring data from the server?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 102.0,
+      "end": 103.0,
+      "text": " I don't know"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 103.0,
+      "end": 107.0,
+      "text": " Suppose I am doing console.log loading modules"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 107.0,
+      "end": 110.0,
+      "text": " Suppose here is my loading module code"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 112.0,
+      "text": " And I am doing a lot of things"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 112.0,
+      "end": 116.0,
+      "text": " Console.log do something else"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 116.0,
+      "end": 118.0,
+      "text": " I am doing something else here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 120.0,
+      "text": " So, my JavaScript code is running from top to bottom"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 125.0,
+      "text": " Now, suddenly what I had to do is load data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 125.0,
+      "end": 129.0,
+      "text": " And after loading, you have to understand that the code is written here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 132.0,
+      "text": " Here is the code to load the module"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 134.0,
+      "text": " Here is the code to load something else"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 134.0,
+      "end": 136.0,
+      "text": " Or the code to load the data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 138.0,
+      "text": " Now, it is process data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 138.0,
+      "end": 141.0,
+      "text": " But we know that JavaScript runs this and that"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 141.0,
+      "end": 143.0,
+      "text": " Now, you have loaded the data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 143.0,
+      "end": 146.0,
+      "text": " Now, you want the process data to be loaded"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 146.0,
+      "end": 150.0,
+      "text": " But I want to wait for the load data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 150.0,
+      "end": 153.0,
+      "text": " Because how will it process the data until the data is loaded?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 155.0,
+      "text": " How will it do? Think for yourself"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 155.0,
+      "end": 157.0,
+      "text": " So, we have to wait here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 159.0,
+      "text": " So, what will we do?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 159.0,
+      "end": 161.0,
+      "text": " Suppose here is the getData"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 161.0,
+      "end": 164.0,
+      "text": " It will say that what will getData do?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 166.0,
+      "text": " Let data is equal to getData"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 170.0,
+      "text": " It will say that it can't run in a jiffy"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " Because it will have to go and get the data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 174.0,
+      "text": " So, it will return a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 174.0,
+      "end": 178.0,
+      "text": " It will give you an object that you can take out the data from it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 178.0,
+      "end": 181.0,
+      "text": " So, it will give you a promise object"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " Promise can be full-veiled"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 186.0,
+      "text": " If there is a network error, the promise can be rejected"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 189.0,
+      "text": " So, getData will give a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 189.0,
+      "end": 193.0,
+      "text": " Now, we can simulate the promise in this way"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 196.0,
+      "text": " So, I will say return new promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 199.0,
+      "text": " This is the way to make a promise for me"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 201.0,
+      "text": " I will not make this promise always"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 201.0,
+      "end": 203.0,
+      "text": " I will use fetch API"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 203.0,
+      "end": 205.0,
+      "text": " I will tell you what that is"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 205.0,
+      "end": 207.0,
+      "text": " Resolve, Reject"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 207.0,
+      "end": 210.0,
+      "text": " I am simulating this function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " GetData function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " I will say setTimeout"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 217.0,
+      "text": " And I will resolve with value 455"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 217.0,
+      "end": 219.0,
+      "text": " Suppose this is a random value"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " Suppose it takes 3 seconds"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 221.0,
+      "end": 223.0,
+      "text": " It takes 0.5 seconds"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " It is valued in milliseconds"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " So, what will happen if data is equal to getData?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " If I run console.logData here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " And run it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 231.0,
+      "end": 235.0,
+      "text": " You can see that the data is not there"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " What is there?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " A promise came"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " Which was fulfilled later"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " Whenever you print a promise object"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " When you open it, it shows the data of that time"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " That's why it comes in a jiffy"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " You can ignore this for once"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 249.0,
+      "end": 252.0,
+      "text": " It will take time for this data to come"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 254.0,
+      "text": " And because it will take time"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 256.0,
+      "text": " It is returning a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 259.0,
+      "text": " Now, I want this function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " To keep bringing the data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " And not stop the work below"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " Suppose I am doing something else"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " Suppose I am doing task2"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " Even if I stop this function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " Then the function below should keep running"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 274.0,
+      "text": " So, basically I want to keep asynchronous JavaScript in my control"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 276.0,
+      "text": " Listen to me carefully"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 276.0,
+      "end": 278.0,
+      "text": " You will understand the whole video"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 278.0,
+      "end": 280.0,
+      "text": " How JavaScript works"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 280.0,
+      "end": 282.0,
+      "text": " This works, this works, this works"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 284.0,
+      "text": " This worked"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 284.0,
+      "end": 286.0,
+      "text": " Because we are saying that"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 288.0,
+      "text": " Promise says code execution"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 290.0,
+      "text": " This will keep running in the background"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 292.0,
+      "text": " And then it will come here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 294.0,
+      "text": " Then this will run"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 296.0,
+      "text": " Suppose I do 53 seconds"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 296.0,
+      "end": 298.0,
+      "text": " If I reload it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 300.0,
+      "text": " Everything is printed"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 300.0,
+      "end": 302.0,
+      "text": " So, this promise is pending"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 302.0,
+      "end": 304.0,
+      "text": " It is pending even now"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 306.0,
+      "text": " Because it is resolved after 53 seconds"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " So, this is a benefit of asynchronous JavaScript"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 310.0,
+      "text": " But I want"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 312.0,
+      "text": " Until all this is not there"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 312.0,
+      "end": 314.0,
+      "text": " What can I do? I can use async await"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 314.0,
+      "end": 316.0,
+      "text": " One way to do this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 318.0,
+      "text": " Is to say that data is a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 318.0,
+      "end": 320.0,
+      "text": " So, I will say"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 320.0,
+      "end": 322.0,
+      "text": " When data.then is done"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " Then run this function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 326.0,
+      "text": " With value"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 328.0,
+      "text": " Here I will take v"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 330.0,
+      "text": " And here I will do"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 330.0,
+      "end": 332.0,
+      "text": " Whatever I want to do"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 332.0,
+      "end": 334.0,
+      "text": " One way is this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 336.0,
+      "text": " I will do this in data.then"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 336.0,
+      "end": 338.0,
+      "text": " But this is the same approach"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 338.0,
+      "end": 340.0,
+      "text": " That we have to give a callback"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 340.0,
+      "end": 342.0,
+      "text": " This is a callback based approach"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 342.0,
+      "end": 344.0,
+      "text": " We gave a callback function to .then"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 344.0,
+      "end": 346.0,
+      "text": " And it will run"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 346.0,
+      "end": 348.0,
+      "text": " If I don't want this approach"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 348.0,
+      "end": 350.0,
+      "text": " By the way, I will show you this first"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 350.0,
+      "end": 352.0,
+      "text": " After 3.5 seconds"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 352.0,
+      "end": 354.0,
+      "text": " You will see"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 354.0,
+      "end": 356.0,
+      "text": " 1,2,3,3.5"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 356.0,
+      "end": 358.0,
+      "text": " And see here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 358.0,
+      "end": 360.0,
+      "text": " As soon as this promise is fulfilled"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 360.0,
+      "end": 362.0,
+      "text": " Everything else is running"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 364.0,
+      "text": " So, I don't have to do this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " That async await is a new way to wait for data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 366.0,
+      "end": 368.0,
+      "text": " Async await said"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 368.0,
+      "end": 370.0,
+      "text": " I want to give this code"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 370.0,
+      "end": 372.0,
+      "text": " So, I will put a comment"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 372.0,
+      "end": 374.0,
+      "text": " This is one approach"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 374.0,
+      "end": 376.0,
+      "text": " But"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 376.0,
+      "end": 378.0,
+      "text": " Can we do better?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 378.0,
+      "end": 380.0,
+      "text": " Can we write clean code with this?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 380.0,
+      "end": 382.0,
+      "text": " And that clean code is"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 382.0,
+      "end": 384.0,
+      "text": " Async await"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 384.0,
+      "end": 386.0,
+      "text": " So, I will write format document"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 386.0,
+      "end": 388.0,
+      "text": " I will do something like this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 388.0,
+      "end": 390.0,
+      "text": " So, what I am saying"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 390.0,
+      "end": 392.0,
+      "text": " I want the function to stop here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 392.0,
+      "end": 394.0,
+      "text": " So, I can make this function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 394.0,
+      "end": 396.0,
+      "text": " Async function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 396.0,
+      "end": 398.0,
+      "text": " I can say that this is Async function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 398.0,
+      "end": 400.0,
+      "text": " Async function means it will run in background"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 400.0,
+      "end": 402.0,
+      "text": " And it will run in background"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 402.0,
+      "end": 404.0,
+      "text": " I don't care. My script will run"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 404.0,
+      "end": 406.0,
+      "text": " So, the benefit of making Async function is"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 406.0,
+      "end": 408.0,
+      "text": " That this function will keep running in background"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 408.0,
+      "end": 410.0,
+      "text": " I don't care about this function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 410.0,
+      "end": 412.0,
+      "text": " This will run, this will run, this will run"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 412.0,
+      "end": 414.0,
+      "text": " The javascript engine says"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 414.0,
+      "end": 416.0,
+      "text": " This function is not running in background"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 416.0,
+      "end": 418.0,
+      "text": " I don't care"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 418.0,
+      "end": 420.8,
+      "text": " it will be in the background and will say you keep moving"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 420.92,
+      "end": 423.92,
+      "text": " then this will work, then this will work, then this will work"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 423.92,
+      "end": 426.06,
+      "text": " so I will show you, you will get to see everything immediately"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 426.06,
+      "end": 428.98,
+      "text": " so I reloaded it, you will get to see everything immediately"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 428.98,
+      "end": 431.38,
+      "text": " promise pending, you will get to see everything"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 431.38,
+      "end": 434.68,
+      "text": " but I want to wait for this async function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 434.68,
+      "end": 437.68,
+      "text": " so if I want to wait for this async function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 437.68,
+      "end": 439.68,
+      "text": " then I will put await here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 439.68,
+      "end": 442.68,
+      "text": " but to do that I have to make another function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 442.68,
+      "end": 445.68,
+      "text": " I have to wrap it in a function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 445.68,
+      "end": 448.68,
+      "text": " so I will make a main function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 448.68,
+      "end": 451.68,
+      "text": " async function main"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 451.68,
+      "end": 454.68,
+      "text": " and I am doing this so that it is easy to wrap"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 454.68,
+      "end": 457.68,
+      "text": " so I have wrapped all my code"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 457.68,
+      "end": 460.68,
+      "text": " I have wrapped it in a main function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 460.68,
+      "end": 463.68,
+      "text": " I will document the format"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 463.68,
+      "end": 466.68,
+      "text": " so I have wrapped it in a main function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 466.68,
+      "end": 469.68,
+      "text": " and after wrapping it in this function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 469.68,
+      "end": 472.68,
+      "text": " I am running this function only"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 472.68,
+      "end": 475.68,
+      "text": " so main function will run, this will happen, this will happen"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 475.68,
+      "end": 478.68,
+      "text": " it will say ok, await"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 478.68,
+      "end": 481.68,
+      "text": " you are waiting for it, so it will wait for it to finish"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 481.68,
+      "end": 484.68,
+      "text": " and await can be used only in async function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 484.68,
+      "end": 487.68,
+      "text": " so I made a main here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 487.68,
+      "end": 490.68,
+      "text": " there are other ways to use without async await"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 490.68,
+      "end": 493.68,
+      "text": " but for now you understand that to use await"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 493.68,
+      "end": 496.68,
+      "text": " it should be in async function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 496.68,
+      "end": 499.68,
+      "text": " so I am explaining again, there is a main function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 499.68,
+      "end": 502.68,
+      "text": " I have run this function here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 502.68,
+      "end": 505.68,
+      "text": " this function will run, this will run, this will run"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 505.68,
+      "end": 508.68,
+      "text": " if await is not written here, it will run in background"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 508.68,
+      "end": 511.68,
+      "text": " but as I have written await here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 511.68,
+      "end": 514.6800000000001,
+      "text": " it will wait for this async function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 514.6800000000001,
+      "end": 517.6800000000001,
+      "text": " and it will get its value in data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 517.6800000000001,
+      "end": 520.6800000000001,
+      "text": " so I will show you that as soon as I reload it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 520.6800000000001,
+      "end": 523.6800000000001,
+      "text": " it will run, this will run, this will run, this will run"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 523.6800000000001,
+      "end": 526.6800000000001,
+      "text": " so I can put many such awaits"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 526.68,
+      "end": 529.68,
+      "text": " so you should know this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 529.68,
+      "end": 532.68,
+      "text": " by the way if you have not yet access notes"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 532.68,
+      "end": 535.68,
+      "text": " then access notes because I have written it more clearly"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 535.68,
+      "end": 538.68,
+      "text": " if you are not understanding then the first question you will ask yourself is"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 538.68,
+      "end": 541.68,
+      "text": " did you access the notes, did you read out the notes completely"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 541.68,
+      "end": 544.68,
+      "text": " did you read out the entire chapter, if you didn't then you will say"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 544.68,
+      "end": 547.68,
+      "text": " I didn't understand, ok, and did you see the video completely"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 547.68,
+      "end": 550.68,
+      "text": " and write the code, if you didn't write then you will say"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 550.68,
+      "end": 553.68,
+      "text": " I didn't understand, so you have to practice"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 553.68,
+      "end": 556.68,
+      "text": " you will not understand, it won't happen like this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 556.68,
+      "end": 559.68,
+      "text": " so here async await is basically the same thing"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 559.68,
+      "end": 562.68,
+      "text": " so I have told you that async await is a special syntax"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 562.68,
+      "end": 565.68,
+      "text": " to work with promises and nothing more"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 565.68,
+      "end": 568.68,
+      "text": " it is better to use promises and async await than dot then"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 568.68,
+      "end": 571.68,
+      "text": " this is the thing"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 571.68,
+      "end": 574.68,
+      "text": " so I am explaining it to you again, whenever we make a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 574.68,
+      "end": 577.68,
+      "text": " and there are some functions that return the promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 577.68,
+      "end": 580.68,
+      "text": " so what this get data function is basically doing"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 580.68,
+      "end": 583.68,
+      "text": " it is returning a new promise, basically we are simulating"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 583.68,
+      "end": 588.68,
+      "text": " simulate, simulate getting data from a server"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 588.68,
+      "end": 591.68,
+      "text": " we are making a simulation, meaning wait for the code"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 591.68,
+      "end": 594.68,
+      "text": " and after 3 seconds or after 3.5 seconds"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 594.68,
+      "end": 597.68,
+      "text": " it will work, set timeout resolve"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 597.68,
+      "end": 600.68,
+      "text": " now what I will do is I will duplicate this function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 600.68,
+      "end": 603.68,
+      "text": " you will say what are you doing, I will duplicate"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 603.68,
+      "end": 606.68,
+      "text": " why will I duplicate, I will duplicate because"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 606.68,
+      "end": 609.68,
+      "text": " I will convert this function into an actual function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 609.68,
+      "end": 612.68,
+      "text": " and I will tell you what is fetch API"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 612.68,
+      "end": 615.68,
+      "text": " now I will take any dummy API"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 615.68,
+      "end": 618.68,
+      "text": " and I am a big fan of json placeholder"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 618.68,
+      "end": 621.68,
+      "text": " json placeholder is a free fake rest api"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 621.68,
+      "end": 624.68,
+      "text": " so basically what happens"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 624.68,
+      "end": 627.68,
+      "text": " there is a fetch API in JavaScript"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 627.68,
+      "end": 630.68,
+      "text": " which you can use like this, so I will say"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 630.68,
+      "end": 633.68,
+      "text": " let x is equal to"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 633.68,
+      "end": 636.68,
+      "text": " fetch which will return a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 636.68,
+      "end": 639.68,
+      "text": " so it will return a promise and then I will say dot then"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 639.68,
+      "end": 642.68,
+      "text": " and that dot then will return a promise again"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 642.68,
+      "end": 645.68,
+      "text": " and in that promise I will do"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 645.68,
+      "end": 648.68,
+      "text": " that I will wait for it to be parsed in json"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 648.68,
+      "end": 651.68,
+      "text": " so these are two promises basically"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 651.68,
+      "end": 654.68,
+      "text": " sometimes people find this syntax confusing"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 654.68,
+      "end": 657.68,
+      "text": " why does it not work for one day or two days"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 657.68,
+      "end": 660.68,
+      "text": " but this is it, now I will convert this into async await"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 660.68,
+      "end": 663.68,
+      "text": " so what is this doing, it is returning a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 663.68,
+      "end": 666.68,
+      "text": " console.log, I will show you x"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 666.68,
+      "end": 669.68,
+      "text": " that it is returning a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 669.68,
+      "end": 672.68,
+      "text": " so if I run this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 672.68,
+      "end": 675.68,
+      "text": " I reloaded it, it is also showing me"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 675.68,
+      "end": 678.68,
+      "text": " let me see what is wrong, so I ran get data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 678.68,
+      "end": 681.68,
+      "text": " data is equal to await, ok so I am not returning anything"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 681.68,
+      "end": 684.68,
+      "text": " so suppose I return 455"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 684.68,
+      "end": 687.68,
+      "text": " so it will show 455"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 687.68,
+      "end": 690.68,
+      "text": " but it is loading the data here, promise is pending"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 690.68,
+      "end": 693.68,
+      "text": " so here if I await it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 693.68,
+      "end": 696.68,
+      "text": " this is my async function, so I will wait for it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 696.68,
+      "end": 699.68,
+      "text": " I will say wait for fetch API data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 699.68,
+      "end": 702.68,
+      "text": " that data will come, then I will say let data is equal to"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 702.68,
+      "end": 705.68,
+      "text": " await x.json"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 705.68,
+      "end": 708.68,
+      "text": " so when we do x.json, it takes some time to pars"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 708.68,
+      "end": 711.68,
+      "text": " and we await it, and finally when we do console.log"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 711.68,
+      "end": 714.68,
+      "text": " we get the data which is on this url"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 714.68,
+      "end": 717.68,
+      "text": " so I will show you this thing and you can see the data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 717.68,
+      "end": 720.68,
+      "text": " so if I reload it, it has paused a little"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 720.68,
+      "end": 723.68,
+      "text": " and then the data came, see it has paused a little"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 723.68,
+      "end": 726.68,
+      "text": " I will slow down the network, you can slow down the network"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 726.68,
+      "end": 729.68,
+      "text": " I will reload it, so first these three will come"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 729.68,
+      "end": 732.68,
+      "text": " these three came, now the data is coming"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 732.68,
+      "end": 735.68,
+      "text": " from the network, and as soon as the data comes from the network"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 735.68,
+      "end": 738.68,
+      "text": " you will get this printout"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 738.68,
+      "end": 741.68,
+      "text": " the data which came from the network"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 741.68,
+      "end": 744.68,
+      "text": " so fetch API is basically used in this way"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 744.68,
+      "end": 747.68,
+      "text": " in fetch API, we have options to give get request, post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 747.68,
+      "end": 750.68,
+      "text": " and to see the syntax of fetch API"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 750.68,
+      "end": 753.68,
+      "text": " you can open its mnion reference"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 753.68,
+      "end": 756.68,
+      "text": " and we have to wait for fetch API twice"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 756.68,
+      "end": 759.68,
+      "text": " and then parse it because fetch API"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 759.68,
+      "end": 762.68,
+      "text": " first returns this promise and then"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 762.68,
+      "end": 765.68,
+      "text": " we parse it, and it also returns"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 765.68,
+      "end": 768.68,
+      "text": " one promise is to bring data and another is to parse"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 768.68,
+      "end": 771.68,
+      "text": " which is parsed in x.json, you can also parse it in text"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 771.68,
+      "end": 774.68,
+      "text": " if I do text now, you can see text here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 774.68,
+      "end": 777.68,
+      "text": " I will speed up the network speed"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 777.68,
+      "end": 780.68,
+      "text": " I will do no throttling again"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 780.68,
+      "end": 783.68,
+      "text": " so this is text, this is string, so if you want that data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 783.68,
+      "end": 786.68,
+      "text": " to come in the form of string, you can do this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 786.68,
+      "end": 789.68,
+      "text": " otherwise if you want to parse it as JSON"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 789.68,
+      "end": 792.68,
+      "text": " because most of the data we want"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 792.68,
+      "end": 795.68,
+      "text": " we want it to be in JavaScript object, when we do .json"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 795.68,
+      "end": 798.68,
+      "text": " it gives us like a JavaScript object"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 798.68,
+      "end": 801.68,
+      "text": " so you will write .json in this way"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 801.68,
+      "end": 804.68,
+      "text": " then fetch API is built in JavaScript"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 804.68,
+      "end": 807.68,
+      "text": " you don't need to import any module to use fetch API"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 807.68,
+      "end": 810.68,
+      "text": " so we made an async function which will bring data in the background"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 810.68,
+      "end": 813.68,
+      "text": " then what we did is"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 813.68,
+      "end": 816.68,
+      "text": " after making this async function, we waited for it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 816.68,
+      "end": 819.68,
+      "text": " if I don't wait for it, then what will happen?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 819.68,
+      "end": 822.68,
+      "text": " then will I get data in the data? No, I won't, let me show you"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 822.68,
+      "end": 825.68,
+      "text": " I will reload it and here you can see promise pending"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 825.68,
+      "end": 828.68,
+      "text": " as you can see here, console.log data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 828.68,
+      "end": 831.68,
+      "text": " if I reload it, you can see promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 831.68,
+      "end": 834.68,
+      "text": " and you can't see the data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 834.68,
+      "end": 837.68,
+      "text": " if you want to see the data, I will return it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 837.68,
+      "end": 840.68,
+      "text": " then you will get the data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 840.68,
+      "end": 843.68,
+      "text": " so as you can see here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 843.68,
+      "end": 846.68,
+      "text": " as I reload it, you can see promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 846.68,
+      "end": 849.68,
+      "text": " and the data which it returned"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 849.68,
+      "end": 852.68,
+      "text": " it returned a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 852.68,
+      "end": 855.68,
+      "text": " here you can see the promise result"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 855.68,
+      "end": 858.68,
+      "text": " because I didn't wait for it to resolve"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 858.68,
+      "end": 861.68,
+      "text": " so if I want it to settle, I will write await"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 861.68,
+      "end": 864.68,
+      "text": " now let me clear one thing"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 864.68,
+      "end": 867.68,
+      "text": " what does it mean to settle promise?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 867.68,
+      "end": 870.68,
+      "text": " it means resolve or reject"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 870.68,
+      "end": 873.68,
+      "text": " resolve means"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 873.68,
+      "end": 876.68,
+      "text": " promise has processed"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 876.68,
+      "end": 879.68,
+      "text": " or I will say promise has settled"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 879.68,
+      "end": 882.68,
+      "text": " this is a very important term"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 882.68,
+      "end": 885.68,
+      "text": " and it will trouble you if you don't understand"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 885.68,
+      "end": 888.68,
+      "text": " reject means promise has not settled"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 888.68,
+      "end": 891.68,
+      "text": " means it has been rejected"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 891.68,
+      "end": 894.68,
+      "text": " so I will put this here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 894.68,
+      "end": 897.68,
+      "text": " why am I not writing it in the new file"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 897.68,
+      "end": 900.68,
+      "text": " this is very important"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 900.68,
+      "end": 903.68,
+      "text": " very few people understand it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 903.68,
+      "end": 906.68,
+      "text": " I am telling you the truth, very few people understand this concept"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 906.68,
+      "end": 909.68,
+      "text": " so we made an async function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 909.68,
+      "end": 912.68,
+      "text": " and we run it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 912.68,
+      "end": 915.68,
+      "text": " now we will run this function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 915.68,
+      "end": 918.68,
+      "text": " and we will have to wait for the data to come"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 918.68,
+      "end": 921.68,
+      "text": " because it will take time"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 921.68,
+      "end": 924.68,
+      "text": " so this get data function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 924.68,
+      "end": 927.68,
+      "text": " is returning a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 927.68,
+      "end": 930.68,
+      "text": " now what will happen here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 930.68,
+      "end": 933.68,
+      "text": " we want to wait for the promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 933.68,
+      "end": 936.68,
+      "text": " so we have to wait for the data to come"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 936.68,
+      "end": 939.68,
+      "text": " and when the data comes, it will be parsed as json"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 939.68,
+      "end": 942.68,
+      "text": " because the data will come in chunks"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 942.68,
+      "end": 945.68,
+      "text": " so it will be parsed as json"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 945.68,
+      "end": 948.68,
+      "text": " and after that it will come here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 948.68,
+      "end": 951.68,
+      "text": " if you wait for it, you will get a promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 951.68,
+      "end": 954.68,
+      "text": " that it is executing, take the promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 954.68,
+      "end": 957.68,
+      "text": " but we want data, so we will wait"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 957.68,
+      "end": 960.68,
+      "text": " and we can run many get data like this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 960.68,
+      "end": 963.68,
+      "text": " I wish I could have taken the URL as an input"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 963.68,
+      "end": 966.68,
+      "text": " and put many get data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 966.68,
+      "end": 969.68,
+      "text": " but you can do that"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 969.68,
+      "end": 972.68,
+      "text": " now I want to tell you that if you want to use"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 972.68,
+      "end": 975.68,
+      "text": " fetch API post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 975.68,
+      "end": 978.68,
+      "text": " you have an example of mdn"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 978.68,
+      "end": 981.68,
+      "text": " which you can use"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 981.68,
+      "end": 984.68,
+      "text": " you have to give additional options"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 984.68,
+      "end": 987.68,
+      "text": " now I will show you something"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 987.68,
+      "end": 990.68,
+      "text": " I can shorten this a bit more"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 990.68,
+      "end": 993.68,
+      "text": " it is telling me that there is a function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 993.68,
+      "end": 996.68,
+      "text": " which is using fetch"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 996.68,
+      "end": 999.68,
+      "text": " you can give additional arguments in fetch"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 999.68,
+      "end": 1002.68,
+      "text": " so if you want simple get request in fetch"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1002.68,
+      "end": 1005.68,
+      "text": " you can leave it as we have written simple"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1005.68,
+      "end": 1008.68,
+      "text": " in fetch, so it will give get request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1008.68,
+      "end": 1011.68,
+      "text": " but if you want to get, post, delete or any other request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1011.68,
+      "end": 1014.68,
+      "text": " you can specify the method, then you can specify the mode"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1014.68,
+      "end": 1017.68,
+      "text": " sometimes we have to give token in header"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1017.68,
+      "end": 1020.68,
+      "text": " redirect, referr policy, body"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1020.68,
+      "end": 1023.68,
+      "text": " as we have json type application"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1023.68,
+      "end": 1026.6799999999998,
+      "text": " so we have json.stringify"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1026.6799999999998,
+      "end": 1029.6799999999998,
+      "text": " so you can give body according to the content type"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1029.6799999999998,
+      "end": 1032.6799999999998,
+      "text": " and if you get a template, you can get the data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1032.6799999999998,
+      "end": 1035.6799999999998,
+      "text": " so you can do this kind of post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1035.6799999999998,
+      "end": 1038.6799999999998,
+      "text": " I do google search for example of post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1038.6799999999998,
+      "end": 1041.6799999999998,
+      "text": " and I delete all the comments"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1041.68,
+      "end": 1044.68,
+      "text": " I also delete this one"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1044.68,
+      "end": 1047.68,
+      "text": " and I mostly need method post"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1047.68,
+      "end": 1050.68,
+      "text": " I need this type of content"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1050.68,
+      "end": 1053.68,
+      "text": " and after removing this, my work is done"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1053.68,
+      "end": 1056.68,
+      "text": " and I delete all the comments"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1056.68,
+      "end": 1059.68,
+      "text": " there was an extension which helped in removing comments"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1059.68,
+      "end": 1062.68,
+      "text": " I don't remember the name"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1062.68,
+      "end": 1065.68,
+      "text": " but for now, I will right click it and do format document"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1065.68,
+      "end": 1068.68,
+      "text": " so I have made my code"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1068.68,
+      "end": 1071.68,
+      "text": " I will cut this and bring it here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1071.68,
+      "end": 1074.68,
+      "text": " and I want to show you that to do post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1074.68,
+      "end": 1077.68,
+      "text": " we can use this function which is made"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1077.68,
+      "end": 1080.68,
+      "text": " post data is just a convenient function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1080.68,
+      "end": 1083.68,
+      "text": " for example, you want to do post request to example.com"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1083.68,
+      "end": 1086.68,
+      "text": " so you can do it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1086.68,
+      "end": 1089.68,
+      "text": " I want to show you that in json placeholder"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1089.68,
+      "end": 1092.68,
+      "text": " there are many examples to do post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1092.68,
+      "end": 1095.68,
+      "text": " so I will show you post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1095.68,
+      "end": 1098.68,
+      "text": " you can do post request here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1098.68,
+      "end": 1101.68,
+      "text": " see here, see guide for example"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1101.68,
+      "end": 1104.68,
+      "text": " so to do post request, they have given"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1104.68,
+      "end": 1107.68,
+      "text": " this example"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1107.68,
+      "end": 1110.68,
+      "text": " you can use this example and do post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1110.68,
+      "end": 1113.68,
+      "text": " so if you want to do this, you can do this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1113.68,
+      "end": 1116.68,
+      "text": " so you don't need this post function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1116.68,
+      "end": 1119.68,
+      "text": " but I am telling you that when you work on production projects"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1119.68,
+      "end": 1122.68,
+      "text": " you will need this type of examples"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1122.68,
+      "end": 1125.68,
+      "text": " so I will do post request here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1125.68,
+      "end": 1128.68,
+      "text": " I will do format document"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1128.68,
+      "end": 1131.68,
+      "text": " let x is equal to this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1131.68,
+      "end": 1134.68,
+      "text": " and I will do like this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1134.68,
+      "end": 1137.68,
+      "text": " so that it looks good"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1137.68,
+      "end": 1140.68,
+      "text": " and I will do like this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1140.68,
+      "end": 1143.68,
+      "text": " so if I reload and show you"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1143.68,
+      "end": 1146.68,
+      "text": " you can see that x.json is not a function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1146.68,
+      "end": 1149.68,
+      "text": " so here I have done application json"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1149.68,
+      "end": 1152.68,
+      "text": " so here I have done post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1152.68,
+      "end": 1155.68,
+      "text": " so this is json, maybe this data is not in json"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1155.68,
+      "end": 1158.68,
+      "text": " this can be an example but I think this data is in json"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1158.68,
+      "end": 1161.68,
+      "text": " so why did x.json not come as a function"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1161.68,
+      "end": 1164.68,
+      "text": " so I have to check this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1164.68,
+      "end": 1167.68,
+      "text": " so I didn't await fetch, I have to wait this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1167.68,
+      "end": 1170.68,
+      "text": " because this promise is not in json"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1170.68,
+      "end": 1173.68,
+      "text": " so I have to wait here as well"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1173.68,
+      "end": 1176.68,
+      "text": " and now it will work, I am sure"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1176.68,
+      "end": 1179.68,
+      "text": " so you can do post request, put request, delete request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1179.68,
+      "end": 1182.68,
+      "text": " you can do all these requests"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1182.68,
+      "end": 1185.68,
+      "text": " if you don't know what is post request and get request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1185.68,
+      "end": 1188.68,
+      "text": " then I will tell you, get request is a simple request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1188.68,
+      "end": 1191.68,
+      "text": " which you enter in url"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1191.68,
+      "end": 1194.68,
+      "text": " so if you are accessing this note then you are doing it with get request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1194.68,
+      "end": 1197.68,
+      "text": " if you are accessing any google.com website"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1197.68,
+      "end": 1200.68,
+      "text": " then you are doing it with simple get request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1200.68,
+      "end": 1203.68,
+      "text": " post request helps you to submit data"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1203.68,
+      "end": 1206.68,
+      "text": " like if you are submitting forms"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1206.68,
+      "end": 1209.68,
+      "text": " or if you are using some complex"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1209.68,
+      "end": 1212.68,
+      "text": " in which a lot of data is sent and sensitive information is sent"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1212.68,
+      "end": 1215.68,
+      "text": " because url logs are sent to your server"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1215.68,
+      "end": 1218.68,
+      "text": " so you won't want to send sensitive information from get"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1218.68,
+      "end": 1221.68,
+      "text": " so you can send it from post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1221.68,
+      "end": 1224.68,
+      "text": " and you can also submit files to the server in post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1224.68,
+      "end": 1227.68,
+      "text": " you can't do it directly, there are indirect ways"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1227.68,
+      "end": 1230.68,
+      "text": " to submit small files"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1230.68,
+      "end": 1233.68,
+      "text": " so you can send more data securely"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1233.68,
+      "end": 1236.68,
+      "text": " so if you have some complex request like login"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1236.68,
+      "end": 1239.68,
+      "text": " then you can send it from post request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1239.68,
+      "end": 1242.68,
+      "text": " then put request is for update, delete request is for delete"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1242.68,
+      "end": 1245.68,
+      "text": " there is an options request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1245.68,
+      "end": 1248.68,
+      "text": " but it is used to fetch metadata"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1248.68,
+      "end": 1251.68,
+      "text": " but I won't go into detail for now"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1251.68,
+      "end": 1254.68,
+      "text": " so basically a request is sent to the server to find out"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1254.68,
+      "end": 1257.68,
+      "text": " what is permitted, what is not, it is a small request"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1257.68,
+      "end": 1260.68,
+      "text": " so I won't go into details"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1260.68,
+      "end": 1263.68,
+      "text": " before performing any big operation"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1263.68,
+      "end": 1266.68,
+      "text": " I won't go into much complication"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1266.68,
+      "end": 1269.68,
+      "text": " when we will make projects"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1269.68,
+      "end": 1272.68,
+      "text": " then you will enjoy it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1272.68,
+      "end": 1275.68,
+      "text": " but do read the notes"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1275.68,
+      "end": 1278.68,
+      "text": " yes I agree that promise concept is difficult to grasp"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1278.68,
+      "end": 1281.68,
+      "text": " but I also grasped it and today"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1281.68,
+      "end": 1284.68,
+      "text": " there is no problem, in fact I find it easy"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1284.68,
+      "end": 1287.68,
+      "text": " so what is promise?"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1287.68,
+      "end": 1290.68,
+      "text": " it is a promise of code execution"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1290.68,
+      "end": 1293.68,
+      "text": " when the run is done, you will take that value from that object"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1293.68,
+      "end": 1296.68,
+      "text": " so it is an object that"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1296.68,
+      "end": 1299.68,
+      "text": " is referencing the code that is run in the background"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1299.68,
+      "end": 1302.68,
+      "text": " that you take the value of the code when it is run"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1302.68,
+      "end": 1305.68,
+      "text": " or whether it is run or not, whether it is rejected or not"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1305.68,
+      "end": 1308.68,
+      "text": " so it is a reference"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1308.68,
+      "end": 1311.68,
+      "text": " you will get it by doing it, without doing it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1311.68,
+      "end": 1314.68,
+      "text": " so do it, whatever question you ask me"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1314.68,
+      "end": 1317.68,
+      "text": " what will happen if I put weight in promise"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1317.68,
+      "end": 1320.68,
+      "text": " do it, it won't happen by commenting"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1320.68,
+      "end": 1323.68,
+      "text": " I have written so many codes, did you write it line by line"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1323.68,
+      "end": 1326.68,
+      "text": " if you didn't, then the biggest problem is here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1326.68,
+      "end": 1329.68,
+      "text": " the biggest problem is here"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1329.68,
+      "end": 1332.68,
+      "text": " any paid course, paid book, paid teacher"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1332.68,
+      "end": 1335.68,
+      "text": " can't explain to you what promise is"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1335.68,
+      "end": 1338.68,
+      "text": " until you write the code yourself"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1338.68,
+      "end": 1341.68,
+      "text": " so you can understand it fast, in theory everyone says this"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1341.68,
+      "end": 1344.68,
+      "text": " you say do hard work, do this and that"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1344.68,
+      "end": 1347.68,
+      "text": " everyone says it in theory, the day you understand"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1347.68,
+      "end": 1350.68,
+      "text": " you feel that this person is right"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1350.68,
+      "end": 1353.68,
+      "text": " I should write code, I should pick up the laptop or the replete"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1353.68,
+      "end": 1356.68,
+      "text": " because I know a couple of people who do it with their phones"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1356.68,
+      "end": 1359.68,
+      "text": " if you have a laptop, well and good is a good thing"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1359.68,
+      "end": 1362.68,
+      "text": " so the point is that"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1362.68,
+      "end": 1365.68,
+      "text": " you will understand it more clearly"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1365.68,
+      "end": 1368.68,
+      "text": " so I hope I have explained promise in a good way"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1368.68,
+      "end": 1371.68,
+      "text": " and you must have understood it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1371.68,
+      "end": 1374.68,
+      "text": " I want you to comment and write, we have understood it"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1374.68,
+      "end": 1377.68,
+      "text": " and the rest is on practice, you will get clarity from practice"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1377.68,
+      "end": 1380.68,
+      "text": " clarity won't come from watching videos on your phone"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1380.68,
+      "end": 1383.68,
+      "text": " so I will move ahead without doing more lecture"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1383.68,
+      "end": 1386.68,
+      "text": " and you can access the playlist"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1386.68,
+      "end": 1389.68,
+      "text": " I am updating all the codes, you will get all updated codes"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1389.68,
+      "end": 1392.68,
+      "text": " when this video is uploaded, you will get all the codes"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1392.68,
+      "end": 1395.68,
+      "text": " so that's it for this video, thank you so much guys"
+    },
+    {
+      "tut_num": "76",
+      "title": "Async\u29f8Await & Fetch API in JavaScript with Examples \uff5c Sigma Web Development Course",
+      "start": 1395.68,
+      "end": 1398.68,
+      "text": " for watching this video and I will see you next time"
+    }
+  ],
+  "text": " In JavaScript, the concept of Async-Await is very important If you look at any big code base, you will definitely see the implementation of Async-Await In this video, we will see why Async-Await is so important and why it makes things easier when it comes to dealing with promises And why we prefer Async-Await in our projects Just like this video and write JavaScript OP in the comment section Let's go to the computer screen Let's roll the intro Intro There is a speciality in this video I will explain all the concepts in this video If you watched this video, you will know that if you had any problem in the previous video, it will be solved I guarantee you this But you will have to listen to me carefully With this guarantee and with all the efforts, I will start the video I will create a folder here and I will open with code and create an index.html So, what is a promise? We have understood the callback We pass a function in a function and then it is called from there This is a callback What is a promise? Promise is the promise of code execution So, I will quickly toggle the word wrap and show you what a promise is I will put a script.js here Suppose I have a function And that is getData Will this function bring data from the server or not? And how will it take me to bring data from the server? I don't know Suppose I am doing console.log loading modules Suppose here is my loading module code And I am doing a lot of things Console.log do something else I am doing something else here So, my JavaScript code is running from top to bottom Now, suddenly what I had to do is load data And after loading, you have to understand that the code is written here Here is the code to load the module Here is the code to load something else Or the code to load the data Now, it is process data But we know that JavaScript runs this and that Now, you have loaded the data Now, you want the process data to be loaded But I want to wait for the load data Because how will it process the data until the data is loaded? How will it do? Think for yourself So, we have to wait here So, what will we do? Suppose here is the getData It will say that what will getData do? Let data is equal to getData It will say that it can't run in a jiffy Because it will have to go and get the data So, it will return a promise It will give you an object that you can take out the data from it So, it will give you a promise object Promise can be full-veiled If there is a network error, the promise can be rejected So, getData will give a promise Now, we can simulate the promise in this way So, I will say return new promise This is the way to make a promise for me I will not make this promise always I will use fetch API I will tell you what that is Resolve, Reject I am simulating this function GetData function I will say setTimeout And I will resolve with value 455 Suppose this is a random value Suppose it takes 3 seconds It takes 0.5 seconds It is valued in milliseconds So, what will happen if data is equal to getData? If I run console.logData here And run it You can see that the data is not there What is there? A promise came Which was fulfilled later Whenever you print a promise object When you open it, it shows the data of that time That's why it comes in a jiffy You can ignore this for once It will take time for this data to come And because it will take time It is returning a promise Now, I want this function To keep bringing the data And not stop the work below Suppose I am doing something else Suppose I am doing task2 Even if I stop this function Then the function below should keep running So, basically I want to keep asynchronous JavaScript in my control Listen to me carefully You will understand the whole video How JavaScript works This works, this works, this works This worked Because we are saying that Promise says code execution This will keep running in the background And then it will come here Then this will run Suppose I do 53 seconds If I reload it Everything is printed So, this promise is pending It is pending even now Because it is resolved after 53 seconds So, this is a benefit of asynchronous JavaScript But I want Until all this is not there What can I do? I can use async await One way to do this Is to say that data is a promise So, I will say When data.then is done Then run this function With value Here I will take v And here I will do Whatever I want to do One way is this I will do this in data.then But this is the same approach That we have to give a callback This is a callback based approach We gave a callback function to .then And it will run If I don't want this approach By the way, I will show you this first After 3.5 seconds You will see 1,2,3,3.5 And see here As soon as this promise is fulfilled Everything else is running So, I don't have to do this That async await is a new way to wait for data Async await said I want to give this code So, I will put a comment This is one approach But Can we do better? Can we write clean code with this? And that clean code is Async await So, I will write format document I will do something like this So, what I am saying I want the function to stop here So, I can make this function Async function I can say that this is Async function Async function means it will run in background And it will run in background I don't care. My script will run So, the benefit of making Async function is That this function will keep running in background I don't care about this function This will run, this will run, this will run The javascript engine says This function is not running in background I don't care it will be in the background and will say you keep moving then this will work, then this will work, then this will work so I will show you, you will get to see everything immediately so I reloaded it, you will get to see everything immediately promise pending, you will get to see everything but I want to wait for this async function so if I want to wait for this async function then I will put await here but to do that I have to make another function I have to wrap it in a function so I will make a main function async function main and I am doing this so that it is easy to wrap so I have wrapped all my code I have wrapped it in a main function I will document the format so I have wrapped it in a main function and after wrapping it in this function I am running this function only so main function will run, this will happen, this will happen it will say ok, await you are waiting for it, so it will wait for it to finish and await can be used only in async function so I made a main here there are other ways to use without async await but for now you understand that to use await it should be in async function so I am explaining again, there is a main function I have run this function here this function will run, this will run, this will run if await is not written here, it will run in background but as I have written await here it will wait for this async function and it will get its value in data so I will show you that as soon as I reload it it will run, this will run, this will run, this will run so I can put many such awaits so you should know this by the way if you have not yet access notes then access notes because I have written it more clearly if you are not understanding then the first question you will ask yourself is did you access the notes, did you read out the notes completely did you read out the entire chapter, if you didn't then you will say I didn't understand, ok, and did you see the video completely and write the code, if you didn't write then you will say I didn't understand, so you have to practice you will not understand, it won't happen like this so here async await is basically the same thing so I have told you that async await is a special syntax to work with promises and nothing more it is better to use promises and async await than dot then this is the thing so I am explaining it to you again, whenever we make a promise and there are some functions that return the promise so what this get data function is basically doing it is returning a new promise, basically we are simulating simulate, simulate getting data from a server we are making a simulation, meaning wait for the code and after 3 seconds or after 3.5 seconds it will work, set timeout resolve now what I will do is I will duplicate this function you will say what are you doing, I will duplicate why will I duplicate, I will duplicate because I will convert this function into an actual function and I will tell you what is fetch API now I will take any dummy API and I am a big fan of json placeholder json placeholder is a free fake rest api so basically what happens there is a fetch API in JavaScript which you can use like this, so I will say let x is equal to fetch which will return a promise so it will return a promise and then I will say dot then and that dot then will return a promise again and in that promise I will do that I will wait for it to be parsed in json so these are two promises basically sometimes people find this syntax confusing why does it not work for one day or two days but this is it, now I will convert this into async await so what is this doing, it is returning a promise console.log, I will show you x that it is returning a promise so if I run this I reloaded it, it is also showing me let me see what is wrong, so I ran get data data is equal to await, ok so I am not returning anything so suppose I return 455 so it will show 455 but it is loading the data here, promise is pending so here if I await it this is my async function, so I will wait for it I will say wait for fetch API data that data will come, then I will say let data is equal to await x.json so when we do x.json, it takes some time to pars and we await it, and finally when we do console.log we get the data which is on this url so I will show you this thing and you can see the data so if I reload it, it has paused a little and then the data came, see it has paused a little I will slow down the network, you can slow down the network I will reload it, so first these three will come these three came, now the data is coming from the network, and as soon as the data comes from the network you will get this printout the data which came from the network so fetch API is basically used in this way in fetch API, we have options to give get request, post request and to see the syntax of fetch API you can open its mnion reference and we have to wait for fetch API twice and then parse it because fetch API first returns this promise and then we parse it, and it also returns one promise is to bring data and another is to parse which is parsed in x.json, you can also parse it in text if I do text now, you can see text here I will speed up the network speed I will do no throttling again so this is text, this is string, so if you want that data to come in the form of string, you can do this otherwise if you want to parse it as JSON because most of the data we want we want it to be in JavaScript object, when we do .json it gives us like a JavaScript object so you will write .json in this way then fetch API is built in JavaScript you don't need to import any module to use fetch API so we made an async function which will bring data in the background then what we did is after making this async function, we waited for it if I don't wait for it, then what will happen? then will I get data in the data? No, I won't, let me show you I will reload it and here you can see promise pending as you can see here, console.log data if I reload it, you can see promise and you can't see the data if you want to see the data, I will return it then you will get the data so as you can see here as I reload it, you can see promise and the data which it returned it returned a promise here you can see the promise result because I didn't wait for it to resolve so if I want it to settle, I will write await now let me clear one thing what does it mean to settle promise? it means resolve or reject resolve means promise has processed or I will say promise has settled this is a very important term and it will trouble you if you don't understand reject means promise has not settled means it has been rejected so I will put this here why am I not writing it in the new file this is very important very few people understand it I am telling you the truth, very few people understand this concept so we made an async function and we run it now we will run this function and we will have to wait for the data to come because it will take time so this get data function is returning a promise now what will happen here we want to wait for the promise so we have to wait for the data to come and when the data comes, it will be parsed as json because the data will come in chunks so it will be parsed as json and after that it will come here if you wait for it, you will get a promise that it is executing, take the promise but we want data, so we will wait and we can run many get data like this I wish I could have taken the URL as an input and put many get data but you can do that now I want to tell you that if you want to use fetch API post request you have an example of mdn which you can use you have to give additional options now I will show you something I can shorten this a bit more it is telling me that there is a function which is using fetch you can give additional arguments in fetch so if you want simple get request in fetch you can leave it as we have written simple in fetch, so it will give get request but if you want to get, post, delete or any other request you can specify the method, then you can specify the mode sometimes we have to give token in header redirect, referr policy, body as we have json type application so we have json.stringify so you can give body according to the content type and if you get a template, you can get the data so you can do this kind of post request I do google search for example of post request and I delete all the comments I also delete this one and I mostly need method post I need this type of content and after removing this, my work is done and I delete all the comments there was an extension which helped in removing comments I don't remember the name but for now, I will right click it and do format document so I have made my code I will cut this and bring it here and I want to show you that to do post request we can use this function which is made post data is just a convenient function for example, you want to do post request to example.com so you can do it I want to show you that in json placeholder there are many examples to do post request so I will show you post request you can do post request here see here, see guide for example so to do post request, they have given this example you can use this example and do post request so if you want to do this, you can do this so you don't need this post function but I am telling you that when you work on production projects you will need this type of examples so I will do post request here I will do format document let x is equal to this and I will do like this so that it looks good and I will do like this so if I reload and show you you can see that x.json is not a function so here I have done application json so here I have done post request so this is json, maybe this data is not in json this can be an example but I think this data is in json so why did x.json not come as a function so I have to check this so I didn't await fetch, I have to wait this because this promise is not in json so I have to wait here as well and now it will work, I am sure so you can do post request, put request, delete request you can do all these requests if you don't know what is post request and get request then I will tell you, get request is a simple request which you enter in url so if you are accessing this note then you are doing it with get request if you are accessing any google.com website then you are doing it with simple get request post request helps you to submit data like if you are submitting forms or if you are using some complex in which a lot of data is sent and sensitive information is sent because url logs are sent to your server so you won't want to send sensitive information from get so you can send it from post request and you can also submit files to the server in post request you can't do it directly, there are indirect ways to submit small files so you can send more data securely so if you have some complex request like login then you can send it from post request then put request is for update, delete request is for delete there is an options request but it is used to fetch metadata but I won't go into detail for now so basically a request is sent to the server to find out what is permitted, what is not, it is a small request so I won't go into details before performing any big operation I won't go into much complication when we will make projects then you will enjoy it but do read the notes yes I agree that promise concept is difficult to grasp but I also grasped it and today there is no problem, in fact I find it easy so what is promise? it is a promise of code execution when the run is done, you will take that value from that object so it is an object that is referencing the code that is run in the background that you take the value of the code when it is run or whether it is run or not, whether it is rejected or not so it is a reference you will get it by doing it, without doing it so do it, whatever question you ask me what will happen if I put weight in promise do it, it won't happen by commenting I have written so many codes, did you write it line by line if you didn't, then the biggest problem is here the biggest problem is here any paid course, paid book, paid teacher can't explain to you what promise is until you write the code yourself so you can understand it fast, in theory everyone says this you say do hard work, do this and that everyone says it in theory, the day you understand you feel that this person is right I should write code, I should pick up the laptop or the replete because I know a couple of people who do it with their phones if you have a laptop, well and good is a good thing so the point is that you will understand it more clearly so I hope I have explained promise in a good way and you must have understood it I want you to comment and write, we have understood it and the rest is on practice, you will get clarity from practice clarity won't come from watching videos on your phone so I will move ahead without doing more lecture and you can access the playlist I am updating all the codes, you will get all updated codes when this video is uploaded, you will get all the codes so that's it for this video, thank you so much guys for watching this video and I will see you next time"
+}

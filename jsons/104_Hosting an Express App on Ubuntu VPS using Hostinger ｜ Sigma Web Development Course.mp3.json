@@ -1,0 +1,4674 @@
+{
+  "chunks": [
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 5.66,
+      "text": " In this video we will see how to deploy a Node.js app in production"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 5.66,
+      "end": 9.620000000000001,
+      "text": " Using PM2, we will tell you all the process step by step"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 9.620000000000001,
+      "end": 11.620000000000001,
+      "text": " We will do all this on VPS"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 11.620000000000001,
+      "end": 15.32,
+      "text": " Like this video and write sigma batch op in the comment section"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 15.32,
+      "end": 16.82,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 16.82,
+      "end": 18.82,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 18.82,
+      "end": 26.82,
+      "text": " Music"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 26.82,
+      "end": 28.82,
+      "text": " So guys I have come to my computer screen"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 28.82,
+      "end": 31.82,
+      "text": " I will go to the hosting and select VPS Hosting"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 31.82,
+      "end": 33.82,
+      "text": " If you click on the link given in the description"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 33.82,
+      "end": 37.82,
+      "text": " You will get a VPS Hosting for 599 rupees per month"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 37.82,
+      "end": 39.82,
+      "text": " If you type the coupon code in the description"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 39.82,
+      "end": 41.82,
+      "text": " You will get a further discount"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 41.82,
+      "end": 44.82,
+      "text": " The best thing is that you get a 30 day money back guarantee"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 44.82,
+      "end": 49.82,
+      "text": " If you have hosted your app and you are not satisfied with it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 49.82,
+      "end": 53.82,
+      "text": " You will get a 30 day money back guarantee"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 53.82,
+      "end": 56.82,
+      "text": " Which means you can try it out for free"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 56.82,
+      "end": 59.82,
+      "text": " And get a 30 day money back guarantee if you don't like it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 59.82,
+      "end": 62.82,
+      "text": " Now you can see that I will click on the claim deal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 62.82,
+      "end": 66.82,
+      "text": " And here I will get 3 types of plans"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 66.82,
+      "end": 69.82,
+      "text": " KVM1 has 1 vCore CPU"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 69.82,
+      "end": 71.82,
+      "text": " If you want to make serious apps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 71.82,
+      "end": 73.82,
+      "text": " I will suggest you to buy at least 8 GB RAM"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 73.82,
+      "end": 75.82,
+      "text": " But let me try to show you something"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 75.82,
+      "end": 77.82,
+      "text": " I will buy the KVM1 VPS"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 77.82,
+      "end": 79.82,
+      "text": " Which is 449 rupees per month"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 79.82,
+      "end": 81.82,
+      "text": " If you type the coupon code in the description"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 81.82,
+      "end": 85.82,
+      "text": " The cost of the coupon will be 404 rupees"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 85.82,
+      "end": 88.82,
+      "text": " So you can choose the payment method"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 88.82,
+      "end": 90.82,
+      "text": " You can choose the payment method"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 90.82,
+      "end": 92.82,
+      "text": " And you can submit secure payment"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 92.82,
+      "end": 94.82,
+      "text": " After submitting secure payment"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 94.82,
+      "end": 96.82,
+      "text": " I will continue with Paydm"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 96.82,
+      "end": 99.82,
+      "text": " And I will scan the QR code"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 99.82,
+      "end": 101.82,
+      "text": " So as you can see here it is written"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 101.82,
+      "end": 103.82,
+      "text": " Welcome to Hostinger"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 103.82,
+      "end": 105.82,
+      "text": " I will click on start now"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 105.82,
+      "end": 107.82,
+      "text": " And it is asking me the location"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 107.82,
+      "end": 109.82,
+      "text": " And it is asking me the operating system"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 109.82,
+      "end": 111.82,
+      "text": " Do you want plain OS, OS with control panel"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 111.82,
+      "end": 113.82,
+      "text": " Or do you want an application"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 113.82,
+      "end": 115.82,
+      "text": " If you select the applications here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 115.82,
+      "end": 117.82,
+      "text": " You will get to see the wordpress, Joomla"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 117.82,
+      "end": 119.82,
+      "text": " And many other applications"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 119.82,
+      "end": 121.82,
+      "text": " We will select plain OS here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 121.82,
+      "end": 125.82,
+      "text": " Because we want to host from scratch on Ubuntu"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 125.82,
+      "end": 127.82,
+      "text": " So I will select Ubuntu here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 127.82,
+      "end": 129.82,
+      "text": " And it is asking me"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 129.82,
+      "end": 131.82,
+      "text": " Do you want to add this additional feature"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 131.82,
+      "end": 133.82,
+      "text": " So adding a malware scanner"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 133.82,
+      "end": 135.82,
+      "text": " Is not a wrong thing"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 135.82,
+      "end": 137.82,
+      "text": " So we will do this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 137.82,
+      "end": 139.82,
+      "text": " Now your VPS host name"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 139.82,
+      "end": 141.82,
+      "text": " Is automatically generated"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 141.82,
+      "end": 143.82,
+      "text": " Create a root password"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 143.82,
+      "end": 145.82,
+      "text": " So I will do one thing"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 145.82,
+      "end": 147.82,
+      "text": " I have created a root password"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 147.82,
+      "end": 149.82,
+      "text": " And I will save and continue"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 149.82,
+      "end": 151.82,
+      "text": " Let me see"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 151.82,
+      "end": 153.82,
+      "text": " The root password which I have continued"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 153.82,
+      "end": 155.82,
+      "text": " Yes, this is it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 155.82,
+      "end": 157.82,
+      "text": " Because if I add the wrong root password"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 157.82,
+      "end": 159.82,
+      "text": " And then I have to add more characters"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 159.82,
+      "end": 161.82,
+      "text": " Then it becomes a problem"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 161.82,
+      "end": 163.82,
+      "text": " So I am not saving this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 163.82,
+      "end": 165.82,
+      "text": " Let's finish the setup"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 165.82,
+      "end": 167.82,
+      "text": " Location is Ubuntu"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 167.82,
+      "end": 169.82,
+      "text": " And this is my host name"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 169.82,
+      "end": 171.82,
+      "text": " So we will finish the setup"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 171.82,
+      "end": 173.82,
+      "text": " And it will give me a Linux machine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 173.82,
+      "end": 175.82,
+      "text": " I will explain you everything"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 175.82,
+      "end": 177.82,
+      "text": " What is Hosting, what are we doing"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 177.82,
+      "end": 179.82,
+      "text": " And why are we doing this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 179.82,
+      "end": 181.82,
+      "text": " What we did is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 181.82,
+      "end": 183.82,
+      "text": " We are creating a Linux machine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 183.82,
+      "end": 185.82,
+      "text": " Which is on cloud"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 185.82,
+      "end": 187.82,
+      "text": " Let me explain it with a diagram"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 187.82,
+      "end": 189.82,
+      "text": " So basically what happens"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 189.82,
+      "end": 191.82,
+      "text": " VPS means Virtual Private Server"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 191.82,
+      "end": 193.82,
+      "text": " Which means you will get a computer"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 193.82,
+      "end": 195.82,
+      "text": " On cloud"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 195.82,
+      "end": 197.82,
+      "text": " So what you will do is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 197.82,
+      "end": 199.82,
+      "text": " You will get a computer on cloud"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 199.82,
+      "end": 201.82,
+      "text": " And after getting a computer on cloud"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 201.82,
+      "end": 203.82,
+      "text": " You can do anything in it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 203.82,
+      "end": 205.82,
+      "text": " Now why did we get a computer on cloud"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 205.82,
+      "end": 207.82,
+      "text": " We have a computer in our home"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 207.82,
+      "end": 209.82,
+      "text": " We got a computer on cloud because"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 209.82,
+      "end": 211.82,
+      "text": " The computer will always be on"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 211.82,
+      "end": 213.82,
+      "text": " And we can scale it up and down"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 213.82,
+      "end": 215.82,
+      "text": " And it is designed in such a way"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 215.82,
+      "end": 217.82,
+      "text": " That it has to serve webpages"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 217.82,
+      "end": 219.82,
+      "text": " So because it will serve webpages"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 219.82,
+      "end": 221.82,
+      "text": " That's why it is optimized in this way"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 221.82,
+      "end": 223.82,
+      "text": " And then in my computer"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 223.82,
+      "end": 225.82,
+      "text": " It is Windows, I won't add Linux"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 225.82,
+      "end": 227.82,
+      "text": " It has Linux OS"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 227.82,
+      "end": 229.82,
+      "text": " And after that we will login"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 229.82,
+      "end": 231.82,
+      "text": " Through a terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 231.82,
+      "end": 233.82,
+      "text": " Through a SSH terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 233.82,
+      "end": 235.82,
+      "text": " Now what is SSH terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 235.82,
+      "end": 237.82,
+      "text": " Like I can control my computer"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 237.82,
+      "end": 239.82,
+      "text": " With this terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 239.82,
+      "end": 241.82,
+      "text": " I can write anything and control it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 241.82,
+      "end": 243.82,
+      "text": " Similarly I will get this machine's terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 243.82,
+      "end": 245.82,
+      "text": " This is my machine's terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 245.82,
+      "end": 247.82,
+      "text": " I can write anything"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 247.82,
+      "end": 249.82,
+      "text": " I can paste all commands in my machine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 249.82,
+      "end": 251.82,
+      "text": " But what will happen is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 251.82,
+      "end": 253.82,
+      "text": " It will be the terminal of that machine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 253.82,
+      "end": 255.82,
+      "text": " So I got a machine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 255.82,
+      "end": 257.82,
+      "text": " I can buy a domain"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 257.82,
+      "end": 259.82,
+      "text": " Or I can get a VPS dashboard"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 259.82,
+      "end": 261.82,
+      "text": " So when I click on manage"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 261.82,
+      "end": 263.82,
+      "text": " It will show me my VPS dashboard"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 263.82,
+      "end": 265.82,
+      "text": " What is being told to me"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 265.82,
+      "end": 267.82,
+      "text": " It is telling me that this is your IP address"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 267.82,
+      "end": 269.82,
+      "text": " You can copy it by clicking"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 269.82,
+      "end": 271.82,
+      "text": " And now you will get the terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 271.82,
+      "end": 273.82,
+      "text": " Inside the computer"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 273.82,
+      "end": 275.82,
+      "text": " With the help of SSH"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 275.82,
+      "end": 277.82,
+      "text": " So if you type SSH"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 277.82,
+      "end": 279.82,
+      "text": " And type root at the rate of this IP address"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 279.82,
+      "end": 281.82,
+      "text": " And hit enter"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 281.82,
+      "end": 283.82,
+      "text": " So what are you saying"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 283.82,
+      "end": 285.82,
+      "text": " You are saying that the username is root"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 285.82,
+      "end": 287.82,
+      "text": " And this is the IP address of this machine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 287.82,
+      "end": 289.82,
+      "text": " So here this VPS is starting"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 289.82,
+      "end": 291.82,
+      "text": " So I will wait for it to start"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 291.82,
+      "end": 293.82,
+      "text": " And then I will come back"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 293.82,
+      "end": 295.82,
+      "text": " So after some time"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 295.82,
+      "end": 297.82,
+      "text": " It is showing me SSH root at the rate of"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 297.82,
+      "end": 299.82,
+      "text": " This IP address"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 299.82,
+      "end": 301.82,
+      "text": " So I am basically saying"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 301.82,
+      "end": 303.82,
+      "text": " That give me the access"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 303.82,
+      "end": 305.82,
+      "text": " To the terminal of this IP address"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 305.82,
+      "end": 307.82,
+      "text": " It is asking me if I am sure"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 307.82,
+      "end": 309.82,
+      "text": " And I said yes"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 309.82,
+      "end": 311.82,
+      "text": " Now it is telling me to tell me the password"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 311.82,
+      "end": 313.82,
+      "text": " So I said this is the password"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 313.82,
+      "end": 315.82,
+      "text": " So it took me inside the computer"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 315.82,
+      "end": 317.82,
+      "text": " So I am inside the computer"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 317.82,
+      "end": 319.82,
+      "text": " Whatever I will write now"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 319.82,
+      "end": 321.82,
+      "text": " I am inside Ubuntu"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 321.82,
+      "end": 323.82,
+      "text": " Don't get confused"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 323.82,
+      "end": 325.82,
+      "text": " Through my computer terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 325.82,
+      "end": 327.82,
+      "text": " So I am inside this computer terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 327.82,
+      "end": 329.82,
+      "text": " Whatever commands I will run now"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 329.82,
+      "end": 331.82,
+      "text": " Will run on this cloud computer"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 331.82,
+      "end": 333.82,
+      "text": " So if I show you guys"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 333.82,
+      "end": 335.82,
+      "text": " A command here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 335.82,
+      "end": 337.82,
+      "text": " Which is Linux's command ls"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 337.82,
+      "end": 339.82,
+      "text": " Which lists all"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 339.82,
+      "end": 341.82,
+      "text": " Files and folders"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 341.82,
+      "end": 343.82,
+      "text": " So I will do ls"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 343.82,
+      "end": 345.82,
+      "text": " I can do list"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 345.82,
+      "end": 347.82,
+      "text": " And I will do ls-lart"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 347.82,
+      "end": 349.82,
+      "text": " So I will see all hidden folders"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 349.82,
+      "end": 351.82,
+      "text": " You don't need to remember all these commands"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 351.82,
+      "end": 353.82,
+      "text": " What you will do is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 353.82,
+      "end": 355.82,
+      "text": " Go to the internet and type"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 355.82,
+      "end": 357.82,
+      "text": " How to host a Node.js website"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 357.82,
+      "end": 359.82,
+      "text": " Using PM2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 359.82,
+      "end": 361.82,
+      "text": " And Nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 361.82,
+      "end": 363.82,
+      "text": " Now I have got an article here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 363.82,
+      "end": 365.82,
+      "text": " Which I am going to use"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 365.82,
+      "end": 367.82,
+      "text": " In order to host my application"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 367.82,
+      "end": 369.82,
+      "text": " So I want to tell you guys"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 369.82,
+      "end": 371.82,
+      "text": " What to do is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 371.82,
+      "end": 373.82,
+      "text": " First of all, install Node.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 373.82,
+      "end": 375.82,
+      "text": " You will install it through this script"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 375.82,
+      "end": 377.82,
+      "text": " So I will come here and run this script"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 377.82,
+      "end": 379.82,
+      "text": " But I want to install the 18th version of Node.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 379.82,
+      "end": 381.82,
+      "text": " So if I go to"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 381.82,
+      "end": 383.82,
+      "text": " Node.js website"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 383.82,
+      "end": 385.82,
+      "text": " I want to see which version I can install"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 385.82,
+      "end": 387.82,
+      "text": " I will do 20 install"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 387.82,
+      "end": 389.82,
+      "text": " Or I will do 18 install"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 389.82,
+      "end": 391.82,
+      "text": " Or 19 install"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 391.82,
+      "end": 393.82,
+      "text": " Let's see if 19 installs"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 393.82,
+      "end": 395.82,
+      "text": " So I will do ls here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 395.82,
+      "end": 397.82,
+      "text": " So I have got a script"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 397.82,
+      "end": 399.82,
+      "text": " Now I will write bash"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 399.82,
+      "end": 401.82,
+      "text": " And I will type no and press tab"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 401.82,
+      "end": 403.82,
+      "text": " So that this script will run"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 403.82,
+      "end": 405.82,
+      "text": " Now it is saying that"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 405.82,
+      "end": 407.82,
+      "text": " This script has deprecated"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 407.82,
+      "end": 409.82,
+      "text": " To avoid this, wait, migrate the script"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 409.82,
+      "end": 411.82,
+      "text": " So what I will do is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 411.82,
+      "end": 413.82,
+      "text": " I will use this script"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 413.82,
+      "end": 415.82,
+      "text": " So I will copy this script"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 415.82,
+      "end": 417.82,
+      "text": " How I came to this script"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 417.82,
+      "end": 419.82,
+      "text": " I came from this link"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 419.82,
+      "end": 421.82,
+      "text": " And I will paste it here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 421.82,
+      "end": 423.82,
+      "text": " So I will do one thing"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 423.82,
+      "end": 425.82,
+      "text": " I will make an MD file for you guys"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 425.82,
+      "end": 427.82,
+      "text": " Whatever we are doing"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 427.82,
+      "end": 429.82,
+      "text": " I will put it in the MD file"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 429.82,
+      "end": 431.82,
+      "text": " And you will get that MD file"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 431.82,
+      "end": 433.82,
+      "text": " So I will allow everything"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 433.82,
+      "end": 435.82,
+      "text": " And this will be installed"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 435.82,
+      "end": 437.82,
+      "text": " So here I have made"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 437.82,
+      "end": 439.82,
+      "text": " Needme.md"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 439.82,
+      "end": 441.82,
+      "text": " And you will get this needme.md"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 441.82,
+      "end": 443.82,
+      "text": " So I will write"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 443.82,
+      "end": 445.82,
+      "text": " How to host Ubuntu"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 445.82,
+      "end": 447.82,
+      "text": " Sorry, Node.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 447.82,
+      "end": 449.82,
+      "text": " Node.js apps on Ubuntu"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 449.82,
+      "end": 451.82,
+      "text": " And you can see its preview"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 451.82,
+      "end": 453.82,
+      "text": " So what I will do is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 453.82,
+      "end": 455.82,
+      "text": " First I will write step one"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 455.82,
+      "end": 457.82,
+      "text": " And what is step one"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 457.82,
+      "end": 459.82,
+      "text": " What is step one"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 459.82,
+      "end": 461.82,
+      "text": " So I will write it three times"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 461.82,
+      "end": 463.82,
+      "text": " So that it gets smaller"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 463.82,
+      "end": 465.82,
+      "text": " Step one is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 465.82,
+      "end": 467.82,
+      "text": " Installing Node.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 467.82,
+      "end": 469.82,
+      "text": " So for installing Node.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 469.82,
+      "end": 471.82,
+      "text": " You have this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 471.82,
+      "end": 473.82,
+      "text": " So I will put this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 473.82,
+      "end": 475.82,
+      "text": " And enter"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 475.82,
+      "end": 477.82,
+      "text": " And you will get this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 477.82,
+      "end": 479.82,
+      "text": " So this is step one"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 479.82,
+      "end": 481.82,
+      "text": " Copy this command and install Node.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 481.82,
+      "end": 483.82,
+      "text": " Let's see if Node.js is installed"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 483.82,
+      "end": 485.82,
+      "text": " If I write node minus minus version"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 485.82,
+      "end": 487.82,
+      "text": " So yes, Node.js 21th version is installed"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 487.82,
+      "end": 489.82,
+      "text": " And I will come back"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 489.82,
+      "end": 491.82,
+      "text": " To my script"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 491.82,
+      "end": 493.82,
+      "text": " To my guide"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 493.82,
+      "end": 495.82,
+      "text": " So Node.js is installed"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 495.82,
+      "end": 497.82,
+      "text": " Now we have to install buildessential"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 497.82,
+      "end": 499.82,
+      "text": " So I will copy this and paste it here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 499.82,
+      "end": 501.82,
+      "text": " So I have to install"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 501.82,
+      "end": 503.82,
+      "text": " Buildessential and enter y here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 503.82,
+      "end": 505.82,
+      "text": " By doing this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 505.82,
+      "end": 507.82,
+      "text": " Buildessential will be installed"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 507.82,
+      "end": 509.82,
+      "text": " So I will make a sample app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 509.82,
+      "end": 511.82,
+      "text": " And that is my job"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 511.82,
+      "end": 513.8199999999999,
+      "text": " So what I will do is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 513.8199999999999,
+      "end": 515.8199999999999,
+      "text": " Step two"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 515.8199999999999,
+      "end": 517.8199999999999,
+      "text": " Installing Node.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 517.8199999999999,
+      "end": 519.8199999999999,
+      "text": " And build essentials"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 519.8199999999999,
+      "end": 521.8199999999999,
+      "text": " So this is done"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 521.82,
+      "end": 523.82,
+      "text": " So this is done for Node.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 523.82,
+      "end": 525.82,
+      "text": " And this is done for"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 525.82,
+      "end": 527.82,
+      "text": " Build essentials"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 531.82,
+      "end": 533.82,
+      "text": " So this is done for build essentials"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 533.82,
+      "end": 535.82,
+      "text": " Now step two"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 535.82,
+      "end": 537.82,
+      "text": " Will be"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 537.82,
+      "end": 539.82,
+      "text": " We will bring a demo app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 539.82,
+      "end": 541.82,
+      "text": " A sample app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 541.82,
+      "end": 543.82,
+      "text": " But I will follow exactly"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 543.82,
+      "end": 545.82,
+      "text": " What they have done here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 545.82,
+      "end": 547.82,
+      "text": " So we will bring a sample app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 547.82,
+      "end": 549.82,
+      "text": " Of Node.js, sorry of express"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 549.82,
+      "end": 551.82,
+      "text": " So I will make this folder"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 551.82,
+      "end": 553.82,
+      "text": " I will make this folder"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 553.82,
+      "end": 555.82,
+      "text": " Npm init minus y"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 555.82,
+      "end": 557.82,
+      "text": " Init minus y"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 557.82,
+      "end": 559.82,
+      "text": " And after this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 559.82,
+      "end": 561.82,
+      "text": " I will say npm i express"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 561.82,
+      "end": 563.82,
+      "text": " And I will install everything"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 563.82,
+      "end": 565.82,
+      "text": " But what I want to do"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 565.82,
+      "end": 567.82,
+      "text": " Is I will make a folder here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 567.82,
+      "end": 569.82,
+      "text": " And I will write ls"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 569.82,
+      "end": 571.82,
+      "text": " And then I will"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 571.82,
+      "end": 573.82,
+      "text": " Mkdir and"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 573.82,
+      "end": 575.82,
+      "text": " I will put the name of this directory"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 575.82,
+      "end": 577.82,
+      "text": " And then I will enter"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 577.82,
+      "end": 579.82,
+      "text": " And I will enter this folder"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 579.82,
+      "end": 581.82,
+      "text": " And I will write npm init minus y"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 581.82,
+      "end": 583.82,
+      "text": " Node.js app is done"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 583.82,
+      "end": 585.82,
+      "text": " Now I will write"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 585.82,
+      "end": 587.82,
+      "text": " Npm install express"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 587.82,
+      "end": 589.82,
+      "text": " At the rate 4"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 589.82,
+      "end": 591.82,
+      "text": " Because I want to install version 4"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 591.82,
+      "end": 593.82,
+      "text": " Because version 5 is coming"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 593.82,
+      "end": 595.82,
+      "text": " And I want you to follow along"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 595.82,
+      "end": 597.82,
+      "text": " And what I will do"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 597.82,
+      "end": 599.82,
+      "text": " Is I will install only this much"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 599.82,
+      "end": 601.82,
+      "text": " So I wrote npm"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 601.82,
+      "end": 603.82,
+      "text": " And I wrote"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 603.82,
+      "end": 605.82,
+      "text": " Npm i express at the rate 4"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 605.82,
+      "end": 607.82,
+      "text": " And after that"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 607.82,
+      "end": 609.82,
+      "text": " I will run sample express app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 609.82,
+      "end": 611.82,
+      "text": " So I will make it quickly"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 611.82,
+      "end": 613.82,
+      "text": " And then I will install pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 613.82,
+      "end": 615.82,
+      "text": " And I am making an MD file for you"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 615.82,
+      "end": 617.82,
+      "text": " You just need to follow this MD file"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 617.82,
+      "end": 619.82,
+      "text": " So step 2 is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 619.82,
+      "end": 621.82,
+      "text": " Create a sample"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 621.82,
+      "end": 623.82,
+      "text": " Node.js app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 623.82,
+      "end": 625.82,
+      "text": " You can also"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 625.82,
+      "end": 627.82,
+      "text": " Use"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 627.82,
+      "end": 629.82,
+      "text": " Your own app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 629.82,
+      "end": 631.82,
+      "text": " Your own app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 631.82,
+      "end": 633.82,
+      "text": " If you are"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 633.82,
+      "end": 635.82,
+      "text": " Want to host it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 635.82,
+      "end": 637.82,
+      "text": " Otherwise"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 637.82,
+      "end": 639.82,
+      "text": " If you are"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 639.82,
+      "end": 641.82,
+      "text": " Trying out"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 641.82,
+      "end": 643.82,
+      "text": " If you are just"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 643.82,
+      "end": 645.82,
+      "text": " Trying out"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 645.82,
+      "end": 647.82,
+      "text": " You can use"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 647.82,
+      "end": 649.82,
+      "text": " You can use a sample"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 649.82,
+      "end": 651.82,
+      "text": " My fingers are freezing"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 651.82,
+      "end": 653.82,
+      "text": " I can't even type"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 653.82,
+      "end": 655.82,
+      "text": " After that"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 655.82,
+      "end": 657.82,
+      "text": " We will make a file"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 657.82,
+      "end": 659.82,
+      "text": " Which will be index.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 659.82,
+      "end": 661.82,
+      "text": " And what I will do in this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 661.82,
+      "end": 663.82,
+      "text": " I will bring the boilerplate code"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 663.82,
+      "end": 665.82,
+      "text": " Of express.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 665.82,
+      "end": 667.82,
+      "text": " Boilerplate code"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 667.82,
+      "end": 669.82,
+      "text": " So I will go to getting started"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 669.82,
+      "end": 671.82,
+      "text": " And hello world"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 671.82,
+      "end": 673.82,
+      "text": " And I will copy this code"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 673.82,
+      "end": 675.82,
+      "text": " And"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 675.82,
+      "end": 677.82,
+      "text": " I will paste this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 677.82,
+      "end": 679.82,
+      "text": " And I will write"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 679.82,
+      "end": 681.82,
+      "text": " Node index.js and it didn't work"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 681.82,
+      "end": 683.82,
+      "text": " So it says cannot find module express"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 683.82,
+      "end": 685.82,
+      "text": " So I actually"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 685.82,
+      "end": 687.82,
+      "text": " Npm"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 687.82,
+      "end": 689.82,
+      "text": " I didn't express"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 689.82,
+      "end": 691.82,
+      "text": " I am doing this in my machine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 691.82,
+      "end": 693.82,
+      "text": " And I will do this here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 693.82,
+      "end": 695.82,
+      "text": " So I did ls"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 695.82,
+      "end": 697.82,
+      "text": " Now I will write wim"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 697.82,
+      "end": 699.82,
+      "text": " And I will write index.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 699.82,
+      "end": 701.82,
+      "text": " And here I will"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 701.82,
+      "end": 703.82,
+      "text": " Paste this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 703.82,
+      "end": 705.82,
+      "text": " Oops"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 705.82,
+      "end": 707.82,
+      "text": " Escape"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 707.82,
+      "end": 709.82,
+      "text": " WQ"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 709.82,
+      "end": 711.82,
+      "text": " Why am I doing 21"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 711.82,
+      "end": 713.82,
+      "text": " Escape"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 713.82,
+      "end": 715.82,
+      "text": " WQ"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 715.82,
+      "end": 717.82,
+      "text": " So I have exited from wim"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 717.82,
+      "end": 719.82,
+      "text": " And I will write"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 719.82,
+      "end": 721.82,
+      "text": " Simply node index.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 721.82,
+      "end": 723.82,
+      "text": " So here our app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 723.82,
+      "end": 725.82,
+      "text": " Is listening on 3000 port"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 725.82,
+      "end": 727.82,
+      "text": " So how will we know"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 727.82,
+      "end": 729.82,
+      "text": " That it is listening on 3000 port"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 729.82,
+      "end": 731.82,
+      "text": " We will have to check"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 731.82,
+      "end": 733.82,
+      "text": " And we will have to see"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 733.82,
+      "end": 735.82,
+      "text": " That on this IP's 3000 port"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 735.82,
+      "end": 737.82,
+      "text": " Is this app working"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 737.82,
+      "end": 739.82,
+      "text": " Yes it is working, hello world is hosted"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 739.82,
+      "end": 741.82,
+      "text": " But the thing is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 741.82,
+      "end": 743.82,
+      "text": " This is not the best way to host"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 743.82,
+      "end": 745.82,
+      "text": " An express app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 745.82,
+      "end": 747.82,
+      "text": " But"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 747.82,
+      "end": 749.82,
+      "text": " If you want to use production apps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 749.82,
+      "end": 751.82,
+      "text": " Then you will get a package"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 751.82,
+      "end": 753.82,
+      "text": " I want to make sure"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 753.82,
+      "end": 755.82,
+      "text": " That I have written everything in MD"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 755.82,
+      "end": 757.82,
+      "text": " Create a sample node.js app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 757.82,
+      "end": 759.82,
+      "text": " And after that"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 759.82,
+      "end": 761.82,
+      "text": " What we have to do"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 761.82,
+      "end": 763.82,
+      "text": " Install pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 763.82,
+      "end": 765.82,
+      "text": " Step 3"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 765.82,
+      "end": 767.82,
+      "text": " Install pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 767.82,
+      "end": 769.82,
+      "text": " Now what is pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 769.82,
+      "end": 771.82,
+      "text": " Basically pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 771.82,
+      "end": 773.82,
+      "text": " Is a package"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 773.82,
+      "end": 775.82,
+      "text": " And pm2 is a package"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 775.82,
+      "end": 777.82,
+      "text": " Which is a process manager"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 777.82,
+      "end": 779.82,
+      "text": " For node.js applications"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 779.82,
+      "end": 781.82,
+      "text": " So copy this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 781.82,
+      "end": 783.82,
+      "text": " And do control c"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 783.82,
+      "end": 785.82,
+      "text": " To stop the server"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 785.82,
+      "end": 787.82,
+      "text": " And then globally install pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 787.82,
+      "end": 789.82,
+      "text": " Install minus gpm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 789.82,
+      "end": 791.82,
+      "text": " Means globally we will install pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 791.82,
+      "end": 793.82,
+      "text": " And after globally installing pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 793.82,
+      "end": 795.82,
+      "text": " You can say pm2 start"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 795.82,
+      "end": 797.82,
+      "text": " And you can write your app name"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 797.82,
+      "end": 799.82,
+      "text": " So what can I say"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 799.82,
+      "end": 801.82,
+      "text": " Once pm2 is installed"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 801.82,
+      "end": 803.82,
+      "text": " I will write"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 803.82,
+      "end": 805.82,
+      "text": " pm2 start"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 805.82,
+      "end": 807.82,
+      "text": " And index.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 807.82,
+      "end": 809.82,
+      "text": " And here index.js is working"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 809.82,
+      "end": 811.82,
+      "text": " Means this app is working"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 811.82,
+      "end": 813.82,
+      "text": " Through pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 813.82,
+      "end": 815.82,
+      "text": " And if I refresh it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 815.82,
+      "end": 817.82,
+      "text": " It will keep working"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 817.82,
+      "end": 819.82,
+      "text": " I don't need to open this terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 819.82,
+      "end": 821.82,
+      "text": " So this is a very good thing"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 821.82,
+      "end": 823.82,
+      "text": " So this way"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 823.82,
+      "end": 825.82,
+      "text": " You can run your production apps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 825.82,
+      "end": 827.82,
+      "text": " But you will say I want it on domain"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 827.82,
+      "end": 829.82,
+      "text": " Like sigma web development"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 829.82,
+      "end": 831.82,
+      "text": " I want my app on domain"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 831.82,
+      "end": 833.82,
+      "text": " What should I do"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 833.82,
+      "end": 835.82,
+      "text": " How will I bring it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 835.82,
+      "end": 837.82,
+      "text": " So what you have to do"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 837.82,
+      "end": 839.82,
+      "text": " If you want to get a point from a domain"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 839.82,
+      "end": 841.82,
+      "text": " So to get a point from a domain"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 841.82,
+      "end": 843.82,
+      "text": " You have to"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 843.82,
+      "end": 845.82,
+      "text": " Point the domain from the server"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 845.82,
+      "end": 847.82,
+      "text": " And after that you have to use nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 847.82,
+      "end": 849.82,
+      "text": " Which they have done"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 849.82,
+      "end": 851.82,
+      "text": " Now I am not going into"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 851.82,
+      "end": 853.82,
+      "text": " The details of pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 853.82,
+      "end": 855.82,
+      "text": " You can see"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 855.82,
+      "end": 857.82,
+      "text": " You can study"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 857.82,
+      "end": 859.82,
+      "text": " So you can control"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 859.82,
+      "end": 880.9200000000001,
+      "text": " The"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 880.9200000000001,
+      "end": 882.9200000000001,
+      "text": " localhost"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 882.9200000000001,
+      "end": 884.9200000000001,
+      "text": " First I will open this file"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 884.9200000000001,
+      "end": 886.9200000000001,
+      "text": " And now"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 886.92,
+      "end": 888.92,
+      "text": " I will add this in here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 888.92,
+      "end": 891.92,
+      "text": " I will update my notes first"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 891.92,
+      "end": 895.92,
+      "text": " I will tell you how to install pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 895.92,
+      "end": 899.92,
+      "text": " you can install pm2 through this code"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 899.92,
+      "end": 901.92,
+      "text": " so pm2 will be installed"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 901.92,
+      "end": 903.92,
+      "text": " install pm2 package"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 903.92,
+      "end": 904.92,
+      "text": " I will write here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 904.92,
+      "end": 915.92,
+      "text": " install pm2 package which is a process manager for node.js applications"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 915.92,
+      "end": 919.92,
+      "text": " now step 4 will be installed"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 919.92,
+      "end": 923.92,
+      "text": " install nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 923.92,
+      "end": 930.92,
+      "text": " install nginx and install nginx using this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 930.92,
+      "end": 933.92,
+      "text": " I didn't copy this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 933.92,
+      "end": 937.92,
+      "text": " apt install nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 937.92,
+      "end": 942.92,
+      "text": " so you will install nginx using sudo apt install nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 942.92,
+      "end": 951.92,
+      "text": " nginx is a web server which we will be using as a proxy"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 951.92,
+      "end": 955.92,
+      "text": " now our node.js app is running"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 955.92,
+      "end": 957.92,
+      "text": " we are very happy"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 957.92,
+      "end": 961.92,
+      "text": " install pm2 and launch your app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 961.92,
+      "end": 963.92,
+      "text": " I will write here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 963.92,
+      "end": 968.92,
+      "text": " now launch your app using this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 968.92,
+      "end": 969.92,
+      "text": " which command?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 969.92,
+      "end": 971.92,
+      "text": " this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 971.92,
+      "end": 972.92,
+      "text": " which command?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 972.92,
+      "end": 973.92,
+      "text": " this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 973.92,
+      "end": 974.92,
+      "text": " what?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 974.92,
+      "end": 975.92,
+      "text": " you will write pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 975.92,
+      "end": 977.92,
+      "text": " I had actually copied this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 977.92,
+      "end": 979.92,
+      "text": " I had copied it I guess"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 979.92,
+      "end": 980.92,
+      "text": " I had not copied it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 980.92,
+      "end": 981.92,
+      "text": " pm2 start command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 981.92,
+      "end": 982.92,
+      "text": " I will close it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 982.92,
+      "end": 985.92,
+      "text": " I had not copied pm2 start command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 985.92,
+      "end": 987.92,
+      "text": " so pm2 start index.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 987.92,
+      "end": 990.92,
+      "text": " not hello.js, it will be index.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 990.92,
+      "end": 992.92,
+      "text": " so index.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 992.92,
+      "end": 994.92,
+      "text": " because our file name is index"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 994.92,
+      "end": 997.92,
+      "text": " if your file name is something else, you can add that"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 997.92,
+      "end": 998.92,
+      "text": " so index.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 998.92,
+      "end": 1001.92,
+      "text": " so we launched our app using this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1001.92,
+      "end": 1003.92,
+      "text": " then what we will do?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1003.92,
+      "end": 1005.92,
+      "text": " install nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1005.92,
+      "end": 1006.92,
+      "text": " you will install nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1006.92,
+      "end": 1008.92,
+      "text": " this is step 4"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1008.92,
+      "end": 1009.92,
+      "text": " yes fine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1009.92,
+      "end": 1011.92,
+      "text": " and what you will do after this?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1011.92,
+      "end": 1014.92,
+      "text": " now step 5"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1014.92,
+      "end": 1016.92,
+      "text": " we will not write step 5 now"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1016.92,
+      "end": 1017.92,
+      "text": " now what we will do?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1017.92,
+      "end": 1023.92,
+      "text": " we will write now edit the file at which location?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1023.92,
+      "end": 1025.92,
+      "text": " this location"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1025.92,
+      "end": 1028.92,
+      "text": " using following command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1028.92,
+      "end": 1033.92,
+      "text": " using following command to look like this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1033.92,
+      "end": 1034.92,
+      "text": " fine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1034.92,
+      "end": 1037.92,
+      "text": " so I will add that whole file for you"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1037.92,
+      "end": 1039.92,
+      "text": " to look like this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1039.92,
+      "end": 1040.92,
+      "text": " fine"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1040.92,
+      "end": 1043.92,
+      "text": " and now edit the file using"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1043.92,
+      "end": 1046.92,
+      "text": " add this using following command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1046.92,
+      "end": 1047.92,
+      "text": " and I will write here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1047.92,
+      "end": 1051.92,
+      "text": " we want this file to look like this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1051.92,
+      "end": 1053.92,
+      "text": " and what is that command?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1053.92,
+      "end": 1055.92,
+      "text": " I will write that command also"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1055.92,
+      "end": 1056.92,
+      "text": " so I wrote this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1056.92,
+      "end": 1058.92,
+      "text": " and what we want to do with this file?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1058.92,
+      "end": 1059.92,
+      "text": " how should this file look like?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1059.92,
+      "end": 1061.92,
+      "text": " how we want to show this file?"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1061.92,
+      "end": 1064.92,
+      "text": " see here it is written root, index and all"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1064.92,
+      "end": 1066.92,
+      "text": " so what we will do is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1066.92,
+      "end": 1068.92,
+      "text": " we will change only this part of this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1068.92,
+      "end": 1069.92,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1069.92,
+      "end": 1071.92,
+      "text": " we will change only the location part"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1071.92,
+      "end": 1072.92,
+      "text": " location slash"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1072.92,
+      "end": 1073.92,
+      "text": " so I will copy this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1073.92,
+      "end": 1076.92,
+      "text": " and the location slash part"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1076.92,
+      "end": 1077.92,
+      "text": " I will come here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1077.92,
+      "end": 1079.92,
+      "text": " I will bring my arrows"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1079.92,
+      "end": 1081.92,
+      "text": " and I will delete all this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1081.92,
+      "end": 1083.92,
+      "text": " this 404 thing written here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1083.92,
+      "end": 1085.92,
+      "text": " I will delete all this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1085.92,
+      "end": 1086.92,
+      "text": " and I will press control V here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1086.92,
+      "end": 1087.92,
+      "text": " I have pasted all this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1087.92,
+      "end": 1089.92,
+      "text": " it would be better if you"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1089.92,
+      "end": 1091.92,
+      "text": " press tab and correct it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1091.92,
+      "end": 1093.92,
+      "text": " it will be good for you"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1093.92,
+      "end": 1095.92,
+      "text": " if you press tab and"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1095.92,
+      "end": 1097.92,
+      "text": " I will here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1099.92,
+      "end": 1101.92,
+      "text": " this is actually spaces, not tabs"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1101.92,
+      "end": 1103.92,
+      "text": " so I will correct it with spaces"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1103.92,
+      "end": 1106.92,
+      "text": " and after correcting it with spaces"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1106.92,
+      "end": 1109.92,
+      "text": " after correcting it with spaces"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1109.92,
+      "end": 1111.92,
+      "text": " we will move forward"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1111.92,
+      "end": 1112.92,
+      "text": " so I have done this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1112.92,
+      "end": 1113.92,
+      "text": " now what we are doing is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1113.92,
+      "end": 1114.92,
+      "text": " we are saying that"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1114.92,
+      "end": 1115.92,
+      "text": " localhost 8080 app is running"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1115.92,
+      "end": 1117.92,
+      "text": " but ours is running on 3000"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1117.92,
+      "end": 1118.92,
+      "text": " our app is running on 3000"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1118.92,
+      "end": 1120.92,
+      "text": " yes our app is running on 3000"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1120.92,
+      "end": 1122.92,
+      "text": " so we will have to change this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1122.92,
+      "end": 1124.92,
+      "text": " we will have to do 3000"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1124.92,
+      "end": 1126.92,
+      "text": " if our app is running on 3000"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1126.92,
+      "end": 1127.92,
+      "text": " we have done it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1127.92,
+      "end": 1128.92,
+      "text": " we have passed the proxy"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1128.92,
+      "end": 1129.92,
+      "text": " ok, great"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1129.92,
+      "end": 1130.92,
+      "text": " it is a very good thing"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1130.92,
+      "end": 1131.92,
+      "text": " so what we will do is"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1131.92,
+      "end": 1133.92,
+      "text": " we will do control X and enter Y"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1133.92,
+      "end": 1136.92,
+      "text": " which is the way to exit in nano"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1136.92,
+      "end": 1137.92,
+      "text": " you can also use vim"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1137.92,
+      "end": 1138.92,
+      "text": " it is your choice"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1138.92,
+      "end": 1141.92,
+      "text": " you can use any app from vim or nano"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1141.92,
+      "end": 1143.92,
+      "text": " and if you want to add another app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1143.92,
+      "end": 1146.92,
+      "text": " then you can also add another app on slash app 2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1146.92,
+      "end": 1147.92,
+      "text": " ok"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1147.92,
+      "end": 1148.92,
+      "text": " and after doing this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1148.92,
+      "end": 1150.92,
+      "text": " we will run engine X minus T"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1150.92,
+      "end": 1152.92,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1152.92,
+      "end": 1154.92,
+      "text": " sudo engine X minus T"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1154.92,
+      "end": 1155.92,
+      "text": " and after this we have tested"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1155.92,
+      "end": 1156.92,
+      "text": " great"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1156.92,
+      "end": 1157.92,
+      "text": " test passed"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1157.92,
+      "end": 1158.92,
+      "text": " see it is writing"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1158.92,
+      "end": 1159.92,
+      "text": " test successful"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1159.92,
+      "end": 1161.92,
+      "text": " after this we will do engine X restart"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1161.92,
+      "end": 1164.92,
+      "text": " and now if we go here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1164.92,
+      "end": 1165.92,
+      "text": " only on this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1165.92,
+      "end": 1166.92,
+      "text": " our app is running"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1166.92,
+      "end": 1167.92,
+      "text": " ok"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1167.92,
+      "end": 1169.92,
+      "text": " now if you want to"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1169.92,
+      "end": 1171.92,
+      "text": " point to a domain"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1171.92,
+      "end": 1172.92,
+      "text": " you can do that"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1172.92,
+      "end": 1175.92,
+      "text": " you simply have to point your domain to this ip address"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1175.92,
+      "end": 1176.92,
+      "text": " set a record"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1176.92,
+      "end": 1178.92,
+      "text": " if you are using any hosting"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1178.92,
+      "end": 1179.92,
+      "text": " then google"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1179.92,
+      "end": 1183.92,
+      "text": " how to point a record to ip address"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1183.92,
+      "end": 1185.92,
+      "text": " you will get your hosting"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1185.92,
+      "end": 1186.92,
+      "text": " you will write in"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1186.92,
+      "end": 1188.92,
+      "text": " any hosting, godaddy, hostinger"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1188.92,
+      "end": 1189.92,
+      "text": " anything"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1189.92,
+      "end": 1192.92,
+      "text": " you can point your domain"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1192.92,
+      "end": 1195.92,
+      "text": " so the support of hostinger is also given here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1195.92,
+      "end": 1196.92,
+      "text": " ok"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1196.92,
+      "end": 1197.92,
+      "text": " if you want to add a record on this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1197.92,
+      "end": 1200.92,
+      "text": " then simply add a record by buying the domain"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1200.92,
+      "end": 1204.92,
+      "text": " and that's how you host a note.js app in production"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1204.92,
+      "end": 1206.92,
+      "text": " I will complete this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1206.92,
+      "end": 1208.92,
+      "text": " and I will complete this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1208.92,
+      "end": 1211.92,
+      "text": " and I will fix this old guide"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1211.92,
+      "end": 1214.92,
+      "text": " and I will copy it from here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1214.92,
+      "end": 1216.92,
+      "text": " I will paste it here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1216.92,
+      "end": 1218.92,
+      "text": " and see it looks like this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1218.92,
+      "end": 1220.92,
+      "text": " and this dot dot dot is there because"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1220.92,
+      "end": 1223.92,
+      "text": " first something will be already in the file"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1223.92,
+      "end": 1225.92,
+      "text": " something will already be in the file below"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1225.92,
+      "end": 1227.92,
+      "text": " you just have to change this part"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1227.92,
+      "end": 1228.92,
+      "text": " and I will do this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1228.92,
+      "end": 1230.92,
+      "text": " 3000 because our app is on 3000"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1230.92,
+      "end": 1233.92,
+      "text": " we want this file to look like this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1233.92,
+      "end": 1234.92,
+      "text": " we did this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1234.92,
+      "end": 1236.92,
+      "text": " and what we will do after this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1236.92,
+      "end": 1239.92,
+      "text": " test and restart nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1239.92,
+      "end": 1243.92,
+      "text": " test and restart nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1243.92,
+      "end": 1245.92,
+      "text": " then I will write here"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1245.92,
+      "end": 1248.92,
+      "text": " test and restart nginx using"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1248.92,
+      "end": 1250.92,
+      "text": " following commands"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1250.92,
+      "end": 1251.92,
+      "text": " ok"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1251.92,
+      "end": 1253.92,
+      "text": " first we will do test"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1253.92,
+      "end": 1255.92,
+      "text": " and what we will do after this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1255.92,
+      "end": 1258.92,
+      "text": " now restart using"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1258.92,
+      "end": 1260.92,
+      "text": " now we will do restart"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1260.92,
+      "end": 1261.92,
+      "text": " ok"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1261.92,
+      "end": 1264.92,
+      "text": " restart using this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1264.92,
+      "end": 1266.92,
+      "text": " so this is our guide"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1266.92,
+      "end": 1267.92,
+      "text": " this is step number 5"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1267.92,
+      "end": 1269.92,
+      "text": " so I made a very quick guide"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1269.92,
+      "end": 1271.92,
+      "text": " you don't have to read a long part"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1271.92,
+      "end": 1273.92,
+      "text": " yes if you want to do research on pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1273.92,
+      "end": 1275.92,
+      "text": " then read about pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1275.92,
+      "end": 1276.92,
+      "text": " there is no objection"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1276.92,
+      "end": 1280.92,
+      "text": " ok so if I open the readme preview"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1280.92,
+      "end": 1283.92,
+      "text": " I want to open the preview"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1283.92,
+      "end": 1284.92,
+      "text": " yes"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1284.92,
+      "end": 1285.92,
+      "text": " see it's working"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1285.92,
+      "end": 1287.92,
+      "text": " so first you have to install notejs and buildessential"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1287.92,
+      "end": 1288.92,
+      "text": " using this command"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1288.92,
+      "end": 1291.92,
+      "text": " then you have to create a sample notejs app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1291.92,
+      "end": 1294.92,
+      "text": " or you can use the app you are using"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1294.92,
+      "end": 1297.92,
+      "text": " then you have to install nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1297.92,
+      "end": 1300.92,
+      "text": " then you have to restart nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1300.92,
+      "end": 1301.92,
+      "text": " that's it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1301.92,
+      "end": 1302.92,
+      "text": " I hope I didn't miss anything"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1302.92,
+      "end": 1303.92,
+      "text": " if I missed anything"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1303.92,
+      "end": 1304.92,
+      "text": " then tell me in the comment section"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1304.92,
+      "end": 1306.92,
+      "text": " I will update this guide"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1306.92,
+      "end": 1307.92,
+      "text": " ok"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1307.92,
+      "end": 1309.92,
+      "text": " I have written everything correctly"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1309.92,
+      "end": 1311.92,
+      "text": " and I have shown you everything"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1311.92,
+      "end": 1314.92,
+      "text": " so if I close this terminal"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1314.92,
+      "end": 1317.92,
+      "text": " my app is not going anywhere"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1317.92,
+      "end": 1319.92,
+      "text": " my app is not going anywhere"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1319.92,
+      "end": 1320.92,
+      "text": " ok"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1320.92,
+      "end": 1321.92,
+      "text": " my app is not going anywhere"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1321.92,
+      "end": 1322.92,
+      "text": " if your domain is somewhere else"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1322.92,
+      "end": 1324.92,
+      "text": " then you can point"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1324.92,
+      "end": 1326.92,
+      "text": " airacord and then you will go to that domain"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1326.92,
+      "end": 1328.92,
+      "text": " then your app will work"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1328.92,
+      "end": 1329.92,
+      "text": " and it will work very well"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1329.92,
+      "end": 1331.92,
+      "text": " and you can also run multiple apps on one server"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1331.92,
+      "end": 1334.92,
+      "text": " and that's how you host"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1334.92,
+      "end": 1337.92,
+      "text": " a notejs app using pm2"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1337.92,
+      "end": 1338.92,
+      "text": " and nginx"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1338.92,
+      "end": 1339.92,
+      "text": " ok"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1339.92,
+      "end": 1340.92,
+      "text": " I hope you enjoyed it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1340.92,
+      "end": 1342.92,
+      "text": " and I hope you understood what I told you"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1342.92,
+      "end": 1345.92,
+      "text": " I know that Linux commands will look haunting to some people"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1345.92,
+      "end": 1346.92,
+      "text": " who are new to Linux"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1346.92,
+      "end": 1348.92,
+      "text": " but again"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1348.92,
+      "end": 1350.92,
+      "text": " you have to learn this"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1350.92,
+      "end": 1353.92,
+      "text": " you may have to stop a little"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1353.92,
+      "end": 1355.92,
+      "text": " you may have to look up things"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1355.92,
+      "end": 1357.92,
+      "text": " you may not know how to run a server"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1357.92,
+      "end": 1360.92,
+      "text": " so for that you will have to bear a little"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1360.92,
+      "end": 1363.92,
+      "text": " and you will have to work hard"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1363.92,
+      "end": 1365.92,
+      "text": " now where we have put index.js"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1365.92,
+      "end": 1368.92,
+      "text": " you can put anything else there"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1368.92,
+      "end": 1370.92,
+      "text": " you can put your whole app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1370.92,
+      "end": 1372.92,
+      "text": " you can put your whole folder structure there"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1372.92,
+      "end": 1373.92,
+      "text": " you can use files"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1373.92,
+      "end": 1376.92,
+      "text": " and you can put your whole app there"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1376.92,
+      "end": 1378.92,
+      "text": " and you should be able to host your app"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1378.92,
+      "end": 1380.92,
+      "text": " so I have given you a link in the description"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1380.92,
+      "end": 1382.92,
+      "text": " of hosting"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1382.92,
+      "end": 1383.92,
+      "text": " and I have given you a coupon code"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1383.92,
+      "end": 1386.92,
+      "text": " so you will get an additional discount by using that coupon code"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1386.92,
+      "end": 1389.92,
+      "text": " and I will recommend you to buy a vps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1389.92,
+      "end": 1391.92,
+      "text": " you will do everything on that vps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1391.92,
+      "end": 1394.92,
+      "text": " according to me everyone should have a vps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1394.92,
+      "end": 1396.92,
+      "text": " and you can host on vps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1396.92,
+      "end": 1398.92,
+      "text": " you can run your commands on vps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1398.92,
+      "end": 1400.92,
+      "text": " you can run your cron jobs"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1400.92,
+      "end": 1402.92,
+      "text": " which means you have left something for 24 hours"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1402.92,
+      "end": 1404.92,
+      "text": " you don't just need to do web development"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1404.92,
+      "end": 1406.92,
+      "text": " you can run python apps, java apps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1406.92,
+      "end": 1408.92,
+      "text": " that is the limit"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1408.92,
+      "end": 1411.92,
+      "text": " so it is never a bad idea to buy a vps"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1411.92,
+      "end": 1414.92,
+      "text": " with that said if you have not accessed sigma's playlist"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1414.92,
+      "end": 1416.92,
+      "text": " then do access it"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1416.92,
+      "end": 1418.92,
+      "text": " that's it for this video guys"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1418.92,
+      "end": 1420.92,
+      "text": " thank you so much guys for watching this video"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1420.92,
+      "end": 1423.92,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "104",
+      "title": "Hosting an Express App on Ubuntu VPS using Hostinger \uff5c Sigma Web Development Course",
+      "start": 1424.92,
+      "end": 1444.92,
+      "text": " Outro Music"
+    }
+  ],
+  "text": " In this video we will see how to deploy a Node.js app in production Using PM2, we will tell you all the process step by step We will do all this on VPS Like this video and write sigma batch op in the comment section Let's go to the computer screen Let's roll the intro Music So guys I have come to my computer screen I will go to the hosting and select VPS Hosting If you click on the link given in the description You will get a VPS Hosting for 599 rupees per month If you type the coupon code in the description You will get a further discount The best thing is that you get a 30 day money back guarantee If you have hosted your app and you are not satisfied with it You will get a 30 day money back guarantee Which means you can try it out for free And get a 30 day money back guarantee if you don't like it Now you can see that I will click on the claim deal And here I will get 3 types of plans KVM1 has 1 vCore CPU If you want to make serious apps I will suggest you to buy at least 8 GB RAM But let me try to show you something I will buy the KVM1 VPS Which is 449 rupees per month If you type the coupon code in the description The cost of the coupon will be 404 rupees So you can choose the payment method You can choose the payment method And you can submit secure payment After submitting secure payment I will continue with Paydm And I will scan the QR code So as you can see here it is written Welcome to Hostinger I will click on start now And it is asking me the location And it is asking me the operating system Do you want plain OS, OS with control panel Or do you want an application If you select the applications here You will get to see the wordpress, Joomla And many other applications We will select plain OS here Because we want to host from scratch on Ubuntu So I will select Ubuntu here And it is asking me Do you want to add this additional feature So adding a malware scanner Is not a wrong thing So we will do this Now your VPS host name Is automatically generated Create a root password So I will do one thing I have created a root password And I will save and continue Let me see The root password which I have continued Yes, this is it Because if I add the wrong root password And then I have to add more characters Then it becomes a problem So I am not saving this Let's finish the setup Location is Ubuntu And this is my host name So we will finish the setup And it will give me a Linux machine I will explain you everything What is Hosting, what are we doing And why are we doing this What we did is We are creating a Linux machine Which is on cloud Let me explain it with a diagram So basically what happens VPS means Virtual Private Server Which means you will get a computer On cloud So what you will do is You will get a computer on cloud And after getting a computer on cloud You can do anything in it Now why did we get a computer on cloud We have a computer in our home We got a computer on cloud because The computer will always be on And we can scale it up and down And it is designed in such a way That it has to serve webpages So because it will serve webpages That's why it is optimized in this way And then in my computer It is Windows, I won't add Linux It has Linux OS And after that we will login Through a terminal Through a SSH terminal Now what is SSH terminal Like I can control my computer With this terminal I can write anything and control it Similarly I will get this machine's terminal This is my machine's terminal I can write anything I can paste all commands in my machine But what will happen is It will be the terminal of that machine So I got a machine I can buy a domain Or I can get a VPS dashboard So when I click on manage It will show me my VPS dashboard What is being told to me It is telling me that this is your IP address You can copy it by clicking And now you will get the terminal Inside the computer With the help of SSH So if you type SSH And type root at the rate of this IP address And hit enter So what are you saying You are saying that the username is root And this is the IP address of this machine So here this VPS is starting So I will wait for it to start And then I will come back So after some time It is showing me SSH root at the rate of This IP address So I am basically saying That give me the access To the terminal of this IP address It is asking me if I am sure And I said yes Now it is telling me to tell me the password So I said this is the password So it took me inside the computer So I am inside the computer Whatever I will write now I am inside Ubuntu Don't get confused Through my computer terminal So I am inside this computer terminal Whatever commands I will run now Will run on this cloud computer So if I show you guys A command here Which is Linux's command ls Which lists all Files and folders So I will do ls I can do list And I will do ls-lart So I will see all hidden folders You don't need to remember all these commands What you will do is Go to the internet and type How to host a Node.js website Using PM2 And Nginx Now I have got an article here Which I am going to use In order to host my application So I want to tell you guys What to do is First of all, install Node.js You will install it through this script So I will come here and run this script But I want to install the 18th version of Node.js So if I go to Node.js website I want to see which version I can install I will do 20 install Or I will do 18 install Or 19 install Let's see if 19 installs So I will do ls here So I have got a script Now I will write bash And I will type no and press tab So that this script will run Now it is saying that This script has deprecated To avoid this, wait, migrate the script So what I will do is I will use this script So I will copy this script How I came to this script I came from this link And I will paste it here So I will do one thing I will make an MD file for you guys Whatever we are doing I will put it in the MD file And you will get that MD file So I will allow everything And this will be installed So here I have made Needme.md And you will get this needme.md So I will write How to host Ubuntu Sorry, Node.js Node.js apps on Ubuntu And you can see its preview So what I will do is First I will write step one And what is step one What is step one So I will write it three times So that it gets smaller Step one is Installing Node.js So for installing Node.js You have this command So I will put this command And enter And you will get this command So this is step one Copy this command and install Node.js Let's see if Node.js is installed If I write node minus minus version So yes, Node.js 21th version is installed And I will come back To my script To my guide So Node.js is installed Now we have to install buildessential So I will copy this and paste it here So I have to install Buildessential and enter y here By doing this Buildessential will be installed So I will make a sample app And that is my job So what I will do is Step two Installing Node.js And build essentials So this is done So this is done for Node.js And this is done for Build essentials So this is done for build essentials Now step two Will be We will bring a demo app A sample app But I will follow exactly What they have done here So we will bring a sample app Of Node.js, sorry of express So I will make this folder I will make this folder Npm init minus y Init minus y And after this I will say npm i express And I will install everything But what I want to do Is I will make a folder here And I will write ls And then I will Mkdir and I will put the name of this directory And then I will enter And I will enter this folder And I will write npm init minus y Node.js app is done Now I will write Npm install express At the rate 4 Because I want to install version 4 Because version 5 is coming And I want you to follow along And what I will do Is I will install only this much So I wrote npm And I wrote Npm i express at the rate 4 And after that I will run sample express app So I will make it quickly And then I will install pm2 And I am making an MD file for you You just need to follow this MD file So step 2 is Create a sample Node.js app You can also Use Your own app Your own app If you are Want to host it Otherwise If you are Trying out If you are just Trying out You can use You can use a sample My fingers are freezing I can't even type After that We will make a file Which will be index.js And what I will do in this I will bring the boilerplate code Of express.js Boilerplate code So I will go to getting started And hello world And I will copy this code And I will paste this And I will write Node index.js and it didn't work So it says cannot find module express So I actually Npm I didn't express I am doing this in my machine And I will do this here So I did ls Now I will write wim And I will write index.js And here I will Paste this Oops Escape WQ Why am I doing 21 Escape WQ So I have exited from wim And I will write Simply node index.js So here our app Is listening on 3000 port So how will we know That it is listening on 3000 port We will have to check And we will have to see That on this IP's 3000 port Is this app working Yes it is working, hello world is hosted But the thing is This is not the best way to host An express app But If you want to use production apps Then you will get a package I want to make sure That I have written everything in MD Create a sample node.js app And after that What we have to do Install pm2 Step 3 Install pm2 Now what is pm2 Basically pm2 Is a package And pm2 is a package Which is a process manager For node.js applications So copy this And do control c To stop the server And then globally install pm2 Install minus gpm2 Means globally we will install pm2 And after globally installing pm2 You can say pm2 start And you can write your app name So what can I say Once pm2 is installed I will write pm2 start And index.js And here index.js is working Means this app is working Through pm2 And if I refresh it It will keep working I don't need to open this terminal So this is a very good thing So this way You can run your production apps But you will say I want it on domain Like sigma web development I want my app on domain What should I do How will I bring it So what you have to do If you want to get a point from a domain So to get a point from a domain You have to Point the domain from the server And after that you have to use nginx Which they have done Now I am not going into The details of pm2 You can see You can study So you can control The localhost First I will open this file And now I will add this in here I will update my notes first I will tell you how to install pm2 you can install pm2 through this code so pm2 will be installed install pm2 package I will write here install pm2 package which is a process manager for node.js applications now step 4 will be installed install nginx install nginx and install nginx using this command I didn't copy this command apt install nginx so you will install nginx using sudo apt install nginx nginx is a web server which we will be using as a proxy now our node.js app is running we are very happy install pm2 and launch your app I will write here now launch your app using this command which command? this command which command? this command what? you will write pm2 I had actually copied this I had copied it I guess I had not copied it pm2 start command I will close it I had not copied pm2 start command so pm2 start index.js not hello.js, it will be index.js so index.js because our file name is index if your file name is something else, you can add that so index.js so we launched our app using this command then what we will do? install nginx you will install nginx this is step 4 yes fine and what you will do after this? now step 5 we will not write step 5 now now what we will do? we will write now edit the file at which location? this location using following command using following command to look like this fine so I will add that whole file for you to look like this fine and now edit the file using add this using following command and I will write here we want this file to look like this and what is that command? I will write that command also so I wrote this command and what we want to do with this file? how should this file look like? how we want to show this file? see here it is written root, index and all so what we will do is we will change only this part of this I will show you we will change only the location part location slash so I will copy this and the location slash part I will come here I will bring my arrows and I will delete all this this 404 thing written here I will delete all this and I will press control V here I have pasted all this it would be better if you press tab and correct it it will be good for you if you press tab and I will here this is actually spaces, not tabs so I will correct it with spaces and after correcting it with spaces after correcting it with spaces we will move forward so I have done this now what we are doing is we are saying that localhost 8080 app is running but ours is running on 3000 our app is running on 3000 yes our app is running on 3000 so we will have to change this we will have to do 3000 if our app is running on 3000 we have done it we have passed the proxy ok, great it is a very good thing so what we will do is we will do control X and enter Y which is the way to exit in nano you can also use vim it is your choice you can use any app from vim or nano and if you want to add another app then you can also add another app on slash app 2 ok and after doing this we will run engine X minus T I will show you sudo engine X minus T and after this we have tested great test passed see it is writing test successful after this we will do engine X restart and now if we go here only on this our app is running ok now if you want to point to a domain you can do that you simply have to point your domain to this ip address set a record if you are using any hosting then google how to point a record to ip address you will get your hosting you will write in any hosting, godaddy, hostinger anything you can point your domain so the support of hostinger is also given here ok if you want to add a record on this then simply add a record by buying the domain and that's how you host a note.js app in production I will complete this and I will complete this and I will fix this old guide and I will copy it from here I will paste it here and see it looks like this and this dot dot dot is there because first something will be already in the file something will already be in the file below you just have to change this part and I will do this 3000 because our app is on 3000 we want this file to look like this we did this and what we will do after this test and restart nginx test and restart nginx then I will write here test and restart nginx using following commands ok first we will do test and what we will do after this now restart using now we will do restart ok restart using this command so this is our guide this is step number 5 so I made a very quick guide you don't have to read a long part yes if you want to do research on pm2 then read about pm2 there is no objection ok so if I open the readme preview I want to open the preview yes see it's working so first you have to install notejs and buildessential using this command then you have to create a sample notejs app or you can use the app you are using then you have to install nginx then you have to restart nginx that's it I hope I didn't miss anything if I missed anything then tell me in the comment section I will update this guide ok I have written everything correctly and I have shown you everything so if I close this terminal my app is not going anywhere my app is not going anywhere ok my app is not going anywhere if your domain is somewhere else then you can point airacord and then you will go to that domain then your app will work and it will work very well and you can also run multiple apps on one server and that's how you host a notejs app using pm2 and nginx ok I hope you enjoyed it and I hope you understood what I told you I know that Linux commands will look haunting to some people who are new to Linux but again you have to learn this you may have to stop a little you may have to look up things you may not know how to run a server so for that you will have to bear a little and you will have to work hard now where we have put index.js you can put anything else there you can put your whole app you can put your whole folder structure there you can use files and you can put your whole app there and you should be able to host your app so I have given you a link in the description of hosting and I have given you a coupon code so you will get an additional discount by using that coupon code and I will recommend you to buy a vps you will do everything on that vps according to me everyone should have a vps and you can host on vps you can run your commands on vps you can run your cron jobs which means you have left something for 24 hours you don't just need to do web development you can run python apps, java apps that is the limit so it is never a bad idea to buy a vps with that said if you have not accessed sigma's playlist then do access it that's it for this video guys thank you so much guys for watching this video and I will see you next time Outro Music"
+}

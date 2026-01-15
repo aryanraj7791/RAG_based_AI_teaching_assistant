@@ -1,0 +1,2924 @@
+{
+  "chunks": [
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.0,
+      "text": " In today's video we will see how to handle events in react"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 4.0,
+      "end": 8.0,
+      "text": " Like this video and write sigma batch in the comment section"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 8.0,
+      "end": 11.0,
+      "text": " Let's go to the computer screen and roll the intro"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 19.0,
+      "end": 23.0,
+      "text": " I am here in my computer screen where I have created a folder named video 112"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 23.0,
+      "end": 25.0,
+      "text": " I will not write anything here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 25.0,
+      "end": 27.0,
+      "text": " I will create a new folder named create beat latest ticket"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 27.0,
+      "end": 30.0,
+      "text": " and in the project named video 112"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 35.0,
+      "text": " I will select react, javascript and type npm i"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 35.0,
+      "end": 37.0,
+      "text": " and npm run dev"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 37.0,
+      "end": 39.0,
+      "text": " and that will be our basic counter app"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 39.0,
+      "end": 42.0,
+      "text": " how to handle events in react"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 42.0,
+      "end": 47.0,
+      "text": " how to handle events in react, we will talk about javascript later"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 47.0,
+      "end": 49.0,
+      "text": " how to handle events in javascript"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 49.0,
+      "end": 52.0,
+      "text": " we used to handle add event listener"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 52.0,
+      "end": 54.0,
+      "text": " what do I mean by that?"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 54.0,
+      "end": 59.0,
+      "text": " I mean we had to create an event handler"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 59.0,
+      "end": 62.0,
+      "text": " which was used in our javascript file independently"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 67.0,
+      "text": " in react, I will clear all the events in jsx"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 67.0,
+      "end": 74.0,
+      "text": " I will write div.button"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 74.0,
+      "end": 79.0,
+      "text": " and I will write clickme"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 79.0,
+      "end": 82.0,
+      "text": " and as soon as I do clickme"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 84.0,
+      "text": " I don't need to write add event listener"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 84.0,
+      "end": 89.0,
+      "text": " in react, I can write onclick is equal to"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 89.0,
+      "end": 91.0,
+      "text": " and VS code helps us in completing the task"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 93.0,
+      "text": " and as soon as you write on"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 93.0,
+      "end": 97.0,
+      "text": " you can see many events in react"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 100.0,
+      "text": " VS code is telling you which event you want to handle"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 100.0,
+      "end": 105.0,
+      "text": " so I am showing you all the events in react"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 105.0,
+      "end": 112.0,
+      "text": " and in onclick, I will be asked to run a function called handleClick"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 112.0,
+      "end": 119.0,
+      "text": " and this function will be called arrow function"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 119.0,
+      "end": 124.0,
+      "text": " and after that I will write alert here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 129.0,
+      "text": " I am clicked"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 129.0,
+      "end": 132.0,
+      "text": " and my app is running on localhost"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 137.0,
+      "text": " and I have written clickme here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 137.0,
+      "end": 142.0,
+      "text": " so I have handled the click event"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 145.0,
+      "text": " now let's create another div"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 151.0,
+      "text": " and I want to write div.red in onmouse"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 154.0,
+      "text": " and I will write imrreddiv"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 154.0,
+      "end": 156.0,
+      "text": " and I will come to index.css"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 156.0,
+      "end": 161.0,
+      "text": " and I will say that I want to create a background"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 161.0,
+      "end": 166.0,
+      "text": " and I will write red, white and height"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 171.0,
+      "text": " 233px and 3.4px"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 171.0,
+      "end": 174.0,
+      "text": " and after that I will write imrreddiv"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 174.0,
+      "end": 176.0,
+      "text": " and now I want to run a function on this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 176.0,
+      "end": 181.0,
+      "text": " and I will write onmouse over is equal to"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " handleMouseOver"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 183.0,
+      "end": 187.0,
+      "text": " suppose I have created a function by handling mouse over"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 187.0,
+      "end": 193.0,
+      "text": " so I will write immouseOver"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 195.0,
+      "text": " and I will document it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 195.0,
+      "end": 197.0,
+      "text": " so basically I can write functions like this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 197.0,
+      "end": 199.0,
+      "text": " I can also create arrow functions here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 203.0,
+      "text": " but we don't want our JSX to get bloated"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 203.0,
+      "end": 207.0,
+      "text": " so this is the simple thing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 207.0,
+      "end": 210.0,
+      "text": " I have done the ok, I will take the mouse inside"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " and here immouseOver is here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 215.0,
+      "text": " I have taken the mouse inside and here immouseOver is here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 215.0,
+      "end": 218.0,
+      "text": " I can show you all the events"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " but it's as simple as this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 222.0,
+      "text": " I am telling you"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 222.0,
+      "end": 224.0,
+      "text": " now input has a different thing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 224.0,
+      "end": 227.0,
+      "text": " and that is suppose I have written input type is equal to text"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 227.0,
+      "end": 230.0,
+      "text": " so I can say that input type is equal to text"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 230.0,
+      "end": 232.0,
+      "text": " in react there is a special case of input"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 232.0,
+      "end": 234.0,
+      "text": " when we use forms"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 235.0,
+      "text": " so here I have written input"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " and if I am typing anything then it is typing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 237.0,
+      "end": 240.0,
+      "text": " and suppose I want to create a state of whatever I am typing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 240.0,
+      "end": 243.0,
+      "text": " and I will use useState snippet"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 243.0,
+      "end": 248.0,
+      "text": " and I will write value set value is equal to"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 248.0,
+      "end": 251.0,
+      "text": " and here suppose I name it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " I will write name instead of value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 256.0,
+      "text": " I will write name instead of useState snippet"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 260.0,
+      "text": " and I will write name set name and useState"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 262.0,
+      "text": " and suppose we start with an initial name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 263.0,
+      "text": " Harry"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 263.0,
+      "end": 267.0,
+      "text": " and I want to name the value like this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 267.0,
+      "end": 270.0,
+      "text": " so here you can see its value is name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 273.0,
+      "text": " I am not able to change it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " you can type it with keyboard"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " you will not be able to change it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " and you will be like why I am not able to change it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " why all the events are not working"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " so what we have to do for this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 286.0,
+      "text": " we have to say that when this input is changed"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 289.0,
+      "text": " then run a function called handleChange"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " and you will use this many times in react"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " I can say this with a promise"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " if you are working with react"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " then you have to make this handleChange with inputs"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " so here I have made a handleChange"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 299.0,
+      "end": 306.0,
+      "text": " I will simply write set value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " or I will write set name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 310.0,
+      "text": " because we have to change the name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 312.0,
+      "text": " and I will say whenever this is changed"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 312.0,
+      "end": 316.0,
+      "text": " set name whatever value is written"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 318.0,
+      "text": " and I will show you one thing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 318.0,
+      "end": 322.0,
+      "text": " here we can take event in addEventListener"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " or we can take event from e"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 326.0,
+      "text": " so what I will write here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 334.0,
+      "text": " set name e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 337.0,
+      "text": " and by doing this our problem will be solved"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " so I have written Harry"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 343.0,
+      "text": " if I write Rohan or Shubham"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 346.0,
+      "text": " then I can type it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 346.0,
+      "end": 348.0,
+      "text": " I was not able to type it before"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 348.0,
+      "end": 349.0,
+      "text": " why not?"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " because it is getting annoying"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " I am removing this handle mouse"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " so here I was typing it before"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " but now I am able to type it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " now why do we have to do this?"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 362.0,
+      "text": " why do we have to make an onChange with any input?"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 362.0,
+      "end": 364.0,
+      "text": " when you name value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 366.0,
+      "text": " then react takes this into consideration"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 366.0,
+      "end": 368.0,
+      "text": " and says that you have named a value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 368.0,
+      "end": 370.0,
+      "text": " and the value of the name is Harry"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 370.0,
+      "end": 371.0,
+      "text": " so it will remain Harry"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " even if you change it with a keyboard"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " but when you change the name with a keyboard"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " like we have changed the name to backspace"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " instead of Harry"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " it has become hrr"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " so onChange will be fired"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " and for a split second"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " its value will be hrr"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " and we will say e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " that we will change the name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " and value is equal to this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " when it will be re-rendered"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " then it will be re-rendered with a new value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " you can consider it as a convention"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " you can consider it as a method"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " because if you ask me"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " how did I come to know that this is how to do it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " so I came to know"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " and to be very honest"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " I have seen this in documentation"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " and after that I came to know"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " that this is also possible"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " and if any developer is working in react"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " then they must have seen this in documentation"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " and after that they have understood"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " that this is how to do it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " so there are 2-4 things like this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " which you must remember"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " I never want to tell you"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " that I am such a genius"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " that I have not created this technique"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " this is a standard input practice"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " which is followed by the developers"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " and among developers"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " now suppose you have one more input"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " and there are inputs"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " I will copy this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " I have copied this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " and what I will do here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " suppose I will put in here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " name is equal to email"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " and here I will enter name is equal to password"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " now type is equal to"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " I will also enter password"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " and then I will do one thing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " we want to keep phone number"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " but we should call type is equal to"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " and here I will say"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " suppose phone is done"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " or I will enter form.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " form.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " and here I will enter"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " form.phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " and I will make form a state"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " instead of creating this as a state"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " I will say const"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " or I will use use state snippet"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " form set form is equal to"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " form set form is equal to"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " here I will write use state"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " an empty object"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " and I will say form.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " blank name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " and also"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " blank phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " something like this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " here we will write value is equal to form.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " and value is equal to form.phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " both are blank"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " when we will change on"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " now I will type anything"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " here nothing is happening"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " why?"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " because form.name is blank"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " so it will be blank"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " because when you will try to change it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " your handle change function"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " will run"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " and when it will run"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " you will set name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " means you are setting name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " when this is happening"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " and you are setting name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " so it will show error"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " so if you open console"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " you will see error"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " so how will we tackle this problem?"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " there is one way to tackle this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " what we will do"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " we will say set form"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " here you can put"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " if name is changed"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " if e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " is name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " you can also do e.target.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " e.target.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " so for this you will get email"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " and phone, I will tell you this later"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " before moving forward"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " we will get email and phone value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " by doing e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " value that is changed"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " value that is if I press G"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " then e.target.value will be G"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " or whatever value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " I have added"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " I have added G"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " so it will be e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " now see what I am doing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " we will say set form is equal to"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " our form"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " dot dot dot"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " form"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 599.0,
+      "text": " and we will do something like this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 601.0,
+      "text": " e.target.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " and we will write"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " so what have we done"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " so I want to show you that"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " it works, there is no error"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " you can see"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " and I will come here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " so that you can see clearly"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " now see I have written here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " harry at code with harry"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " so I am not able to type"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " something is still wrong"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " so I have done dot dot dot form"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " I have said take form and"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " e.target.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " instead of e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " e.target.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " and I have done a mistake here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " I have taken name and phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " but here also I have taken name and phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 645.0,
+      "text": " but here I have taken name and email"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " so I will do one thing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 647.0,
+      "end": 649.0,
+      "text": " here I have done email"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " so here also I will do email"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 653.0,
+      "text": " because if we are taking email and phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 653.0,
+      "end": 655.0,
+      "text": " then I will not write name and phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 657.0,
+      "text": " so you can clear this confusion"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 657.0,
+      "end": 659.0,
+      "text": " form.email will come here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " now let's try to type"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 663.0,
+      "text": " let's try to type"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 665.0,
+      "text": " suppose I have written harry at code with harry.com"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 665.0,
+      "end": 667.0,
+      "text": " and here I have written"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " phone 888888"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 671.0,
+      "text": " so I can do one thing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 673.0,
+      "text": " if I show you console log"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " and I write"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 675.0,
+      "end": 677.0,
+      "text": " that"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 679.0,
+      "text": " let's say I just console log form"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 681.0,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 681.0,
+      "end": 683.0,
+      "text": " when I console log form I reload it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 683.0,
+      "end": 685.0,
+      "text": " suppose I have written harry at code with harry"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 687.0,
+      "text": " and D"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " or I write anything here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " let's say I write"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " he and aaa"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 693.0,
+      "end": 695.0,
+      "text": " so here he will be the value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " and aaa will be the value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 699.0,
+      "text": " now the question of many of you is"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 699.0,
+      "end": 701.0,
+      "text": " why he came here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 703.0,
+      "text": " let me show you again"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 705.0,
+      "text": " I will write he here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " and when I write phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " suppose I have written phon"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " so this he came"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 711.0,
+      "end": 713.0,
+      "text": " and this phone didn't complete"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 715.0,
+      "text": " but if I give space here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 717.0,
+      "text": " then this phone will complete"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " so here he and phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " so what is going on"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " let me tell you"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " what is going on"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " when we set e.target.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 729.0,
+      "text": " e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 729.0,
+      "end": 731.0,
+      "text": " then the value of e.target.value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 733.0,
+      "text": " will be"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 735.0,
+      "text": " whatever we have typed"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 735.0,
+      "end": 737.0,
+      "text": " in this case"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " he will be the value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 741.0,
+      "text": " but when we run setform"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 741.0,
+      "end": 743.0,
+      "text": " setform is asynchronous"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " and takes some time to run"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " so console.logform"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " runs before setform is finished"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " so here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 753.0,
+      "text": " you can see he"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 753.0,
+      "end": 755.0,
+      "text": " not hey"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 755.0,
+      "end": 757.0,
+      "text": " so here if you write hey"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 759.0,
+      "text": " you will see he"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 759.0,
+      "end": 761.0,
+      "text": " but if you type something here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 761.0,
+      "end": 763.0,
+      "text": " then you will see he completed"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " and you can use this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " concept"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 767.0,
+      "end": 769.0,
+      "text": " but I want to tell you"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " it comes while doing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 771.0,
+      "end": 773.0,
+      "text": " let me recap this concept"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " I have used input tag"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " I have a form object"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 779.0,
+      "text": " and it has email and phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 779.0,
+      "end": 781.0,
+      "text": " I have used email here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 781.0,
+      "end": 783.0,
+      "text": " and phone here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 783.0,
+      "end": 785.0,
+      "text": " then I said"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 785.0,
+      "end": 787.0,
+      "text": " if both are changes then run handle change"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 787.0,
+      "end": 789.0,
+      "text": " but here in handle change"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 789.0,
+      "end": 791.0,
+      "text": " I said setform"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 791.0,
+      "end": 793.0,
+      "text": " keep the form object like this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 793.0,
+      "end": 795.0,
+      "text": " but the e.target.name"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 795.0,
+      "end": 797.0,
+      "text": " means"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 797.0,
+      "end": 799.0,
+      "text": " the name attribute"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 799.0,
+      "end": 801.0,
+      "text": " where the phone or email came"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 801.0,
+      "end": 803.0,
+      "text": " and the value of the trigger"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 803.0,
+      "end": 805.0,
+      "text": " whatever the changed value"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 805.0,
+      "end": 807.0,
+      "text": " means whatever update we have done"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 807.0,
+      "end": 809.0,
+      "text": " I hope you understood this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 809.0,
+      "end": 811.0,
+      "text": " and if you didn't understand this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 811.0,
+      "end": 813.0,
+      "text": " then I want you to do it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 813.0,
+      "end": 815.0,
+      "text": " actually do it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 815.0,
+      "end": 817.0,
+      "text": " don't just look at it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 817.0,
+      "end": 819.0,
+      "text": " and say it's difficult"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 819.0,
+      "end": 821.0,
+      "text": " and you will feel it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 821.0,
+      "end": 823.0,
+      "text": " but let me tell you one thing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 823.0,
+      "end": 825.0,
+      "text": " listen to me"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 825.0,
+      "end": 827.0,
+      "text": " in such forms"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 827.0,
+      "end": 829.0,
+      "text": " I am saying this in almost every form"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 829.0,
+      "end": 831.0,
+      "text": " I can't say it in every form"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 831.0,
+      "end": 833.0,
+      "text": " but you will do it in almost every form"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 833.0,
+      "end": 835.0,
+      "text": " and once you learn this concept"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 835.0,
+      "end": 837.0,
+      "text": " you will use it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 837.0,
+      "end": 839.0,
+      "text": " in your journey"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 839.0,
+      "end": 841.0,
+      "text": " so keep this in mind"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 841.0,
+      "end": 843.0,
+      "text": " and there are very few concepts like this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 843.0,
+      "end": 845.0,
+      "text": " it's a bit complex"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 845.0,
+      "end": 847.0,
+      "text": " but once you grasp it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 847.0,
+      "end": 849.0,
+      "text": " you will understand"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 849.0,
+      "end": 851.0,
+      "text": " how to handle multiple inputs"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 851.0,
+      "end": 853.0,
+      "text": " with just one handle change"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 853.0,
+      "end": 855.0,
+      "text": " once you understand this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 855.0,
+      "end": 857.0,
+      "text": " then you will enjoy it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 857.0,
+      "end": 859.0,
+      "text": " let me show you one thing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 859.0,
+      "end": 861.0,
+      "text": " if I declare a form as empty"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 861.0,
+      "end": 863.0,
+      "text": " then what will happen in form.email"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 863.0,
+      "end": 865.0,
+      "text": " it will say"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 865.0,
+      "end": 867.0,
+      "text": " form.email is not there"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 867.0,
+      "end": 869.0,
+      "text": " so if I type something here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 869.0,
+      "end": 871.0,
+      "text": " then I will get a warning"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 871.0,
+      "end": 873.0,
+      "text": " that form.email is not there"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 873.0,
+      "end": 875.0,
+      "text": " so what will I do"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 875.0,
+      "end": 877.0,
+      "text": " here I will write question mark.email"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 877.0,
+      "end": 879.0,
+      "text": " question mark.phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 879.0,
+      "end": 881.0,
+      "text": " this is one way"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 881.0,
+      "end": 883.0,
+      "text": " but I can do one more thing"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 883.0,
+      "end": 885.0,
+      "text": " I will say if form.email is there"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 885.0,
+      "end": 887.0,
+      "text": " then what should I do"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 887.0,
+      "end": 889.0,
+      "text": " keep form.email"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 889.0,
+      "end": 891.0,
+      "text": " if it is there"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 891.0,
+      "end": 893.0,
+      "text": " then keep form.email"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 893.0,
+      "end": 895.0,
+      "text": " or else keep blank"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 895.0,
+      "end": 897.0,
+      "text": " I will call it here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 897.0,
+      "end": 899.0,
+      "text": " so if form.email exists"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 899.0,
+      "end": 901.0,
+      "text": " then form.email will come"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 901.0,
+      "end": 903.0,
+      "text": " or else blank string will come"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 903.0,
+      "end": 905.0,
+      "text": " so I will reload it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 905.0,
+      "end": 907.0,
+      "text": " if I type something here"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 907.0,
+      "end": 909.0,
+      "text": " then I will get a warning"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 909.0,
+      "end": 911.0,
+      "text": " so this is how we handle form in react"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 911.0,
+      "end": 913.0,
+      "text": " it's a small concept"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 913.0,
+      "end": 915.0,
+      "text": " it's not easy to grasp"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 915.0,
+      "end": 917.0,
+      "text": " but this one is easy to grasp"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 917.0,
+      "end": 919.0,
+      "text": " handle mouse over, handle different events"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 919.0,
+      "end": 921.0,
+      "text": " you can handle all kinds of events"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 921.0,
+      "end": 923.0,
+      "text": " by making different functions"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 923.0,
+      "end": 925.0,
+      "text": " in input there is a special case"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 925.0,
+      "end": 927.0,
+      "text": " of handle change function"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 927.0,
+      "end": 929.0,
+      "text": " and we will do this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 929.0,
+      "end": 931.0,
+      "text": " even if we make projects"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 931.0,
+      "end": 933.0,
+      "text": " so you can grasp this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 933.0,
+      "end": 935.0,
+      "text": " try to do it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 935.0,
+      "end": 937.0,
+      "text": " I will tell you again"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 937.0,
+      "end": 939.0,
+      "text": " we filled html name attribute"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 939.0,
+      "end": 941.0,
+      "text": " this is html value attribute"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 941.0,
+      "end": 943.0,
+      "text": " we said that whenever"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 943.0,
+      "end": 945.0,
+      "text": " this is changed"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 945.0,
+      "end": 947.0,
+      "text": " then trigger this function"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 947.0,
+      "end": 949.0,
+      "text": " so that it changes form"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 949.0,
+      "end": 951.0,
+      "text": " so that it will be re-rendered"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 951.0,
+      "end": 953.0,
+      "text": " then form.email and form.phone"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 953.0,
+      "end": 955.0,
+      "text": " will change"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 955.0,
+      "end": 957.0,
+      "text": " whoever fired this"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 957.0,
+      "end": 959.0,
+      "text": " I hope this is clear"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 959.0,
+      "end": 961.0,
+      "text": " so this is it for now"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 961.0,
+      "end": 963.0,
+      "text": " if you didn't access this playlist"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 963.0,
+      "end": 965.0,
+      "text": " then do it"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 965.0,
+      "end": 967.0,
+      "text": " and do give me a review"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 967.0,
+      "end": 969.0,
+      "text": " thank you so much for watching"
+    },
+    {
+      "tut_num": "112",
+      "title": "Handling Events in React \uff5c Sigma Web Development Course",
+      "start": 969.0,
+      "end": 971.0,
+      "text": " I will see you next time"
+    }
+  ],
+  "text": " In today's video we will see how to handle events in react Like this video and write sigma batch in the comment section Let's go to the computer screen and roll the intro I am here in my computer screen where I have created a folder named video 112 I will not write anything here I will create a new folder named create beat latest ticket and in the project named video 112 I will select react, javascript and type npm i and npm run dev and that will be our basic counter app how to handle events in react how to handle events in react, we will talk about javascript later how to handle events in javascript we used to handle add event listener what do I mean by that? I mean we had to create an event handler which was used in our javascript file independently in react, I will clear all the events in jsx I will write div.button and I will write clickme and as soon as I do clickme I don't need to write add event listener in react, I can write onclick is equal to and VS code helps us in completing the task and as soon as you write on you can see many events in react VS code is telling you which event you want to handle so I am showing you all the events in react and in onclick, I will be asked to run a function called handleClick and this function will be called arrow function and after that I will write alert here I am clicked and my app is running on localhost and I have written clickme here so I have handled the click event now let's create another div and I want to write div.red in onmouse and I will write imrreddiv and I will come to index.css and I will say that I want to create a background and I will write red, white and height 233px and 3.4px and after that I will write imrreddiv and now I want to run a function on this and I will write onmouse over is equal to handleMouseOver suppose I have created a function by handling mouse over so I will write immouseOver and I will document it so basically I can write functions like this I can also create arrow functions here but we don't want our JSX to get bloated so this is the simple thing I have done the ok, I will take the mouse inside and here immouseOver is here I have taken the mouse inside and here immouseOver is here I can show you all the events but it's as simple as this I am telling you now input has a different thing and that is suppose I have written input type is equal to text so I can say that input type is equal to text in react there is a special case of input when we use forms so here I have written input and if I am typing anything then it is typing and suppose I want to create a state of whatever I am typing and I will use useState snippet and I will write value set value is equal to and here suppose I name it I will write name instead of value I will write name instead of useState snippet and I will write name set name and useState and suppose we start with an initial name Harry and I want to name the value like this so here you can see its value is name I am not able to change it you can type it with keyboard you will not be able to change it and you will be like why I am not able to change it why all the events are not working so what we have to do for this we have to say that when this input is changed then run a function called handleChange and you will use this many times in react I can say this with a promise if you are working with react then you have to make this handleChange with inputs so here I have made a handleChange I will simply write set value or I will write set name because we have to change the name and I will say whenever this is changed set name whatever value is written and I will show you one thing here we can take event in addEventListener or we can take event from e so what I will write here set name e.target.value and by doing this our problem will be solved so I have written Harry if I write Rohan or Shubham then I can type it I was not able to type it before why not? because it is getting annoying I am removing this handle mouse so here I was typing it before but now I am able to type it now why do we have to do this? why do we have to make an onChange with any input? when you name value then react takes this into consideration and says that you have named a value and the value of the name is Harry so it will remain Harry even if you change it with a keyboard but when you change the name with a keyboard like we have changed the name to backspace instead of Harry it has become hrr so onChange will be fired and for a split second its value will be hrr and we will say e.target.value that we will change the name and value is equal to this when it will be re-rendered then it will be re-rendered with a new value you can consider it as a convention you can consider it as a method because if you ask me how did I come to know that this is how to do it so I came to know and to be very honest I have seen this in documentation and after that I came to know that this is also possible and if any developer is working in react then they must have seen this in documentation and after that they have understood that this is how to do it so there are 2-4 things like this which you must remember I never want to tell you that I am such a genius that I have not created this technique this is a standard input practice which is followed by the developers and among developers now suppose you have one more input and there are inputs I will copy this I have copied this and what I will do here suppose I will put in here name is equal to email and here I will enter name is equal to password now type is equal to I will also enter password and then I will do one thing we want to keep phone number but we should call type is equal to and here I will say suppose phone is done or I will enter form.name form.name and here I will enter form.phone and I will make form a state instead of creating this as a state I will say const or I will use use state snippet form set form is equal to form set form is equal to here I will write use state an empty object and I will say form.name blank name and also blank phone something like this here we will write value is equal to form.name and value is equal to form.phone both are blank when we will change on now I will type anything here nothing is happening why? because form.name is blank so it will be blank because when you will try to change it your handle change function will run and when it will run you will set name means you are setting name when this is happening and you are setting name so it will show error so if you open console you will see error so how will we tackle this problem? there is one way to tackle this what we will do we will say set form here you can put if name is changed if e.target.value is name you can also do e.target.name e.target.name so for this you will get email and phone, I will tell you this later before moving forward we will get email and phone value by doing e.target.value value that is changed value that is if I press G then e.target.value will be G or whatever value I have added I have added G so it will be e.target.value now see what I am doing we will say set form is equal to our form dot dot dot form and we will do something like this e.target.name and we will write e.target.value so what have we done so I want to show you that it works, there is no error you can see and I will come here so that you can see clearly now see I have written here harry at code with harry so I am not able to type something is still wrong so I have done dot dot dot form I have said take form and e.target.name instead of e.target.value e.target.name e.target.value and I have done a mistake here I have taken name and phone but here also I have taken name and phone but here I have taken name and email so I will do one thing here I have done email so here also I will do email because if we are taking email and phone then I will not write name and phone so you can clear this confusion form.email will come here now let's try to type let's try to type suppose I have written harry at code with harry.com and here I have written phone 888888 so I can do one thing if I show you console log and I write that let's say I just console log form so what will happen when I console log form I reload it suppose I have written harry at code with harry and D or I write anything here let's say I write he and aaa so here he will be the value and aaa will be the value now the question of many of you is why he came here let me show you again I will write he here and when I write phone suppose I have written phon so this he came and this phone didn't complete but if I give space here then this phone will complete so here he and phone so what is going on let me tell you what is going on when we set e.target.name e.target.value then the value of e.target.value will be whatever we have typed in this case he will be the value but when we run setform setform is asynchronous and takes some time to run so console.logform runs before setform is finished so here you can see he not hey so here if you write hey you will see he but if you type something here then you will see he completed and you can use this concept but I want to tell you it comes while doing let me recap this concept I have used input tag I have a form object and it has email and phone I have used email here and phone here then I said if both are changes then run handle change but here in handle change I said setform keep the form object like this but the e.target.name means the name attribute where the phone or email came and the value of the trigger whatever the changed value means whatever update we have done I hope you understood this and if you didn't understand this then I want you to do it actually do it don't just look at it and say it's difficult and you will feel it but let me tell you one thing listen to me in such forms I am saying this in almost every form I can't say it in every form but you will do it in almost every form and once you learn this concept you will use it in your journey so keep this in mind and there are very few concepts like this it's a bit complex but once you grasp it you will understand how to handle multiple inputs with just one handle change once you understand this then you will enjoy it let me show you one thing if I declare a form as empty then what will happen in form.email it will say form.email is not there so if I type something here then I will get a warning that form.email is not there so what will I do here I will write question mark.email question mark.phone this is one way but I can do one more thing I will say if form.email is there then what should I do keep form.email if it is there then keep form.email or else keep blank I will call it here so if form.email exists then form.email will come or else blank string will come so I will reload it if I type something here then I will get a warning so this is how we handle form in react it's a small concept it's not easy to grasp but this one is easy to grasp handle mouse over, handle different events you can handle all kinds of events by making different functions in input there is a special case of handle change function and we will do this even if we make projects so you can grasp this try to do it I will tell you again we filled html name attribute this is html value attribute we said that whenever this is changed then trigger this function so that it changes form so that it will be re-rendered then form.email and form.phone will change whoever fired this I hope this is clear so this is it for now if you didn't access this playlist then do it and do give me a review thank you so much for watching I will see you next time"
+}

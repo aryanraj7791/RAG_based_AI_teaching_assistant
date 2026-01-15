@@ -1,0 +1,4037 @@
+{
+  "chunks": [
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.5,
+      "text": " In today's video, I will tell you about CSS specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 3.5,
+      "end": 5.8,
+      "text": " Suppose you have an element"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 5.8,
+      "end": 8.0,
+      "text": " which you have styled through two different ways"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 8.0,
+      "end": 11.3,
+      "text": " which means you have used two different selectors to style it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 11.3,
+      "end": 13.700000000000001,
+      "text": " and both styles are saying two different things"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 13.700000000000001,
+      "end": 15.8,
+      "text": " one style is saying to make the background color red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 15.8,
+      "end": 17.8,
+      "text": " and the other style is saying to make the background color yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 17.8,
+      "end": 19.2,
+      "text": " which one will apply"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 19.2,
+      "end": 22.8,
+      "text": " this will be determined by the specificity of CSS"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 22.8,
+      "end": 24.5,
+      "text": " In this video, I will tell you all the rules"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 24.5,
+      "end": 27.0,
+      "text": " how specificity works in CSS"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 27.0,
+      "end": 29.6,
+      "text": " Do write in the comments below the sigma batch OP"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 29.6,
+      "end": 30.900000000000002,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 30.900000000000002,
+      "end": 32.4,
+      "text": " and let's roll the intro"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 59.6,
+      "end": 61.6,
+      "text": " I will make index.html"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 61.6,
+      "end": 64.4,
+      "text": " and I will start this video with a question"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 64.4,
+      "end": 66.4,
+      "text": " I am going to ask you all a question"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 66.4,
+      "end": 68.4,
+      "text": " Suppose you have a div"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 68.4,
+      "end": 69.8,
+      "text": " and you have an h1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 69.8,
+      "end": 71.6,
+      "text": " and in this h1, it is written"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 71.6,
+      "end": 72.6,
+      "text": " CSS"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 72.6,
+      "end": 75.1,
+      "text": " oops, I pressed Ctrl S by mistake"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 75.1,
+      "end": 76.4,
+      "text": " specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 76.4,
+      "end": 77.9,
+      "text": " ok, suppose this is written"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 77.9,
+      "end": 79.9,
+      "text": " and I have added two classes in this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 79.9,
+      "end": 81.6,
+      "text": " suppose yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 81.6,
+      "end": 83.9,
+      "text": " a C, red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 83.9,
+      "end": 85.6,
+      "text": " and a C, purple"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 85.6,
+      "end": 87.6,
+      "text": " I have added these three classes"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 87.6,
+      "end": 88.9,
+      "text": " Now I will apply the style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 88.9,
+      "end": 89.9,
+      "text": " and I will say that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 89.9,
+      "end": 91.9,
+      "text": " make the color of h1 red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 91.9,
+      "end": 93.9,
+      "text": " or make it aqua"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 93.9,
+      "end": 95.9,
+      "text": " and after this I will say"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 95.9,
+      "end": 97.9,
+      "text": " that the yellow class"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 97.9,
+      "end": 99.9,
+      "text": " dot yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 99.9,
+      "end": 101.9,
+      "text": " make the color of yellow based on that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 101.9,
+      "end": 103.9,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 103.9,
+      "end": 105.9,
+      "text": " the C, red class"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 105.9,
+      "end": 107.9,
+      "text": " color red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 107.9,
+      "end": 109.9,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 109.9,
+      "end": 110.9,
+      "text": " the C, purple"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 110.9,
+      "end": 112.9,
+      "text": " dot C, purple"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 112.9,
+      "end": 114.9,
+      "text": " according to that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 114.9,
+      "end": 116.9,
+      "text": " make the color purple"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 116.9,
+      "end": 118.9,
+      "text": " so I have applied this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 118.9,
+      "end": 120.9,
+      "text": " and I will click here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 120.9,
+      "end": 122.9,
+      "text": " to show you that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 122.9,
+      "end": 124.9,
+      "text": " the color of h1 is applied to this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 124.9,
+      "end": 126.9,
+      "text": " on what basis is this applied"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 126.9,
+      "end": 128.9,
+      "text": " why it is not yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 128.9,
+      "end": 130.9,
+      "text": " because I have given aqua color in h1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 130.9,
+      "end": 132.9,
+      "text": " I have given this color according to dot yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 132.9,
+      "end": 134.9,
+      "text": " and this color according to C, red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 134.9,
+      "end": 136.9,
+      "text": " is purple because it was below"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 136.9,
+      "end": 138.9,
+      "text": " or because"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 138.9,
+      "end": 140.9,
+      "text": " here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 140.9,
+      "end": 142.9,
+      "text": " this is a class"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 142.9,
+      "end": 144.9,
+      "text": " on what basis things are decided"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 144.9,
+      "end": 146.9,
+      "text": " I will tell you this today"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 146.9,
+      "end": 148.9,
+      "text": " I have made h1 below"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 148.9,
+      "end": 150.9,
+      "text": " and now I will show you that the color is purple"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 150.9,
+      "end": 152.9,
+      "text": " so what is deciding"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 152.9,
+      "end": 154.9,
+      "text": " what color and what conflicting property will be applied"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 154.9,
+      "end": 156.9,
+      "text": " so here I want to tell you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 156.9,
+      "end": 158.9,
+      "text": " that in CSS"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 158.9,
+      "end": 160.9,
+      "text": " there is an algorithm called cascade algorithm"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 160.9,
+      "end": 162.9,
+      "text": " CSS stands for Cascading Style Sheets"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 162.9,
+      "end": 164.9,
+      "text": " and to resolve any kind of conflict"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 164.9,
+      "end": 166.9,
+      "text": " in CSS cascade algorithm is used"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 166.9,
+      "end": 168.9,
+      "text": " this algorithm determines"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 168.9,
+      "end": 170.9,
+      "text": " which property will be applied"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 170.9,
+      "end": 172.9,
+      "text": " in CSS and which will not"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 172.9,
+      "end": 174.9,
+      "text": " be applied in CSS"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 174.9,
+      "end": 176.9,
+      "text": " here we have applied many color properties"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 176.9,
+      "end": 178.9,
+      "text": " in the same element"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 178.9,
+      "end": 180.9,
+      "text": " which property will win"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 180.9,
+      "end": 182.9,
+      "text": " which will be the winning property"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 182.9,
+      "end": 184.9,
+      "text": " this determines the cascade algorithm"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 184.9,
+      "end": 186.9,
+      "text": " so there are 4 rules in cascade algorithm"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 186.9,
+      "end": 188.9,
+      "text": " at a very high level"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 188.9,
+      "end": 190.9,
+      "text": " first rule is that position and order of appearance"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 190.9,
+      "end": 192.9,
+      "text": " is important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 192.9,
+      "end": 194.9,
+      "text": " if you have kept position after anything"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 194.9,
+      "end": 196.9,
+      "text": " then that property will apply"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 196.9,
+      "end": 198.9,
+      "text": " for example, here you have seen"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 198.9,
+      "end": 200.9,
+      "text": " that h1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 200.9,
+      "end": 202.9,
+      "text": " and you have seen that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 202.9,
+      "end": 204.9,
+      "text": " .c purple was applied"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 204.9,
+      "end": 206.9,
+      "text": " if I keep .c red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 206.9,
+      "end": 208.9,
+      "text": " then it will apply"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 208.9,
+      "end": 210.9,
+      "text": " so they are using class selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 210.9,
+      "end": 212.9,
+      "text": " and they are using class selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 212.9,
+      "end": 214.9,
+      "text": " so they are all equal"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 214.9,
+      "end": 216.9,
+      "text": " so even after using class selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 216.9,
+      "end": 218.9,
+      "text": " whatever is below"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 218.9,
+      "end": 220.9,
+      "text": " like variable in programming languages"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 220.9,
+      "end": 222.9,
+      "text": " which is overrided"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 222.9,
+      "end": 224.9,
+      "text": " in the same way"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 224.9,
+      "end": 226.9,
+      "text": " if there is same type of selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 226.9,
+      "end": 228.9,
+      "text": " then see here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 228.9,
+      "end": 230.9,
+      "text": " if I keep h1 then it will be red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 230.9,
+      "end": 232.9,
+      "text": " if I keep c red then it will be red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 232.9,
+      "end": 234.9,
+      "text": " but where selector's style changes"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 234.9,
+      "end": 236.9,
+      "text": " then specificity is used"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 236.9,
+      "end": 238.9,
+      "text": " now what is specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 238.9,
+      "end": 240.9,
+      "text": " specificity is calculated"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 240.9,
+      "end": 242.9,
+      "text": " for a particular selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 242.9,
+      "end": 244.9,
+      "text": " so let's understand position and order of appearance"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 244.9,
+      "end": 246.9,
+      "text": " first"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 246.9,
+      "end": 248.9,
+      "text": " what is the effect of position"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 248.9,
+      "end": 250.9,
+      "text": " if you are using"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 250.9,
+      "end": 252.9,
+      "text": " element selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 252.9,
+      "end": 254.9,
+      "text": " and you are using only class selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 254.9,
+      "end": 256.9,
+      "text": " then whatever will be after"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 256.9,
+      "end": 258.9,
+      "text": " will win"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 258.9,
+      "end": 260.9,
+      "text": " suppose I am not using this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 260.9,
+      "end": 262.9,
+      "text": " so I will comment it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 262.9,
+      "end": 264.9,
+      "text": " so it will win from .yellow, .c purple and .c red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 264.9,
+      "end": 266.9,
+      "text": " which is after"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 266.9,
+      "end": 268.9,
+      "text": " if I use .yellow after"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 268.9,
+      "end": 270.9,
+      "text": " then it will win"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 270.9,
+      "end": 272.9,
+      "text": " so if selector is same type"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 272.9,
+      "end": 274.9,
+      "text": " like class selector, id selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 274.9,
+      "end": 276.9,
+      "text": " or any one"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 276.9,
+      "end": 278.9,
+      "text": " so conflict will be resolved"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 278.9,
+      "end": 280.9,
+      "text": " so you have seen here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 280.9,
+      "end": 282.9,
+      "text": " that whatever was after will win"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 282.9,
+      "end": 284.9,
+      "text": " but"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 284.9,
+      "end": 286.9,
+      "text": " now let's change selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 286.9,
+      "end": 288.9,
+      "text": " suppose I make it id selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 288.9,
+      "end": 290.9,
+      "text": " or element selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 290.9,
+      "end": 292.9,
+      "text": " like h1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 292.9,
+      "end": 294.9,
+      "text": " so here we use specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 294.9,
+      "end": 296.9,
+      "text": " now we will calculate specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 296.9,
+      "end": 298.9,
+      "text": " what is specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 298.9,
+      "end": 300.9,
+      "text": " let me tell you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 300.9,
+      "end": 302.9,
+      "text": " specificity is calculated as value"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 302.9,
+      "end": 304.9,
+      "text": " specificity is"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 304.9,
+      "end": 306.9,
+      "text": " which css selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 306.9,
+      "end": 308.9,
+      "text": " is most specific"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 308.9,
+      "end": 310.9,
+      "text": " like here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 310.9,
+      "end": 312.9,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 312.9,
+      "end": 314.9,
+      "text": " it is most specific"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 314.9,
+      "end": 316.9,
+      "text": " but more specific than that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 316.9,
+      "end": 318.9,
+      "text": " inline style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 318.9,
+      "end": 320.9,
+      "text": " if you have written style is equal to"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 320.9,
+      "end": 322.9,
+      "text": " then it will be considered as guru mantra"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 322.9,
+      "end": 324.9,
+      "text": " by that tag"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 324.9,
+      "end": 326.9,
+      "text": " like I will tell you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 326.9,
+      "end": 328.9,
+      "text": " if I write"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 328.9,
+      "end": 330.9,
+      "text": " style is equal to"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 330.9,
+      "end": 332.9,
+      "text": " color blue"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 332.9,
+      "end": 334.9,
+      "text": " then it is done"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 334.9,
+      "end": 336.9,
+      "text": " style attribute is most priority"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 336.9,
+      "end": 338.9,
+      "text": " so it won't see what you have written in css"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 338.9,
+      "end": 340.9,
+      "text": " color will apply directly"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 340.9,
+      "end": 342.9,
+      "text": " as you can see here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 342.9,
+      "end": 344.9,
+      "text": " now if I remove this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 344.9,
+      "end": 346.9,
+      "text": " then it will be"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 346.9,
+      "end": 348.9,
+      "text": " in specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 348.9,
+      "end": 350.9,
+      "text": " which css selector is most specific"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 350.9,
+      "end": 352.9,
+      "text": " so it will be calculated"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 352.9,
+      "end": 354.9,
+      "text": " now let me show you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 354.9,
+      "end": 356.9,
+      "text": " how to calculate specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 356.9,
+      "end": 358.9,
+      "text": " if you have simple selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 358.9,
+      "end": 360.9,
+      "text": " like inline style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 360.9,
+      "end": 362.9,
+      "text": " is most priority"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 362.9,
+      "end": 364.9,
+      "text": " then id selector comes"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 364.9,
+      "end": 366.9,
+      "text": " if anything is selected from id"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 366.9,
+      "end": 368.9,
+      "text": " it is most specific"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 368.9,
+      "end": 370.9,
+      "text": " if you have added style in id"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 370.9,
+      "end": 372.9,
+      "text": " then it will apply"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 372.9,
+      "end": 374.9,
+      "text": " more than if you have added in class"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 374.9,
+      "end": 376.9,
+      "text": " or if you have used attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 376.9,
+      "end": 378.9,
+      "text": " what is attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 378.9,
+      "end": 380.9,
+      "text": " let me tell you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 380.9,
+      "end": 382.9,
+      "text": " let's say"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 382.9,
+      "end": 384.9,
+      "text": " let's say"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 384.9,
+      "end": 386.9,
+      "text": " let's say data"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 386.9,
+      "end": 388.9,
+      "text": " x is equal to 1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 388.9,
+      "end": 390.9,
+      "text": " or let's say data x is equal to a"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 390.9,
+      "end": 392.9,
+      "text": " so I can say"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 392.9,
+      "end": 394.9,
+      "text": " where"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 394.9,
+      "end": 396.9,
+      "text": " data x value"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 396.9,
+      "end": 398.9,
+      "text": " is a"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 398.9,
+      "end": 400.9,
+      "text": " I will write here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 400.9,
+      "end": 402.9,
+      "text": " a"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 402.9,
+      "end": 404.9,
+      "text": " and let's say background color is red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 404.9,
+      "end": 406.9,
+      "text": " so data x is equal to a"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 406.9,
+      "end": 408.9,
+      "text": " let me show you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 408.9,
+      "end": 410.9,
+      "text": " background color is red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 410.9,
+      "end": 412.9,
+      "text": " so this is attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 412.9,
+      "end": 414.9,
+      "text": " I am saying that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 414.9,
+      "end": 416.9,
+      "text": " the element where data x value is a"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 416.9,
+      "end": 418.9,
+      "text": " is attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 418.9,
+      "end": 420.9,
+      "text": " as I was telling you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 420.9,
+      "end": 422.9,
+      "text": " what is attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 422.9,
+      "end": 424.9,
+      "text": " so inline style will be most specific"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 424.9,
+      "end": 426.9,
+      "text": " so you will use id selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 426.9,
+      "end": 428.9,
+      "text": " class or attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 428.9,
+      "end": 430.9,
+      "text": " element selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 430.9,
+      "end": 432.9,
+      "text": " and universal selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 432.9,
+      "end": 434.9,
+      "text": " so try to use"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 434.9,
+      "end": 436.9,
+      "text": " least specific selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 436.9,
+      "end": 438.9,
+      "text": " why? because it will be easy to override"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 438.9,
+      "end": 440.9,
+      "text": " let's say I have written any style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 440.9,
+      "end": 442.9,
+      "text": " using universal selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 442.9,
+      "end": 444.9,
+      "text": " and I want to override it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 444.9,
+      "end": 446.9,
+      "text": " so I will use element selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 446.9,
+      "end": 448.9,
+      "text": " and if I want to override it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 448.9,
+      "end": 450.9,
+      "text": " then I will use class or attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 450.9,
+      "end": 452.9,
+      "text": " and if I want to override it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 452.9,
+      "end": 454.9,
+      "text": " then I will use class or attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 454.9,
+      "end": 456.9,
+      "text": " but if I use inline style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 456.9,
+      "end": 458.9,
+      "text": " then it will be difficult to override"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 458.9,
+      "end": 460.9,
+      "text": " then what will I do?"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 460.9,
+      "end": 462.9,
+      "text": " so this gives some problem"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 462.9,
+      "end": 464.9,
+      "text": " so here you will see"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 464.9,
+      "end": 466.9,
+      "text": " that position matters"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 466.9,
+      "end": 468.9,
+      "text": " if selector is same"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 468.9,
+      "end": 470.9,
+      "text": " so specificity is same"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 470.9,
+      "end": 472.9,
+      "text": " so you will see"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 472.9,
+      "end": 474.9,
+      "text": " position which will be applied later"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 474.9,
+      "end": 476.9,
+      "text": " I will teach you to calculate specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 476.9,
+      "end": 478.9,
+      "text": " but I have told you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 478.9,
+      "end": 480.9,
+      "text": " inline style is"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 480.9,
+      "end": 482.9,
+      "text": " more important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 482.9,
+      "end": 484.9,
+      "text": " then you will use id selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 484.9,
+      "end": 486.9,
+      "text": " and class selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 486.9,
+      "end": 488.9,
+      "text": " then origin"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 488.9,
+      "end": 490.9,
+      "text": " the order in which css appears"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 490.9,
+      "end": 492.9,
+      "text": " and where it comes from"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 492.9,
+      "end": 494.9,
+      "text": " so origin is very important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 494.9,
+      "end": 496.9,
+      "text": " because"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 496.9,
+      "end": 498.9,
+      "text": " if your css"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 498.9,
+      "end": 500.9,
+      "text": " is coming from your browser style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 500.9,
+      "end": 502.9,
+      "text": " because if you have not"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 502.9,
+      "end": 504.9,
+      "text": " applied css in any element"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 504.9,
+      "end": 506.9,
+      "text": " then it will be your browser style sheet"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 506.9,
+      "end": 508.9,
+      "text": " which is called user agent style sheet"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 508.9,
+      "end": 510.9,
+      "text": " so if I right click and"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 510.9,
+      "end": 512.9,
+      "text": " inspect it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 512.9,
+      "end": 514.9,
+      "text": " then suppose I show you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 514.9,
+      "end": 516.9,
+      "text": " this effect of position heading"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 516.9,
+      "end": 518.9,
+      "text": " so some styles will come from user agent style sheet"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 518.9,
+      "end": 520.9,
+      "text": " so here you can see user agent style sheet"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 520.9,
+      "end": 522.9,
+      "text": " so this means that browser has applied it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 522.9,
+      "end": 524.9,
+      "text": " so where it comes from"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 524.9,
+      "end": 526.9,
+      "text": " and what is its priority"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 526.9,
+      "end": 528.9,
+      "text": " if you have written style then it will override"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 528.9,
+      "end": 530.9,
+      "text": " user agent style sheet"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 530.9,
+      "end": 532.9,
+      "text": " so this is origin"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 532.9,
+      "end": 534.9,
+      "text": " it has less role but it is very important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 534.9,
+      "end": 536.9,
+      "text": " after this is importance"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 536.9,
+      "end": 538.9,
+      "text": " so if you have applied important then"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 538.9,
+      "end": 540.9,
+      "text": " it will be very important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 540.9,
+      "end": 542.9,
+      "text": " so what will happen if you have applied important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 542.9,
+      "end": 544.9,
+      "text": " it will become very important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 544.9,
+      "end": 546.9,
+      "text": " and it will have to apply css"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 546.9,
+      "end": 548.9,
+      "text": " it will override inline style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 548.9,
+      "end": 550.9,
+      "text": " so suppose"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 550.9,
+      "end": 552.9,
+      "text": " I have applied color inline style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 552.9,
+      "end": 554.9,
+      "text": " suppose red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 554.9,
+      "end": 556.9,
+      "text": " I have applied color"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 556.9,
+      "end": 558.9,
+      "text": " suppose I am using aqua"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 558.9,
+      "end": 560.9,
+      "text": " I will do something else"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 560.9,
+      "end": 562.9,
+      "text": " suppose I am using maroon"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 562.9,
+      "end": 564.9,
+      "text": " now if I want to override it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 564.9,
+      "end": 566.9,
+      "text": " then it can override only one thing"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 566.9,
+      "end": 568.9,
+      "text": " that is css important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 568.9,
+      "end": 570.9,
+      "text": " if I do like this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 570.9,
+      "end": 572.9,
+      "text": " color blue"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 572.9,
+      "end": 574.9,
+      "text": " actually I am using element style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 574.9,
+      "end": 576.9,
+      "text": " so it is changing"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 576.9,
+      "end": 578.9,
+      "text": " but I will reload it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 578.9,
+      "end": 580.9,
+      "text": " and what I will do here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 580.9,
+      "end": 582.9,
+      "text": " which class is not applying"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 582.9,
+      "end": 584.9,
+      "text": " suppose I put"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 584.9,
+      "end": 586.9,
+      "text": " color blue"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 586.9,
+      "end": 588.9,
+      "text": " so it will not apply"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 588.9,
+      "end": 590.9,
+      "text": " but if I do color blue important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 590.9,
+      "end": 592.9,
+      "text": " so in yellow class I will do"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 592.9,
+      "end": 594.9,
+      "text": " and I will do important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 594.9,
+      "end": 596.9,
+      "text": " so it will become blue"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 596.9,
+      "end": 598.9,
+      "text": " so important where you have applied"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 598.9,
+      "end": 600.9,
+      "text": " it will override inline style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 600.9,
+      "end": 602.9,
+      "text": " so this is specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 602.9,
+      "end": 604.9,
+      "text": " in this video"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 604.9,
+      "end": 606.9,
+      "text": " I will tell you a note"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 606.9,
+      "end": 608.9,
+      "text": " it is very important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 608.9,
+      "end": 610.9,
+      "text": " so understand it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 610.9,
+      "end": 612.9,
+      "text": " and it is very important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 612.9,
+      "end": 614.9,
+      "text": " so you also clap"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 614.9,
+      "end": 616.9,
+      "text": " but before that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 616.9,
+      "end": 618.9,
+      "text": " I want to tell you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 618.9,
+      "end": 620.9,
+      "text": " how to calculate specificity of any element"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 620.9,
+      "end": 622.9,
+      "text": " it is very important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 622.9,
+      "end": 624.9,
+      "text": " now in specificity calculation"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 624.9,
+      "end": 626.9,
+      "text": " give universal selector 0 points"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 626.9,
+      "end": 628.9,
+      "text": " element selector or pseudo elements"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 628.9,
+      "end": 630.9,
+      "text": " give it 1 point"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 630.9,
+      "end": 632.9,
+      "text": " class selector or attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 632.9,
+      "end": 634.9,
+      "text": " give it 10 points"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 634.9,
+      "end": 636.9,
+      "text": " then give id selector 100 points"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 636.9,
+      "end": 638.9,
+      "text": " and inline style 1000 points"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 638.9,
+      "end": 640.9,
+      "text": " so these values"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 640.9,
+      "end": 642.9,
+      "text": " you will give points"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 642.9,
+      "end": 644.9,
+      "text": " and by this it becomes easy to solve questions"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 644.9,
+      "end": 646.9,
+      "text": " I will tell you how"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 646.9,
+      "end": 648.9,
+      "text": " suppose"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 648.9,
+      "end": 650.9,
+      "text": " you have"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 650.9,
+      "end": 652.9,
+      "text": " you have to calculate"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 652.9,
+      "end": 654.9,
+      "text": " how many specificity of these elements"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 654.9,
+      "end": 656.9,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 656.9,
+      "end": 658.9,
+      "text": " we have different type of selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 658.9,
+      "end": 660.9,
+      "text": " I told you how specific"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 660.9,
+      "end": 662.9,
+      "text": " element selector is"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 662.9,
+      "end": 664.9,
+      "text": " give it 1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 664.9,
+      "end": 666.9,
+      "text": " if it is universal selector give it 0"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 666.9,
+      "end": 668.9,
+      "text": " and element selector give it 1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 668.9,
+      "end": 670.9,
+      "text": " so I will give it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 670.9,
+      "end": 672.9,
+      "text": " value 1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 672.9,
+      "end": 676.9,
+      "text": " the specificity of this is 1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 676.9,
+      "end": 678.9,
+      "text": " I will comment here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 678.9,
+      "end": 680.9,
+      "text": " I will give it 1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 680.9,
+      "end": 682.9,
+      "text": " class selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 682.9,
+      "end": 684.9,
+      "text": " specificity is 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 684.9,
+      "end": 686.9,
+      "text": " so I will give it 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 686.9,
+      "end": 688.9,
+      "text": " same goes for this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 688.9,
+      "end": 690.9,
+      "text": " it will also get 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 690.9,
+      "end": 692.9,
+      "text": " I will copy it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 692.9,
+      "end": 694.9,
+      "text": " and I will document it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 694.9,
+      "end": 696.9,
+      "text": " I will write here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 696.9,
+      "end": 698.9,
+      "text": " this is an example of"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 702.9,
+      "end": 704.9,
+      "text": " example of"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 704.9,
+      "end": 706.9,
+      "text": " attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 706.9,
+      "end": 708.9,
+      "text": " and the specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 708.9,
+      "end": 710.9,
+      "text": " of this selector is"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 710.9,
+      "end": 712.9,
+      "text": " attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 712.9,
+      "end": 714.9,
+      "text": " specificity is 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 714.9,
+      "end": 716.9,
+      "text": " element attribute selector is 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 716.9,
+      "end": 718.9,
+      "text": " so we will write it like this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 718.9,
+      "end": 720.9,
+      "text": " so I told you this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 720.9,
+      "end": 722.9,
+      "text": " now you will see"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 722.9,
+      "end": 724.9,
+      "text": " whose specificity is the most"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 724.9,
+      "end": 726.9,
+      "text": " most specificity is these three"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 726.9,
+      "end": 728.9,
+      "text": " so to break this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 728.9,
+      "end": 730.9,
+      "text": " we will see the position"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 730.9,
+      "end": 732.9,
+      "text": " which is coming later"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 732.9,
+      "end": 734.9,
+      "text": " so its color will be yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 734.9,
+      "end": 736.9,
+      "text": " and I will remove inline styles"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 736.9,
+      "end": 738.9,
+      "text": " to give you an example"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 738.9,
+      "end": 740.9,
+      "text": " so here you can see"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 740.9,
+      "end": 742.9,
+      "text": " its color"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 742.9,
+      "end": 744.9,
+      "text": " is yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 744.9,
+      "end": 746.9,
+      "text": " but if I put any of these below"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 746.9,
+      "end": 748.9,
+      "text": " like if I put this C red below"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 748.9,
+      "end": 750.9,
+      "text": " so obviously its color will be red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 750.9,
+      "end": 752.9,
+      "text": " no surprises there"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 752.9,
+      "end": 754.9,
+      "text": " its color will be red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 754.9,
+      "end": 756.9,
+      "text": " no surprises, no gifts"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 756.9,
+      "end": 758.9,
+      "text": " now here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 758.9,
+      "end": 760.9,
+      "text": " this is an example"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 760.9,
+      "end": 762.9,
+      "text": " attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 762.9,
+      "end": 764.9,
+      "text": " its specificity is 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 764.9,
+      "end": 766.9,
+      "text": " so I want to show you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 766.9,
+      "end": 768.9,
+      "text": " that in datax is equal to A"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 768.9,
+      "end": 770.9,
+      "text": " I will maroon the color"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 770.9,
+      "end": 772.9,
+      "text": " now you guys write in the comment section"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 772.9,
+      "end": 774.9,
+      "text": " what color"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 774.9,
+      "end": 776.9,
+      "text": " will H1 get"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 776.9,
+      "end": 778.9,
+      "text": " and please comment"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 778.9,
+      "end": 780.9,
+      "text": " because 2 way interaction makes me happy"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 780.9,
+      "end": 782.9,
+      "text": " your comment makes my day"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 782.9,
+      "end": 784.9,
+      "text": " especially when you solve problems"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 784.9,
+      "end": 786.9,
+      "text": " I get to know that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 786.9,
+      "end": 788.9,
+      "text": " you are following things"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 788.9,
+      "end": 790.9,
+      "text": " so comment section will tell you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 790.9,
+      "end": 792.9,
+      "text": " what color will H1 get"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 792.9,
+      "end": 794.9,
+      "text": " I hope you all have commented"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 794.9,
+      "end": 796.9,
+      "text": " and you have commented right"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 796.9,
+      "end": 798.9,
+      "text": " because specificity is 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 798.9,
+      "end": 800.9,
+      "text": " so maroon will come"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 800.9,
+      "end": 802.9,
+      "text": " but if I put this above"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 802.9,
+      "end": 804.9,
+      "text": " and cut it here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 804.9,
+      "end": 806.9,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 806.9,
+      "end": 808.9,
+      "text": " color"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 808.9,
+      "end": 810.9,
+      "text": " if you say red then obviously it will be red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 810.9,
+      "end": 812.9,
+      "text": " why it will be red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 812.9,
+      "end": 814.9,
+      "text": " because its specificity is 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 814.9,
+      "end": 816.9,
+      "text": " and here because its specificity is 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 816.9,
+      "end": 818.9,
+      "text": " so what we will do"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 818.9,
+      "end": 820.9,
+      "text": " we will make its color red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 820.9,
+      "end": 822.9,
+      "text": " because it is coming later"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 822.9,
+      "end": 824.9,
+      "text": " now I will tell you one thing"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 824.9,
+      "end": 826.9,
+      "text": " and listen very carefully"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 826.9,
+      "end": 828.9,
+      "text": " because its very important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 828.9,
+      "end": 830.9,
+      "text": " these are simple selectors"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 830.9,
+      "end": 832.9,
+      "text": " but selectors are not always simple"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 832.9,
+      "end": 834.9,
+      "text": " sometimes selectors are"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 834.9,
+      "end": 836.9,
+      "text": " A.red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 836.9,
+      "end": 838.9,
+      "text": " A.C.red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 838.9,
+      "end": 840.9,
+      "text": " and in it there are paragraphs"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 840.9,
+      "end": 842.9,
+      "text": " in this type also there are selectors"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 842.9,
+      "end": 844.9,
+      "text": " dev.red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 844.9,
+      "end": 846.9,
+      "text": " and in this class there are complex selectors"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 846.9,
+      "end": 848.9,
+      "text": " how to calculate"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 848.9,
+      "end": 850.9,
+      "text": " their specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 850.9,
+      "end": 852.9,
+      "text": " I will tell you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 852.9,
+      "end": 854.9,
+      "text": " to calculate their specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 854.9,
+      "end": 856.9,
+      "text": " simply add values"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 856.9,
+      "end": 858.9,
+      "text": " for example I will write"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 858.9,
+      "end": 860.9,
+      "text": " H1.yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 860.9,
+      "end": 862.9,
+      "text": " so because of H1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 862.9,
+      "end": 864.9,
+      "text": " its specificity will be"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 864.9,
+      "end": 866.9,
+      "text": " 1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 866.9,
+      "end": 868.9,
+      "text": " and because of"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 868.9,
+      "end": 870.9,
+      "text": " H1.yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 870.9,
+      "end": 872.9,
+      "text": " its specificity will be 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 872.9,
+      "end": 874.9,
+      "text": " now here its specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 874.9,
+      "end": 876.9,
+      "text": " has increased"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 876.9,
+      "end": 878.9,
+      "text": " so now its color will be yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 878.9,
+      "end": 880.9,
+      "text": " now because its specificity is more"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 880.9,
+      "end": 882.9,
+      "text": " its color will be yellow"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 882.9,
+      "end": 884.9,
+      "text": " why"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 884.9,
+      "end": 886.9,
+      "text": " because because of element"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 886.9,
+      "end": 888.9,
+      "text": " it got specificity of 1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 888.9,
+      "end": 890.9,
+      "text": " and because of class it got specificity of 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 890.9,
+      "end": 892.9,
+      "text": " I hope you understood this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 892.9,
+      "end": 894.9,
+      "text": " so this way specificity values"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 894.9,
+      "end": 896.9,
+      "text": " are calculated for any selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 896.9,
+      "end": 898.9,
+      "text": " many people won't understand this video"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 898.9,
+      "end": 900.9,
+      "text": " if you have seen it in one run"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 900.9,
+      "end": 902.9,
+      "text": " and you have paid attention to it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 902.9,
+      "end": 904.9,
+      "text": " so I need your focus"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 904.9,
+      "end": 906.9,
+      "text": " in this video"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 906.9,
+      "end": 908.9,
+      "text": " so I will recommend you to watch this video"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 908.9,
+      "end": 910.9,
+      "text": " again if you didn't understand"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 910.9,
+      "end": 912.9,
+      "text": " because I have explained things very well"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 912.9,
+      "end": 914.9,
+      "text": " and I will give you its link in the description"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 914.9,
+      "end": 916.9,
+      "text": " of this blog"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 916.9,
+      "end": 918.9,
+      "text": " and this tutorial"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 918.9,
+      "end": 920.9,
+      "text": " I have explained these things very well"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 920.9,
+      "end": 922.9,
+      "text": " so you can read this also"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 922.9,
+      "end": 924.9,
+      "text": " and you don't need to remember values"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 924.9,
+      "end": 926.9,
+      "text": " and I will tell you about that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 926.9,
+      "end": 928.9,
+      "text": " in a while"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 928.9,
+      "end": 930.9,
+      "text": " but you have seen it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 930.9,
+      "end": 932.9,
+      "text": " now inline style"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 932.9,
+      "end": 934.9,
+      "text": " has specificity of 1000"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 934.9,
+      "end": 936.9,
+      "text": " and if you put important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 936.9,
+      "end": 938.9,
+      "text": " then it gets specificity of 10,000"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 938.9,
+      "end": 940.9,
+      "text": " and it gets difficult to overwrite"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 940.9,
+      "end": 942.9,
+      "text": " so I hope you understood"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 942.9,
+      "end": 944.9,
+      "text": " these things"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 944.9,
+      "end": 946.9,
+      "text": " now I have given a quiz"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 946.9,
+      "end": 948.9,
+      "text": " please don't cheat"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 948.9,
+      "end": 950.9,
+      "text": " I have given a solution"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 950.9,
+      "end": 952.9,
+      "text": " please don't cheat"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 952.9,
+      "end": 954.9,
+      "text": " tell me its specificity value"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 954.9,
+      "end": 956.9,
+      "text": " if you have done this kind of class"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 956.9,
+      "end": 958.9,
+      "text": " please comment below"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 958.9,
+      "end": 960.9,
+      "text": " pause the video"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 960.9,
+      "end": 962.9,
+      "text": " because I will solve it directly"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 962.9,
+      "end": 964.9,
+      "text": " but you will tell me its specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 964.9,
+      "end": 966.9,
+      "text": " and I will change the color"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 966.9,
+      "end": 968.9,
+      "text": " and I will change the color"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 968.9,
+      "end": 970.9,
+      "text": " to blue violet"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 970.9,
+      "end": 972.9,
+      "text": " and I hope"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 972.9,
+      "end": 974.9,
+      "text": " you understood"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 974.9,
+      "end": 976.9,
+      "text": " I am waiting for your comments"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 976.9,
+      "end": 978.9,
+      "text": " so I hope you have commented"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 978.9,
+      "end": 980.9,
+      "text": " so let's calculate its specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 980.9,
+      "end": 982.9,
+      "text": " first of all"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 982.9,
+      "end": 984.9,
+      "text": " what specificity will we get"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 984.9,
+      "end": 986.9,
+      "text": " first we will get 1"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 986.9,
+      "end": 988.9,
+      "text": " and then"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 988.9,
+      "end": 990.9,
+      "text": " 10 because of class"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 990.9,
+      "end": 992.9,
+      "text": " which we get because of Harry class"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 992.9,
+      "end": 994.9,
+      "text": " and 10 because of Rohan class"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 994.9,
+      "end": 996.9,
+      "text": " and then here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 996.9,
+      "end": 998.9,
+      "text": " we have href"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 998.9,
+      "end": 1000.9,
+      "text": " and this is an attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1000.9,
+      "end": 1002.9,
+      "text": " and it says"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1002.9,
+      "end": 1004.9,
+      "text": " if h1 is there"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1004.9,
+      "end": 1006.9,
+      "text": " if you have written"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1006.9,
+      "end": 1008.9,
+      "text": " datax is equal to a"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1008.9,
+      "end": 1010.9,
+      "text": " then it means"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1010.9,
+      "end": 1012.9,
+      "text": " if you have written"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1012.9,
+      "end": 1014.9,
+      "text": " if you have written"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1014.9,
+      "end": 1016.9,
+      "text": " href"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1016.9,
+      "end": 1018.9,
+      "text": " then it means"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1018.9,
+      "end": 1020.9,
+      "text": " 1 plus 10 plus 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1020.9,
+      "end": 1022.9,
+      "text": " and then attribute selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1022.9,
+      "end": 1024.9,
+      "text": " which is 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1024.9,
+      "end": 1026.9,
+      "text": " as I told you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1026.9,
+      "end": 1028.9,
+      "text": " it will get 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1028.9,
+      "end": 1030.9,
+      "text": " and here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1030.9,
+      "end": 1032.9,
+      "text": " I told you that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1032.9,
+      "end": 1034.9,
+      "text": " if you add pseudo class"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1034.9,
+      "end": 1036.9,
+      "text": " you get 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1036.9,
+      "end": 1038.9,
+      "text": " so here plus 10"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1038.9,
+      "end": 1040.9,
+      "text": " so its specificity is 41"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1040.9,
+      "end": 1042.9,
+      "text": " I hope you all got 41"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1042.9,
+      "end": 1044.9,
+      "text": " if you got 41"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1044.9,
+      "end": 1046.9,
+      "text": " then its good"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1046.9,
+      "end": 1048.9,
+      "text": " and the more specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1048.9,
+      "end": 1050.9,
+      "text": " the more likely it will be"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1050.9,
+      "end": 1052.9,
+      "text": " and the more likely it will be"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1052.9,
+      "end": 1054.9,
+      "text": " if there is no specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1054.9,
+      "end": 1056.9,
+      "text": " means"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1056.9,
+      "end": 1058.9,
+      "text": " if there is no selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1058.9,
+      "end": 1060.9,
+      "text": " which targets this element"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1060.9,
+      "end": 1062.9,
+      "text": " then this one"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1062.9,
+      "end": 1064.9,
+      "text": " will apply"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1064.9,
+      "end": 1066.9,
+      "text": " properties"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1066.9,
+      "end": 1068.9,
+      "text": " so 41"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1068.9,
+      "end": 1070.9,
+      "text": " I have explained its solution here"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1070.9,
+      "end": 1072.9,
+      "text": " why 41 came"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1072.9,
+      "end": 1074.9,
+      "text": " and values"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1074.9,
+      "end": 1076.9,
+      "text": " and what I was talking about"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1076.9,
+      "end": 1078.9,
+      "text": " I will tell you that"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1078.9,
+      "end": 1080.9,
+      "text": " I told you about specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1080.9,
+      "end": 1082.9,
+      "text": " what is important"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1082.9,
+      "end": 1084.9,
+      "text": " and how to calculate"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1084.9,
+      "end": 1086.9,
+      "text": " specificity"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1086.9,
+      "end": 1088.9,
+      "text": " and I am telling you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1088.9,
+      "end": 1090.9,
+      "text": " whenever you write your CSS classes"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1090.9,
+      "end": 1092.9,
+      "text": " make sure"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1092.9,
+      "end": 1094.9,
+      "text": " that you never"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1094.9,
+      "end": 1096.9,
+      "text": " leave any reader or fellow programmer"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1096.9,
+      "end": 1098.9,
+      "text": " and never leave any solution"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1098.9,
+      "end": 1100.9,
+      "text": " why do you have to target"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1100.9,
+      "end": 1102.9,
+      "text": " any element"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1102.9,
+      "end": 1104.9,
+      "text": " why do you have to write classes"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1104.9,
+      "end": 1106.9,
+      "text": " you are saying that h1 color gets red"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1106.9,
+      "end": 1108.9,
+      "text": " and you are saying that this will happen"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1108.9,
+      "end": 1110.9,
+      "text": " why do you have to do this"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1110.9,
+      "end": 1112.9,
+      "text": " make your website simple"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1112.9,
+      "end": 1114.9,
+      "text": " if you have targeted someone with ID"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1114.9,
+      "end": 1116.9,
+      "text": " then you are sure"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1116.9,
+      "end": 1118.9,
+      "text": " that you don't need to overwrite it"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1118.9,
+      "end": 1120.9,
+      "text": " that's why I am using this specific selector"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1120.9,
+      "end": 1122.9,
+      "text": " avoid inline styles"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1122.9,
+      "end": 1124.9,
+      "text": " because overwriting it is possible"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1124.9,
+      "end": 1126.9,
+      "text": " and avoid different elements"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1126.9,
+      "end": 1128.9,
+      "text": " because we don't want to go to specific"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1128.9,
+      "end": 1130.9,
+      "text": " webpages"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1130.9,
+      "end": 1132.9,
+      "text": " try to use classes"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1132.9,
+      "end": 1134.9,
+      "text": " so that you can reuse"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1134.9,
+      "end": 1136.9,
+      "text": " different elements"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1136.9,
+      "end": 1138.9,
+      "text": " and apply those properties"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1138.9,
+      "end": 1140.9,
+      "text": " so I hope you understand"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1140.9,
+      "end": 1142.9,
+      "text": " what I am trying to say"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1142.9,
+      "end": 1144.9,
+      "text": " but if you will give web dev"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1144.9,
+      "end": 1146.9,
+      "text": " interview then these things are asked"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1146.9,
+      "end": 1148.9,
+      "text": " and this is the problem"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1148.9,
+      "end": 1150.9,
+      "text": " so I wanted to tell you"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1150.9,
+      "end": 1152.9,
+      "text": " that you should know"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1152.9,
+      "end": 1154.9,
+      "text": " what is a css algorithm"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1154.9,
+      "end": 1156.9,
+      "text": " these are the 4 things"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1156.9,
+      "end": 1158.9,
+      "text": " that css decides on"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1158.9,
+      "end": 1160.9,
+      "text": " which property pairs to use"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1160.9,
+      "end": 1162.9,
+      "text": " so you should understand these things"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1162.9,
+      "end": 1164.9,
+      "text": " this was more important than theory"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1164.9,
+      "end": 1166.9,
+      "text": " if you didn't like this video"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1166.9,
+      "end": 1168.9,
+      "text": " then like this video"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1168.9,
+      "end": 1170.9,
+      "text": " and click on the link"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1170.9,
+      "end": 1172.9,
+      "text": " and share it with your friends"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1172.9,
+      "end": 1174.9,
+      "text": " and share it with your friends"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1174.9,
+      "end": 1176.9,
+      "text": " and share it with your friends"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1176.9,
+      "end": 1178.9,
+      "text": " and share it with your friends"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1178.9,
+      "end": 1180.9,
+      "text": " that's it for this video"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1180.9,
+      "end": 1182.9,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "21",
+      "title": "CSS Specificity & Cascade \uff5c Sigma Web Development Course",
+      "start": 1182.9,
+      "end": 1184.9,
+      "text": " and I will see you next time"
+    }
+  ],
+  "text": " In today's video, I will tell you about CSS specificity Suppose you have an element which you have styled through two different ways which means you have used two different selectors to style it and both styles are saying two different things one style is saying to make the background color red and the other style is saying to make the background color yellow which one will apply this will be determined by the specificity of CSS In this video, I will tell you all the rules how specificity works in CSS Do write in the comments below the sigma batch OP Let's go to the computer screen and let's roll the intro I will make index.html and I will start this video with a question I am going to ask you all a question Suppose you have a div and you have an h1 and in this h1, it is written CSS oops, I pressed Ctrl S by mistake specificity ok, suppose this is written and I have added two classes in this suppose yellow a C, red and a C, purple I have added these three classes Now I will apply the style and I will say that make the color of h1 red or make it aqua and after this I will say that the yellow class dot yellow make the color of yellow based on that and along with that the C, red class color red and along with that the C, purple dot C, purple according to that make the color purple so I have applied this and I will click here to show you that the color of h1 is applied to this on what basis is this applied why it is not yellow because I have given aqua color in h1 I have given this color according to dot yellow and this color according to C, red is purple because it was below or because here this is a class on what basis things are decided I will tell you this today I have made h1 below and now I will show you that the color is purple so what is deciding what color and what conflicting property will be applied so here I want to tell you that in CSS there is an algorithm called cascade algorithm CSS stands for Cascading Style Sheets and to resolve any kind of conflict in CSS cascade algorithm is used this algorithm determines which property will be applied in CSS and which will not be applied in CSS here we have applied many color properties in the same element which property will win which will be the winning property this determines the cascade algorithm so there are 4 rules in cascade algorithm at a very high level first rule is that position and order of appearance is important if you have kept position after anything then that property will apply for example, here you have seen that h1 and you have seen that .c purple was applied if I keep .c red then it will apply so they are using class selector and they are using class selector so they are all equal so even after using class selector whatever is below like variable in programming languages which is overrided in the same way if there is same type of selector then see here if I keep h1 then it will be red if I keep c red then it will be red but where selector's style changes then specificity is used now what is specificity specificity is calculated for a particular selector so let's understand position and order of appearance first what is the effect of position if you are using element selector and you are using only class selector then whatever will be after will win suppose I am not using this so I will comment it so it will win from .yellow, .c purple and .c red which is after if I use .yellow after then it will win so if selector is same type like class selector, id selector or any one so conflict will be resolved so you have seen here that whatever was after will win but now let's change selector suppose I make it id selector or element selector like h1 so here we use specificity now we will calculate specificity what is specificity let me tell you specificity is calculated as value specificity is which css selector is most specific like here I will show you it is most specific but more specific than that inline style if you have written style is equal to then it will be considered as guru mantra by that tag like I will tell you if I write style is equal to color blue then it is done style attribute is most priority so it won't see what you have written in css color will apply directly as you can see here now if I remove this then it will be in specificity which css selector is most specific so it will be calculated now let me show you how to calculate specificity if you have simple selector like inline style is most priority then id selector comes if anything is selected from id it is most specific if you have added style in id then it will apply more than if you have added in class or if you have used attribute selector what is attribute selector let me tell you let's say let's say let's say data x is equal to 1 or let's say data x is equal to a so I can say where data x value is a I will write here a and let's say background color is red so data x is equal to a let me show you background color is red so this is attribute selector I am saying that the element where data x value is a is attribute selector as I was telling you what is attribute selector so inline style will be most specific so you will use id selector class or attribute selector element selector and universal selector so try to use least specific selector why? because it will be easy to override let's say I have written any style using universal selector and I want to override it so I will use element selector and if I want to override it then I will use class or attribute selector and if I want to override it then I will use class or attribute selector but if I use inline style then it will be difficult to override then what will I do? so this gives some problem so here you will see that position matters if selector is same so specificity is same so you will see position which will be applied later I will teach you to calculate specificity but I have told you inline style is more important then you will use id selector and class selector then origin the order in which css appears and where it comes from so origin is very important because if your css is coming from your browser style because if you have not applied css in any element then it will be your browser style sheet which is called user agent style sheet so if I right click and inspect it then suppose I show you this effect of position heading so some styles will come from user agent style sheet so here you can see user agent style sheet so this means that browser has applied it so where it comes from and what is its priority if you have written style then it will override user agent style sheet so this is origin it has less role but it is very important after this is importance so if you have applied important then it will be very important so what will happen if you have applied important it will become very important and it will have to apply css it will override inline style so suppose I have applied color inline style suppose red I have applied color suppose I am using aqua I will do something else suppose I am using maroon now if I want to override it then it can override only one thing that is css important if I do like this color blue actually I am using element style so it is changing but I will reload it and what I will do here which class is not applying suppose I put color blue so it will not apply but if I do color blue important so in yellow class I will do and I will do important so it will become blue so important where you have applied it will override inline style so this is specificity in this video I will tell you a note it is very important so understand it and it is very important so you also clap but before that I want to tell you how to calculate specificity of any element it is very important now in specificity calculation give universal selector 0 points element selector or pseudo elements give it 1 point class selector or attribute selector give it 10 points then give id selector 100 points and inline style 1000 points so these values you will give points and by this it becomes easy to solve questions I will tell you how suppose you have you have to calculate how many specificity of these elements so you can see we have different type of selector I told you how specific element selector is give it 1 if it is universal selector give it 0 and element selector give it 1 so I will give it value 1 the specificity of this is 1 I will comment here I will give it 1 class selector specificity is 10 so I will give it 10 same goes for this it will also get 10 I will copy it and I will document it I will write here this is an example of example of attribute selector and the specificity of this selector is attribute selector specificity is 10 element attribute selector is 10 so we will write it like this so I told you this now you will see whose specificity is the most most specificity is these three so to break this we will see the position which is coming later so its color will be yellow and I will remove inline styles to give you an example so here you can see its color is yellow but if I put any of these below like if I put this C red below so obviously its color will be red no surprises there its color will be red no surprises, no gifts now here this is an example attribute selector its specificity is 10 so I want to show you that in datax is equal to A I will maroon the color now you guys write in the comment section what color will H1 get and please comment because 2 way interaction makes me happy your comment makes my day especially when you solve problems I get to know that you are following things so comment section will tell you what color will H1 get I hope you all have commented and you have commented right because specificity is 10 so maroon will come but if I put this above and cut it here then what will happen color if you say red then obviously it will be red why it will be red because its specificity is 10 and here because its specificity is 10 so what we will do we will make its color red because it is coming later now I will tell you one thing and listen very carefully because its very important these are simple selectors but selectors are not always simple sometimes selectors are A.red A.C.red and in it there are paragraphs in this type also there are selectors dev.red and in this class there are complex selectors how to calculate their specificity I will tell you to calculate their specificity simply add values for example I will write H1.yellow so because of H1 its specificity will be 1 and because of H1.yellow its specificity will be 10 now here its specificity has increased so now its color will be yellow now because its specificity is more its color will be yellow why because because of element it got specificity of 1 and because of class it got specificity of 10 I hope you understood this so this way specificity values are calculated for any selector many people won't understand this video if you have seen it in one run and you have paid attention to it so I need your focus in this video so I will recommend you to watch this video again if you didn't understand because I have explained things very well and I will give you its link in the description of this blog and this tutorial I have explained these things very well so you can read this also and you don't need to remember values and I will tell you about that in a while but you have seen it now inline style has specificity of 1000 and if you put important then it gets specificity of 10,000 and it gets difficult to overwrite so I hope you understood these things now I have given a quiz please don't cheat I have given a solution please don't cheat tell me its specificity value if you have done this kind of class please comment below pause the video because I will solve it directly but you will tell me its specificity and I will change the color and I will change the color to blue violet and I hope you understood I am waiting for your comments so I hope you have commented so let's calculate its specificity first of all what specificity will we get first we will get 1 and then 10 because of class which we get because of Harry class and 10 because of Rohan class and then here we have href and this is an attribute selector and it says if h1 is there if you have written datax is equal to a then it means if you have written if you have written href then it means 1 plus 10 plus 10 and then attribute selector which is 10 as I told you it will get 10 and here I told you that if you add pseudo class you get 10 so here plus 10 so its specificity is 41 I hope you all got 41 if you got 41 then its good and the more specificity the more likely it will be and the more likely it will be if there is no specificity means if there is no selector which targets this element then this one will apply properties so 41 I have explained its solution here why 41 came and values and what I was talking about I will tell you that I told you about specificity what is important and how to calculate specificity and I am telling you whenever you write your CSS classes make sure that you never leave any reader or fellow programmer and never leave any solution why do you have to target any element why do you have to write classes you are saying that h1 color gets red and you are saying that this will happen why do you have to do this make your website simple if you have targeted someone with ID then you are sure that you don't need to overwrite it that's why I am using this specific selector avoid inline styles because overwriting it is possible and avoid different elements because we don't want to go to specific webpages try to use classes so that you can reuse different elements and apply those properties so I hope you understand what I am trying to say but if you will give web dev interview then these things are asked and this is the problem so I wanted to tell you that you should know what is a css algorithm these are the 4 things that css decides on which property pairs to use so you should understand these things this was more important than theory if you didn't like this video then like this video and click on the link and share it with your friends and share it with your friends and share it with your friends and share it with your friends that's it for this video thank you so much for watching this video and I will see you next time"
+}

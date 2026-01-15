@@ -1,0 +1,2455 @@
+{
+  "chunks": [
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 2.7,
+      "text": " In this video, I'll tell you about the layouts"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 2.7,
+      "end": 6.0600000000000005,
+      "text": " and why layouts are important in next.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 6.0600000000000005,
+      "end": 10.14,
+      "text": " Do like this video and write next.js in the comment section"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 10.14,
+      "end": 11.66,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 11.66,
+      "end": 13.66,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 21.400000000000002,
+      "end": 25.18,
+      "text": " So guys, I'll make a new next.js app in terminal"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 25.18,
+      "end": 29.62,
+      "text": " simply write npm create next app"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 29.62,
+      "end": 34.32,
+      "text": " select latest and default options"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 34.32,
+      "end": 36.32,
+      "text": " I'll name it layouts"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 36.32,
+      "end": 39.32,
+      "text": " and select all the default options"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 39.32,
+      "end": 41.32,
+      "text": " open this folder in VS code"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 41.32,
+      "end": 45.32,
+      "text": " and wait for the installation to complete"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 45.32,
+      "end": 48.32,
+      "text": " and then I'll run my server"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 48.32,
+      "end": 50.32,
+      "text": " write npm run dev"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 50.32,
+      "end": 52.32,
+      "text": " which I'm just writing"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 52.32,
+      "end": 55.32,
+      "text": " I'll run my server when it's done"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 55.32,
+      "end": 57.32,
+      "text": " so as soon as I run the server"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 57.32,
+      "end": 59.32,
+      "text": " a basic next.js app is coming"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 59.32,
+      "end": 63.32,
+      "text": " and I'll edit page.js in app directory"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 63.32,
+      "end": 66.32,
+      "text": " and I'll write dev.home page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 66.32,
+      "end": 68.32,
+      "text": " and write IAM home page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 68.32,
+      "end": 69.32,
+      "text": " ok"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 69.32,
+      "end": 71.32,
+      "text": " and I've installed a basic home page here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 71.32,
+      "end": 73.32,
+      "text": " I hope this app is ready"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 73.32,
+      "end": 75.32,
+      "text": " I've run the server"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 75.32,
+      "end": 77.32,
+      "text": " I'll click on server and start"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 77.32,
+      "end": 79.32,
+      "text": " and IAM home page will come here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 79.32,
+      "end": 81.32,
+      "text": " no surprises whatsoever"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 81.32,
+      "end": 85.32,
+      "text": " now let's say I want to see navbar in all my pages"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 85.32,
+      "end": 87.32,
+      "text": " so I'll go to my layout.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 87.32,
+      "end": 89.32,
+      "text": " which is a special file in next.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 89.32,
+      "end": 91.32,
+      "text": " you'll get an option to set a title"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 91.32,
+      "end": 93.32,
+      "text": " you can set a title here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 93.32,
+      "end": 95.32,
+      "text": " let's say I'm creating a website"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 95.32,
+      "end": 97.32,
+      "text": " which is a facebook clone"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 97.32,
+      "end": 99.32,
+      "text": " facebook connect"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 99.32,
+      "end": 101.32,
+      "text": " I'll write connect with your friends"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 101.32,
+      "end": 103.32,
+      "text": " I'll select copilot"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 103.32,
+      "end": 105.32,
+      "text": " connect with your friends and word around you"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 105.32,
+      "end": 109.32,
+      "text": " and I'll write facebook is a"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 109.32,
+      "end": 113.32,
+      "text": " and here it suggested a description"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 113.32,
+      "end": 115.32,
+      "text": " I'll select that"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 115.32,
+      "end": 117.32,
+      "text": " now look down here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 117.32,
+      "end": 119.32,
+      "text": " what happens is"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 119.32,
+      "end": 121.32,
+      "text": " after html comes body"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 121.32,
+      "end": 123.32,
+      "text": " and inside body is children"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 123.32,
+      "end": 125.32,
+      "text": " now this is a root layout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 125.32,
+      "end": 127.32,
+      "text": " a mandatory layout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 127.32,
+      "end": 129.32,
+      "text": " which you'll see in next.js layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 129.32,
+      "end": 131.32,
+      "text": " what I can do here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 131.32,
+      "end": 133.32,
+      "text": " whatever I'll put in this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 133.32,
+      "end": 135.32,
+      "text": " it'll be reflected in my page structure"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 135.32,
+      "end": 137.32,
+      "text": " what does that mean"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 137.32,
+      "end": 139.32,
+      "text": " let's say I'm creating a folder here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 139.32,
+      "end": 141.32,
+      "text": " component navbar.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 141.32,
+      "end": 143.32,
+      "text": " and this is my navbar"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 143.32,
+      "end": 145.32,
+      "text": " and similarly"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 145.32,
+      "end": 147.32,
+      "text": " I'll create a component"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 147.32,
+      "end": 149.32,
+      "text": " named footer"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 149.32,
+      "end": 151.32,
+      "text": " and I'll write footer"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 151.32,
+      "end": 153.32,
+      "text": " here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 153.32,
+      "end": 155.32,
+      "text": " and I want my navbar and footer"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 155.32,
+      "end": 157.32,
+      "text": " to be in my page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 157.32,
+      "end": 159.32,
+      "text": " so I'll import navbar"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 159.32,
+      "end": 161.32,
+      "text": " here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 161.32,
+      "end": 163.32,
+      "text": " and I'll import footer"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 163.32,
+      "end": 165.32,
+      "text": " here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 165.32,
+      "end": 167.32,
+      "text": " and I'll simply"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 167.32,
+      "end": 169.32,
+      "text": " put navbar and footer"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 169.32,
+      "end": 171.32,
+      "text": " here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 171.32,
+      "end": 173.32,
+      "text": " and I'll include navbar and footer here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 173.32,
+      "end": 175.32,
+      "text": " so what happens"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 175.32,
+      "end": 177.32,
+      "text": " navbar and footer will be seen on every page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 177.32,
+      "end": 179.32,
+      "text": " like this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 179.32,
+      "end": 181.32,
+      "text": " navbar, footer, im home page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 181.32,
+      "end": 183.32,
+      "text": " if I create another page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 183.32,
+      "end": 185.32,
+      "text": " like I'll create an about page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 185.32,
+      "end": 187.32,
+      "text": " and I'll write"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 187.32,
+      "end": 189.32,
+      "text": " rfce"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 189.32,
+      "end": 191.32,
+      "text": " facebook is"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 191.32,
+      "end": 193.32,
+      "text": " and I'll write this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 193.32,
+      "end": 195.32,
+      "text": " and I'll go to slash about"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 195.32,
+      "end": 197.32,
+      "text": " so you'll see that"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 197.32,
+      "end": 199.32,
+      "text": " I'll see both navbar and footer"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 199.32,
+      "end": 201.32,
+      "text": " so I'll put anything on every page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 201.32,
+      "end": 203.32,
+      "text": " I'll put it in my root layout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 203.32,
+      "end": 205.32,
+      "text": " but sometimes"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 205.32,
+      "end": 207.32,
+      "text": " I'll want to create an admin page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 207.32,
+      "end": 209.32,
+      "text": " let's say I've created an admin section"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 209.32,
+      "end": 211.32,
+      "text": " and I want my admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 211.32,
+      "end": 213.32,
+      "text": " folder"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 213.32,
+      "end": 215.32,
+      "text": " to have login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 215.32,
+      "end": 217.32,
+      "text": " slash page.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 217.32,
+      "end": 219.32,
+      "text": " and I'll write admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 219.32,
+      "end": 221.32,
+      "text": " and I'll write"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 221.32,
+      "end": 223.32,
+      "text": " paragraph"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 223.32,
+      "end": 225.32,
+      "text": " and feel free"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 225.32,
+      "end": 227.32,
+      "text": " to login as an"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 227.32,
+      "end": 229.32,
+      "text": " admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 229.32,
+      "end": 231.32,
+      "text": " and"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 231.32,
+      "end": 233.32,
+      "text": " after doing this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 233.32,
+      "end": 235.32,
+      "text": " I want my admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 235.32,
+      "end": 237.32,
+      "text": " to have some other pages"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 237.32,
+      "end": 239.32,
+      "text": " like I want my admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 239.32,
+      "end": 241.32,
+      "text": " to have a page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 241.32,
+      "end": 243.32,
+      "text": " I'll say"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 243.32,
+      "end": 245.32,
+      "text": " logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 245.32,
+      "end": 247.32,
+      "text": " I'll keep"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 247.32,
+      "end": 249.32,
+      "text": " logout as a page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 249.32,
+      "end": 251.32,
+      "text": " but I'll put it in admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 251.32,
+      "end": 253.32,
+      "text": " so we have login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 253.32,
+      "end": 255.32,
+      "text": " and logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 255.32,
+      "end": 257.32,
+      "text": " let's say"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 257.32,
+      "end": 259.32,
+      "text": " comments"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 259.32,
+      "end": 261.32,
+      "text": " I'll write"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 261.32,
+      "end": 263.32,
+      "text": " rfce"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 263.32,
+      "end": 265.32,
+      "text": " and"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 265.32,
+      "end": 267.32,
+      "text": " all comments will show to admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 267.32,
+      "end": 269.32,
+      "text": " now let's say"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 269.32,
+      "end": 271.32,
+      "text": " all admin pages"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 271.32,
+      "end": 273.32,
+      "text": " have a particular navbar"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 273.32,
+      "end": 275.32,
+      "text": " show at the top"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 275.32,
+      "end": 277.32,
+      "text": " so I'll create"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 277.32,
+      "end": 279.32,
+      "text": " layout.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 279.32,
+      "end": 281.32,
+      "text": " where I've created"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 281.32,
+      "end": 283.32,
+      "text": " layout.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 283.32,
+      "end": 285.32,
+      "text": " and now I'll do"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 285.32,
+      "end": 287.32,
+      "text": " the same thing"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 287.32,
+      "end": 289.32,
+      "text": " I'll create layout.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 289.32,
+      "end": 291.32,
+      "text": " and copy it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 291.32,
+      "end": 293.32,
+      "text": " and I want"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 293.32,
+      "end": 295.32,
+      "text": " instead of saying"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 295.32,
+      "end": 297.32,
+      "text": " title facebook"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 297.32,
+      "end": 299.32,
+      "text": " I want to show admin-facebook"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 299.32,
+      "end": 301.32,
+      "text": " and I want to show"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 301.32,
+      "end": 303.32,
+      "text": " admin page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 303.32,
+      "end": 305.32,
+      "text": " like this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 305.32,
+      "end": 307.32,
+      "text": " so whenever I'll go"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 307.32,
+      "end": 309.32,
+      "text": " to admin and login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 309.32,
+      "end": 311.32,
+      "text": " let's say admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 311.32,
+      "end": 313.32,
+      "text": " I'll remove global.css import"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 313.32,
+      "end": 315.32,
+      "text": " and I'll do"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 315.32,
+      "end": 317.32,
+      "text": " some more things"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 317.32,
+      "end": 319.32,
+      "text": " like I'll remove root layout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 319.32,
+      "end": 321.32,
+      "text": " and I'll keep admin layout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 321.32,
+      "end": 323.32,
+      "text": " and I'll not return html"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 323.32,
+      "end": 325.32,
+      "text": " I want"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 325.32,
+      "end": 327.32,
+      "text": " here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 327.32,
+      "end": 329.32,
+      "text": " I want to see admin bar"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 329.32,
+      "end": 331.32,
+      "text": " along with children"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 331.32,
+      "end": 333.32,
+      "text": " so I'll write"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 333.32,
+      "end": 335.32,
+      "text": " expand"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 335.32,
+      "end": 337.32,
+      "text": " and admin navbar"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 337.32,
+      "end": 339.32,
+      "text": " and I'll refresh it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 339.32,
+      "end": 341.32,
+      "text": " now you'll see"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 341.32,
+      "end": 343.32,
+      "text": " admin navbar"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 343.32,
+      "end": 345.32,
+      "text": " and this navbar was already shown"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 345.32,
+      "end": 347.32,
+      "text": " footer was also shown"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 347.32,
+      "end": 349.32,
+      "text": " so I'll do one thing"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 349.32,
+      "end": 351.32,
+      "text": " I'll go to tailblogs.cc"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 351.32,
+      "end": 353.32,
+      "text": " and I'll choose"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 353.32,
+      "end": 355.32,
+      "text": " a header"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 355.32,
+      "end": 357.32,
+      "text": " because I like header"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 357.32,
+      "end": 359.32,
+      "text": " so I'll choose"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 359.32,
+      "end": 361.32,
+      "text": " header or footer"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 361.32,
+      "end": 363.32,
+      "text": " and I'll copy it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 363.32,
+      "end": 365.32,
+      "text": " and my footer"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 365.32,
+      "end": 367.32,
+      "text": " I'll come here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 367.32,
+      "end": 369.32,
+      "text": " I've added tailwind.css"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 369.32,
+      "end": 371.32,
+      "text": " and made some things"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 371.32,
+      "end": 373.32,
+      "text": " navbar or footer"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 373.32,
+      "end": 375.32,
+      "text": " so you can feel it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 375.32,
+      "end": 377.32,
+      "text": " but if you come here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 377.32,
+      "end": 379.32,
+      "text": " because we've made layout for admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 379.32,
+      "end": 381.32,
+      "text": " you'll see navbars"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 381.32,
+      "end": 383.32,
+      "text": " but when I go to"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 383.32,
+      "end": 385.32,
+      "text": " admin and comments"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 385.32,
+      "end": 387.32,
+      "text": " you'll see admin navbar"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 387.32,
+      "end": 389.32,
+      "text": " so if I want"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 389.32,
+      "end": 391.32,
+      "text": " something in my layout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 391.32,
+      "end": 393.32,
+      "text": " which is only on a set of endpoints"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 393.32,
+      "end": 395.32,
+      "text": " I can make layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 395.32,
+      "end": 397.32,
+      "text": " as you've seen in admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 397.32,
+      "end": 399.32,
+      "text": " I've made layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 399.32,
+      "end": 401.32,
+      "text": " now suppose I want"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 401.32,
+      "end": 403.32,
+      "text": " to group these layouts"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 403.32,
+      "end": 405.32,
+      "text": " what does it mean?"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 405.32,
+      "end": 407.32,
+      "text": " I've grouped them as admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 407.32,
+      "end": 409.32,
+      "text": " suppose I want to change its name"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 409.32,
+      "end": 411.32,
+      "text": " and add admin comments"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 411.32,
+      "end": 413.32,
+      "text": " and you'll understand"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 413.32,
+      "end": 415.32,
+      "text": " what problem we'll solve"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 415.32,
+      "end": 417.32,
+      "text": " I'll name it admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 417.32,
+      "end": 419.32,
+      "text": " and admin logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 419.32,
+      "end": 421.32,
+      "text": " now what I want to do"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 421.32,
+      "end": 423.32,
+      "text": " if I want to go admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 423.32,
+      "end": 425.32,
+      "text": " I'll have to do something like this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 425.32,
+      "end": 427.32,
+      "text": " admin slash admin comments"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 427.32,
+      "end": 429.32,
+      "text": " then I'll go admin comments"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 429.32,
+      "end": 431.32,
+      "text": " if I want to go admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 431.32,
+      "end": 433.32,
+      "text": " I'll go admin slash admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 433.32,
+      "end": 435.32,
+      "text": " but if you don't want to"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 435.32,
+      "end": 437.32,
+      "text": " use slash admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 437.32,
+      "end": 439.32,
+      "text": " you'll have to remove it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 439.32,
+      "end": 441.32,
+      "text": " but if you want to group all admin endpoints"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 441.32,
+      "end": 443.32,
+      "text": " in a folder"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 443.32,
+      "end": 445.32,
+      "text": " you can do something like this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 445.32,
+      "end": 447.32,
+      "text": " you can put it in brackets"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 447.32,
+      "end": 449.32,
+      "text": " so you can add layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 449.32,
+      "end": 451.32,
+      "text": " in it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 451.32,
+      "end": 453.32,
+      "text": " I've renamed admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 453.32,
+      "end": 455.32,
+      "text": " in a parenthesis admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 455.32,
+      "end": 457.32,
+      "text": " what will happen is"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 457.32,
+      "end": 459.32,
+      "text": " it won't consider admin folder"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 459.32,
+      "end": 461.32,
+      "text": " but it'll put this layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 461.32,
+      "end": 463.32,
+      "text": " on all these endpoints"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 463.32,
+      "end": 465.32,
+      "text": " and test it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 465.32,
+      "end": 467.32,
+      "text": " so if you'll see here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 467.32,
+      "end": 469.32,
+      "text": " I'll refresh admin slash admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 469.32,
+      "end": 471.32,
+      "text": " I'll run the server once"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 471.32,
+      "end": 473.32,
+      "text": " my server was actually shut down"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 473.32,
+      "end": 475.32,
+      "text": " I had to restart the vscode"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 475.32,
+      "end": 477.32,
+      "text": " I'll refresh it as it will give 404 error"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 477.32,
+      "end": 479.32,
+      "text": " but if I'll go directly slash admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 479.32,
+      "end": 481.32,
+      "text": " then you'll see my admin login page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 481.32,
+      "end": 483.32,
+      "text": " will run"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 483.32,
+      "end": 485.32,
+      "text": " but at the same time I've grouped it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 485.32,
+      "end": 487.32,
+      "text": " in a folder"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 487.32,
+      "end": 489.32,
+      "text": " and this is called group layouts"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 489.32,
+      "end": 491.32,
+      "text": " and in group layouts I can put layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 491.32,
+      "end": 493.32,
+      "text": " which will set all the title of the pages"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 493.32,
+      "end": 495.32,
+      "text": " as you can see admin is facebook"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 495.32,
+      "end": 497.32,
+      "text": " if I'll go to home"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 497.32,
+      "end": 499.32,
+      "text": " it'll be facebook not admin"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 499.32,
+      "end": 501.32,
+      "text": " so we can use group layouts like this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 501.32,
+      "end": 503.32,
+      "text": " and you can put layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 503.32,
+      "end": 505.32,
+      "text": " inside admin comments"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 505.32,
+      "end": 507.32,
+      "text": " admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 507.32,
+      "end": 509.32,
+      "text": " if I want admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 509.32,
+      "end": 511.32,
+      "text": " to have its own layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 511.32,
+      "end": 513.3199999999999,
+      "text": " then I'll simply"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 513.3199999999999,
+      "end": 515.3199999999999,
+      "text": " copy admin layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 515.3199999999999,
+      "end": 517.3199999999999,
+      "text": " and here I'll type"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 517.3199999999999,
+      "end": 519.3199999999999,
+      "text": " logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 519.3199999999999,
+      "end": 521.3199999999999,
+      "text": " I'll refresh it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 521.3199999999999,
+      "end": 523.3199999999999,
+      "text": " so I'll refresh it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 523.3199999999999,
+      "end": 525.3199999999999,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 525.3199999999999,
+      "end": 527.3199999999999,
+      "text": " as soon as I'll refresh it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 527.3199999999999,
+      "end": 529.3199999999999,
+      "text": " I'll go to logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 529.3199999999999,
+      "end": 531.3199999999999,
+      "text": " so in this, let me see"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 531.3199999999999,
+      "end": 533.3199999999999,
+      "text": " admin logout was the end point"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 533.3199999999999,
+      "end": 535.3199999999999,
+      "text": " so as soon as I'll go to admin logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 535.32,
+      "end": 537.32,
+      "text": " I'll go to logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 537.32,
+      "end": 539.32,
+      "text": " now you'll see"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 539.32,
+      "end": 541.32,
+      "text": " let me see what's wrong"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 541.32,
+      "end": 543.32,
+      "text": " default export is not a react component"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 543.32,
+      "end": 545.32,
+      "text": " so I actually"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 545.32,
+      "end": 547.32,
+      "text": " haven't made a logout here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 547.32,
+      "end": 549.32,
+      "text": " now you can see"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 549.32,
+      "end": 551.32,
+      "text": " admin navbar came"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 551.32,
+      "end": 553.32,
+      "text": " logout navbar also came"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 553.32,
+      "end": 555.32,
+      "text": " why this happened?"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 555.32,
+      "end": 557.32,
+      "text": " because first of all"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 557.32,
+      "end": 559.32,
+      "text": " the outer layout will be applied"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 559.32,
+      "end": 561.32,
+      "text": " then as we've given admin layout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 561.32,
+      "end": 563.32,
+      "text": " it will apply"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 563.32,
+      "end": 565.32,
+      "text": " and the same will apply to admin logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 565.32,
+      "end": 567.32,
+      "text": " so what will happen is"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 567.32,
+      "end": 569.32,
+      "text": " it will start populating"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 569.32,
+      "end": 571.32,
+      "text": " from the outside"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 571.32,
+      "end": 573.32,
+      "text": " in the app layout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 573.32,
+      "end": 575.32,
+      "text": " it will say ok, put html, navbar, body"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 575.32,
+      "end": 577.32,
+      "text": " put footer, body and html"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 577.32,
+      "end": 579.32,
+      "text": " and what to put in children"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 579.32,
+      "end": 581.32,
+      "text": " we'll see later"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 581.32,
+      "end": 583.32,
+      "text": " then we came to this admin folder"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 583.32,
+      "end": 585.32,
+      "text": " we put this layout.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 585.32,
+      "end": 587.32,
+      "text": " we put this in children's place"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 587.32,
+      "end": 589.32,
+      "text": " then we went to this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 589.32,
+      "end": 591.32,
+      "text": " admin logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 591.32,
+      "end": 593.32,
+      "text": " now we got one more layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 593.32,
+      "end": 595.32,
+      "text": " we put this in children's place"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 595.32,
+      "end": 597.32,
+      "text": " so logout navbar will also come"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 597.32,
+      "end": 599.32,
+      "text": " and other children will also come"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 599.32,
+      "end": 601.32,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 601.32,
+      "end": 603.32,
+      "text": " admin navbar came first"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 603.32,
+      "end": 605.32,
+      "text": " then logout navbar came"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 605.32,
+      "end": 607.32,
+      "text": " then logout page came"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 607.32,
+      "end": 609.32,
+      "text": " so our nested layouts work like this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 609.32,
+      "end": 611.32,
+      "text": " and with the help of layout.js file"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 611.32,
+      "end": 613.32,
+      "text": " you can change the title of any page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 613.32,
+      "end": 615.32,
+      "text": " so I'll write logout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 615.32,
+      "end": 617.32,
+      "text": " and I can do it like this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 617.32,
+      "end": 619.32,
+      "text": " you can see here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 619.32,
+      "end": 623.32,
+      "text": " we can also use generate metadata function"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 623.32,
+      "end": 625.32,
+      "text": " nextjs"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 625.32,
+      "end": 627.32,
+      "text": " so I'll show you how to export"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 627.32,
+      "end": 629.32,
+      "text": " this metadata function"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 629.32,
+      "end": 631.32,
+      "text": " so in any server component"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 631.32,
+      "end": 633.32,
+      "text": " you can do something like this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 633.32,
+      "end": 635.32,
+      "text": " you can say export async"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 635.32,
+      "end": 637.32,
+      "text": " function generate metadata params"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 637.32,
+      "end": 639.32,
+      "text": " and you can generate the title here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 639.32,
+      "end": 641.32,
+      "text": " so suppose I don't want to make this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 641.32,
+      "end": 643.32,
+      "text": " layout.js file in admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 643.32,
+      "end": 645.32,
+      "text": " so I can directly say here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 645.32,
+      "end": 647.32,
+      "text": " something like this"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 647.32,
+      "end": 649.32,
+      "text": " and I'll have to do this outermost"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 649.32,
+      "end": 651.32,
+      "text": " and I can put the title here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 651.32,
+      "end": 653.32,
+      "text": " suppose I want to put the title"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 653.32,
+      "end": 655.32,
+      "text": " login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 655.32,
+      "end": 657.32,
+      "text": " or whatever"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 657.32,
+      "end": 659.32,
+      "text": " I'm suggesting I'll do that"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 659.32,
+      "end": 661.32,
+      "text": " admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 661.32,
+      "end": 663.32,
+      "text": " so if I take you to the admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 663.32,
+      "end": 665.32,
+      "text": " you'll see"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 665.32,
+      "end": 667.32,
+      "text": " that the title here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 667.32,
+      "end": 669.32,
+      "text": " is now admin login"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 669.32,
+      "end": 671.32,
+      "text": " so we can use this function"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 671.32,
+      "end": 673.32,
+      "text": " and if I show you"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 673.32,
+      "end": 675.32,
+      "text": " params here"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 675.32,
+      "end": 677.32,
+      "text": " so as I reload this page"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 677.32,
+      "end": 679.32,
+      "text": " I didn't see anything"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 679.32,
+      "end": 681.32,
+      "text": " instead of params"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 681.32,
+      "end": 683.32,
+      "text": " but if it was a dynamic route"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 683.32,
+      "end": 685.32,
+      "text": " I would have seen a lot"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 685.32,
+      "end": 687.32,
+      "text": " instead of params"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 687.32,
+      "end": 689.32,
+      "text": " but we don't need it now"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 689.32,
+      "end": 691.32,
+      "text": " but we can use this function"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 691.32,
+      "end": 693.32,
+      "text": " right from page.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 693.32,
+      "end": 695.32,
+      "text": " because it's a server component"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 695.32,
+      "end": 697.32,
+      "text": " so it'll be rendered on the server"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 697.32,
+      "end": 699.32,
+      "text": " and set the title"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 699.32,
+      "end": 701.32,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 701.32,
+      "end": 703.32,
+      "text": " about layout"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 703.32,
+      "end": 705.32,
+      "text": " you'll need to practice"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 705.32,
+      "end": 707.32,
+      "text": " to understand next.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 707.32,
+      "end": 709.32,
+      "text": " I'm saying it myself"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 709.32,
+      "end": 711.32,
+      "text": " that videos are not going to be enough"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 711.32,
+      "end": 713.32,
+      "text": " we'll do projects"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 713.32,
+      "end": 715.32,
+      "text": " and I haven't done react project"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 715.32,
+      "end": 717.32,
+      "text": " because I want you"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 717.32,
+      "end": 719.32,
+      "text": " to stay in next.js"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 719.32,
+      "end": 721.32,
+      "text": " because next.js is reactive"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 721.32,
+      "end": 723.32,
+      "text": " file based outing and some good features"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 723.32,
+      "end": 725.32,
+      "text": " which make your complex apps easy"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 725.32,
+      "end": 727.32,
+      "text": " so if you haven't accessed the playlist yet"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 727.32,
+      "end": 729.32,
+      "text": " then do it"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 729.32,
+      "end": 731.32,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "129",
+      "title": "Layouts in Next.js \uff5c Sigma Web Development Course",
+      "start": 731.32,
+      "end": 733.32,
+      "text": " see you next time"
+    }
+  ],
+  "text": " In this video, I'll tell you about the layouts and why layouts are important in next.js Do like this video and write next.js in the comment section Let's go to the computer screen Let's roll the intro So guys, I'll make a new next.js app in terminal simply write npm create next app select latest and default options I'll name it layouts and select all the default options open this folder in VS code and wait for the installation to complete and then I'll run my server write npm run dev which I'm just writing I'll run my server when it's done so as soon as I run the server a basic next.js app is coming and I'll edit page.js in app directory and I'll write dev.home page and write IAM home page ok and I've installed a basic home page here I hope this app is ready I've run the server I'll click on server and start and IAM home page will come here no surprises whatsoever now let's say I want to see navbar in all my pages so I'll go to my layout.js which is a special file in next.js you'll get an option to set a title you can set a title here let's say I'm creating a website which is a facebook clone facebook connect I'll write connect with your friends I'll select copilot connect with your friends and word around you and I'll write facebook is a and here it suggested a description I'll select that now look down here what happens is after html comes body and inside body is children now this is a root layout a mandatory layout which you'll see in next.js layout.js file what I can do here whatever I'll put in this it'll be reflected in my page structure what does that mean let's say I'm creating a folder here component navbar.js and this is my navbar and similarly I'll create a component named footer and I'll write footer here and I want my navbar and footer to be in my page so I'll import navbar here and I'll import footer here and I'll simply put navbar and footer here and I'll include navbar and footer here so what happens navbar and footer will be seen on every page like this navbar, footer, im home page if I create another page like I'll create an about page and I'll write rfce facebook is and I'll write this and I'll go to slash about so you'll see that I'll see both navbar and footer so I'll put anything on every page I'll put it in my root layout but sometimes I'll want to create an admin page let's say I've created an admin section and I want my admin folder to have login slash page.js and I'll write admin login and I'll write paragraph and feel free to login as an admin and after doing this I want my admin to have some other pages like I want my admin to have a page I'll say logout I'll keep logout as a page but I'll put it in admin so we have login and logout let's say comments I'll write rfce and all comments will show to admin now let's say all admin pages have a particular navbar show at the top so I'll create layout.js where I've created layout.js and now I'll do the same thing I'll create layout.js and copy it and I want instead of saying title facebook I want to show admin-facebook and I want to show admin page like this so whenever I'll go to admin and login let's say admin login I'll remove global.css import and I'll do some more things like I'll remove root layout and I'll keep admin layout and I'll not return html I want here I want to see admin bar along with children so I'll write expand and admin navbar and I'll refresh it now you'll see admin navbar and this navbar was already shown footer was also shown so I'll do one thing I'll go to tailblogs.cc and I'll choose a header because I like header so I'll choose header or footer and I'll copy it and my footer I'll come here I've added tailwind.css and made some things navbar or footer so you can feel it but if you come here because we've made layout for admin you'll see navbars but when I go to admin and comments you'll see admin navbar so if I want something in my layout which is only on a set of endpoints I can make layout.js file as you've seen in admin I've made layout.js file now suppose I want to group these layouts what does it mean? I've grouped them as admin suppose I want to change its name and add admin comments and you'll understand what problem we'll solve I'll name it admin login and admin logout now what I want to do if I want to go admin login I'll have to do something like this admin slash admin comments then I'll go admin comments if I want to go admin login I'll go admin slash admin login but if you don't want to use slash admin you'll have to remove it but if you want to group all admin endpoints in a folder you can do something like this you can put it in brackets so you can add layout.js file in it I've renamed admin in a parenthesis admin what will happen is it won't consider admin folder but it'll put this layout.js file on all these endpoints and test it so if you'll see here I'll refresh admin slash admin login I'll run the server once my server was actually shut down I had to restart the vscode I'll refresh it as it will give 404 error but if I'll go directly slash admin login then you'll see my admin login page will run but at the same time I've grouped it in a folder and this is called group layouts and in group layouts I can put layout.js file which will set all the title of the pages as you can see admin is facebook if I'll go to home it'll be facebook not admin so we can use group layouts like this and you can put layout.js file inside admin comments admin login if I want admin login to have its own layout.js file then I'll simply copy admin layout.js file and here I'll type logout I'll refresh it so I'll refresh it and you can see here as soon as I'll refresh it I'll go to logout so in this, let me see admin logout was the end point so as soon as I'll go to admin logout I'll go to logout now you'll see let me see what's wrong default export is not a react component so I actually haven't made a logout here now you can see admin navbar came logout navbar also came why this happened? because first of all the outer layout will be applied then as we've given admin layout it will apply and the same will apply to admin logout so what will happen is it will start populating from the outside in the app layout it will say ok, put html, navbar, body put footer, body and html and what to put in children we'll see later then we came to this admin folder we put this layout.js we put this in children's place then we went to this admin logout now we got one more layout.js file we put this in children's place so logout navbar will also come and other children will also come and you can see here admin navbar came first then logout navbar came then logout page came so our nested layouts work like this and with the help of layout.js file you can change the title of any page so I'll write logout and I can do it like this you can see here we can also use generate metadata function nextjs so I'll show you how to export this metadata function so in any server component you can do something like this you can say export async function generate metadata params and you can generate the title here so suppose I don't want to make this layout.js file in admin login so I can directly say here something like this and I'll have to do this outermost and I can put the title here suppose I want to put the title login or whatever I'm suggesting I'll do that admin login so if I take you to the admin login you'll see that the title here is now admin login so we can use this function and if I show you params here so as I reload this page I didn't see anything instead of params but if it was a dynamic route I would have seen a lot instead of params but we don't need it now but we can use this function right from page.js because it's a server component so it'll be rendered on the server and set the title I hope you understood about layout you'll need to practice to understand next.js I'm saying it myself that videos are not going to be enough we'll do projects and I haven't done react project because I want you to stay in next.js because next.js is reactive file based outing and some good features which make your complex apps easy so if you haven't accessed the playlist yet then do it thank you so much for watching this video see you next time"
+}

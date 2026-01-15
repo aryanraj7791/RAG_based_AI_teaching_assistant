@@ -1,0 +1,1167 @@
+{
+  "chunks": [
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.8,
+      "text": " In today's video we will see how to use the back-end in the nextjs framework"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 4.8,
+      "end": 10.0,
+      "text": " nextjs is a framework that is helpful for you to use the back-end"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 10.0,
+      "end": 13.4,
+      "text": " how you can use the back-end and how you can make it in nextjs"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 13.4,
+      "end": 14.700000000000001,
+      "text": " we will see this in this video"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 14.700000000000001,
+      "end": 16.4,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 16.4,
+      "end": 18.0,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 26.400000000000002,
+      "end": 28.400000000000002,
+      "text": " nextjs is not only a front-end framework"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 28.4,
+      "end": 30.4,
+      "text": " it is also a back-end framework"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 30.4,
+      "end": 32.4,
+      "text": " which means you can make an API in it"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 32.4,
+      "end": 34.4,
+      "text": " I will open an open-end terminal by right clicking"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 34.4,
+      "end": 38.4,
+      "text": " and here I will create a new next app"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 38.4,
+      "end": 40.4,
+      "text": " I will name it API routes"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 40.4,
+      "end": 44.4,
+      "text": " I will wait for it to be created with the default settings"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 44.4,
+      "end": 48.4,
+      "text": " and as soon as it is ready I will open it in my VS code"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 48.4,
+      "end": 52.4,
+      "text": " after opening it in the VS code we will run npm run dev"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 52.4,
+      "end": 55.4,
+      "text": " and I will show you how to make an API in nextjs"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 55.4,
+      "end": 57.4,
+      "text": " so I will run npm run devfire"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 57.4,
+      "end": 59.4,
+      "text": " as soon as I finish this"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 59.4,
+      "end": 61.4,
+      "text": " and it is done"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 61.4,
+      "end": 63.4,
+      "text": " and we will see our basic app"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 63.4,
+      "end": 67.4,
+      "text": " but today we will create a folder in our app"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 67.4,
+      "end": 69.4,
+      "text": " and we will name it API"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 69.4,
+      "end": 73.4,
+      "text": " and in API we will add and create.js"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 73.4,
+      "end": 75.4,
+      "text": " what did I do?"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 75.4,
+      "end": 78.4,
+      "text": " I basically said that make an API folder in the app"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 78.4,
+      "end": 80.4,
+      "text": " you can make something else too"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 80.4,
+      "end": 82.4,
+      "text": " I made an API for organizing things"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 82.4,
+      "end": 87.4,
+      "text": " and I said that we will make a route.js here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 87.4,
+      "end": 91.4,
+      "text": " I am so sorry, this is not create, this is route.js"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 91.4,
+      "end": 94.4,
+      "text": " route.js is a special file like page.js"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 94.4,
+      "end": 100.4,
+      "text": " which tells nextjs that we are going to use getPost, deletePortRequest"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 100.4,
+      "end": 102.4,
+      "text": " and if you go to its documentation"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 102.4,
+      "end": 107.4,
+      "text": " and if you do JavaScript, you can implement all these functions"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 107.4,
+      "end": 109.4,
+      "text": " and by implementing these functions"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 109.4,
+      "end": 113.4,
+      "text": " you can do this function whenever you do get request"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 113.4,
+      "end": 116.4,
+      "text": " if you do head request at this end point, this will work"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 116.4,
+      "end": 118.4,
+      "text": " if you do post, this will work"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 118.4,
+      "end": 120.4,
+      "text": " if you do delete, this will work"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 120.4,
+      "end": 124.4,
+      "text": " now we will handle only post request"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 124.4,
+      "end": 126.4,
+      "text": " we don't have any other meaning for now"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 126.4,
+      "end": 131.4,
+      "text": " so I want to return a basic response if we do any post request"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 131.4,
+      "end": 138.4,
+      "text": " I will import next response from next server"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 138.4,
+      "end": 145.4,
+      "text": " and I will simply say return next response.js"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 145.4,
+      "end": 149.4,
+      "text": " and I will say success true"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 149.4,
+      "end": 154.4,
+      "text": " and I will put a string here and say yes"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 154.4,
+      "end": 158.4,
+      "text": " if I come back to this page, page.js"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 158.4,
+      "end": 160.4,
+      "text": " and I will make a basic div"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 160.4,
+      "end": 166.4,
+      "text": " I will put a h1 in this div"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 166.4,
+      "end": 171.4,
+      "text": " and I will say nextjs API routes demo"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 171.4,
+      "end": 179.4,
+      "text": " and add class name, text, excel, font, bold"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 179.4,
+      "end": 181.4,
+      "text": " and I know you can do all these things"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 181.4,
+      "end": 184.4,
+      "text": " but now we are going to put a post request here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 184.4,
+      "end": 186.4,
+      "text": " and what we will do is"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 186.4,
+      "end": 189.4,
+      "text": " we will put a post request here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 189.4,
+      "end": 190.4,
+      "text": " so I will make a button"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 190.4,
+      "end": 193.4,
+      "text": " I will say anyone can click on this button"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 193.4,
+      "end": 194.4,
+      "text": " and I will say click me"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 194.4,
+      "end": 197.4,
+      "text": " and I will say anyone can click on this button"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 197.4,
+      "end": 201.4,
+      "text": " and I will make a function called handleClick"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 201.4,
+      "end": 206.4,
+      "text": " and here I will say cause handleClick is equal to"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 206.4,
+      "end": 207.4,
+      "text": " an arrow function"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 207.4,
+      "end": 209.4,
+      "text": " and what this arrow function will do"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 209.4,
+      "end": 212.4,
+      "text": " on this route.js"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 212.4,
+      "end": 214.4,
+      "text": " it will make a post request"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 214.4,
+      "end": 216.4,
+      "text": " so I will write here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 216.4,
+      "end": 221.4,
+      "text": " let a is equal to a wait fetch"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 221.4,
+      "end": 223.4,
+      "text": " where will we fetch?"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 223.4,
+      "end": 225.4,
+      "text": " slash API slash add"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 225.4,
+      "end": 228.4,
+      "text": " this is slash API slash add"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 228.4,
+      "end": 230.4,
+      "text": " it has route.js in it"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 230.4,
+      "end": 232.4,
+      "text": " yes, very good"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 232.4,
+      "end": 234.4,
+      "text": " yes, we will make it async function"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 234.4,
+      "end": 235.4,
+      "text": " so that we can await"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 235.4,
+      "end": 236.4,
+      "text": " then we will write"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 236.4,
+      "end": 240.4,
+      "text": " let response is equal to await a.json"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 240.4,
+      "end": 243.4,
+      "text": " and console.log response"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 243.4,
+      "end": 245.4,
+      "text": " one more thing we will ensure"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 245.4,
+      "end": 249.4,
+      "text": " that our method is posted"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 249.4,
+      "end": 253.4,
+      "text": " and our content type is application.json"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 253.4,
+      "end": 256.4,
+      "text": " so we will do content type application.json"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 256.4,
+      "end": 257.4,
+      "text": " and I will write here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 257.4,
+      "end": 261.4,
+      "text": " post request using fetch"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 261.4,
+      "end": 262.4,
+      "text": " and if you are using github copilot"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 262.4,
+      "end": 264.4,
+      "text": " then you must have done it"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 264.4,
+      "end": 268.4,
+      "text": " but I don't want to use github copilot in tutorials"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 268.4,
+      "end": 269.4,
+      "text": " because I want to type"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 269.4,
+      "end": 271.4,
+      "text": " so we will put content type in headers"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 271.4,
+      "end": 272.4,
+      "text": " and we will put this in data"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 272.4,
+      "end": 274.4,
+      "text": " we will put this in body"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 274.4,
+      "end": 276.4,
+      "text": " so I will copy this"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 276.4,
+      "end": 278.4,
+      "text": " and you don't have to remember this to be honest"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 278.4,
+      "end": 279.4,
+      "text": " I am telling you"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 279.4,
+      "end": 281.4,
+      "text": " you don't have to remember all this"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 281.4,
+      "end": 283.4,
+      "text": " so we will send it as application.json"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 283.4,
+      "end": 285.4,
+      "text": " and here we will send body"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 285.4,
+      "end": 287.4,
+      "text": " and we will put data in body"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 287.4,
+      "end": 288.4,
+      "text": " what will be our data?"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 288.4,
+      "end": 289.4,
+      "text": " anything can happen"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 289.4,
+      "end": 291.4,
+      "text": " here we will do one thing"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 291.4,
+      "end": 292.4,
+      "text": " we will put a sample data"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 292.4,
+      "end": 295.4,
+      "text": " and I will write let data is equal to"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 295.4,
+      "end": 298.4,
+      "text": " suppose it is a very simple data"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 298.4,
+      "end": 301.4,
+      "text": " name, harry"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 301.4,
+      "end": 305.4,
+      "text": " and role, coder"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 305.4,
+      "end": 307.4,
+      "text": " and I am sending this data"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 307.4,
+      "end": 311.4,
+      "text": " now how will I get this data?"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 311.4,
+      "end": 316.4,
+      "text": " for that I will have to do request.json"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 316.4,
+      "end": 320.4,
+      "text": " I will say data is equal to request.json"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 320.4,
+      "end": 322.4,
+      "text": " and as soon as I do data is equal to request.json"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 322.4,
+      "end": 324.4,
+      "text": " I will get this data"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 324.4,
+      "end": 326.4,
+      "text": " so I will see console.log data"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 326.4,
+      "end": 329.4,
+      "text": " whether I am getting this data or not"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 329.4,
+      "end": 332.4,
+      "text": " and I will bring this terminal here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 332.4,
+      "end": 335.4,
+      "text": " and after doing this"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 335.4,
+      "end": 337.4,
+      "text": " what will we do?"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 337.4,
+      "end": 339.4,
+      "text": " now it is saying"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 339.4,
+      "end": 344.4,
+      "text": " event handlers cannot be passed to client component props"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 344.4,
+      "end": 347.4,
+      "text": " so what we have to do here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 347.4,
+      "end": 349.4,
+      "text": " is I have done onclick is equal to this"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 349.4,
+      "end": 351.4,
+      "text": " I will make this a client component"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 351.4,
+      "end": 353.4,
+      "text": " using use client"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 353.4,
+      "end": 355.4,
+      "text": " and hopefully everything will be fine now"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 355.4,
+      "end": 357.4,
+      "text": " so if I click on me"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 357.4,
+      "end": 359.4,
+      "text": " and I will inspect and show you console"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 359.4,
+      "end": 361.4,
+      "text": " then an object is coming"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 361.4,
+      "end": 363.4,
+      "text": " data is success true"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 363.4,
+      "end": 365.4,
+      "text": " is my request coming here?"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 365.4,
+      "end": 367.4,
+      "text": " now this is a promise"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 367.4,
+      "end": 369.4,
+      "text": " so I have to await it"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 369.4,
+      "end": 371.4,
+      "text": " and I will await it"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 371.4,
+      "end": 373.4,
+      "text": " and I will click here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 373.4,
+      "end": 375.4,
+      "text": " so you can see success true data is coming here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 375.4,
+      "end": 377.4,
+      "text": " console.log is coming"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 377.4,
+      "end": 379.4,
+      "text": " but along with that"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 379.4,
+      "end": 381.4,
+      "text": " here name, harry and role coder is also coming"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 381.4,
+      "end": 383.4,
+      "text": " now if I want to relay the data"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 383.4,
+      "end": 385.4,
+      "text": " that I am sending"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 385.4,
+      "end": 387.4,
+      "text": " then what will I do?"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 387.4,
+      "end": 389.4,
+      "text": " I will say send this data to someone"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 389.4,
+      "end": 391.4,
+      "text": " not data yes"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 391.4,
+      "end": 393.4,
+      "text": " and you don't need to write data"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 393.4,
+      "end": 395.4,
+      "text": " just write data"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 395.4,
+      "end": 397.4,
+      "text": " and it will automatically be done"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 397.4,
+      "end": 399.4,
+      "text": " so whatever data you are sending here"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 399.4,
+      "end": 401.4,
+      "text": " you are getting success true"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 401.4,
+      "end": 403.4,
+      "text": " whatever you have sent in data you are getting"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 403.4,
+      "end": 405.4,
+      "text": " if I make name shubham"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 405.4,
+      "end": 409.4,
+      "text": " then I will get shubham in response"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 409.4,
+      "end": 411.4,
+      "text": " and in the same way"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 411.4,
+      "end": 413.4,
+      "text": " I can make other API routes"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 413.4,
+      "end": 415.4,
+      "text": " that is I can handle"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 415.4,
+      "end": 417.4,
+      "text": " the way I have handled post request"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 417.4,
+      "end": 419.4,
+      "text": " I can handle post request"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 419.4,
+      "end": 421.4,
+      "text": " I can handle get, put, delete, patch"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 421.4,
+      "end": 423.4,
+      "text": " I can handle all these requests"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 423.4,
+      "end": 425.4,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 425.4,
+      "end": 427.4,
+      "text": " how API routes work in next JS"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 427.4,
+      "end": 429.4,
+      "text": " in upcoming projects"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 429.4,
+      "end": 431.4,
+      "text": " we will see API routes closely"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 431.4,
+      "end": 433.4,
+      "text": " and we will see how API routes"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 433.4,
+      "end": 435.4,
+      "text": " can be made simple"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 435.4,
+      "end": 437.4,
+      "text": " that's all for now"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 437.4,
+      "end": 439.4,
+      "text": " thank you so much guys"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 439.4,
+      "end": 441.4,
+      "text": " for watching this video"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 441.4,
+      "end": 443.4,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "124",
+      "title": "Creating APIs in Next.js \uff5c Sigma Web Development Course",
+      "start": 449.4,
+      "end": 451.4,
+      "text": " Thank you"
+    }
+  ],
+  "text": " In today's video we will see how to use the back-end in the nextjs framework nextjs is a framework that is helpful for you to use the back-end how you can use the back-end and how you can make it in nextjs we will see this in this video let's go to the computer screen let's roll the intro nextjs is not only a front-end framework it is also a back-end framework which means you can make an API in it I will open an open-end terminal by right clicking and here I will create a new next app I will name it API routes I will wait for it to be created with the default settings and as soon as it is ready I will open it in my VS code after opening it in the VS code we will run npm run dev and I will show you how to make an API in nextjs so I will run npm run devfire as soon as I finish this and it is done and we will see our basic app but today we will create a folder in our app and we will name it API and in API we will add and create.js what did I do? I basically said that make an API folder in the app you can make something else too I made an API for organizing things and I said that we will make a route.js here I am so sorry, this is not create, this is route.js route.js is a special file like page.js which tells nextjs that we are going to use getPost, deletePortRequest and if you go to its documentation and if you do JavaScript, you can implement all these functions and by implementing these functions you can do this function whenever you do get request if you do head request at this end point, this will work if you do post, this will work if you do delete, this will work now we will handle only post request we don't have any other meaning for now so I want to return a basic response if we do any post request I will import next response from next server and I will simply say return next response.js and I will say success true and I will put a string here and say yes if I come back to this page, page.js and I will make a basic div I will put a h1 in this div and I will say nextjs API routes demo and add class name, text, excel, font, bold and I know you can do all these things but now we are going to put a post request here and what we will do is we will put a post request here so I will make a button I will say anyone can click on this button and I will say click me and I will say anyone can click on this button and I will make a function called handleClick and here I will say cause handleClick is equal to an arrow function and what this arrow function will do on this route.js it will make a post request so I will write here let a is equal to a wait fetch where will we fetch? slash API slash add this is slash API slash add it has route.js in it yes, very good yes, we will make it async function so that we can await then we will write let response is equal to await a.json and console.log response one more thing we will ensure that our method is posted and our content type is application.json so we will do content type application.json and I will write here post request using fetch and if you are using github copilot then you must have done it but I don't want to use github copilot in tutorials because I want to type so we will put content type in headers and we will put this in data we will put this in body so I will copy this and you don't have to remember this to be honest I am telling you you don't have to remember all this so we will send it as application.json and here we will send body and we will put data in body what will be our data? anything can happen here we will do one thing we will put a sample data and I will write let data is equal to suppose it is a very simple data name, harry and role, coder and I am sending this data now how will I get this data? for that I will have to do request.json I will say data is equal to request.json and as soon as I do data is equal to request.json I will get this data so I will see console.log data whether I am getting this data or not and I will bring this terminal here and after doing this what will we do? now it is saying event handlers cannot be passed to client component props so what we have to do here is I have done onclick is equal to this I will make this a client component using use client and hopefully everything will be fine now so if I click on me and I will inspect and show you console then an object is coming data is success true is my request coming here? now this is a promise so I have to await it and I will await it and I will click here so you can see success true data is coming here console.log is coming but along with that here name, harry and role coder is also coming now if I want to relay the data that I am sending then what will I do? I will say send this data to someone not data yes and you don't need to write data just write data and it will automatically be done so whatever data you are sending here you are getting success true whatever you have sent in data you are getting if I make name shubham then I will get shubham in response and in the same way I can make other API routes that is I can handle the way I have handled post request I can handle post request I can handle get, put, delete, patch I can handle all these requests I hope you understood how API routes work in next JS in upcoming projects we will see API routes closely and we will see how API routes can be made simple that's all for now thank you so much guys for watching this video and I will see you next time Thank you"
+}

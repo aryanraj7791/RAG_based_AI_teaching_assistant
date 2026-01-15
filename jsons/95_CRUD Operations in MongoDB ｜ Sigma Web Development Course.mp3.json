@@ -1,0 +1,3323 @@
+{
+  "chunks": [
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 5.46,
+      "text": " In this video, I am going to teach you how to do crud operations in MongoDB"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 5.46,
+      "end": 11.42,
+      "text": " In MongoDB, crud operations means creating, reading, updating and deleting is very easy"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 11.42,
+      "end": 14.22,
+      "text": " It is easily available through syntax documentation"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 14.22,
+      "end": 18.12,
+      "text": " Do like this video and do write sigma patchup in the comment section below"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 18.12,
+      "end": 19.56,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 19.56,
+      "end": 21.56,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 21.56,
+      "end": 29.56,
+      "text": " Intro"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 29.56,
+      "end": 33.56,
+      "text": " Guys, today we are going to learn how to do crud operations in MongoDB"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 33.56,
+      "end": 36.56,
+      "text": " I'll make this video in 95"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 36.56,
+      "end": 41.56,
+      "text": " This was video number 94, the last video in which we learned basics of MongoDB"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 41.56,
+      "end": 45.56,
+      "text": " Today, I'll first tell you how to do crud operations in Goad"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 45.56,
+      "end": 49.56,
+      "text": " and how to learn crud operations in MongoDB"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 49.56,
+      "end": 52.56,
+      "text": " I'll open it with code by right clicking on it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 52.56,
+      "end": 55.56,
+      "text": " I already told you about this extension"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 55.56,
+      "end": 57.56,
+      "text": " which you can connect to"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 57.56,
+      "end": 60.56,
+      "text": " I have connected it to localhost colon 27017"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 60.56,
+      "end": 63.56,
+      "text": " which is my local computer's MongoDB instance"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 63.56,
+      "end": 65.56,
+      "text": " I'll click on create new playground"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 65.56,
+      "end": 71.56,
+      "text": " I can either save it or I can create a new file here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 71.56,
+      "end": 76.56,
+      "text": " I can say crud.mongodb.js"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 76.56,
+      "end": 79.56,
+      "text": " If I create anything from .mongodb.js"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 79.56,
+      "end": 84.56,
+      "text": " it will start working as a MongoDB playground script"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 84.56,
+      "end": 91.56,
+      "text": " If I write use and I write cruddb"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 91.56,
+      "end": 94.56,
+      "text": " I made a database and named it cruddb"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 94.56,
+      "end": 97.56,
+      "text": " If I run it and give it a confirmation"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 97.56,
+      "end": 100.56,
+      "text": " it will say switch to db cruddb"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 100.56,
+      "end": 103.56,
+      "text": " It created a cruddb and switched to it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 103.56,
+      "end": 105.56,
+      "text": " Now how will I do crud operations"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 105.56,
+      "end": 107.56,
+      "text": " First thing I want to tell you"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 107.56,
+      "end": 109.56,
+      "text": " and I think very few people will tell you"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 109.56,
+      "end": 111.56,
+      "text": " is that you don't need to remember anything"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 111.56,
+      "end": 116.56,
+      "text": " How to create a MongoDB database"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 116.56,
+      "end": 120.56,
+      "text": " you'll get it in MongoDB documentation"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 120.56,
+      "end": 123.56,
+      "text": " How to create a MongoDB collection"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 123.56,
+      "end": 125.56,
+      "text": " you'll get it here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 125.56,
+      "end": 128.56,
+      "text": " But let me tell you that I've already remembered things from experience"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 128.56,
+      "end": 131.56,
+      "text": " so what I'll do here is I made cruddb"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 131.56,
+      "end": 135.56,
+      "text": " If I run console.log and I type db"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 135.56,
+      "end": 137.56,
+      "text": " and I run the script"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 137.56,
+      "end": 140.56,
+      "text": " and I just want to show you that it comes in output"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 140.56,
+      "end": 142.56,
+      "text": " so you can see cruddb is here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 142.56,
+      "end": 144.56,
+      "text": " so my db is also using cruddb"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 144.56,
+      "end": 146.56,
+      "text": " so I can say db."
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 146.56,
+      "end": 153.56,
+      "text": " and I can say create collection"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 153.56,
+      "end": 157.56,
+      "text": " and I can say create a collection called courses"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 157.56,
+      "end": 159.56,
+      "text": " and as soon as I run it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 159.56,
+      "end": 162.56,
+      "text": " you can see that it says ok"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 162.56,
+      "end": 165.56,
+      "text": " so your courses collection is ready"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 165.56,
+      "end": 167.56,
+      "text": " which we can see from here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 167.56,
+      "end": 169.56,
+      "text": " you can right click it and refresh it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 169.56,
+      "end": 171.56,
+      "text": " so cruddb has a collection called courses"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 171.56,
+      "end": 173.56,
+      "text": " which doesn't have any document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 173.56,
+      "end": 175.56,
+      "text": " so to insert the document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 175.56,
+      "end": 177.56,
+      "text": " we'll move the script forward"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 177.56,
+      "end": 179.56,
+      "text": " and we'll say db."
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 179.56,
+      "end": 181.56,
+      "text": " and I'll say courses."
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 181.56,
+      "end": 183.56,
+      "text": " which is the db that we're using"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 183.56,
+      "end": 185.56,
+      "text": " which is our cruddb"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 185.56,
+      "end": 186.56,
+      "text": " so inside this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 186.56,
+      "end": 188.56,
+      "text": " there's a collection called courses"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 188.56,
+      "end": 189.56,
+      "text": " and inside that"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 189.56,
+      "end": 191.56,
+      "text": " what we want to do is"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 191.56,
+      "end": 193.56,
+      "text": " insert the document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 193.56,
+      "end": 195.56,
+      "text": " I can do insert 1"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 195.56,
+      "end": 197.56,
+      "text": " suppose I want to insert this document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 197.56,
+      "end": 199.56,
+      "text": " and I want to say that the name is"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 199.56,
+      "end": 203.56,
+      "text": " name is harryswebdev"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 203.56,
+      "end": 205.56,
+      "text": " ok"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 205.56,
+      "end": 207.56,
+      "text": " free course"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 207.56,
+      "end": 209.56,
+      "text": " and what will be the price of this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 209.56,
+      "end": 211.56,
+      "text": " suppose the price is 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 211.56,
+      "end": 213.56,
+      "text": " because it's a free course"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 213.56,
+      "end": 215.56,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 215.56,
+      "end": 217.56,
+      "text": " assignments"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 217.56,
+      "end": 219.56,
+      "text": " will be 12"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 219.56,
+      "end": 221.56,
+      "text": " and there are 12 assignments"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 221.56,
+      "end": 223.56,
+      "text": " projects"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 223.56,
+      "end": 225.56,
+      "text": " projects"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 225.56,
+      "end": 227.56,
+      "text": " projects are 45"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 227.56,
+      "end": 229.56,
+      "text": " so I've written a code to insert this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 229.56,
+      "end": 231.56,
+      "text": " so as soon as I run it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 231.56,
+      "end": 233.56,
+      "text": " and you can disable this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 233.56,
+      "end": 235.56,
+      "text": " but I don't want to disable confirmation"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 235.56,
+      "end": 237.56,
+      "text": " it's always good that whenever you're running"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 237.56,
+      "end": 239.56,
+      "text": " queries in your database"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 239.56,
+      "end": 241.56,
+      "text": " you can see it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 241.56,
+      "end": 243.56,
+      "text": " and it's true"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 243.56,
+      "end": 245.56,
+      "text": " so your document is inserted"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 245.56,
+      "end": 247.56,
+      "text": " you can go to your cruddb"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 247.56,
+      "end": 249.56,
+      "text": " and you'll see this document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 249.56,
+      "end": 251.56,
+      "text": " here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 251.56,
+      "end": 253.56,
+      "text": " this is the document's id"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 253.56,
+      "end": 255.56,
+      "text": " every document's id is unique"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 255.56,
+      "end": 257.56,
+      "text": " you'll understand it while doing it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 257.56,
+      "end": 259.56,
+      "text": " I can add more"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 259.56,
+      "end": 261.56,
+      "text": " and if I run this script again"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 261.56,
+      "end": 263.56,
+      "text": " it'll insert another document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 263.56,
+      "end": 265.56,
+      "text": " so now the number of documents will be 2"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 265.56,
+      "end": 267.56,
+      "text": " and if I refresh it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 267.56,
+      "end": 269.56,
+      "text": " so 2 documents are inserted"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 269.56,
+      "end": 271.56,
+      "text": " so in total"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 271.56,
+      "end": 273.56,
+      "text": " you'll get the documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 273.56,
+      "end": 275.56,
+      "text": " so this was"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 275.56,
+      "end": 277.56,
+      "text": " how you can create"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 277.56,
+      "end": 279.56,
+      "text": " a collection"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 279.56,
+      "end": 281.56,
+      "text": " and how you can insert"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 281.56,
+      "end": 283.56,
+      "text": " a document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 283.56,
+      "end": 285.56,
+      "text": " so here there's one more thing"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 285.56,
+      "end": 287.56,
+      "text": " you can insert documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 287.56,
+      "end": 289.56,
+      "text": " from insert many"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 289.56,
+      "end": 291.56,
+      "text": " so you can say"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 291.56,
+      "end": 293.56,
+      "text": " db.courses.insertmany"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 293.56,
+      "end": 295.56,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 295.56,
+      "end": 297.56,
+      "text": " you'll give an array"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 297.56,
+      "end": 299.56,
+      "text": " and what I'll do here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 299.56,
+      "end": 301.56,
+      "text": " is copy this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 301.56,
+      "end": 303.56,
+      "text": " and I'll ask chat gbd"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 303.56,
+      "end": 305.56,
+      "text": " to copy and paste"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 305.56,
+      "end": 307.56,
+      "text": " the old prompt"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 307.56,
+      "end": 309.56,
+      "text": " and I'll ask"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 309.56,
+      "end": 311.56,
+      "text": " to make more like this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 311.56,
+      "end": 313.56,
+      "text": " so I'll say create 10 such"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 313.56,
+      "end": 315.56,
+      "text": " dummy documents for me"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 315.56,
+      "end": 317.56,
+      "text": " and it'll make 10 more dummy documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 317.56,
+      "end": 319.56,
+      "text": " and it's started making"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 319.56,
+      "end": 321.56,
+      "text": " so it's making all the courses"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 321.56,
+      "end": 323.56,
+      "text": " it's made all the assignments"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 323.56,
+      "end": 325.56,
+      "text": " randomly"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 325.56,
+      "end": 327.56,
+      "text": " so we can do it like this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 327.56,
+      "end": 329.56,
+      "text": " let me do one thing"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 329.56,
+      "end": 331.56,
+      "text": " just generate it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 331.56,
+      "end": 333.56,
+      "text": " and I'll copy it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 333.56,
+      "end": 335.56,
+      "text": " and I'll give this array of objects"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 335.56,
+      "end": 337.56,
+      "text": " to insert many"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 337.56,
+      "end": 339.56,
+      "text": " so I'll remove this array block"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 339.56,
+      "end": 341.56,
+      "text": " and I'll run it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 341.56,
+      "end": 343.56,
+      "text": " and I'll open mongo db compass"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 343.56,
+      "end": 345.56,
+      "text": " and if I right click"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 345.56,
+      "end": 347.56,
+      "text": " and refresh"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 347.56,
+      "end": 349.56,
+      "text": " in fact I'll refresh by clicking here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 349.56,
+      "end": 351.56,
+      "text": " so here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 351.56,
+      "end": 353.56,
+      "text": " I've made crud db"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 353.56,
+      "end": 355.56,
+      "text": " crud db has only 2 documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 355.56,
+      "end": 357.56,
+      "text": " if you refresh"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 357.56,
+      "end": 359.56,
+      "text": " you'll see only 2"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 359.56,
+      "end": 361.56,
+      "text": " but as soon as I run the script"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 361.56,
+      "end": 363.56,
+      "text": " you'll see many inserts"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 363.56,
+      "end": 365.56,
+      "text": " and all these will be inserted"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 365.56,
+      "end": 367.56,
+      "text": " in my database"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 367.56,
+      "end": 369.56,
+      "text": " so all the documents are inserted"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 369.56,
+      "end": 371.56,
+      "text": " price is 0, assignment 15"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 371.56,
+      "end": 373.56,
+      "text": " projects are these"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 373.56,
+      "end": 375.56,
+      "text": " so price is 0 for all"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 375.56,
+      "end": 377.56,
+      "text": " I don't know why chat gbd"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 377.56,
+      "end": 379.56,
+      "text": " wants price to be 0 for all"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 379.56,
+      "end": 381.56,
+      "text": " and instructors don't want to earn money"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 381.56,
+      "end": 383.56,
+      "text": " but it's ok"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 383.56,
+      "end": 385.56,
+      "text": " now we'll close this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 385.56,
+      "end": 387.56,
+      "text": " and here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 387.56,
+      "end": 389.56,
+      "text": " we saw insert many"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 389.56,
+      "end": 391.56,
+      "text": " you can collapse it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 391.56,
+      "end": 393.56,
+      "text": " so you can see the code"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 393.56,
+      "end": 395.56,
+      "text": " so we saw how to create a collection"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 395.56,
+      "end": 397.56,
+      "text": " we saw insertion"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 397.56,
+      "end": 399.56,
+      "text": " how to insert the document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 399.56,
+      "end": 401.56,
+      "text": " we created a new document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 401.56,
+      "end": 403.56,
+      "text": " and put it in the database"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 403.56,
+      "end": 405.56,
+      "text": " then read"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 405.56,
+      "end": 407.56,
+      "text": " you want to find"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 407.56,
+      "end": 409.56,
+      "text": " so I want to say"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 409.56,
+      "end": 411.56,
+      "text": " give me courses"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 411.56,
+      "end": 413.56,
+      "text": " which have price 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 413.56,
+      "end": 415.56,
+      "text": " give me courses which have price 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 415.56,
+      "end": 417.56,
+      "text": " so if I write here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 417.56,
+      "end": 419.56,
+      "text": " let a is equal to"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 419.56,
+      "end": 421.56,
+      "text": " console.log a"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 421.56,
+      "end": 423.56,
+      "text": " and if I run it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 423.56,
+      "end": 425.56,
+      "text": " you'll see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 425.56,
+      "end": 427.56,
+      "text": " I'll press yes"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 427.56,
+      "end": 429.56,
+      "text": " so you'll see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 429.56,
+      "end": 431.56,
+      "text": " all the documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 431.56,
+      "end": 433.56,
+      "text": " have been inserted"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 433.56,
+      "end": 435.56,
+      "text": " which have price 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 435.56,
+      "end": 437.56,
+      "text": " so here you can see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 437.56,
+      "end": 439.56,
+      "text": " free course"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 439.56,
+      "end": 441.56,
+      "text": " and here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 441.56,
+      "end": 443.56,
+      "text": " after writing this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 443.56,
+      "end": 445.56,
+      "text": " a will return a cursor"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 445.56,
+      "end": 447.56,
+      "text": " so I'll write console.log"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 447.56,
+      "end": 449.56,
+      "text": " a.count"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 449.56,
+      "end": 451.56,
+      "text": " so it'll tell me"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 451.56,
+      "end": 453.56,
+      "text": " how many documents are there"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 453.56,
+      "end": 455.56,
+      "text": " so if I press yes"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 455.56,
+      "end": 457.56,
+      "text": " it'll tell me 46 documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 457.56,
+      "end": 459.56,
+      "text": " I've inserted many times"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 459.56,
+      "end": 461.56,
+      "text": " so total 46 documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 461.56,
+      "end": 463.56,
+      "text": " and if I want it to give me"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 463.56,
+      "end": 465.56,
+      "text": " the result set"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 465.56,
+      "end": 467.56,
+      "text": " dot2array"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 467.56,
+      "end": 469.56,
+      "text": " by the way, I'll tell you"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 469.56,
+      "end": 471.56,
+      "text": " this insert many is increasing"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 471.56,
+      "end": 473.56,
+      "text": " but that's fine"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 473.56,
+      "end": 475.56,
+      "text": " the more I run it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 475.56,
+      "end": 477.56,
+      "text": " the more it'll insert me"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 477.56,
+      "end": 479.56,
+      "text": " and you can see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 479.56,
+      "end": 481.56,
+      "text": " it gave me all the documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 481.56,
+      "end": 483.56,
+      "text": " so you can use dot2array"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 483.56,
+      "end": 485.56,
+      "text": " to return all the documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 485.56,
+      "end": 487.56,
+      "text": " but I'm using this script"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 487.56,
+      "end": 489.56,
+      "text": " like a temporary script"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 489.56,
+      "end": 491.56,
+      "text": " we'll connect it with express"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 491.56,
+      "end": 493.56,
+      "text": " and I'll tell you how"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 493.56,
+      "end": 495.56,
+      "text": " read works"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 495.56,
+      "end": 497.56,
+      "text": " and find also works"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 497.56,
+      "end": 499.56,
+      "text": " I'll tell you how"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 499.56,
+      "end": 501.56,
+      "text": " find1 works"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 501.56,
+      "end": 503.56,
+      "text": " and I'll tell you how find1 works"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 503.56,
+      "end": 505.56,
+      "text": " I'll call it b"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 505.56,
+      "end": 507.56,
+      "text": " because we shouldn't have any shortcomings"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 507.56,
+      "end": 509.56,
+      "text": " if I call it find1"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 509.56,
+      "end": 511.56,
+      "text": " it'll give me the first search result"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 511.56,
+      "end": 513.56,
+      "text": " with price 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 513.56,
+      "end": 515.56,
+      "text": " so I'll get only one document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 515.56,
+      "end": 517.56,
+      "text": " and I don't need to give 2array"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 517.56,
+      "end": 519.56,
+      "text": " because I'll only need to give 2array"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 519.56,
+      "end": 521.56,
+      "text": " in cursor"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 521.56,
+      "end": 523.56,
+      "text": " so it'll return me one document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 523.56,
+      "end": 525.56,
+      "text": " so this is"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 525.56,
+      "end": 527.56,
+      "text": " how we read"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 527.56,
+      "end": 529.56,
+      "text": " so we saw how to create"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 529.56,
+      "end": 531.56,
+      "text": " and read"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 531.56,
+      "end": 533.56,
+      "text": " now I'll go to update and delete"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 533.56,
+      "end": 535.56,
+      "text": " now how to update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 535.56,
+      "end": 537.56,
+      "text": " so I'll do one thing"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 537.56,
+      "end": 539.56,
+      "text": " I'll write"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 539.56,
+      "end": 541.56,
+      "text": " first of all"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 541.56,
+      "end": 543.56,
+      "text": " I'll write credit operations"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 543.56,
+      "end": 545.56,
+      "text": " it's better to organize it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 545.56,
+      "end": 547.56,
+      "text": " because I want you to use it as notes"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 547.56,
+      "end": 549.56,
+      "text": " so I wrote create, read, update, delete"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 549.56,
+      "end": 551.56,
+      "text": " now I'll tell you about update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 551.56,
+      "end": 553.56,
+      "text": " suppose I want to update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 553.56,
+      "end": 555.56,
+      "text": " a document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 555.56,
+      "end": 557.56,
+      "text": " or I want to update all the documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 557.56,
+      "end": 559.56,
+      "text": " which have price 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 559.56,
+      "end": 561.56,
+      "text": " I realized that I'm not earning anything"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 561.56,
+      "end": 563.56,
+      "text": " so why should I update the price"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 563.56,
+      "end": 565.56,
+      "text": " so I can either update or not"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 565.56,
+      "end": 567.56,
+      "text": " so I can say db.courses.update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 567.56,
+      "end": 569.56,
+      "text": " and"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 569.56,
+      "end": 571.56,
+      "text": " if I write update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 571.56,
+      "end": 573.56,
+      "text": " and not update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 573.56,
+      "end": 575.56,
+      "text": " then update will modify"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 575.56,
+      "end": 577.56,
+      "text": " an existing document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 577.56,
+      "end": 579.56,
+      "text": " so you can read more about this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 579.56,
+      "end": 581.56,
+      "text": " from the documentation"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 581.56,
+      "end": 583.56,
+      "text": " if you think"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 583.56,
+      "end": 585.56,
+      "text": " I don't know what's happening"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 585.56,
+      "end": 587.56,
+      "text": " now I want to tell you"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 587.56,
+      "end": 589.56,
+      "text": " that update method is deprecated"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 589.56,
+      "end": 591.56,
+      "text": " so you can use update1 and update2"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 591.56,
+      "end": 593.56,
+      "text": " now I'll use this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 593.56,
+      "end": 595.56,
+      "text": " so if I write"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 595.56,
+      "end": 597.56,
+      "text": " db.courses.update1"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 597.56,
+      "end": 599.56,
+      "text": " and I write"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 599.56,
+      "end": 601.56,
+      "text": " the first argument"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 601.56,
+      "end": 603.56,
+      "text": " is selector"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 603.56,
+      "end": 605.56,
+      "text": " so if I write"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 605.56,
+      "end": 607.56,
+      "text": " db.courses.update1"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 607.56,
+      "end": 609.56,
+      "text": " and if I go to the documentation"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 609.56,
+      "end": 611.56,
+      "text": " I never recommend you to remember"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 611.56,
+      "end": 613.56,
+      "text": " so the first argument is"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 613.56,
+      "end": 615.56,
+      "text": " filter, the second is update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 615.56,
+      "end": 617.56,
+      "text": " so what can you do"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 617.56,
+      "end": 619.56,
+      "text": " I'll find an example"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 619.56,
+      "end": 621.56,
+      "text": " if they wrote"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 621.56,
+      "end": 623.56,
+      "text": " you can say"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 623.56,
+      "end": 625.56,
+      "text": " I want to update this document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 625.56,
+      "end": 627.56,
+      "text": " and what do I want to update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 627.56,
+      "end": 629.56,
+      "text": " so I'll tell you"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 629.56,
+      "end": 631.56,
+      "text": " I'm saying that where price is 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 631.56,
+      "end": 633.56,
+      "text": " update it and what to do there"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 633.56,
+      "end": 635.56,
+      "text": " so I'll say 100"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 635.56,
+      "end": 637.56,
+      "text": " so if I run this command"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 637.56,
+      "end": 639.56,
+      "text": " you'll see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 639.56,
+      "end": 641.56,
+      "text": " this output"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 641.56,
+      "end": 643.56,
+      "text": " I'll comment it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 643.56,
+      "end": 645.56,
+      "text": " I should comment all these out"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 645.56,
+      "end": 647.56,
+      "text": " otherwise it will keep inserting"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 647.56,
+      "end": 649.56,
+      "text": " when I run the script"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 649.56,
+      "end": 651.56,
+      "text": " by the way I made a separate script"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 651.56,
+      "end": 653.56,
+      "text": " I didn't want to make it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 653.56,
+      "end": 655.56,
+      "text": " I'm running it again"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 655.56,
+      "end": 657.56,
+      "text": " and it's saying"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 657.56,
+      "end": 659.56,
+      "text": " update document requires atomic operators"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 659.56,
+      "end": 661.56,
+      "text": " and this error is coming"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 661.56,
+      "end": 663.56,
+      "text": " because I have to use atomic operator set"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 663.56,
+      "end": 665.56,
+      "text": " so I'll do something like this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 665.56,
+      "end": 667.56,
+      "text": " set price as"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 667.56,
+      "end": 669.56,
+      "text": " I'll make it an object"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 669.56,
+      "end": 671.56,
+      "text": " set price as 100"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 671.56,
+      "end": 673.56,
+      "text": " so if I run it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 673.56,
+      "end": 675.56,
+      "text": " it will say"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 675.56,
+      "end": 677.56,
+      "text": " what did we do"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 677.56,
+      "end": 679.56,
+      "text": " acknowledge true, inserted id"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 679.56,
+      "end": 681.56,
+      "text": " null, matched count 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 681.56,
+      "end": 683.56,
+      "text": " modified count 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 683.56,
+      "end": 685.56,
+      "text": " so let me check"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 685.56,
+      "end": 687.56,
+      "text": " it seems that it didn't modify"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 687.56,
+      "end": 689.56,
+      "text": " price is not 100"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 689.56,
+      "end": 691.56,
+      "text": " I did 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 691.56,
+      "end": 693.56,
+      "text": " I said"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 693.56,
+      "end": 695.56,
+      "text": " I have to do courses"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 695.56,
+      "end": 697.56,
+      "text": " and now it will say"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 697.56,
+      "end": 699.56,
+      "text": " one match, one modified"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 699.56,
+      "end": 701.56,
+      "text": " so if I reload it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 701.56,
+      "end": 703.56,
+      "text": " and see price is 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 703.56,
+      "end": 705.56,
+      "text": " so you can change it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 705.56,
+      "end": 707.56,
+      "text": " in a very similar fashion"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 707.56,
+      "end": 709.56,
+      "text": " you can do update many"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 709.56,
+      "end": 711.56,
+      "text": " so if I say"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 711.56,
+      "end": 713.56,
+      "text": " update many"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 713.56,
+      "end": 715.56,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 715.56,
+      "end": 717.56,
+      "text": " I'll hover"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 717.56,
+      "end": 719.56,
+      "text": " and I'll see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 719.56,
+      "end": 721.56,
+      "text": " update many"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 721.56,
+      "end": 723.56,
+      "text": " and it's always better"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 723.56,
+      "end": 725.56,
+      "text": " to go to documentation"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 725.56,
+      "end": 727.56,
+      "text": " so what's the use"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 727.56,
+      "end": 729.56,
+      "text": " you get updated syntax"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 729.56,
+      "end": 731.56,
+      "text": " so here is filter and update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 731.56,
+      "end": 733.56,
+      "text": " and what you'll do"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 733.56,
+      "end": 735.56,
+      "text": " when you'll put filter and update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 735.56,
+      "end": 737.56,
+      "text": " so if I put it in the same way"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 737.56,
+      "end": 739.56,
+      "text": " so this time"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 739.56,
+      "end": 741.56,
+      "text": " it will set price for all documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 741.56,
+      "end": 743.56,
+      "text": " suppose I want to set price for all"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 743.56,
+      "end": 745.56,
+      "text": " I'll run it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 745.56,
+      "end": 747.56,
+      "text": " so first it will set price as 100"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 747.56,
+      "end": 749.56,
+      "text": " then it will set price for all"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 749.56,
+      "end": 751.56,
+      "text": " so it should be 1000"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 751.56,
+      "end": 753.56,
+      "text": " and yes it's 1000"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 753.56,
+      "end": 755.56,
+      "text": " like you did"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 755.56,
+      "end": 757.56,
+      "text": " what did I do wrong"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 757.56,
+      "end": 759.56,
+      "text": " I didn't do courses.update"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 759.56,
+      "end": 761.56,
+      "text": " so I selected price 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 761.56,
+      "end": 763.56,
+      "text": " and I set it to 1000"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 763.56,
+      "end": 765.56,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 765.56,
+      "end": 767.56,
+      "text": " if I reload it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 767.56,
+      "end": 769.56,
+      "text": " so where price was 0, it will be 1000"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 769.56,
+      "end": 771.56,
+      "text": " so it's 1000"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 771.56,
+      "end": 773.56,
+      "text": " you can see it's 1000"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 773.56,
+      "end": 775.56,
+      "text": " so it's 100"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 775.56,
+      "end": 777.56,
+      "text": " so it updated multiple documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 777.56,
+      "end": 779.56,
+      "text": " like this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 779.56,
+      "end": 781.56,
+      "text": " then delete"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 781.56,
+      "end": 783.56,
+      "text": " and what I can do in delete documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 783.56,
+      "end": 785.56,
+      "text": " I can say"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 785.56,
+      "end": 787.56,
+      "text": " delete one and delete many"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 787.56,
+      "end": 789.56,
+      "text": " what will happen in delete"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 789.56,
+      "end": 791.56,
+      "text": " suppose I want to delete one document"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 791.56,
+      "end": 793.56,
+      "text": " and I want to say"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 793.56,
+      "end": 795.56,
+      "text": " delete the one with 100"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 795.56,
+      "end": 797.56,
+      "text": " and this time"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 797.56,
+      "end": 799.56,
+      "text": " I'll run it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 799.56,
+      "end": 801.56,
+      "text": " so it's saying te1 is not defined"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 801.56,
+      "end": 803.56,
+      "text": " let me see what happened"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 803.56,
+      "end": 805.56,
+      "text": " let me run it again"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 805.56,
+      "end": 807.56,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 807.56,
+      "end": 809.56,
+      "text": " the one with 100 is deleted"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 809.56,
+      "end": 811.56,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 811.56,
+      "end": 813.56,
+      "text": " let me check"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 813.56,
+      "end": 815.56,
+      "text": " deleted count is 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 815.56,
+      "end": 817.56,
+      "text": " because I wrote courses again"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 817.56,
+      "end": 819.56,
+      "text": " don't know why I write courses again"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 819.56,
+      "end": 821.56,
+      "text": " and this is deleted count 1"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 821.56,
+      "end": 823.56,
+      "text": " so if I show you"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 823.56,
+      "end": 825.56,
+      "text": " so document is deleted"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 825.56,
+      "end": 827.56,
+      "text": " so I'll run it again"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 827.56,
+      "end": 829.56,
+      "text": " and this is deleted count 1"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 829.56,
+      "end": 831.56,
+      "text": " and this is deleted count 1"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 831.56,
+      "end": 833.56,
+      "text": " if I run it again"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 833.56,
+      "end": 835.56,
+      "text": " it won't get anything"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 835.56,
+      "end": 837.56,
+      "text": " so deleted count is 0"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 837.56,
+      "end": 839.56,
+      "text": " so it will tell you how many it deleted"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 839.56,
+      "end": 841.56,
+      "text": " so after this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 841.56,
+      "end": 843.56,
+      "text": " suppose I want to delete 1000"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 843.56,
+      "end": 845.56,
+      "text": " so I'll run it again"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 845.56,
+      "end": 847.56,
+      "text": " and it will keep deleting"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 847.56,
+      "end": 849.56,
+      "text": " but who will do it one by one"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 849.56,
+      "end": 851.56,
+      "text": " how about I delete all documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 851.56,
+      "end": 853.56,
+      "text": " and I'll use delete many"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 853.56,
+      "end": 855.56,
+      "text": " and here you can see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 855.56,
+      "end": 857.56,
+      "text": " 86 documents"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 857.56,
+      "end": 859.56,
+      "text": " all of them are 1000"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 859.56,
+      "end": 861.56,
+      "text": " and as soon as I run this query"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 861.56,
+      "end": 863.56,
+      "text": " it's all clear"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 863.56,
+      "end": 865.56,
+      "text": " all the D6s are gone"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 865.56,
+      "end": 867.56,
+      "text": " unless someone else's price is not there"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 867.56,
+      "end": 869.56,
+      "text": " then the document won't be here"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 869.56,
+      "end": 871.56,
+      "text": " all of them were 1000"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 871.56,
+      "end": 873.56,
+      "text": " so this was delete one and delete many"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 873.56,
+      "end": 875.56,
+      "text": " in most of the cases"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 875.56,
+      "end": 877.56,
+      "text": " you'll be using these operators"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 877.56,
+      "end": 879.56,
+      "text": " and sometimes you'll have to use"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 879.56,
+      "end": 881.56,
+      "text": " some special operators"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 881.56,
+      "end": 883.56,
+      "text": " in mongodb"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 883.56,
+      "end": 885.56,
+      "text": " so let me do one thing"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 885.56,
+      "end": 887.56,
+      "text": " I've closed the browser"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 887.56,
+      "end": 891.56,
+      "text": " mongodb operators"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 891.56,
+      "end": 893.56,
+      "text": " and why are these operators important"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 893.56,
+      "end": 895.56,
+      "text": " because they are used"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 895.56,
+      "end": 897.56,
+      "text": " so here you can see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 897.56,
+      "end": 899.56,
+      "text": " query and projection operators"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 899.56,
+      "end": 901.56,
+      "text": " so what are query and projection operators"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 901.56,
+      "end": 903.56,
+      "text": " which are dollar eq"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 903.56,
+      "end": 905.56,
+      "text": " they match values that are equal to a specified value"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 905.56,
+      "end": 907.56,
+      "text": " how do they use it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 907.56,
+      "end": 909.56,
+      "text": " it's equal to, greater than, greater than equal to"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 909.56,
+      "end": 911.56,
+      "text": " in means if there's no value in any of the array"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 911.56,
+      "end": 913.56,
+      "text": " then what's lte"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 913.56,
+      "end": 915.56,
+      "text": " less than equal to, not equal to"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 915.56,
+      "end": 917.56,
+      "text": " so here you can see"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 917.56,
+      "end": 919.56,
+      "text": " how you'll use dollar eq"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 919.56,
+      "end": 921.56,
+      "text": " suppose you want to select"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 921.56,
+      "end": 923.56,
+      "text": " the price"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 923.56,
+      "end": 925.56,
+      "text": " where price is not equal to"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 925.56,
+      "end": 927.56,
+      "text": " let's say 5"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 927.56,
+      "end": 929.56,
+      "text": " so you'll say price"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 929.56,
+      "end": 931.56,
+      "text": " and you'll say dollar ne"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 931.56,
+      "end": 933.56,
+      "text": " which is not equal to"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 933.56,
+      "end": 935.56,
+      "text": " matches all values that are not equal to a specified value"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 935.56,
+      "end": 937.56,
+      "text": " and whatever value you'll write"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 937.56,
+      "end": 939.56,
+      "text": " suppose you wrote 5"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 939.56,
+      "end": 941.56,
+      "text": " so all the documents of not equal to 5 will be selected"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 941.56,
+      "end": 943.56,
+      "text": " there are many examples"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 943.56,
+      "end": 945.56,
+      "text": " I want you to run these examples"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 945.56,
+      "end": 947.56,
+      "text": " and try it yourself"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 947.56,
+      "end": 949.56,
+      "text": " you'll do query and projection operators"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 949.56,
+      "end": 951.56,
+      "text": " I don't know"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 951.56,
+      "end": 953.56,
+      "text": " because you'll have to do it"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 953.56,
+      "end": 955.56,
+      "text": " and you'll get it only if you do it yourself"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 955.56,
+      "end": 957.56,
+      "text": " so don't say you didn't know"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 957.56,
+      "end": 959.56,
+      "text": " query and projection operators one by one"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 959.56,
+      "end": 961.56,
+      "text": " I want all of you to do it yourself"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 961.56,
+      "end": 963.56,
+      "text": " because we'll spend time on making projects"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 963.56,
+      "end": 965.56,
+      "text": " I don't want to tell you this"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 965.56,
+      "end": 967.56,
+      "text": " by spoon feeding"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 967.56,
+      "end": 969.56,
+      "text": " and here there are logical operators"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 969.56,
+      "end": 971.56,
+      "text": " you can check one by one"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 971.56,
+      "end": 973.56,
+      "text": " don't need to remember"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 973.56,
+      "end": 975.56,
+      "text": " you should know that something like this happens"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 975.56,
+      "end": 977.56,
+      "text": " and when you'll get the project number"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 977.56,
+      "end": 979.56,
+      "text": " you'll do it yourself"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 979.56,
+      "end": 981.56,
+      "text": " this is my claim from you"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 981.56,
+      "end": 983.56,
+      "text": " so keep this in mind"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 983.56,
+      "end": 985.56,
+      "text": " and things will be great for you"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 985.56,
+      "end": 987.56,
+      "text": " I hope you enjoyed"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 987.56,
+      "end": 989.56,
+      "text": " watching this video"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 989.56,
+      "end": 991.56,
+      "text": " I don't want this sigma course to be"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 991.56,
+      "end": 993.56,
+      "text": " mongodb extensive course"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 993.56,
+      "end": 995.56,
+      "text": " because I want us to build something good"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 995.56,
+      "end": 997.56,
+      "text": " and I'll make you"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 997.56,
+      "end": 999.56,
+      "text": " build good projects in less time"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 999.56,
+      "end": 1001.56,
+      "text": " so I hope you enjoyed"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 1001.56,
+      "end": 1003.56,
+      "text": " and learned mongodb"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 1003.56,
+      "end": 1005.56,
+      "text": " in upcoming videos we'll spice up"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 1005.56,
+      "end": 1007.56,
+      "text": " things"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 1007.56,
+      "end": 1009.56,
+      "text": " how to use mongodb with express"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 1009.56,
+      "end": 1011.56,
+      "text": " so for upcoming videos"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 1011.56,
+      "end": 1013.56,
+      "text": " stay tuned"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 1013.56,
+      "end": 1015.56,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 1015.56,
+      "end": 1017.56,
+      "text": " and I'll see you next time"
+    },
+    {
+      "tut_num": "95",
+      "title": "CRUD Operations in MongoDB \uff5c Sigma Web Development Course",
+      "start": 1027.56,
+      "end": 1029.56,
+      "text": " bye"
+    }
+  ],
+  "text": " In this video, I am going to teach you how to do crud operations in MongoDB In MongoDB, crud operations means creating, reading, updating and deleting is very easy It is easily available through syntax documentation Do like this video and do write sigma patchup in the comment section below Let's go to the computer screen Let's roll the intro Intro Guys, today we are going to learn how to do crud operations in MongoDB I'll make this video in 95 This was video number 94, the last video in which we learned basics of MongoDB Today, I'll first tell you how to do crud operations in Goad and how to learn crud operations in MongoDB I'll open it with code by right clicking on it I already told you about this extension which you can connect to I have connected it to localhost colon 27017 which is my local computer's MongoDB instance I'll click on create new playground I can either save it or I can create a new file here I can say crud.mongodb.js If I create anything from .mongodb.js it will start working as a MongoDB playground script If I write use and I write cruddb I made a database and named it cruddb If I run it and give it a confirmation it will say switch to db cruddb It created a cruddb and switched to it Now how will I do crud operations First thing I want to tell you and I think very few people will tell you is that you don't need to remember anything How to create a MongoDB database you'll get it in MongoDB documentation How to create a MongoDB collection you'll get it here But let me tell you that I've already remembered things from experience so what I'll do here is I made cruddb If I run console.log and I type db and I run the script and I just want to show you that it comes in output so you can see cruddb is here so my db is also using cruddb so I can say db. and I can say create collection and I can say create a collection called courses and as soon as I run it you can see that it says ok so your courses collection is ready which we can see from here you can right click it and refresh it so cruddb has a collection called courses which doesn't have any document so to insert the document we'll move the script forward and we'll say db. and I'll say courses. which is the db that we're using which is our cruddb so inside this there's a collection called courses and inside that what we want to do is insert the document I can do insert 1 suppose I want to insert this document and I want to say that the name is name is harryswebdev ok free course and what will be the price of this suppose the price is 0 because it's a free course and after that assignments will be 12 and there are 12 assignments projects projects projects are 45 so I've written a code to insert this so as soon as I run it and you can disable this but I don't want to disable confirmation it's always good that whenever you're running queries in your database you can see it and it's true so your document is inserted you can go to your cruddb and you'll see this document here this is the document's id every document's id is unique you'll understand it while doing it I can add more and if I run this script again it'll insert another document so now the number of documents will be 2 and if I refresh it so 2 documents are inserted so in total you'll get the documents so this was how you can create a collection and how you can insert a document so here there's one more thing you can insert documents from insert many so you can say db.courses.insertmany and after that you'll give an array and what I'll do here is copy this and I'll ask chat gbd to copy and paste the old prompt and I'll ask to make more like this so I'll say create 10 such dummy documents for me and it'll make 10 more dummy documents and it's started making so it's making all the courses it's made all the assignments randomly so we can do it like this let me do one thing just generate it and I'll copy it and I'll give this array of objects to insert many so I'll remove this array block and I'll run it and I'll open mongo db compass and if I right click and refresh in fact I'll refresh by clicking here so here I've made crud db crud db has only 2 documents if you refresh you'll see only 2 but as soon as I run the script you'll see many inserts and all these will be inserted in my database so all the documents are inserted price is 0, assignment 15 projects are these so price is 0 for all I don't know why chat gbd wants price to be 0 for all and instructors don't want to earn money but it's ok now we'll close this and here we saw insert many you can collapse it so you can see the code so we saw how to create a collection we saw insertion how to insert the document we created a new document and put it in the database then read you want to find so I want to say give me courses which have price 0 give me courses which have price 0 so if I write here let a is equal to console.log a and if I run it you'll see I'll press yes so you'll see all the documents have been inserted which have price 0 so here you can see free course and here after writing this a will return a cursor so I'll write console.log a.count so it'll tell me how many documents are there so if I press yes it'll tell me 46 documents I've inserted many times so total 46 documents and if I want it to give me the result set dot2array by the way, I'll tell you this insert many is increasing but that's fine the more I run it the more it'll insert me and you can see it gave me all the documents so you can use dot2array to return all the documents but I'm using this script like a temporary script we'll connect it with express and I'll tell you how read works and find also works I'll tell you how find1 works and I'll tell you how find1 works I'll call it b because we shouldn't have any shortcomings if I call it find1 it'll give me the first search result with price 0 so I'll get only one document and I don't need to give 2array because I'll only need to give 2array in cursor so it'll return me one document so this is how we read so we saw how to create and read now I'll go to update and delete now how to update so I'll do one thing I'll write first of all I'll write credit operations it's better to organize it because I want you to use it as notes so I wrote create, read, update, delete now I'll tell you about update suppose I want to update a document or I want to update all the documents which have price 0 I realized that I'm not earning anything so why should I update the price so I can either update or not so I can say db.courses.update and if I write update and not update then update will modify an existing document so you can read more about this from the documentation if you think I don't know what's happening now I want to tell you that update method is deprecated so you can use update1 and update2 now I'll use this so if I write db.courses.update1 and I write the first argument is selector so if I write db.courses.update1 and if I go to the documentation I never recommend you to remember so the first argument is filter, the second is update so what can you do I'll find an example if they wrote you can say I want to update this document and what do I want to update so I'll tell you I'm saying that where price is 0 update it and what to do there so I'll say 100 so if I run this command you'll see this output I'll comment it I should comment all these out otherwise it will keep inserting when I run the script by the way I made a separate script I didn't want to make it I'm running it again and it's saying update document requires atomic operators and this error is coming because I have to use atomic operator set so I'll do something like this set price as I'll make it an object set price as 100 so if I run it it will say what did we do acknowledge true, inserted id null, matched count 0 modified count 0 so let me check it seems that it didn't modify price is not 100 I did 0 I said I have to do courses and now it will say one match, one modified so if I reload it and see price is 0 so you can change it in a very similar fashion you can do update many so if I say update many so what will happen I'll hover and I'll see update many and it's always better to go to documentation so what's the use you get updated syntax so here is filter and update and what you'll do when you'll put filter and update so if I put it in the same way so this time it will set price for all documents suppose I want to set price for all I'll run it so first it will set price as 100 then it will set price for all so it should be 1000 and yes it's 1000 like you did what did I do wrong I didn't do courses.update so I selected price 0 and I set it to 1000 so what will happen if I reload it so where price was 0, it will be 1000 so it's 1000 you can see it's 1000 so it's 100 so it updated multiple documents like this then delete and what I can do in delete documents I can say delete one and delete many what will happen in delete suppose I want to delete one document and I want to say delete the one with 100 and this time I'll run it so it's saying te1 is not defined let me see what happened let me run it again so you can see the one with 100 is deleted so what will happen let me check deleted count is 0 because I wrote courses again don't know why I write courses again and this is deleted count 1 so if I show you so document is deleted so I'll run it again and this is deleted count 1 and this is deleted count 1 if I run it again it won't get anything so deleted count is 0 so it will tell you how many it deleted so after this suppose I want to delete 1000 so I'll run it again and it will keep deleting but who will do it one by one how about I delete all documents and I'll use delete many and here you can see 86 documents all of them are 1000 and as soon as I run this query it's all clear all the D6s are gone unless someone else's price is not there then the document won't be here all of them were 1000 so this was delete one and delete many in most of the cases you'll be using these operators and sometimes you'll have to use some special operators in mongodb so let me do one thing I've closed the browser mongodb operators and why are these operators important because they are used so here you can see query and projection operators so what are query and projection operators which are dollar eq they match values that are equal to a specified value how do they use it it's equal to, greater than, greater than equal to in means if there's no value in any of the array then what's lte less than equal to, not equal to so here you can see how you'll use dollar eq suppose you want to select the price where price is not equal to let's say 5 so you'll say price and you'll say dollar ne which is not equal to matches all values that are not equal to a specified value and whatever value you'll write suppose you wrote 5 so all the documents of not equal to 5 will be selected there are many examples I want you to run these examples and try it yourself you'll do query and projection operators I don't know because you'll have to do it and you'll get it only if you do it yourself so don't say you didn't know query and projection operators one by one I want all of you to do it yourself because we'll spend time on making projects I don't want to tell you this by spoon feeding and here there are logical operators you can check one by one don't need to remember you should know that something like this happens and when you'll get the project number you'll do it yourself this is my claim from you so keep this in mind and things will be great for you I hope you enjoyed watching this video I don't want this sigma course to be mongodb extensive course because I want us to build something good and I'll make you build good projects in less time so I hope you enjoyed and learned mongodb in upcoming videos we'll spice up things how to use mongodb with express so for upcoming videos stay tuned thank you so much for watching this video and I'll see you next time bye"
+}

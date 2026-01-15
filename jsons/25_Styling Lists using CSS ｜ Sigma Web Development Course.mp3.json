@@ -1,0 +1,1293 @@
+{
+  "chunks": [
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 2.54,
+      "text": " we have read about different lists in html"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 2.54,
+      "end": 6.34,
+      "text": " we have seen that there are ordered list, unordered list, definition list"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 6.34,
+      "end": 7.92,
+      "text": " and there are list items in it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 7.92,
+      "end": 11.34,
+      "text": " if you are making a website then in navigation bar for example"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 11.34,
+      "end": 14.84,
+      "text": " you have to put list items in an unordered list"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 14.84,
+      "end": 17.64,
+      "text": " there you have to change a lot of things"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 17.64,
+      "end": 20.76,
+      "text": " and in this video I will tell you about list items"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 20.76,
+      "end": 25.76,
+      "text": " and also how to change their list by adding CSS properties"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 25.76,
+      "end": 27.42,
+      "text": " and it's really fun in this course"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 27.42,
+      "end": 30.42,
+      "text": " and we are going to reach our first project"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 30.42,
+      "end": 32.38,
+      "text": " by finishing all these properties"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 32.38,
+      "end": 35.38,
+      "text": " so do write sigma batch of p in the comment section"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 35.38,
+      "end": 36.88,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 36.88,
+      "end": 38.38,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 46.38,
+      "end": 49.38,
+      "text": " so guys I am inside my computer screen"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 49.38,
+      "end": 52.38,
+      "text": " and the first thing I will do is make video 25"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 52.38,
+      "end": 57.38,
+      "text": " and by right clicking on shift I will open with code"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 58.34,
+      "end": 61.34,
+      "text": " and people celebrate 50th and half century"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 61.34,
+      "end": 64.34,
+      "text": " and I will celebrate quarter century too"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 64.34,
+      "end": 67.34,
+      "text": " so guys write congratulations in the comment section"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 67.34,
+      "end": 70.34,
+      "text": " now here while making index.html"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 70.34,
+      "end": 73.34,
+      "text": " I will tell you how to style a list"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 73.34,
+      "end": 76.34,
+      "text": " look the styling of a list is so important"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 76.34,
+      "end": 79.34,
+      "text": " that if you want to make a nav bar"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 79.34,
+      "end": 83.34,
+      "text": " then you have to use list items 70-80% of the time"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 83.34,
+      "end": 87.34,
+      "text": " now here I will quickly toggle the word wrap"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 88.3,
+      "end": 90.3,
+      "text": " and turn on the cast mode"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 90.3,
+      "end": 93.3,
+      "text": " and I will write CSS lists"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 93.3,
+      "end": 95.3,
+      "text": " let's say I want to make a nav bar"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 95.3,
+      "end": 97.30000000000001,
+      "text": " I will start with a typical example"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 97.30000000000001,
+      "end": 99.30000000000001,
+      "text": " which you will use"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 99.30000000000001,
+      "end": 102.30000000000001,
+      "text": " after writing nav I will say make an unordered list"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 102.30000000000001,
+      "end": 104.30000000000001,
+      "text": " make an li and write home"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 104.30000000000001,
+      "end": 107.30000000000001,
+      "text": " and also make some more li's"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 107.30000000000001,
+      "end": 111.30000000000001,
+      "text": " write about and write contact"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 111.30000000000001,
+      "end": 114.30000000000001,
+      "text": " so I have written about and contact"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 114.30000000000001,
+      "end": 116.30000000000001,
+      "text": " now first of all you have to access this playlist"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 117.25999999999999,
+      "end": 120.25999999999999,
+      "text": " I will come to your home and I will access it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 120.25999999999999,
+      "end": 123.25999999999999,
+      "text": " and I will bookmark it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 123.25999999999999,
+      "end": 126.25999999999999,
+      "text": " now here you can see"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 126.25999999999999,
+      "end": 129.26,
+      "text": " I have given you all the source code"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 129.26,
+      "end": 132.26,
+      "text": " in kithub.com.co.d.vd.r.y.s.sigma.web.dev.co.d"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 132.26,
+      "end": 135.26,
+      "text": " you can access it too"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 135.26,
+      "end": 138.26,
+      "text": " now here I will open it in browser"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 138.26,
+      "end": 141.26,
+      "text": " and here you can see it is rendered"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 141.26,
+      "end": 143.26,
+      "text": " which is a default behavior"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 143.26,
+      "end": 146.26,
+      "text": " now you can do some styling in the list"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 147.22,
+      "end": 149.22,
+      "text": " it is very useful"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 149.22,
+      "end": 152.22,
+      "text": " whenever a list is made"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 152.22,
+      "end": 155.22,
+      "text": " I will show you this list"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 155.22,
+      "end": 157.22,
+      "text": " and hide my face"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 157.22,
+      "end": 160.22,
+      "text": " so you can see what I am pointing"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 160.22,
+      "end": 163.22,
+      "text": " now here its display property is list item"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 163.22,
+      "end": 166.22,
+      "text": " we have read about display block"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 166.22,
+      "end": 169.22,
+      "text": " we have read about display inline"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 169.22,
+      "end": 172.22,
+      "text": " we have read about display flex and grid"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 172.22,
+      "end": 175.22,
+      "text": " its display value is list item"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 176.18,
+      "end": 179.18,
+      "text": " which means it has one marker and one item"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 179.18,
+      "end": 182.18,
+      "text": " now if you want to change its display"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 182.18,
+      "end": 185.18,
+      "text": " you can do it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 185.18,
+      "end": 188.18,
+      "text": " if I block its display"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 188.18,
+      "end": 191.18,
+      "text": " but that's not a good approach"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 191.18,
+      "end": 194.18,
+      "text": " to remove this marker"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 194.18,
+      "end": 197.18,
+      "text": " to remove its marker"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 197.18,
+      "end": 200.18,
+      "text": " see there is one marker in li"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 200.18,
+      "end": 203.18,
+      "text": " and one content in it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 204.14000000000001,
+      "end": 207.14000000000001,
+      "text": " its display is list item"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 207.14000000000001,
+      "end": 210.14000000000001,
+      "text": " so it has two things"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 210.14000000000001,
+      "end": 213.14000000000001,
+      "text": " it comprises of a marker and list item"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 213.14000000000001,
+      "end": 216.14000000000001,
+      "text": " now it has some properties"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 216.14000000000001,
+      "end": 219.14000000000001,
+      "text": " the most important property is list style"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 219.14000000000001,
+      "end": 222.14000000000001,
+      "text": " if you null the list style"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 222.14000000000001,
+      "end": 225.14000000000001,
+      "text": " then this marker will disappear"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 225.14000000000001,
+      "end": 228.14000000000001,
+      "text": " if you keep any of these values"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 228.14000000000001,
+      "end": 231.14000000000001,
+      "text": " see how it is changing"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 232.1,
+      "end": 235.1,
+      "text": " you can use all these values"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 235.1,
+      "end": 238.1,
+      "text": " you can also use devnagri"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 238.1,
+      "end": 241.1,
+      "text": " you can also use devnagri"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 241.1,
+      "end": 244.1,
+      "text": " but usually we target this"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 244.1,
+      "end": 247.1,
+      "text": " let's target this list item"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 247.1,
+      "end": 250.1,
+      "text": " let's say I write style"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 250.1,
+      "end": 253.1,
+      "text": " and I say in nav, li in ul"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 253.1,
+      "end": 256.09999999999997,
+      "text": " what you do is"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 256.09999999999997,
+      "end": 259.09999999999997,
+      "text": " do list style"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 260.06,
+      "end": 263.06,
+      "text": " but let me show you devnagri"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 263.06,
+      "end": 266.06,
+      "text": " and as I do it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 266.06,
+      "end": 269.06,
+      "text": " devnagri"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 269.06,
+      "end": 272.06,
+      "text": " I think I pronounced it wrong"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 272.06,
+      "end": 275.06,
+      "text": " my bad"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 275.06,
+      "end": 278.06,
+      "text": " and as I do it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 278.06,
+      "end": 281.06,
+      "text": " devnagri"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 281.06,
+      "end": 284.06,
+      "text": " you can see it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 284.06,
+      "end": 287.06,
+      "text": " you can change its list style"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 288.02,
+      "end": 291.02,
+      "text": " you can change its list style"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 291.02,
+      "end": 294.02,
+      "text": " here you can see its marker"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 294.02,
+      "end": 297.02,
+      "text": " and content"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 297.02,
+      "end": 300.02,
+      "text": " if I make its background yellow"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 300.02,
+      "end": 303.02,
+      "text": " if I make its background yellow"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 303.02,
+      "end": 306.02,
+      "text": " then its marker is gone"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 306.02,
+      "end": 309.02,
+      "text": " it means it is outside of list item"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 309.02,
+      "end": 312.02,
+      "text": " not inside of list item"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 312.02,
+      "end": 315.02,
+      "text": " but I want my marker to be inside"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 315.97999999999996,
+      "end": 318.97999999999996,
+      "text": " so I will use list style position"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 318.97999999999996,
+      "end": 321.97999999999996,
+      "text": " and I will say"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 321.97999999999996,
+      "end": 324.97999999999996,
+      "text": " inside my list style position"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 324.97999999999996,
+      "end": 327.97999999999996,
+      "text": " and now its inside"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 327.97999999999996,
+      "end": 330.97999999999996,
+      "text": " so it means it will be background"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 330.97999999999996,
+      "end": 333.97999999999996,
+      "text": " border"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 333.97999999999996,
+      "end": 336.97999999999996,
+      "text": " here you can see"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 336.97999999999996,
+      "end": 339.97999999999996,
+      "text": " border 2px solid black"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 339.97999999999996,
+      "end": 342.97999999999996,
+      "text": " and as you can see"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 343.94,
+      "end": 346.94,
+      "text": " your marker is inside"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 346.94,
+      "end": 349.94,
+      "text": " because I have insideed list style position"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 349.94,
+      "end": 352.94,
+      "text": " and whenever I will do it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 352.94,
+      "end": 355.94,
+      "text": " it means my marker is inside my li"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 355.94,
+      "end": 358.94,
+      "text": " can I replace it with an image?"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 358.94,
+      "end": 361.94,
+      "text": " yes I can"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 361.94,
+      "end": 364.94,
+      "text": " so I can use list style image property"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 364.94,
+      "end": 367.94,
+      "text": " and I can add an image url"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 367.94,
+      "end": 370.94,
+      "text": " and here I can add an image url"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 371.9,
+      "end": 374.9,
+      "text": " let me show you an image url"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 374.9,
+      "end": 377.9,
+      "text": " if I want to use it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 377.9,
+      "end": 380.9,
+      "text": " then why is it not here"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 380.9,
+      "end": 383.9,
+      "text": " let me see"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 383.9,
+      "end": 386.9,
+      "text": " actually that image was not accessible"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 386.9,
+      "end": 389.9,
+      "text": " so I used this image"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 389.9,
+      "end": 392.9,
+      "text": " and as soon as I use it"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 392.9,
+      "end": 395.9,
+      "text": " it will be here"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 395.9,
+      "end": 398.9,
+      "text": " so what can I do here"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 399.85999999999996,
+      "end": 402.85999999999996,
+      "text": " I can set an emoji"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 402.85999999999996,
+      "end": 405.85999999999996,
+      "text": " let's say I set this monkey emoji"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 405.85999999999996,
+      "end": 408.85999999999996,
+      "text": " and you can see this monkey"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 408.85999999999996,
+      "end": 411.85999999999996,
+      "text": " so if you want to use this monkey"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 411.85999999999996,
+      "end": 414.85999999999996,
+      "text": " let me tell you about a syntax"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 414.85999999999996,
+      "end": 417.85999999999996,
+      "text": " let's say I want to disc"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 417.85999999999996,
+      "end": 420.85999999999996,
+      "text": " list style type"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 420.85999999999996,
+      "end": 423.85999999999996,
+      "text": " and I want to set position inside"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 423.85999999999996,
+      "end": 426.85999999999996,
+      "text": " and I want to set image url"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 427.82,
+      "end": 430.82,
+      "text": " I can do all these things at once"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 430.82,
+      "end": 433.82,
+      "text": " as I did this"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 433.82,
+      "end": 436.82,
+      "text": " and I will comment out"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 436.82,
+      "end": 439.82,
+      "text": " so you can see here"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 439.82,
+      "end": 442.82,
+      "text": " if I remove this url"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 442.82,
+      "end": 445.82,
+      "text": " then disc will be here"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 445.82,
+      "end": 448.82,
+      "text": " and if I remove disc then url will be here"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 448.82,
+      "end": 451.82,
+      "text": " you can use disc or url"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 451.82,
+      "end": 454.82,
+      "text": " so you should know this"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 455.78,
+      "end": 458.78,
+      "text": " so you can use both of them"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 458.78,
+      "end": 461.78,
+      "text": " for obvious reasons"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 461.78,
+      "end": 464.78,
+      "text": " because you can see image or disc"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 464.78,
+      "end": 467.78,
+      "text": " so I hope you understood this"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 467.78,
+      "end": 470.78,
+      "text": " and you can see the list style image"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 470.78,
+      "end": 473.78,
+      "text": " I will comment out"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 473.78,
+      "end": 476.78,
+      "text": " and let it be disc"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 476.78,
+      "end": 479.78,
+      "text": " or I can set a smiley"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 479.78,
+      "end": 482.78,
+      "text": " or fire"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 483.73999999999995,
+      "end": 486.73999999999995,
+      "text": " so list is used a lot"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 486.73999999999995,
+      "end": 489.73999999999995,
+      "text": " as I told you to make a new bar"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 489.73999999999995,
+      "end": 492.73999999999995,
+      "text": " we usually do this"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 492.73999999999995,
+      "end": 495.73999999999995,
+      "text": " I will remove all the things"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 495.73999999999995,
+      "end": 498.73999999999995,
+      "text": " that I have put on li"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 498.73999999999995,
+      "end": 501.73999999999995,
+      "text": " so we do list style none"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 501.73999999999995,
+      "end": 504.73999999999995,
+      "text": " in fact I will do this in li"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 504.73999999999995,
+      "end": 507.73999999999995,
+      "text": " so that it applies in all"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 507.73999999999995,
+      "end": 510.73999999999995,
+      "text": " whenever you write something in element.style"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 511.7,
+      "end": 514.7,
+      "text": " as inline style"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 514.7,
+      "end": 517.7,
+      "text": " whatever I type here"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 517.7,
+      "end": 520.7,
+      "text": " element.style will be added"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 520.7,
+      "end": 523.7,
+      "text": " as inline css"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 523.7,
+      "end": 526.7,
+      "text": " so I will not write here"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 526.7,
+      "end": 529.7,
+      "text": " I will write list style none"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 529.7,
+      "end": 532.7,
+      "text": " and you can see it is gone"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 532.7,
+      "end": 535.7,
+      "text": " so we usually flex the display"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 535.7,
+      "end": 538.7,
+      "text": " so that it becomes horizontal"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 539.6600000000001,
+      "end": 542.6600000000001,
+      "text": " so we flex the display"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 542.6600000000001,
+      "end": 545.6600000000001,
+      "text": " so that all the items become flex"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 545.6600000000001,
+      "end": 548.6600000000001,
+      "text": " and we usually set the padding"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 548.6600000000001,
+      "end": 551.6600000000001,
+      "text": " as I did in 23px"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 551.6600000000001,
+      "end": 554.6600000000001,
+      "text": " so our new bar becomes like this"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 554.6600000000001,
+      "end": 557.6600000000001,
+      "text": " but that's not the point of this video"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 557.6600000000001,
+      "end": 560.6600000000001,
+      "text": " we will make more videos"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 560.6600000000001,
+      "end": 563.6600000000001,
+      "text": " so don't worry"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 563.6600000000001,
+      "end": 566.6600000000001,
+      "text": " click on bookmark or save"
+    },
+    {
+      "tut_num": "25",
+      "title": "Styling Lists using CSS \uff5c Sigma Web Development Course",
+      "start": 566.66,
+      "end": 570.62,
+      "text": " and I will see you next time"
+    }
+  ],
+  "text": " we have read about different lists in html we have seen that there are ordered list, unordered list, definition list and there are list items in it if you are making a website then in navigation bar for example you have to put list items in an unordered list there you have to change a lot of things and in this video I will tell you about list items and also how to change their list by adding CSS properties and it's really fun in this course and we are going to reach our first project by finishing all these properties so do write sigma batch of p in the comment section let's go to the computer screen let's roll the intro so guys I am inside my computer screen and the first thing I will do is make video 25 and by right clicking on shift I will open with code and people celebrate 50th and half century and I will celebrate quarter century too so guys write congratulations in the comment section now here while making index.html I will tell you how to style a list look the styling of a list is so important that if you want to make a nav bar then you have to use list items 70-80% of the time now here I will quickly toggle the word wrap and turn on the cast mode and I will write CSS lists let's say I want to make a nav bar I will start with a typical example which you will use after writing nav I will say make an unordered list make an li and write home and also make some more li's write about and write contact so I have written about and contact now first of all you have to access this playlist I will come to your home and I will access it and I will bookmark it now here you can see I have given you all the source code in kithub.com.co.d.vd.r.y.s.sigma.web.dev.co.d you can access it too now here I will open it in browser and here you can see it is rendered which is a default behavior now you can do some styling in the list it is very useful whenever a list is made I will show you this list and hide my face so you can see what I am pointing now here its display property is list item we have read about display block we have read about display inline we have read about display flex and grid its display value is list item which means it has one marker and one item now if you want to change its display you can do it if I block its display but that's not a good approach to remove this marker to remove its marker see there is one marker in li and one content in it its display is list item so it has two things it comprises of a marker and list item now it has some properties the most important property is list style if you null the list style then this marker will disappear if you keep any of these values see how it is changing you can use all these values you can also use devnagri you can also use devnagri but usually we target this let's target this list item let's say I write style and I say in nav, li in ul what you do is do list style but let me show you devnagri and as I do it devnagri I think I pronounced it wrong my bad and as I do it devnagri you can see it you can change its list style you can change its list style here you can see its marker and content if I make its background yellow if I make its background yellow then its marker is gone it means it is outside of list item not inside of list item but I want my marker to be inside so I will use list style position and I will say inside my list style position and now its inside so it means it will be background border here you can see border 2px solid black and as you can see your marker is inside because I have insideed list style position and whenever I will do it it means my marker is inside my li can I replace it with an image? yes I can so I can use list style image property and I can add an image url and here I can add an image url let me show you an image url if I want to use it then why is it not here let me see actually that image was not accessible so I used this image and as soon as I use it it will be here so what can I do here I can set an emoji let's say I set this monkey emoji and you can see this monkey so if you want to use this monkey let me tell you about a syntax let's say I want to disc list style type and I want to set position inside and I want to set image url I can do all these things at once as I did this and I will comment out so you can see here if I remove this url then disc will be here and if I remove disc then url will be here you can use disc or url so you should know this so you can use both of them for obvious reasons because you can see image or disc so I hope you understood this and you can see the list style image I will comment out and let it be disc or I can set a smiley or fire so list is used a lot as I told you to make a new bar we usually do this I will remove all the things that I have put on li so we do list style none in fact I will do this in li so that it applies in all whenever you write something in element.style as inline style whatever I type here element.style will be added as inline css so I will not write here I will write list style none and you can see it is gone so we usually flex the display so that it becomes horizontal so we flex the display so that all the items become flex and we usually set the padding as I did in 23px so our new bar becomes like this but that's not the point of this video we will make more videos so don't worry click on bookmark or save and I will see you next time"
+}

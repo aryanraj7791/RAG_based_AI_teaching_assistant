@@ -1,0 +1,1797 @@
+{
+  "chunks": [
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.06,
+      "text": " Guys we have seen about margin and padding"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 3.06,
+      "end": 6.0600000000000005,
+      "text": " In today's video I will tell you about outline"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 6.0600000000000005,
+      "end": 9.06,
+      "text": " and how you can add shadows in CSS"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 9.06,
+      "end": 12.06,
+      "text": " I will tell you about this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 12.06,
+      "end": 15.06,
+      "text": " With the CSS box model we have understood everything"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 15.06,
+      "end": 18.06,
+      "text": " that it is of border, margin, padding and actual content"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 18.06,
+      "end": 21.06,
+      "text": " In this video we will explore shadows and outlines"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 21.06,
+      "end": 24.060000000000002,
+      "text": " It is fun throughout the course"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 24.060000000000002,
+      "end": 27.060000000000002,
+      "text": " You guys keep writing sigma patch op in the comment section"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 27.060000000000002,
+      "end": 28.060000000000002,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 37.0,
+      "text": " Intro"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 37.0,
+      "end": 40.0,
+      "text": " So guys I am in my computer screen"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 40.0,
+      "end": 43.0,
+      "text": " As you can see here I will do the same thing"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 43.0,
+      "end": 46.0,
+      "text": " that I have been doing in the last 23 videos"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 46.0,
+      "end": 49.0,
+      "text": " I will create a folder named video24"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 49.0,
+      "end": 52.0,
+      "text": " and open it in VS code"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 52.0,
+      "end": 55.0,
+      "text": " and today's topic is shadows"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 55.0,
+      "end": 58.0,
+      "text": " How to add shadows"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 61.0,
+      "text": " I will quickly create index.html here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 61.0,
+      "end": 64.0,
+      "text": " and you can also add outlines"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 64.0,
+      "end": 67.0,
+      "text": " To add outlines you have to use outline property"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 67.0,
+      "end": 70.0,
+      "text": " How is this outline different from border"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 70.0,
+      "end": 73.0,
+      "text": " Why we will use outline"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 73.0,
+      "end": 76.0,
+      "text": " Let's start with box shadows"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 76.0,
+      "end": 79.0,
+      "text": " First we will talk about shadows in CSS"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 79.0,
+      "end": 82.0,
+      "text": " In CSS shadows are used to visually add shadows"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 82.0,
+      "end": 85.0,
+      "text": " to any element"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 85.0,
+      "end": 88.0,
+      "text": " If I show you an example of this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 88.0,
+      "end": 91.0,
+      "text": " I will create a div"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 94.0,
+      "text": " I will write div.box"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 94.0,
+      "end": 97.0,
+      "text": " and I will write I am a box"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 97.0,
+      "end": 100.0,
+      "text": " and I will add style tech"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 100.0,
+      "end": 103.0,
+      "text": " and I will write .box"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 103.0,
+      "end": 106.0,
+      "text": " and I will write border 2px"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 106.0,
+      "end": 109.0,
+      "text": " solid black"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 109.0,
+      "end": 112.0,
+      "text": " and I will add padding"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 112.0,
+      "end": 115.0,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 115.0,
+      "end": 118.0,
+      "text": " it will look like this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 121.0,
+      "text": " I will open it in browser"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 121.0,
+      "end": 124.0,
+      "text": " and it will look like this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 124.0,
+      "end": 127.0,
+      "text": " No surprises whatsoever"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 127.0,
+      "end": 130.0,
+      "text": " Now if I want to add shadows in this box"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 133.0,
+      "text": " I will use box shadows"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 133.0,
+      "end": 136.0,
+      "text": " Here you add horizontal offset"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 136.0,
+      "end": 139.0,
+      "text": " here you add vertical offset, here you add blur"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 139.0,
+      "end": 142.0,
+      "text": " here you add spread, color"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 145.0,
+      "text": " and then you add inset"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 148.0,
+      "text": " horizontal and vertical offset means how far the shadow will be"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 148.0,
+      "end": 151.0,
+      "text": " and then you add blur"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 154.0,
+      "text": " the more value you add the more blur you will get"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 154.0,
+      "end": 157.0,
+      "text": " and then you can see here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 160.0,
+      "text": " expands and shrinks are the shadow size"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 163.0,
+      "text": " if you increase spread then your shadow size will be bigger"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 163.0,
+      "end": 166.0,
+      "text": " and then you can define the color of the shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 169.0,
+      "text": " and if you want to add shadow inside the box"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 169.0,
+      "end": 172.0,
+      "text": " you can copy it"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 175.0,
+      "text": " and I will add shadow here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 175.0,
+      "end": 178.0,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 178.0,
+      "end": 181.0,
+      "text": " box shadow box shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 181.0,
+      "end": 184.0,
+      "text": " and you can see here 5px"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 184.0,
+      "end": 187.0,
+      "text": " 15px, 5px and I have added this color"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 187.0,
+      "end": 190.0,
+      "text": " if I make this color red or green"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 190.0,
+      "end": 193.0,
+      "text": " then it will look green"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 193.0,
+      "end": 196.0,
+      "text": " and here I will ask you"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 199.0,
+      "text": " if you want to preview changes in css"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 199.0,
+      "end": 202.0,
+      "text": " then you can inspect it"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 205.0,
+      "text": " and here I will move my face"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 205.0,
+      "end": 208.0,
+      "text": " so that you can see it"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 211.0,
+      "text": " and focus here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 211.0,
+      "end": 214.0,
+      "text": " now if you want to see in this particular element"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 217.0,
+      "text": " that you can handle the shadow in any way"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 217.0,
+      "end": 220.0,
+      "text": " and here you can see"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 223.0,
+      "text": " you can change the values of the shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 223.0,
+      "end": 226.0,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 226.0,
+      "end": 229.0,
+      "text": " and here I have added y offset"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 229.0,
+      "end": 232.0,
+      "text": " and x offset"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 232.0,
+      "end": 235.0,
+      "text": " and if I do this then it will go here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 235.0,
+      "end": 238.0,
+      "text": " and now it's your choice where you want to add shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 238.0,
+      "end": 241.0,
+      "text": " now shadow is made when"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 241.0,
+      "end": 244.0,
+      "text": " our light is in one direction"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 244.0,
+      "end": 247.0,
+      "text": " so if light source is here and this is my object"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 247.0,
+      "end": 250.0,
+      "text": " then shadow will be here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 253.0,
+      "text": " so if you want something like this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 253.0,
+      "end": 256.0,
+      "text": " then you have to adjust these values"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 259.0,
+      "text": " don't confuse shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 259.0,
+      "end": 262.0,
+      "text": " if you are from the border, you don't want it all around"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 265.0,
+      "text": " keep it like this so that it looks like shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 265.0,
+      "end": 268.0,
+      "text": " shadow means shadow, I hope you are getting the glare"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 271.0,
+      "text": " now if you come to inset value"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 271.0,
+      "end": 274.0,
+      "text": " you can change it too"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 277.0,
+      "text": " now as you do"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 277.0,
+      "end": 280.0,
+      "text": " the syntax will change"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 280.0,
+      "end": 283.0,
+      "text": " you can see here inset, 10px, 8px, 5px"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 283.0,
+      "end": 286.0,
+      "text": " and color shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 289.0,
+      "text": " so you can increase or decrease blur here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 289.0,
+      "end": 292.0,
+      "text": " and this will change the syntax"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 295.0,
+      "text": " and what will happen if you increase spread?"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 295.0,
+      "end": 298.0,
+      "text": " you will want to keep the spread low"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 301.0,
+      "text": " because shadow doesn't look natural"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 301.0,
+      "end": 304.0,
+      "text": " so you don't need to write this syntax"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 307.0,
+      "text": " you can see here that our syntax"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 307.0,
+      "end": 310.0,
+      "text": " horizontal, vertical, blur, spread, color and inset"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 313.0,
+      "text": " so this was about box shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 313.0,
+      "end": 316.0,
+      "text": " now you can add text shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 319.0,
+      "text": " as well as box shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 319.0,
+      "end": 322.0,
+      "text": " you can add text shadow too"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 325.0,
+      "text": " and here if I copy text shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 325.0,
+      "end": 328.0,
+      "text": " in any text element"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 331.0,
+      "text": " I will copy the whole CSS"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 334.0,
+      "text": " and here I have a paragraph"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 334.0,
+      "end": 337.0,
+      "text": " and I will write text shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 340.0,
+      "text": " and I will write here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 340.0,
+      "end": 343.0,
+      "text": " and what will happen?"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 346.0,
+      "text": " I have made a class"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 346.0,
+      "end": 349.0,
+      "text": " I had to make a class named text element"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 352.0,
+      "text": " and here you can see"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 352.0,
+      "end": 355.0,
+      "text": " I will change the color to red"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 358.0,
+      "text": " and here you can see our text shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 358.0,
+      "end": 361.0,
+      "text": " and we will want our text shadow to be visible"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 364.0,
+      "text": " and if you want to change it"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 364.0,
+      "end": 367.0,
+      "text": " you can do it from here and then put it back in your syntax"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 370.0,
+      "text": " for example, I want my text shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 370.0,
+      "end": 373.0,
+      "text": " to be purple"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 376.0,
+      "text": " and I want to make it purple"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 376.0,
+      "end": 379.0,
+      "text": " and my text shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 382.0,
+      "text": " should be a little bit lower"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 382.0,
+      "end": 385.0,
+      "text": " and here you can see that it looks exactly like shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 388.0,
+      "text": " and suppose I want to increase its blur"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 388.0,
+      "end": 391.0,
+      "text": " or I want to keep it so that it looks a little bit less"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 394.0,
+      "text": " so I can set the values from here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 394.0,
+      "end": 397.0,
+      "text": " and I will copy the syntax that Google Chrome will generate"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 400.0,
+      "text": " I never focus on writing"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 400.0,
+      "end": 403.0,
+      "text": " nor I have ever done it myself"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 406.0,
+      "text": " I want to tell you that Google Chrome has tools"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 406.0,
+      "end": 409.0,
+      "text": " and in the coming time, whoever learns to use tools"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 412.0,
+      "text": " whether it is chat, gbd, github, copilot"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 412.0,
+      "end": 415.0,
+      "text": " or raplet's AI"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 418.0,
+      "text": " you should know when to use which tool"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 418.0,
+      "end": 421.0,
+      "text": " and how to use it in the shortest time"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 424.0,
+      "text": " and that will define your value"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 424.0,
+      "end": 427.0,
+      "text": " many people ask if AI will replace it"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 430.0,
+      "text": " AI will replace those who do not know how to use tools"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 430.0,
+      "end": 433.0,
+      "text": " and indirectly AI will replace"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 436.0,
+      "text": " I want to end this debate"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 436.0,
+      "end": 439.0,
+      "text": " AI will not replace directly, it will indirectly"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 442.0,
+      "text": " by smart people"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 442.0,
+      "end": 445.0,
+      "text": " AI will help smart people so much that"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 448.0,
+      "text": " those who are not smart will be destroyed"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 448.0,
+      "end": 451.0,
+      "text": " I am just telling you the reality"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 454.0,
+      "text": " AI will not replace anyone"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 454.0,
+      "end": 457.0,
+      "text": " AI will roam around"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 460.0,
+      "text": " and here you can see that"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 460.0,
+      "end": 463.0,
+      "text": " here is the text shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 466.0,
+      "text": " I have generated the text shadow"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 466.0,
+      "end": 469.0,
+      "text": " and I can do it like this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 472.0,
+      "text": " and here I can use the syntax"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 472.0,
+      "end": 475.0,
+      "text": " and here if I want to increase the blur"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 478.0,
+      "text": " and I want to increase the blur"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 478.0,
+      "end": 481.0,
+      "text": " I can do it like this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 484.0,
+      "text": " text shadow is not used that much"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 484.0,
+      "end": 487.0,
+      "text": " I have seen that people use it a lot"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 490.0,
+      "text": " and it looks modern"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 490.0,
+      "end": 493.0,
+      "text": " and it is very simple to use"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 496.0,
+      "text": " and last but not the least"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 496.0,
+      "end": 499.0,
+      "text": " outline"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 502.0,
+      "text": " you add width, style, color"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 502.0,
+      "end": 505.0,
+      "text": " and as we say to make borders"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 508.0,
+      "text": " you add outline"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 508.0,
+      "end": 511.0,
+      "text": " and what is the difference between outline and border"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 514.0,
+      "text": " let's say I add outline"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 514.0,
+      "end": 517.0,
+      "text": " and it looks like a border"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 520.0,
+      "text": " and what is happening here"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 520.0,
+      "end": 523.0,
+      "text": " I add border too, 2px solid green"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 526.0,
+      "text": " so the border will be inside and the outline will be outside"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 526.0,
+      "end": 529.0,
+      "text": " there is a very basic difference between border and outline"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 532.0,
+      "text": " outline does not take up space"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 532.0,
+      "end": 535.0,
+      "text": " it does not belong to the box model"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 538.0,
+      "text": " but the border is there"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 538.0,
+      "end": 541.0,
+      "text": " and then you can use outline offset property"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 544.0,
+      "text": " outline offset"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 544.0,
+      "end": 547.0,
+      "text": " you can increase the outline offset"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 550.0,
+      "text": " like this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 550.0,
+      "end": 553.0,
+      "text": " but you can't increase the border directly"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 556.0,
+      "text": " yes there is margin and padding"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 556.0,
+      "end": 559.0,
+      "text": " it will affect the box model of the element"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 562.0,
+      "text": " but you can't play with the outline like this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 562.0,
+      "end": 565.0,
+      "text": " you can't play with the border"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 568.0,
+      "text": " you can't do it inside and outside"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 568.0,
+      "end": 571.0,
+      "text": " you can do it inside and outside"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 574.0,
+      "text": " and sometimes you have to use outline to cover an element"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 574.0,
+      "end": 577.0,
+      "text": " so these are the basic differences"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 580.0,
+      "text": " outline is given in extra"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 580.0,
+      "end": 583.0,
+      "text": " if you have set the border"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 586.0,
+      "text": " and you want an outline after that"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 586.0,
+      "end": 589.0,
+      "text": " you can use outline"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 592.0,
+      "text": " then you can use borders"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 592.0,
+      "end": 595.0,
+      "text": " you can't change the width of the outline"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 598.0,
+      "text": " and then you can add border radius"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 598.0,
+      "end": 601.0,
+      "text": " and then you can use border radius property"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 604.0,
+      "text": " let's say I set it to 34px"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 604.0,
+      "end": 607.0,
+      "text": " you can see that the border radius"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 610.0,
+      "text": " is curvy"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 610.0,
+      "end": 613.0,
+      "text": " you can see that the border is curvy"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 616.0,
+      "text": " you can't directly curve the outlines"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 616.0,
+      "end": 619.0,
+      "text": " the outline will follow the border"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 622.0,
+      "text": " and the outline will also take its curve"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 622.0,
+      "end": 625.0,
+      "text": " so I hope you understood this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 628.0,
+      "text": " I hope you understood the box shadow, text shadow and outline"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 628.0,
+      "end": 631.0,
+      "text": " if you haven't yet access the sigma web development playlist"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 634.0,
+      "text": " then do do it"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 634.0,
+      "end": 637.0,
+      "text": " and if you haven't access the source code"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 640.0,
+      "text": " then I will recommend you"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 640.0,
+      "end": 643.0,
+      "text": " if you are coding together then nothing can be better"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 646.0,
+      "text": " but if you need code"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 646.0,
+      "end": 649.0,
+      "text": " then you can visit this repository"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 652.0,
+      "text": " and it will help you a lot"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 652.0,
+      "end": 655.0,
+      "text": " I have been getting a lot of feedback from industry"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 658.0,
+      "text": " that they have felt bad"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 658.0,
+      "end": 661.0,
+      "text": " that they have approached me to pay it in the middle"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 664.0,
+      "text": " but I am never going to do that"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 664.0,
+      "end": 667.0,
+      "text": " this sigma course will be free"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 670.0,
+      "text": " but I want to tell you one thing"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 670.0,
+      "end": 673.0,
+      "text": " that we are going to raise the bar like anything"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 676.0,
+      "text": " and once we start making projects"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 676.0,
+      "end": 679.0,
+      "text": " then you will enjoy it"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 682.0,
+      "text": " and industry people also contacted me"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 682.0,
+      "end": 685.0,
+      "text": " that they have stopped selling"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 688.0,
+      "text": " I am not against paid courses"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 688.0,
+      "end": 691.0,
+      "text": " if I am able to get this course free"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 694.0,
+      "text": " then it is my good fortune"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 694.0,
+      "end": 697.0,
+      "text": " and if anyone in the industry is paying 99% paid and 1% free"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 700.0,
+      "text": " then respect them"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 700.0,
+      "end": 703.0,
+      "text": " I want to shout out to everyone"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 706.0,
+      "text": " if you are getting a little quality education for free"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 706.0,
+      "end": 709.0,
+      "text": " you should support them"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 712.0,
+      "text": " instead of saying that this is free"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 712.0,
+      "end": 715.0,
+      "text": " we all have to understand this"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 718.0,
+      "text": " but sigma course is free"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 718.0,
+      "end": 721.0,
+      "text": " and we are going to raise the bar like anything"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 724.0,
+      "text": " and it will be free till the end"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 724.0,
+      "end": 727.0,
+      "text": " I will not break my promise"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 730.0,
+      "text": " because I promised in the first video"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 730.0,
+      "end": 733.0,
+      "text": " that this course is free"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 736.0,
+      "text": " nothing wrong in that"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 736.0,
+      "end": 739.0,
+      "text": " I hope you also think the same"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 742.0,
+      "text": " so that's it for this video"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 742.0,
+      "end": 745.0,
+      "text": " we are going to see more things"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 748.0,
+      "text": " and the best is yet to come"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 748.0,
+      "end": 751.0,
+      "text": " we will make good products"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 754.0,
+      "text": " I have learned from years of experience"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 754.0,
+      "end": 757.0,
+      "text": " I wish someone would have told me"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 760.0,
+      "text": " that I had to do this and that"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 760.0,
+      "end": 763.0,
+      "text": " so that's it for this video"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 766.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 766.0,
+      "end": 769.0,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "24",
+      "title": "CSS Shadows and Outlines \uff5c Sigma Web Development Course",
+      "start": 790.0,
+      "end": 793.0,
+      "text": " bye"
+    }
+  ],
+  "text": " Guys we have seen about margin and padding In today's video I will tell you about outline and how you can add shadows in CSS I will tell you about this With the CSS box model we have understood everything that it is of border, margin, padding and actual content In this video we will explore shadows and outlines It is fun throughout the course You guys keep writing sigma patch op in the comment section Let's roll the intro Intro So guys I am in my computer screen As you can see here I will do the same thing that I have been doing in the last 23 videos I will create a folder named video24 and open it in VS code and today's topic is shadows How to add shadows I will quickly create index.html here and you can also add outlines To add outlines you have to use outline property How is this outline different from border Why we will use outline Let's start with box shadows First we will talk about shadows in CSS In CSS shadows are used to visually add shadows to any element If I show you an example of this I will create a div I will write div.box and I will write I am a box and I will add style tech and I will write .box and I will write border 2px solid black and I will add padding and you can see here it will look like this I will open it in browser and it will look like this No surprises whatsoever Now if I want to add shadows in this box I will use box shadows Here you add horizontal offset here you add vertical offset, here you add blur here you add spread, color and then you add inset horizontal and vertical offset means how far the shadow will be and then you add blur the more value you add the more blur you will get and then you can see here expands and shrinks are the shadow size if you increase spread then your shadow size will be bigger and then you can define the color of the shadow and if you want to add shadow inside the box you can copy it and I will add shadow here and you can see here box shadow box shadow and you can see here 5px 15px, 5px and I have added this color if I make this color red or green then it will look green and here I will ask you if you want to preview changes in css then you can inspect it and here I will move my face so that you can see it and focus here now if you want to see in this particular element that you can handle the shadow in any way and here you can see you can change the values of the shadow and you can see here and here I have added y offset and x offset and if I do this then it will go here and now it's your choice where you want to add shadow now shadow is made when our light is in one direction so if light source is here and this is my object then shadow will be here so if you want something like this then you have to adjust these values don't confuse shadow if you are from the border, you don't want it all around keep it like this so that it looks like shadow shadow means shadow, I hope you are getting the glare now if you come to inset value you can change it too now as you do the syntax will change you can see here inset, 10px, 8px, 5px and color shadow so you can increase or decrease blur here and this will change the syntax and what will happen if you increase spread? you will want to keep the spread low because shadow doesn't look natural so you don't need to write this syntax you can see here that our syntax horizontal, vertical, blur, spread, color and inset so this was about box shadow now you can add text shadow as well as box shadow you can add text shadow too and here if I copy text shadow in any text element I will copy the whole CSS and here I have a paragraph and I will write text shadow and I will write here and what will happen? I have made a class I had to make a class named text element and here you can see I will change the color to red and here you can see our text shadow and we will want our text shadow to be visible and if you want to change it you can do it from here and then put it back in your syntax for example, I want my text shadow to be purple and I want to make it purple and my text shadow should be a little bit lower and here you can see that it looks exactly like shadow and suppose I want to increase its blur or I want to keep it so that it looks a little bit less so I can set the values from here and I will copy the syntax that Google Chrome will generate I never focus on writing nor I have ever done it myself I want to tell you that Google Chrome has tools and in the coming time, whoever learns to use tools whether it is chat, gbd, github, copilot or raplet's AI you should know when to use which tool and how to use it in the shortest time and that will define your value many people ask if AI will replace it AI will replace those who do not know how to use tools and indirectly AI will replace I want to end this debate AI will not replace directly, it will indirectly by smart people AI will help smart people so much that those who are not smart will be destroyed I am just telling you the reality AI will not replace anyone AI will roam around and here you can see that here is the text shadow I have generated the text shadow and I can do it like this and here I can use the syntax and here if I want to increase the blur and I want to increase the blur I can do it like this text shadow is not used that much I have seen that people use it a lot and it looks modern and it is very simple to use and last but not the least outline you add width, style, color and as we say to make borders you add outline and what is the difference between outline and border let's say I add outline and it looks like a border and what is happening here I add border too, 2px solid green so the border will be inside and the outline will be outside there is a very basic difference between border and outline outline does not take up space it does not belong to the box model but the border is there and then you can use outline offset property outline offset you can increase the outline offset like this but you can't increase the border directly yes there is margin and padding it will affect the box model of the element but you can't play with the outline like this you can't play with the border you can't do it inside and outside you can do it inside and outside and sometimes you have to use outline to cover an element so these are the basic differences outline is given in extra if you have set the border and you want an outline after that you can use outline then you can use borders you can't change the width of the outline and then you can add border radius and then you can use border radius property let's say I set it to 34px you can see that the border radius is curvy you can see that the border is curvy you can't directly curve the outlines the outline will follow the border and the outline will also take its curve so I hope you understood this I hope you understood the box shadow, text shadow and outline if you haven't yet access the sigma web development playlist then do do it and if you haven't access the source code then I will recommend you if you are coding together then nothing can be better but if you need code then you can visit this repository and it will help you a lot I have been getting a lot of feedback from industry that they have felt bad that they have approached me to pay it in the middle but I am never going to do that this sigma course will be free but I want to tell you one thing that we are going to raise the bar like anything and once we start making projects then you will enjoy it and industry people also contacted me that they have stopped selling I am not against paid courses if I am able to get this course free then it is my good fortune and if anyone in the industry is paying 99% paid and 1% free then respect them I want to shout out to everyone if you are getting a little quality education for free you should support them instead of saying that this is free we all have to understand this but sigma course is free and we are going to raise the bar like anything and it will be free till the end I will not break my promise because I promised in the first video that this course is free nothing wrong in that I hope you also think the same so that's it for this video we are going to see more things and the best is yet to come we will make good products I have learned from years of experience I wish someone would have told me that I had to do this and that so that's it for this video thank you so much for watching this video and I will see you next time bye"
+}

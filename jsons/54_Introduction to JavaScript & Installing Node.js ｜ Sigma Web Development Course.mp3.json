@@ -1,0 +1,4128 @@
+{
+  "chunks": [
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.16,
+      "text": " In today's video, we are going to start with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 3.16,
+      "end": 5.16,
+      "text": " JavaScript is a client-side scripting language"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 5.16,
+      "end": 7.38,
+      "text": " which makes your web pages interactive"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 7.38,
+      "end": 9.38,
+      "text": " Remember, we made a Netflix clone"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 9.38,
+      "end": 11.88,
+      "text": " in which we didn't add any interactivity"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 11.88,
+      "end": 13.22,
+      "text": " we only added design"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 13.22,
+      "end": 15.72,
+      "text": " which can be made interactive with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 15.72,
+      "end": 20.34,
+      "text": " JavaScript can be used to make backends with the help of .js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 20.34,
+      "end": 22.34,
+      "text": " which we are going to see in this course"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 22.34,
+      "end": 24.34,
+      "text": " Like this video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 24.34,
+      "end": 26.34,
+      "text": " and write JavaScript in the comment section"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 26.34,
+      "end": 28.34,
+      "text": " if you are excited for JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 28.34,
+      "end": 30.34,
+      "text": " Let's go to the computer screen and see JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 30.34,
+      "end": 32.34,
+      "text": " we will install Node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 32.34,
+      "end": 34.34,
+      "text": " it's going to be fun"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 34.34,
+      "end": 36.34,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 43.34,
+      "end": 45.34,
+      "text": " So guys, as you can see"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 45.34,
+      "end": 47.34,
+      "text": " I have come to my computer screen"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 47.34,
+      "end": 49.34,
+      "text": " and with the name video54"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 49.34,
+      "end": 51.34,
+      "text": " I am going to create a folder"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 51.34,
+      "end": 53.34,
+      "text": " and open it in VS Code"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 53.34,
+      "end": 55.34,
+      "text": " now, it's going to be fun"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 55.34,
+      "end": 57.34,
+      "text": " because we are using JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 57.34,
+      "end": 61.34,
+      "text": " and we are taking a full stack transition"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 61.34,
+      "end": 64.34,
+      "text": " First of all, I am going to give you a boilerplate template"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 64.34,
+      "end": 68.34,
+      "text": " and I am going to write JavaScript introduction"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 68.34,
+      "end": 70.34,
+      "text": " and I am going to tell you what JavaScript is"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 70.34,
+      "end": 72.34,
+      "text": " suppose we have a website here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 72.34,
+      "end": 74.34,
+      "text": " and I am going to click somewhere on this website"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 74.34,
+      "end": 76.34,
+      "text": " and I want to see an alert box"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 76.34,
+      "end": 78.34,
+      "text": " how we are going to do that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 78.34,
+      "end": 80.34,
+      "text": " we will do that with the help of JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 80.34,
+      "end": 82.34,
+      "text": " I have made this website for you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 82.34,
+      "end": 84.34,
+      "text": " netflix.com"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 84.34,
+      "end": 86.34,
+      "text": " in fact, I will open it and revisit it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 86.34,
+      "end": 88.34,
+      "text": " and we will talk about it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 88.34,
+      "end": 90.34,
+      "text": " if I open it with code"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 90.34,
+      "end": 92.34,
+      "text": " then this folder will open in VS Code"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 92.34,
+      "end": 94.34,
+      "text": " and if I preview index.html"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 94.34,
+      "end": 96.34,
+      "text": " then you can see it like this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 96.34,
+      "end": 98.34,
+      "text": " but here some things are missing"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 98.34,
+      "end": 100.34,
+      "text": " like if I click on this button"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 100.34,
+      "end": 102.34,
+      "text": " then nothing is happening"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 102.34,
+      "end": 104.34,
+      "text": " I want to add my email address"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 104.34,
+      "end": 106.34,
+      "text": " then this form will be submitted"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 106.34,
+      "end": 108.34,
+      "text": " and this is done with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 108.34,
+      "end": 110.34,
+      "text": " we have done the design"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 110.34,
+      "end": 112.34,
+      "text": " everything is in shape"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 112.34,
+      "end": 114.34,
+      "text": " and responsive"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 114.34,
+      "end": 116.34,
+      "text": " and how will the interactivity come?"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 116.34,
+      "end": 118.34,
+      "text": " it will come with the help of JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 118.34,
+      "end": 120.34,
+      "text": " so what kind of interactivity does JavaScript give us?"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 120.34,
+      "end": 122.34,
+      "text": " JavaScript gives us"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 122.34,
+      "end": 124.34,
+      "text": " all kinds of interactivity"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 124.34,
+      "end": 126.34,
+      "text": " like you want to click on a button"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 126.34,
+      "end": 128.34,
+      "text": " and submit a form"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 128.34,
+      "end": 130.34,
+      "text": " if you want to see a prompt"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 130.34,
+      "end": 132.34,
+      "text": " then you can do that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 132.34,
+      "end": 134.34,
+      "text": " if you want to open another page"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 134.34,
+      "end": 136.34,
+      "text": " then you can do that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 136.34,
+      "end": 138.34,
+      "text": " so all these things are done with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 138.34,
+      "end": 140.34,
+      "text": " to use JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 140.34,
+      "end": 142.34,
+      "text": " suppose I want to use JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 142.34,
+      "end": 144.34,
+      "text": " I have two ways to use JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 144.34,
+      "end": 146.34,
+      "text": " one is"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 146.34,
+      "end": 148.34,
+      "text": " I can use it on front-end"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 148.34,
+      "end": 150.34,
+      "text": " and another is I can use it on back-end"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 150.34,
+      "end": 152.34,
+      "text": " I told you about front-end and back-end"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 152.34,
+      "end": 154.34,
+      "text": " in my very first video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 154.34,
+      "end": 156.34,
+      "text": " I told you that there is a client"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 156.34,
+      "end": 158.34,
+      "text": " and this client asks Google Chrome"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 158.34,
+      "end": 160.34,
+      "text": " to bring this website to me"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 160.34,
+      "end": 162.34,
+      "text": " and this website reaches out to the server"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 162.34,
+      "end": 164.34,
+      "text": " and the server returns the response"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 164.34,
+      "end": 166.34,
+      "text": " which is received by the client"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 166.34,
+      "end": 168.34,
+      "text": " so this computing can be done"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 168.34,
+      "end": 170.34,
+      "text": " with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 170.34,
+      "end": 172.34,
+      "text": " and we will install Node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 172.34,
+      "end": 174.34,
+      "text": " but if we want"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 174.34,
+      "end": 176.34,
+      "text": " that whatever we are doing"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 176.34,
+      "end": 178.34,
+      "text": " should be done in our browser"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 178.34,
+      "end": 180.34,
+      "text": " so we don't need to go anywhere"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 180.34,
+      "end": 182.34,
+      "text": " then JavaScript code will be written here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 182.34,
+      "end": 184.34,
+      "text": " let me explain the difference"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 184.34,
+      "end": 186.34,
+      "text": " suppose I have a very simple website"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 186.34,
+      "end": 188.34,
+      "text": " and I write here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 188.34,
+      "end": 190.34,
+      "text": " div.box"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 190.34,
+      "end": 192.34,
+      "text": " I don't need to write div.box"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 192.34,
+      "end": 194.34,
+      "text": " I can write only box"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 194.34,
+      "end": 196.34,
+      "text": " but I have a habit of writing div.box"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 196.34,
+      "end": 198.34,
+      "text": " but I am telling you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 198.34,
+      "end": 200.34,
+      "text": " I can style this div.box"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 200.34,
+      "end": 202.34,
+      "text": " I won't show you that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 202.34,
+      "end": 204.34,
+      "text": " because we have done that in the last 52 videos"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 204.34,
+      "end": 206.34,
+      "text": " so now I will tell you about JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 206.34,
+      "end": 208.34,
+      "text": " suppose I have a button"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 208.34,
+      "end": 210.34,
+      "text": " and I write"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 210.34,
+      "end": 212.34,
+      "text": " submit"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 212.34,
+      "end": 214.34,
+      "text": " and I want to add a script"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 214.34,
+      "end": 216.34,
+      "text": " so before closing"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 216.34,
+      "end": 218.34,
+      "text": " body tag"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 218.34,
+      "end": 220.34,
+      "text": " I will add a script"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 220.34,
+      "end": 222.34,
+      "text": " and in this script"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 222.34,
+      "end": 224.34,
+      "text": " I will write alert"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 224.34,
+      "end": 226.34,
+      "text": " and I will write hello word"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 226.34,
+      "end": 228.34,
+      "text": " so I can write my JavaScript here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 228.34,
+      "end": 230.34,
+      "text": " when I write alert hello word"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 230.34,
+      "end": 232.34,
+      "text": " then I will see this alert"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 232.34,
+      "end": 234.34,
+      "text": " here I should see hello word"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 234.34,
+      "end": 236.34,
+      "text": " now I will reload it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 236.34,
+      "end": 238.34,
+      "text": " and I see hello word"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 238.34,
+      "end": 240.34,
+      "text": " so I will see alert hello word"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 240.34,
+      "end": 242.34,
+      "text": " and I will click on it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 242.34,
+      "end": 244.34,
+      "text": " and it will be dismissed"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 244.34,
+      "end": 246.34,
+      "text": " so JavaScript works like this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 246.34,
+      "end": 248.34,
+      "text": " but we can also use JavaScript in backend"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 248.34,
+      "end": 250.34,
+      "text": " for example we can use JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 250.34,
+      "end": 252.34,
+      "text": " to run queries on server side"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 252.34,
+      "end": 254.34,
+      "text": " which we will do with MongoDB"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 254.34,
+      "end": 256.34000000000003,
+      "text": " so we will see all that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 256.34000000000003,
+      "end": 258.34000000000003,
+      "text": " but I want to tell you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 258.34000000000003,
+      "end": 260.34000000000003,
+      "text": " how frontend JavaScript looks like"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 260.34000000000003,
+      "end": 262.34000000000003,
+      "text": " frontend JavaScript is written in two ways"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 262.34000000000003,
+      "end": 264.34000000000003,
+      "text": " one is you can add a script tag"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 264.34000000000003,
+      "end": 266.34000000000003,
+      "text": " like we saw in style tag"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 266.34000000000003,
+      "end": 268.34000000000003,
+      "text": " we had to add CSS"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 268.34000000000003,
+      "end": 270.34000000000003,
+      "text": " so we added it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 270.34000000000003,
+      "end": 272.34000000000003,
+      "text": " second way is I make a JS"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 272.34000000000003,
+      "end": 274.34000000000003,
+      "text": " script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 274.34000000000003,
+      "end": 276.34000000000003,
+      "text": " and then I add all the content of script"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 276.34000000000003,
+      "end": 278.34000000000003,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 278.34000000000003,
+      "end": 280.34000000000003,
+      "text": " I will backspace it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 280.34000000000003,
+      "end": 282.34000000000003,
+      "text": " now tell me"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 282.34,
+      "end": 284.34,
+      "text": " will I see alert book"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 284.34,
+      "end": 286.34,
+      "text": " if I refresh it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 286.34,
+      "end": 288.34,
+      "text": " after I click on OK"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 288.34,
+      "end": 290.34,
+      "text": " you can write in comment section"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 290.34,
+      "end": 292.34,
+      "text": " I am waiting for your comments"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 292.34,
+      "end": 294.34,
+      "text": " if you write then it's good"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 294.34,
+      "end": 296.34,
+      "text": " I will reload it and show you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 296.34,
+      "end": 298.34,
+      "text": " and it won't show because"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 298.34,
+      "end": 300.34,
+      "text": " I removed script tags"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 300.34,
+      "end": 302.34,
+      "text": " and it doesn't matter"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 302.34,
+      "end": 304.34,
+      "text": " I didn't link my HTML with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 304.34,
+      "end": 306.34,
+      "text": " I have to link it with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 306.34,
+      "end": 308.34,
+      "text": " to run it successfully"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 308.34,
+      "end": 310.34,
+      "text": " so I will show you how to link it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 310.34,
+      "end": 312.34,
+      "text": " so like you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 312.34,
+      "end": 314.34,
+      "text": " used to link CSS with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 314.34,
+      "end": 316.34,
+      "text": " you can write script.src"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 316.34,
+      "end": 318.34,
+      "text": " and tell me the JavaScript tag"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 318.34,
+      "end": 320.34,
+      "text": " which is script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 320.34,
+      "end": 322.34,
+      "text": " will it show now or not"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 322.34,
+      "end": 324.34,
+      "text": " the answer is yes"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 324.34,
+      "end": 326.34,
+      "text": " now I will reload it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 326.34,
+      "end": 328.34,
+      "text": " so I can see hello world"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 328.34,
+      "end": 330.34,
+      "text": " so we will write JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 330.34,
+      "end": 332.34,
+      "text": " here only"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 332.34,
+      "end": 334.34,
+      "text": " but if we are planning a big script"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 334.34,
+      "end": 336.34,
+      "text": " like we have Netflix clone"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 336.34,
+      "end": 338.34,
+      "text": " and we want to use it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 338.34,
+      "end": 340.34,
+      "text": " so I want to click on this button"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 340.34,
+      "end": 342.34,
+      "text": " and if I don't write anything"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 342.34,
+      "end": 344.34,
+      "text": " it will show error"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 344.34,
+      "end": 346.34,
+      "text": " that this email address is not valid"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 346.34,
+      "end": 348.34,
+      "text": " if I want to do this scripting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 348.34,
+      "end": 350.34,
+      "text": " if this email address contains"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 350.34,
+      "end": 352.34,
+      "text": " or does not contains an add the rate sign"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 352.34,
+      "end": 354.34,
+      "text": " I will write invalid email address"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 354.34,
+      "end": 356.34,
+      "text": " so all these things are done with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 356.34,
+      "end": 358.34,
+      "text": " on front end"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 358.34,
+      "end": 360.34,
+      "text": " but JavaScript is not only that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 360.34,
+      "end": 362.34,
+      "text": " we can run it on backend"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 362.34,
+      "end": 364.34,
+      "text": " and make it full backend"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 364.34,
+      "end": 366.34,
+      "text": " and you can do server side scripting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 366.34,
+      "end": 368.34,
+      "text": " you can run queries on server"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 368.34,
+      "end": 370.34,
+      "text": " connect from database"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 370.34,
+      "end": 372.34,
+      "text": " pull data from there and send it to client"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 372.34,
+      "end": 374.34,
+      "text": " you can do all these things with JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 374.34,
+      "end": 376.34,
+      "text": " so JavaScript's role is very good"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 376.34,
+      "end": 378.34,
+      "text": " and I will also clear this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 378.34,
+      "end": 380.34,
+      "text": " that modern JavaScript is very powerful"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 380.34,
+      "end": 382.34,
+      "text": " because we have very good functions"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 382.34,
+      "end": 384.34,
+      "text": " like map, filter, reduce"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 384.34,
+      "end": 386.34,
+      "text": " things are made so easy"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 386.34,
+      "end": 388.34,
+      "text": " in modern JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 388.34,
+      "end": 390.34,
+      "text": " that you can easily do scripting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 390.34,
+      "end": 392.34,
+      "text": " and you will enjoy writing your code"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 392.34,
+      "end": 394.34,
+      "text": " so you can achieve many things"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 394.34,
+      "end": 396.34,
+      "text": " for example we talked about"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 396.34,
+      "end": 398.34,
+      "text": " by clicking on plus"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 398.34,
+      "end": 400.34,
+      "text": " it doesn't open, but it opens"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 400.34,
+      "end": 402.34,
+      "text": " I will click on plus and it opens"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 402.34,
+      "end": 404.34,
+      "text": " and it converts to cross"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 404.34,
+      "end": 406.34,
+      "text": " so we can also do this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 406.34,
+      "end": 408.34,
+      "text": " if we click on plus"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 408.34,
+      "end": 410.34,
+      "text": " it will increase the height"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 410.34,
+      "end": 412.34,
+      "text": " and we can already keep the content"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 412.34,
+      "end": 414.34,
+      "text": " so we can do this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 414.34,
+      "end": 416.34,
+      "text": " I have told you about alert"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 416.34,
+      "end": 418.34,
+      "text": " and there are two things left"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 418.34,
+      "end": 420.34,
+      "text": " console.log"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 420.34,
+      "end": 422.34,
+      "text": " it's also very important use case"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 422.34,
+      "end": 424.34,
+      "text": " we have alert and console.warning"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 424.34,
+      "end": 426.34,
+      "text": " but console.log is the most used"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 426.34,
+      "end": 428.34,
+      "text": " here I am console"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 428.34,
+      "end": 430.34,
+      "text": " if I put any message"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 430.34,
+      "end": 432.34,
+      "text": " or if I write"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 432.34,
+      "end": 434.34,
+      "text": " code is running"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 434.34,
+      "end": 436.34,
+      "text": " or triple dot"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 436.34,
+      "end": 438.34,
+      "text": " so it will be logged in console"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 438.34,
+      "end": 440.34,
+      "text": " so if I reload this site"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 440.34,
+      "end": 442.34,
+      "text": " like this, this is my JavaScript introduction site"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 442.34,
+      "end": 444.34,
+      "text": " if I reload it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 444.34,
+      "end": 446.34,
+      "text": " you can see hello world"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 446.34,
+      "end": 448.34,
+      "text": " then you will click on inspect"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 448.34,
+      "end": 450.34,
+      "text": " and see console"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 450.34,
+      "end": 452.34,
+      "text": " it comes in side by default in chrome"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 452.34,
+      "end": 454.34,
+      "text": " you can change its side"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 454.34,
+      "end": 456.34,
+      "text": " it comes here by default"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 456.34,
+      "end": 458.34,
+      "text": " if you want to change its position"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 458.34,
+      "end": 460.34,
+      "text": " I prefer to keep it down"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 460.34,
+      "end": 462.34,
+      "text": " you can also take it out"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 462.34,
+      "end": 464.34,
+      "text": " you can also take it out"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 464.34,
+      "end": 466.34,
+      "text": " and take it to other monitor"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 466.34,
+      "end": 468.34,
+      "text": " I do this also"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 468.34,
+      "end": 470.34,
+      "text": " and if I have one monitor"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 470.34,
+      "end": 472.34,
+      "text": " I keep it down"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 472.34,
+      "end": 474.34,
+      "text": " then you can see responsiveness"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 474.34,
+      "end": 476.34,
+      "text": " how your site is responsive"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 476.34,
+      "end": 478.34,
+      "text": " like I showed you in Netflix"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 478.34,
+      "end": 480.34,
+      "text": " and also how it looks on different devices"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 480.34,
+      "end": 482.34,
+      "text": " but I already told you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 482.34,
+      "end": 484.34,
+      "text": " you can see here console.log"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 484.34,
+      "end": 486.34,
+      "text": " code is running"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 486.34,
+      "end": 488.34,
+      "text": " which means whatever you write in console"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 488.34,
+      "end": 490.34,
+      "text": " you can see here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 490.34,
+      "end": 492.34,
+      "text": " if I put some more"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 492.34,
+      "end": 494.34,
+      "text": " code is also running"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 494.34,
+      "end": 496.34,
+      "text": " code is looking like a wow"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 496.34,
+      "end": 498.34,
+      "text": " let's say I write like this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 498.34,
+      "end": 500.34,
+      "text": " I am writing random"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 500.34,
+      "end": 502.34,
+      "text": " so I reloaded it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 502.34,
+      "end": 504.34,
+      "text": " code is running"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 504.34,
+      "end": 506.34,
+      "text": " code is running like a wow"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 506.34,
+      "end": 508.34,
+      "text": " how much execution did I get in this script?"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 508.34,
+      "end": 510.34,
+      "text": " all these things can be done with console.log"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 510.34,
+      "end": 512.3399999999999,
+      "text": " which makes debugging easy"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 512.3399999999999,
+      "end": 514.3399999999999,
+      "text": " especially if you are starting out with javascript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 514.3399999999999,
+      "end": 516.3399999999999,
+      "text": " so this is console.log"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 516.3399999999999,
+      "end": 518.3399999999999,
+      "text": " then we have prompt"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 518.3399999999999,
+      "end": 520.3399999999999,
+      "text": " I will tell you about variables later"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 520.3399999999999,
+      "end": 522.3399999999999,
+      "text": " but you can use var keyword"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 522.3399999999999,
+      "end": 524.3399999999999,
+      "text": " to make variables"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 524.3399999999999,
+      "end": 526.3399999999999,
+      "text": " later I will tell you let, const"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 526.3399999999999,
+      "end": 528.3399999999999,
+      "text": " why should we use let"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 528.3399999999999,
+      "end": 530.3399999999999,
+      "text": " but now you can think like I want to prompt"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 530.3399999999999,
+      "end": 532.3399999999999,
+      "text": " and I want to write"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 532.3399999999999,
+      "end": 534.3399999999999,
+      "text": " enter your number"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 534.34,
+      "end": 536.34,
+      "text": " let's say I want to write this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 536.34,
+      "end": 538.34,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 538.34,
+      "end": 540.34,
+      "text": " if I reload this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 540.34,
+      "end": 542.34,
+      "text": " then it will say enter your number"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 542.34,
+      "end": 544.34,
+      "text": " then I will write 34"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 544.34,
+      "end": 546.34,
+      "text": " and if I write ok then 34 will come in A"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 546.34,
+      "end": 548.34,
+      "text": " so if I say like this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 548.34,
+      "end": 550.34,
+      "text": " console.log and write"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 550.34,
+      "end": 552.34,
+      "text": " and I will tell you one more thing"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 552.34,
+      "end": 554.34,
+      "text": " don't be overwhelmed"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 554.34,
+      "end": 556.34,
+      "text": " your number is"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 556.34,
+      "end": 558.34,
+      "text": " and I will write plus A"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 558.34,
+      "end": 560.34,
+      "text": " so your number will come here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 560.34,
+      "end": 562.34,
+      "text": " don't be overwhelmed"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 562.34,
+      "end": 564.34,
+      "text": " if you put any number here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 564.34,
+      "end": 566.34,
+      "text": " it will come in console"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 566.34,
+      "end": 568.34,
+      "text": " I reload this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 568.34,
+      "end": 570.34,
+      "text": " if I write any number"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 570.34,
+      "end": 572.34,
+      "text": " then your number will come here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 572.34,
+      "end": 574.34,
+      "text": " so this is how you can use javascript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 574.34,
+      "end": 576.34,
+      "text": " so this is prompt"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 576.34,
+      "end": 578.34,
+      "text": " then there is confirm"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 578.34,
+      "end": 580.34,
+      "text": " which you can use"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 580.34,
+      "end": 582.34,
+      "text": " if I write var is true"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 582.34,
+      "end": 584.34,
+      "text": " and if I write prompt"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 584.34,
+      "end": 588.34,
+      "text": " are you sure you want to leave this page"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 588.34,
+      "end": 590.34,
+      "text": " and burn your computer"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 590.34,
+      "end": 592.34,
+      "text": " ok I will blast this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 592.34,
+      "end": 594.34,
+      "text": " so if you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 594.34,
+      "end": 596.34,
+      "text": " see this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 596.34,
+      "end": 598.34,
+      "text": " then I can do like this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 598.34,
+      "end": 600.34,
+      "text": " is true"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 600.34,
+      "end": 602.34,
+      "text": " and I can write blasting your computer"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 602.34,
+      "end": 604.34,
+      "text": " I will tell you about all these"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 604.34,
+      "end": 606.34,
+      "text": " I am just giving you a demo"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 606.34,
+      "end": 608.34,
+      "text": " of what can be done"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 608.34,
+      "end": 610.34,
+      "text": " so you can know"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 610.34,
+      "end": 612.34,
+      "text": " computer is blasting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 612.34,
+      "end": 614.34,
+      "text": " and if it is not true"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 614.34,
+      "end": 616.34,
+      "text": " then I can copy this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 616.34,
+      "end": 618.34,
+      "text": " and put computer is not blasting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 618.34,
+      "end": 620.34,
+      "text": " so if I reload this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 620.34,
+      "end": 622.34,
+      "text": " then our alert comes"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 622.34,
+      "end": 624.34,
+      "text": " and after this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 624.34,
+      "end": 626.34,
+      "text": " I will see 3 console logs"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 626.34,
+      "end": 628.34,
+      "text": " and after that I will press ok"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 628.34,
+      "end": 630.34,
+      "text": " and it is asking me the number"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 630.34,
+      "end": 632.34,
+      "text": " suppose I write 420"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 632.34,
+      "end": 634.34,
+      "text": " and I press ok"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 634.34,
+      "end": 636.34,
+      "text": " so as soon as I write 420"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 636.34,
+      "end": 638.34,
+      "text": " it is asking me are you sure you want to leave this computer"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 638.34,
+      "end": 640.34,
+      "text": " and blast your computer"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 640.34,
+      "end": 642.34,
+      "text": " ok I used prompt by mistake"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 642.34,
+      "end": 644.34,
+      "text": " I should have done this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 644.34,
+      "end": 646.34,
+      "text": " so I have to confirm this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 646.34,
+      "end": 648.34,
+      "text": " I will do like this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 648.34,
+      "end": 650.34,
+      "text": " and reload"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 650.34,
+      "end": 652.34,
+      "text": " and I will put 54"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 652.34,
+      "end": 654.34,
+      "text": " are you sure you want to"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 654.34,
+      "end": 656.34,
+      "text": " leave this page and blast your computer"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 656.34,
+      "end": 658.34,
+      "text": " I will say yes"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 658.34,
+      "end": 660.34,
+      "text": " don't worry"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 666.34,
+      "end": 668.34,
+      "text": " I was joking that it was editing"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 668.34,
+      "end": 670.34,
+      "text": " and computer is not blasting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 670.34,
+      "end": 672.34,
+      "text": " so here your number is 54"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 672.34,
+      "end": 674.34,
+      "text": " and computer is blasting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 674.34,
+      "end": 676.34,
+      "text": " and if I say no"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 676.34,
+      "end": 678.34,
+      "text": " then your computer is not blasting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 678.34,
+      "end": 680.34,
+      "text": " ok"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 680.34,
+      "end": 682.34,
+      "text": " so this time it didn't blast"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 682.34,
+      "end": 684.34,
+      "text": " so I wrote blasting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 684.34,
+      "end": 686.34,
+      "text": " you can use AFL statements"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 686.34,
+      "end": 688.34,
+      "text": " so in this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 688.34,
+      "end": 690.34,
+      "text": " I wanted to tell you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 690.34,
+      "end": 692.34,
+      "text": " what are the capabilities of JavaScript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 692.34,
+      "end": 694.34,
+      "text": " and we will do it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 694.34,
+      "end": 696.34,
+      "text": " and our goal is"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 696.34,
+      "end": 698.34,
+      "text": " that we can use JavaScript on front end"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 698.34,
+      "end": 700.34,
+      "text": " manipulate buttons"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 700.34,
+      "end": 702.34,
+      "text": " play with DOM"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 702.34,
+      "end": 704.34,
+      "text": " with class, query selector"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 704.34,
+      "end": 706.34,
+      "text": " I will tell you all this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 706.34,
+      "end": 708.34,
+      "text": " but the goal is to make interactive websites"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 708.34,
+      "end": 710.34,
+      "text": " and my goal with this video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 710.34,
+      "end": 712.34,
+      "text": " is that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 712.34,
+      "end": 714.34,
+      "text": " you guys can see this course"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 714.34,
+      "end": 716.34,
+      "text": " and if you see this course"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 716.34,
+      "end": 718.34,
+      "text": " then you will be ready for job"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 718.34,
+      "end": 720.34,
+      "text": " I have made Netflix so smoothly"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 720.34,
+      "end": 722.34,
+      "text": " you can make any website"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 722.34,
+      "end": 724.34,
+      "text": " if you are enjoying"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 724.34,
+      "end": 726.34,
+      "text": " till now I will request you to like this video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 726.34,
+      "end": 728.34,
+      "text": " and write I am excited in comment"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 728.34,
+      "end": 730.34,
+      "text": " because very few people are watching this video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 730.34,
+      "end": 732.34,
+      "text": " and if you write like this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 732.34,
+      "end": 734.34,
+      "text": " then I will get two way interaction"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 734.34,
+      "end": 736.34,
+      "text": " from all the students"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 736.34,
+      "end": 738.34,
+      "text": " because very few people are watching this video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 738.34,
+      "end": 740.34,
+      "text": " the last videos"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 740.34,
+      "end": 742.34,
+      "text": " so write I am excited in comment"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 742.34,
+      "end": 744.34,
+      "text": " and like this video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 744.34,
+      "end": 746.34,
+      "text": " now I will show you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 746.34,
+      "end": 748.34,
+      "text": " how to install Node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 748.34,
+      "end": 750.34,
+      "text": " so write Node.js install on google"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 750.34,
+      "end": 752.34,
+      "text": " and you will come to Node.js website"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 752.34,
+      "end": 754.34,
+      "text": " from where you can install Node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 754.34,
+      "end": 756.34,
+      "text": " so download your windows installer"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 756.34,
+      "end": 758.34,
+      "text": " if you have never used Node.js in your life"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 758.34,
+      "end": 760.34,
+      "text": " and you will see latest version 20"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 760.34,
+      "end": 762.34,
+      "text": " so if you have already installed it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 762.34,
+      "end": 764.34,
+      "text": " then you can update it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 764.34,
+      "end": 766.34,
+      "text": " because we are going to use latest version"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 766.34,
+      "end": 768.34,
+      "text": " so here you can see"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 768.34,
+      "end": 770.34,
+      "text": " run it and then next"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 770.34,
+      "end": 772.34,
+      "text": " and accept license terms"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 772.34,
+      "end": 774.34,
+      "text": " and install it like a game"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 774.34,
+      "end": 776.34,
+      "text": " like we install a game"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 776.34,
+      "end": 778.34,
+      "text": " now here I will not install it automatically"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 778.34,
+      "end": 780.34,
+      "text": " in necessary tools"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 780.34,
+      "end": 782.34,
+      "text": " because it takes a lot of time"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 782.34,
+      "end": 784.34,
+      "text": " with this many things are installed"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 784.34,
+      "end": 786.34,
+      "text": " but again I will not do this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 786.34,
+      "end": 788.34,
+      "text": " and as soon as I install it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 788.34,
+      "end": 790.34,
+      "text": " here you can see"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 790.34,
+      "end": 792.34,
+      "text": " I will accept it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 792.34,
+      "end": 794.34,
+      "text": " and it is being installed"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 794.34,
+      "end": 796.34,
+      "text": " and here you can see"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 796.34,
+      "end": 798.34,
+      "text": " I can finish it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 798.34,
+      "end": 800.34,
+      "text": " as soon as I finish it, Node.js will be installed"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 800.34,
+      "end": 802.34,
+      "text": " now if you open terminal from here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 802.34,
+      "end": 804.34,
+      "text": " and write node minus minus version"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 804.34,
+      "end": 806.34,
+      "text": " so what will happen"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 806.34,
+      "end": 808.34,
+      "text": " type node minus minus version"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 808.34,
+      "end": 810.34,
+      "text": " and type it or you should show version 20"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 810.34,
+      "end": 812.34,
+      "text": " if you are not showing version 20"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 812.34,
+      "end": 814.34,
+      "text": " then update your node"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 814.34,
+      "end": 816.34,
+      "text": " so here you can see latest version of Node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 816.34,
+      "end": 818.34,
+      "text": " now I will show you one more thing"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 818.34,
+      "end": 820.34,
+      "text": " what is Node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 820.34,
+      "end": 822.34,
+      "text": " Node.js is basically JavaScript's V8 engine"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 822.34,
+      "end": 824.34,
+      "text": " which is used by Chrome"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 824.34,
+      "end": 826.34,
+      "text": " Chrome uses JavaScript's V8 engine"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 826.34,
+      "end": 828.34,
+      "text": " to run your script"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 828.34,
+      "end": 830.34,
+      "text": " and it was installed in C++ program"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 830.34,
+      "end": 832.34,
+      "text": " by Ryan Dahl"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 832.34,
+      "end": 834.34,
+      "text": " and I am not sure I am pronouncing it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 834.34,
+      "end": 836.34,
+      "text": " correct but Ryan Dahl"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 836.34,
+      "end": 838.34,
+      "text": " had installed it in C++ program"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 838.34,
+      "end": 840.34,
+      "text": " in JavaScript's runtime"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 840.34,
+      "end": 842.34,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 842.34,
+      "end": 844.34,
+      "text": " JavaScript's power"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 844.34,
+      "end": 846.34,
+      "text": " was being used"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 846.34,
+      "end": 848.34,
+      "text": " in our computer"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 848.34,
+      "end": 850.34,
+      "text": " in our server"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 850.34,
+      "end": 852.34,
+      "text": " now I run Python program directly"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 852.34,
+      "end": 854.34,
+      "text": " if you have used Python by any chance"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 854.34,
+      "end": 856.34,
+      "text": " or C++, C program"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 856.34,
+      "end": 858.34,
+      "text": " any program you have run"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 858.34,
+      "end": 860.34,
+      "text": " in your computer"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 860.34,
+      "end": 862.34,
+      "text": " so you can run JavaScript program"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 862.34,
+      "end": 864.34,
+      "text": " with Node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 864.34,
+      "end": 866.34,
+      "text": " so I will show you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 866.34,
+      "end": 868.34,
+      "text": " so if I want to run script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 868.34,
+      "end": 870.34,
+      "text": " I will remove terminal"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 870.34,
+      "end": 872.34,
+      "text": " and write script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 872.34,
+      "end": 874.34,
+      "text": " but I want to warn you that script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 874.34,
+      "end": 876.34,
+      "text": " will not work as it is"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 876.34,
+      "end": 878.34,
+      "text": " because there are some elements"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 878.34,
+      "end": 880.34,
+      "text": " which are available in browser"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 880.34,
+      "end": 882.34,
+      "text": " like prompt or confirm"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 882.34,
+      "end": 884.34,
+      "text": " so if I write node and script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 884.34,
+      "end": 886.34,
+      "text": " then it will not work"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 886.34,
+      "end": 888.34,
+      "text": " you can see that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 888.34,
+      "end": 890.34,
+      "text": " it says term node is not recognized"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 890.34,
+      "end": 892.34,
+      "text": " so I will restart it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 892.34,
+      "end": 894.34,
+      "text": " so I will restart it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 894.34,
+      "end": 896.34,
+      "text": " shift right click"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 896.34,
+      "end": 898.34,
+      "text": " open with code"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 898.34,
+      "end": 900.34,
+      "text": " and write node here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 900.34,
+      "end": 902.34,
+      "text": " and write script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 902.34,
+      "end": 904.34,
+      "text": " node"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 904.34,
+      "end": 906.34,
+      "text": " script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 906.34,
+      "end": 908.34,
+      "text": " see it gave me error"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 908.34,
+      "end": 910.34,
+      "text": " it says I don't know what alert is"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 910.34,
+      "end": 912.34,
+      "text": " because alert is only available in browser"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 912.34,
+      "end": 914.34,
+      "text": " so for this I will create a new script"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 914.34,
+      "end": 916.34,
+      "text": " named new.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 916.34,
+      "end": 918.34,
+      "text": " and I will add console logs"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 918.34,
+      "end": 920.34,
+      "text": " and my first console log"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 920.34,
+      "end": 922.34,
+      "text": " will be hello world"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 922.34,
+      "end": 924.34,
+      "text": " so I will write hello world"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 924.34,
+      "end": 926.34,
+      "text": " so now"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 926.34,
+      "end": 928.34,
+      "text": " if I write node new.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 928.34,
+      "end": 930.34,
+      "text": " and hit enter"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 930.34,
+      "end": 932.34,
+      "text": " so all these things are printed"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 932.34,
+      "end": 934.34,
+      "text": " so whatever work I was doing"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 934.34,
+      "end": 936.34,
+      "text": " in my browser"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 936.34,
+      "end": 938.34,
+      "text": " now I can do all that work"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 938.34,
+      "end": 940.34,
+      "text": " in script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 940.34,
+      "end": 942.34,
+      "text": " so I can practice javascript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 942.34,
+      "end": 944.34,
+      "text": " by running this js script"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 944.34,
+      "end": 946.34,
+      "text": " you can use node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 946.34,
+      "end": 948.34,
+      "text": " and write some programs"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 948.34,
+      "end": 950.34,
+      "text": " like organizing some content"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 950.34,
+      "end": 952.34,
+      "text": " creating new folders"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 952.34,
+      "end": 954.34,
+      "text": " moving files from one folder to another"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 954.34,
+      "end": 956.34,
+      "text": " or connecting to internet"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 956.34,
+      "end": 958.34,
+      "text": " and downloading some files"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 958.34,
+      "end": 960.34,
+      "text": " all these can be made with node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 960.34,
+      "end": 962.34,
+      "text": " so you can write javascript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 962.34,
+      "end": 964.34,
+      "text": " and run it with node"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 964.34,
+      "end": 966.34,
+      "text": " and all these things are possible"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 966.34,
+      "end": 968.34,
+      "text": " so node.js possibilities are endless"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 968.34,
+      "end": 970.34,
+      "text": " so we will see how"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 970.34,
+      "end": 972.34,
+      "text": " the website backend can be made"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 972.34,
+      "end": 974.34,
+      "text": " with node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 974.34,
+      "end": 976.34,
+      "text": " so let's summarize this video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 976.34,
+      "end": 978.34,
+      "text": " first of all you can use javascript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 978.34,
+      "end": 980.34,
+      "text": " in both backend and frontend"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 980.34,
+      "end": 982.34,
+      "text": " if you use it in backend, you can use node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 982.34,
+      "end": 984.34,
+      "text": " if you run it in frontend, you can use script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 984.34,
+      "end": 986.34,
+      "text": " or script.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 986.34,
+      "end": 988.34,
+      "text": " which you can include in your HTML"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 988.34,
+      "end": 990.34,
+      "text": " now the javascript that is running with node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 990.34,
+      "end": 992.34,
+      "text": " and the javascript that is running in your browser"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 992.34,
+      "end": 994.34,
+      "text": " there is a big difference"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 994.34,
+      "end": 996.34,
+      "text": " because you get some extra elements"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 996.34,
+      "end": 998.34,
+      "text": " like prompt, document.getElementById"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 998.34,
+      "end": 1000.34,
+      "text": " window object"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1000.34,
+      "end": 1002.34,
+      "text": " document object"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1002.34,
+      "end": 1004.34,
+      "text": " which we will talk about"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1004.34,
+      "end": 1006.34,
+      "text": " you get all that"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1006.34,
+      "end": 1008.34,
+      "text": " but here you don't get some things"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1008.34,
+      "end": 1010.34,
+      "text": " which you don't get here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1010.34,
+      "end": 1012.34,
+      "text": " you can read out file content"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1012.34,
+      "end": 1014.34,
+      "text": " or folder content"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1014.34,
+      "end": 1016.34,
+      "text": " and you can also alter it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1016.34,
+      "end": 1018.34,
+      "text": " so you can do all these things in node.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1018.34,
+      "end": 1020.34,
+      "text": " so in total"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1020.34,
+      "end": 1022.34,
+      "text": " there is a big similarity"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1022.34,
+      "end": 1024.3400000000001,
+      "text": " both are javascript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1024.3400000000001,
+      "end": 1026.3400000000001,
+      "text": " and the syntax is same"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1026.3400000000001,
+      "end": 1028.3400000000001,
+      "text": " node.js only uses javascript in backend"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1028.3400000000001,
+      "end": 1030.3400000000001,
+      "text": " and the script.js content"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1030.3400000000001,
+      "end": 1032.3400000000001,
+      "text": " which you can include in your HTML"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1032.3400000000001,
+      "end": 1034.3400000000001,
+      "text": " that javascript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1034.3400000000001,
+      "end": 1036.3400000000001,
+      "text": " is to be run in browser"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1036.3400000000001,
+      "end": 1038.3400000000001,
+      "text": " so it runs in browser"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1038.34,
+      "end": 1040.34,
+      "text": " so you can change styles"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1040.34,
+      "end": 1042.34,
+      "text": " with javascript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1042.34,
+      "end": 1044.34,
+      "text": " like I can write something like"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1044.34,
+      "end": 1046.34,
+      "text": " document.title"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1046.34,
+      "end": 1048.34,
+      "text": " is equal to"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1048.34,
+      "end": 1050.34,
+      "text": " and I can write here"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1050.34,
+      "end": 1052.34,
+      "text": " hey I am good"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1052.34,
+      "end": 1054.34,
+      "text": " and if I show you"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1054.34,
+      "end": 1056.34,
+      "text": " the title of this document"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1056.34,
+      "end": 1058.34,
+      "text": " if I reload it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1058.34,
+      "end": 1060.34,
+      "text": " and reload it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1060.34,
+      "end": 1062.34,
+      "text": " and I close this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1062.34,
+      "end": 1064.34,
+      "text": " server"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1064.34,
+      "end": 1066.34,
+      "text": " if I run index.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1066.34,
+      "end": 1068.34,
+      "text": " and I close it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1068.34,
+      "end": 1070.34,
+      "text": " and I cancel it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1070.34,
+      "end": 1072.34,
+      "text": " so here I am good"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1072.34,
+      "end": 1074.34,
+      "text": " document.title is equal to"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1074.34,
+      "end": 1076.34,
+      "text": " you can change styles"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1076.34,
+      "end": 1078.34,
+      "text": " you can say"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1078.34,
+      "end": 1080.34,
+      "text": " document.body.style."
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1080.34,
+      "end": 1082.34,
+      "text": " background color is equal to"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1082.34,
+      "end": 1084.34,
+      "text": " so you get"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1084.34,
+      "end": 1086.34,
+      "text": " CSS property counterparts"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1086.34,
+      "end": 1088.34,
+      "text": " like you can put background image"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1088.34,
+      "end": 1090.34,
+      "text": " you can change background color"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1090.34,
+      "end": 1092.34,
+      "text": " if I do something like this"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1092.34,
+      "end": 1094.34,
+      "text": " is equal to red"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1094.34,
+      "end": 1096.34,
+      "text": " so I will run all of them"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1096.34,
+      "end": 1098.34,
+      "text": " and reload them"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1098.34,
+      "end": 1100.34,
+      "text": " and you can see"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1100.34,
+      "end": 1102.34,
+      "text": " background color is red"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1102.34,
+      "end": 1104.34,
+      "text": " and it adds inline CSS"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1104.34,
+      "end": 1106.34,
+      "text": " so it adds inline CSS in body"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1106.34,
+      "end": 1108.34,
+      "text": " this code adds inline CSS"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1108.34,
+      "end": 1110.34,
+      "text": " you can use it to add in any element"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1110.34,
+      "end": 1112.34,
+      "text": " we will see this in future"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1112.34,
+      "end": 1114.34,
+      "text": " but I was just telling you about"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1114.34,
+      "end": 1116.34,
+      "text": " the possibilities of javascript"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1116.34,
+      "end": 1118.34,
+      "text": " we have set up note.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1118.34,
+      "end": 1120.34,
+      "text": " we have set up npm"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1120.34,
+      "end": 1122.34,
+      "text": " by default if you write npm"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1122.34,
+      "end": 1124.34,
+      "text": " and enter it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1124.34,
+      "end": 1126.34,
+      "text": " you will get npm"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1126.34,
+      "end": 1128.34,
+      "text": " you will get to see it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1128.34,
+      "end": 1130.34,
+      "text": " you can write npm minus minus version"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1130.34,
+      "end": 1132.34,
+      "text": " and when you write minus minus version"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1132.34,
+      "end": 1134.34,
+      "text": " you will get to see npm version"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1134.34,
+      "end": 1136.34,
+      "text": " this is npm"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1136.34,
+      "end": 1138.34,
+      "text": " which helps you to install packages"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1138.34,
+      "end": 1140.34,
+      "text": " in your note.js"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1140.34,
+      "end": 1142.34,
+      "text": " if someone has written a package"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1142.34,
+      "end": 1144.34,
+      "text": " or code"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1144.34,
+      "end": 1146.34,
+      "text": " you can use it"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1146.34,
+      "end": 1148.34,
+      "text": " in your note javascript programs"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1148.34,
+      "end": 1150.34,
+      "text": " and it is a very amazing thing"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1150.34,
+      "end": 1152.34,
+      "text": " we will use all of these as packages"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1152.34,
+      "end": 1154.34,
+      "text": " when we will create websites"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1154.34,
+      "end": 1156.34,
+      "text": " we will install packages"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1156.34,
+      "end": 1158.34,
+      "text": " we will not write every code"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1158.34,
+      "end": 1160.34,
+      "text": " we will solve our problem at hand"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1160.34,
+      "end": 1162.34,
+      "text": " with that said, I hope you are enjoying"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1162.34,
+      "end": 1164.34,
+      "text": " tell me in the comment section"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1164.34,
+      "end": 1166.34,
+      "text": " how is this course going so far"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1166.34,
+      "end": 1168.34,
+      "text": " and one more request"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1168.34,
+      "end": 1170.34,
+      "text": " go to sigma web development course playlist"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1170.34,
+      "end": 1172.34,
+      "text": " and give a review of this course"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1172.34,
+      "end": 1174.34,
+      "text": " how is this course going so far"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1174.34,
+      "end": 1176.34,
+      "text": " this course is free"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1176.34,
+      "end": 1178.34,
+      "text": " so many people say this is free"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1178.34,
+      "end": 1180.34,
+      "text": " but very few people are watching this course"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1180.34,
+      "end": 1182.34,
+      "text": " very few people are watching"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1182.34,
+      "end": 1184.34,
+      "text": " the amount of energy I am putting"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1184.34,
+      "end": 1186.34,
+      "text": " and the amount of hope I have"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1186.34,
+      "end": 1188.34,
+      "text": " I am trying to create the best course out there"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1188.34,
+      "end": 1190.34,
+      "text": " so I want you to go to the first video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1190.34,
+      "end": 1192.34,
+      "text": " and tell me how is this course"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1192.34,
+      "end": 1194.34,
+      "text": " so I hope you are enjoying"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1194.34,
+      "end": 1196.34,
+      "text": " that's it for this video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1196.34,
+      "end": 1198.34,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1198.34,
+      "end": 1200.34,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "54",
+      "title": "Introduction to JavaScript & Installing Node.js \uff5c Sigma Web Development Course",
+      "start": 1208.34,
+      "end": 1210.34,
+      "text": " Thank you so much"
+    }
+  ],
+  "text": " In today's video, we are going to start with JavaScript JavaScript is a client-side scripting language which makes your web pages interactive Remember, we made a Netflix clone in which we didn't add any interactivity we only added design which can be made interactive with JavaScript JavaScript can be used to make backends with the help of .js which we are going to see in this course Like this video and write JavaScript in the comment section if you are excited for JavaScript Let's go to the computer screen and see JavaScript we will install Node.js it's going to be fun Let's roll the intro So guys, as you can see I have come to my computer screen and with the name video54 I am going to create a folder and open it in VS Code now, it's going to be fun because we are using JavaScript and we are taking a full stack transition First of all, I am going to give you a boilerplate template and I am going to write JavaScript introduction and I am going to tell you what JavaScript is suppose we have a website here and I am going to click somewhere on this website and I want to see an alert box how we are going to do that we will do that with the help of JavaScript I have made this website for you netflix.com in fact, I will open it and revisit it and we will talk about it if I open it with code then this folder will open in VS Code and if I preview index.html then you can see it like this but here some things are missing like if I click on this button then nothing is happening I want to add my email address then this form will be submitted and this is done with JavaScript we have done the design everything is in shape and responsive and how will the interactivity come? it will come with the help of JavaScript so what kind of interactivity does JavaScript give us? JavaScript gives us all kinds of interactivity like you want to click on a button and submit a form if you want to see a prompt then you can do that if you want to open another page then you can do that so all these things are done with JavaScript to use JavaScript suppose I want to use JavaScript I have two ways to use JavaScript one is I can use it on front-end and another is I can use it on back-end I told you about front-end and back-end in my very first video I told you that there is a client and this client asks Google Chrome to bring this website to me and this website reaches out to the server and the server returns the response which is received by the client so this computing can be done with JavaScript and we will install Node.js but if we want that whatever we are doing should be done in our browser so we don't need to go anywhere then JavaScript code will be written here let me explain the difference suppose I have a very simple website and I write here div.box I don't need to write div.box I can write only box but I have a habit of writing div.box but I am telling you I can style this div.box I won't show you that because we have done that in the last 52 videos so now I will tell you about JavaScript suppose I have a button and I write submit and I want to add a script so before closing body tag I will add a script and in this script I will write alert and I will write hello word so I can write my JavaScript here when I write alert hello word then I will see this alert here I should see hello word now I will reload it and I see hello word so I will see alert hello word and I will click on it and it will be dismissed so JavaScript works like this but we can also use JavaScript in backend for example we can use JavaScript to run queries on server side which we will do with MongoDB so we will see all that but I want to tell you how frontend JavaScript looks like frontend JavaScript is written in two ways one is you can add a script tag like we saw in style tag we had to add CSS so we added it second way is I make a JS script.js and then I add all the content of script and after that I will backspace it now tell me will I see alert book if I refresh it after I click on OK you can write in comment section I am waiting for your comments if you write then it's good I will reload it and show you and it won't show because I removed script tags and it doesn't matter I didn't link my HTML with JavaScript I have to link it with JavaScript to run it successfully so I will show you how to link it so like you used to link CSS with JavaScript you can write script.src and tell me the JavaScript tag which is script.js will it show now or not the answer is yes now I will reload it so I can see hello world so we will write JavaScript here only but if we are planning a big script like we have Netflix clone and we want to use it so I want to click on this button and if I don't write anything it will show error that this email address is not valid if I want to do this scripting if this email address contains or does not contains an add the rate sign I will write invalid email address so all these things are done with JavaScript on front end but JavaScript is not only that we can run it on backend and make it full backend and you can do server side scripting you can run queries on server connect from database pull data from there and send it to client you can do all these things with JavaScript so JavaScript's role is very good and I will also clear this that modern JavaScript is very powerful because we have very good functions like map, filter, reduce things are made so easy in modern JavaScript that you can easily do scripting and you will enjoy writing your code so you can achieve many things for example we talked about by clicking on plus it doesn't open, but it opens I will click on plus and it opens and it converts to cross so we can also do this if we click on plus it will increase the height and we can already keep the content so we can do this I have told you about alert and there are two things left console.log it's also very important use case we have alert and console.warning but console.log is the most used here I am console if I put any message or if I write code is running or triple dot so it will be logged in console so if I reload this site like this, this is my JavaScript introduction site if I reload it you can see hello world then you will click on inspect and see console it comes in side by default in chrome you can change its side it comes here by default if you want to change its position I prefer to keep it down you can also take it out you can also take it out and take it to other monitor I do this also and if I have one monitor I keep it down then you can see responsiveness how your site is responsive like I showed you in Netflix and also how it looks on different devices but I already told you you can see here console.log code is running which means whatever you write in console you can see here if I put some more code is also running code is looking like a wow let's say I write like this I am writing random so I reloaded it code is running code is running like a wow how much execution did I get in this script? all these things can be done with console.log which makes debugging easy especially if you are starting out with javascript so this is console.log then we have prompt I will tell you about variables later but you can use var keyword to make variables later I will tell you let, const why should we use let but now you can think like I want to prompt and I want to write enter your number let's say I want to write this so what will happen if I reload this then it will say enter your number then I will write 34 and if I write ok then 34 will come in A so if I say like this console.log and write and I will tell you one more thing don't be overwhelmed your number is and I will write plus A so your number will come here don't be overwhelmed if you put any number here it will come in console I reload this if I write any number then your number will come here so this is how you can use javascript so this is prompt then there is confirm which you can use if I write var is true and if I write prompt are you sure you want to leave this page and burn your computer ok I will blast this so if you see this then I can do like this is true and I can write blasting your computer I will tell you about all these I am just giving you a demo of what can be done so you can know computer is blasting and if it is not true then I can copy this and put computer is not blasting so if I reload this then our alert comes and after this I will see 3 console logs and after that I will press ok and it is asking me the number suppose I write 420 and I press ok so as soon as I write 420 it is asking me are you sure you want to leave this computer and blast your computer ok I used prompt by mistake I should have done this so I have to confirm this I will do like this and reload and I will put 54 are you sure you want to leave this page and blast your computer I will say yes don't worry I was joking that it was editing and computer is not blasting so here your number is 54 and computer is blasting and if I say no then your computer is not blasting ok so this time it didn't blast so I wrote blasting you can use AFL statements so in this I wanted to tell you what are the capabilities of JavaScript and we will do it and our goal is that we can use JavaScript on front end manipulate buttons play with DOM with class, query selector I will tell you all this but the goal is to make interactive websites and my goal with this video is that you guys can see this course and if you see this course then you will be ready for job I have made Netflix so smoothly you can make any website if you are enjoying till now I will request you to like this video and write I am excited in comment because very few people are watching this video and if you write like this then I will get two way interaction from all the students because very few people are watching this video the last videos so write I am excited in comment and like this video now I will show you how to install Node.js so write Node.js install on google and you will come to Node.js website from where you can install Node.js so download your windows installer if you have never used Node.js in your life and you will see latest version 20 so if you have already installed it then you can update it because we are going to use latest version so here you can see run it and then next and accept license terms and install it like a game like we install a game now here I will not install it automatically in necessary tools because it takes a lot of time with this many things are installed but again I will not do this and as soon as I install it here you can see I will accept it and it is being installed and here you can see I can finish it as soon as I finish it, Node.js will be installed now if you open terminal from here and write node minus minus version so what will happen type node minus minus version and type it or you should show version 20 if you are not showing version 20 then update your node so here you can see latest version of Node.js now I will show you one more thing what is Node.js Node.js is basically JavaScript's V8 engine which is used by Chrome Chrome uses JavaScript's V8 engine to run your script and it was installed in C++ program by Ryan Dahl and I am not sure I am pronouncing it correct but Ryan Dahl had installed it in C++ program in JavaScript's runtime and after that JavaScript's power was being used in our computer in our server now I run Python program directly if you have used Python by any chance or C++, C program any program you have run in your computer so you can run JavaScript program with Node.js so I will show you so if I want to run script.js I will remove terminal and write script.js but I want to warn you that script.js will not work as it is because there are some elements which are available in browser like prompt or confirm so if I write node and script.js then it will not work you can see that it says term node is not recognized so I will restart it so I will restart it shift right click open with code and write node here and write script.js node script.js see it gave me error it says I don't know what alert is because alert is only available in browser so for this I will create a new script named new.js and I will add console logs and my first console log will be hello world so I will write hello world so now if I write node new.js and hit enter so all these things are printed so whatever work I was doing in my browser now I can do all that work in script.js so I can practice javascript by running this js script you can use node.js and write some programs like organizing some content creating new folders moving files from one folder to another or connecting to internet and downloading some files all these can be made with node.js so you can write javascript and run it with node and all these things are possible so node.js possibilities are endless so we will see how the website backend can be made with node.js so let's summarize this video first of all you can use javascript in both backend and frontend if you use it in backend, you can use node.js if you run it in frontend, you can use script.js or script.js which you can include in your HTML now the javascript that is running with node.js and the javascript that is running in your browser there is a big difference because you get some extra elements like prompt, document.getElementById window object document object which we will talk about you get all that but here you don't get some things which you don't get here you can read out file content or folder content and you can also alter it so you can do all these things in node.js so in total there is a big similarity both are javascript and the syntax is same node.js only uses javascript in backend and the script.js content which you can include in your HTML that javascript is to be run in browser so it runs in browser so you can change styles with javascript like I can write something like document.title is equal to and I can write here hey I am good and if I show you the title of this document if I reload it and reload it and I close this server if I run index.js and I close it and I cancel it so here I am good document.title is equal to you can change styles you can say document.body.style. background color is equal to so you get CSS property counterparts like you can put background image you can change background color if I do something like this is equal to red so I will run all of them and reload them and you can see background color is red and it adds inline CSS so it adds inline CSS in body this code adds inline CSS you can use it to add in any element we will see this in future but I was just telling you about the possibilities of javascript we have set up note.js we have set up npm by default if you write npm and enter it you will get npm you will get to see it you can write npm minus minus version and when you write minus minus version you will get to see npm version this is npm which helps you to install packages in your note.js if someone has written a package or code you can use it in your note javascript programs and it is a very amazing thing we will use all of these as packages when we will create websites we will install packages we will not write every code we will solve our problem at hand with that said, I hope you are enjoying tell me in the comment section how is this course going so far and one more request go to sigma web development course playlist and give a review of this course how is this course going so far this course is free so many people say this is free but very few people are watching this course very few people are watching the amount of energy I am putting and the amount of hope I have I am trying to create the best course out there so I want you to go to the first video and tell me how is this course so I hope you are enjoying that's it for this video thank you so much for watching this video and I will see you next time Thank you so much"
+}

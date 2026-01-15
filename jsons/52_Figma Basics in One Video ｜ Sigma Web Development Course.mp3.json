@@ -1,0 +1,5640 @@
+{
+  "chunks": [
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 2.58,
+      "text": " You know when I started my web development journey"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 2.58,
+      "end": 5.22,
+      "text": " I didn't know anything about Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 5.22,
+      "end": 8.32,
+      "text": " I thought that I should write HTML, style it with CSS,"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 8.32,
+      "end": 10.200000000000001,
+      "text": " write it with JavaScript and make a website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 10.200000000000001,
+      "end": 11.540000000000001,
+      "text": " But that doesn't happen"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 11.540000000000001,
+      "end": 13.3,
+      "text": " Designing is very important"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 13.3,
+      "end": 15.22,
+      "text": " and designing is a designer's job"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 15.22,
+      "end": 16.88,
+      "text": " I personally got frustrated"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 16.88,
+      "end": 21.38,
+      "text": " seeing that the designs of my website are not as good as the people who make it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 21.38,
+      "end": 23.14,
+      "text": " and this is where Figma works"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 23.14,
+      "end": 25.6,
+      "text": " that you guys should design your website like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 25.6,
+      "end": 26.92,
+      "text": " so that it looks good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 26.92,
+      "end": 28.46,
+      "text": " because yes you guys will bring fonts"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 28.46,
+      "end": 29.92,
+      "text": " you guys will make navbars"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 29.92,
+      "end": 32.160000000000004,
+      "text": " you guys will be responsive to your website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 32.160000000000004,
+      "end": 36.260000000000005,
+      "text": " but you guys have to think about the look and feel of your website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 36.260000000000005,
+      "end": 37.800000000000004,
+      "text": " and that's what Figma is used for"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 37.800000000000004,
+      "end": 41.0,
+      "text": " I was introduced to Figma when I went to Lovebaro University"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 41.0,
+      "end": 42.760000000000005,
+      "text": " and after learning Figma there"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 42.760000000000005,
+      "end": 45.300000000000004,
+      "text": " my web development journey changed forever"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 45.300000000000004,
+      "end": 47.1,
+      "text": " because now I was focusing on designs"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 47.1,
+      "end": 48.92,
+      "text": " instead of only focusing on code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 48.92,
+      "end": 51.22,
+      "text": " and this changes a lot"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 51.22,
+      "end": 53.22,
+      "text": " I will tell you about Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 53.22,
+      "end": 55.8,
+      "text": " how it unlocks new possibilities"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 55.8,
+      "end": 57.84,
+      "text": " and how much power you get"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 57.84,
+      "end": 59.56,
+      "text": " just by learning Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 59.6,
+      "end": 61.300000000000004,
+      "text": " you guys just like this video"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 61.300000000000004,
+      "end": 64.10000000000001,
+      "text": " and write sigma bachop in the comment section below"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 64.10000000000001,
+      "end": 65.48,
+      "text": " let's go to the computer screen"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 65.48,
+      "end": 67.48,
+      "text": " let's roll the intro"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 75.36,
+      "end": 77.36,
+      "text": " so guys this video might come as a surprise"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 77.36,
+      "end": 79.36,
+      "text": " but Figma is a very important tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 79.36,
+      "end": 81.36,
+      "text": " and it's very important to understand it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 81.36,
+      "end": 82.56,
+      "text": " now what is Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 82.56,
+      "end": 84.56,
+      "text": " if I tell you what is Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 84.56,
+      "end": 86.56,
+      "text": " and if you write it on Google"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 86.56,
+      "end": 87.56,
+      "text": " what is Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 87.56,
+      "end": 88.98,
+      "text": " then you will get to see it here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 88.98,
+      "end": 90.98,
+      "text": " Figma is the leading collaborative design tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 90.98,
+      "end": 92.98,
+      "text": " for building meaningful products"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 92.98,
+      "end": 94.98,
+      "text": " suppose I am making a website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 94.98,
+      "end": 96.98,
+      "text": " I have asked you to make a website of Lenskart"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 96.98,
+      "end": 98.98,
+      "text": " or Flipkart or Amazon"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 98.98,
+      "end": 100.98,
+      "text": " or any other website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 100.98,
+      "end": 102.98,
+      "text": " you get hired"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 102.98,
+      "end": 104.98,
+      "text": " now what will you do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 104.98,
+      "end": 106.98,
+      "text": " you won't just write code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 106.98,
+      "end": 108.98,
+      "text": " even if you start writing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 108.98,
+      "end": 110.98,
+      "text": " there is a very less chance"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 110.98,
+      "end": 112.98,
+      "text": " that you will make a good website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 112.98,
+      "end": 114.98,
+      "text": " because to make a good website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 114.98,
+      "end": 116.98,
+      "text": " your design should be good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 116.98,
+      "end": 118.98,
+      "text": " so there are two things to develop"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 118.98,
+      "end": 120.98,
+      "text": " first of all, I understood this thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 120.98,
+      "end": 122.98,
+      "text": " very late in my career"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 122.98,
+      "end": 124.98,
+      "text": " I will be very honest with you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 124.98,
+      "end": 126.98,
+      "text": " design means to make something"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 126.98,
+      "end": 128.98000000000002,
+      "text": " that looks good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 128.98000000000002,
+      "end": 130.98000000000002,
+      "text": " and developing means to remove"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 130.98000000000002,
+      "end": 132.98000000000002,
+      "text": " the design completely in the code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 132.98000000000002,
+      "end": 134.98000000000002,
+      "text": " so this is our development"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 134.98000000000002,
+      "end": 136.98000000000002,
+      "text": " you have to write HTML CSS"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 136.98000000000002,
+      "end": 138.98000000000002,
+      "text": " and achieve exactly what is designed"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 138.98000000000002,
+      "end": 140.98000000000002,
+      "text": " before making HTML CSS in JavaScript"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 140.98000000000002,
+      "end": 142.98000000000002,
+      "text": " people used to make it in Photoshop"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 142.98000000000002,
+      "end": 144.98000000000002,
+      "text": " and you will get to see"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 144.98,
+      "end": 146.98,
+      "text": " more of it in the future"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 146.98,
+      "end": 148.98,
+      "text": " so what used to happen"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 148.98,
+      "end": 150.98,
+      "text": " there were freelancing jobs"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 150.98,
+      "end": 152.98,
+      "text": " for PSD to HTML"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 152.98,
+      "end": 154.98,
+      "text": " they used to make it in PSD"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 154.98,
+      "end": 156.98,
+      "text": " and then they used to say"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 156.98,
+      "end": 158.98,
+      "text": " this is our Photoshop file"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 158.98,
+      "end": 160.98,
+      "text": " convert it to HTML"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 160.98,
+      "end": 162.98,
+      "text": " so people from PSD to HTML"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 162.98,
+      "end": 164.98,
+      "text": " used to earn a lot of money"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 164.98,
+      "end": 166.98,
+      "text": " because the work was full of development"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 166.98,
+      "end": 168.98,
+      "text": " but now things are getting modern"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 168.98,
+      "end": 170.98,
+      "text": " and Figma is a tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 170.98,
+      "end": 172.98,
+      "text": " which is made for this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 172.98,
+      "end": 174.98,
+      "text": " so you can collaborate with people"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 174.98,
+      "end": 176.98,
+      "text": " and keep your designs in front"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 176.98,
+      "end": 178.98,
+      "text": " now if you see here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 178.98,
+      "end": 180.98,
+      "text": " Figma is a leading collaborative design tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 180.98,
+      "end": 182.98,
+      "text": " for building meaningful products"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 182.98,
+      "end": 184.98,
+      "text": " not for websites"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 184.98,
+      "end": 186.98,
+      "text": " so this is not only for websites"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 186.98,
+      "end": 188.98,
+      "text": " it is used to make products"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 188.98,
+      "end": 190.98,
+      "text": " you can draw with it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 190.98,
+      "end": 192.98,
+      "text": " you can make vectors with it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 192.98,
+      "end": 194.98,
+      "text": " you can make icons with it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 194.98,
+      "end": 196.98,
+      "text": " you can make logo with it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 196.98,
+      "end": 198.98,
+      "text": " you can do all the work"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 198.98,
+      "end": 200.98,
+      "text": " with this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 200.98,
+      "end": 202.98,
+      "text": " when you use Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 202.98,
+      "end": 204.98,
+      "text": " it is a community"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 204.98,
+      "end": 206.98,
+      "text": " you get instant access to"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 206.98,
+      "end": 208.98,
+      "text": " the things made by people"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 208.98,
+      "end": 210.98,
+      "text": " you can go to Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 210.98,
+      "end": 212.98,
+      "text": " and show designs"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 212.98,
+      "end": 214.98,
+      "text": " you can use designs"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 214.98,
+      "end": 216.98,
+      "text": " which people have made"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 216.98,
+      "end": 218.98,
+      "text": " and kept in the community"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 218.98,
+      "end": 220.98,
+      "text": " you can make those open source designs"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 220.98,
+      "end": 222.98,
+      "text": " with different people"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 222.98,
+      "end": 224.98,
+      "text": " you can work on one design"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 224.98,
+      "end": 226.98,
+      "text": " and that design can start"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 226.98,
+      "end": 228.98,
+      "text": " with a design which someone else has made"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 228.98,
+      "end": 230.98,
+      "text": " so you can see this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 230.98,
+      "end": 232.98,
+      "text": " when you come to Figma.com"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 232.98,
+      "end": 234.98,
+      "text": " now let's say I search"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 234.98,
+      "end": 236.98,
+      "text": " Figma, I'll write Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 236.98,
+      "end": 238.98,
+      "text": " and I'll write blog"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 238.98,
+      "end": 240.98,
+      "text": " so you'll get a lot of things"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 240.98,
+      "end": 242.98,
+      "text": " in Figma community"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 242.98,
+      "end": 244.98,
+      "text": " I'll write blog design"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 244.98,
+      "end": 246.98,
+      "text": " and you'll get files in Figma community"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 246.98,
+      "end": 248.98,
+      "text": " so in Figma.com community"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 248.98,
+      "end": 250.98,
+      "text": " I'll get some free files"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 250.98,
+      "end": 252.98,
+      "text": " which I can make"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 252.98,
+      "end": 254.98,
+      "text": " so here someone has made this blog app"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 254.98,
+      "end": 256.98,
+      "text": " and if I open it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 256.98,
+      "end": 258.98,
+      "text": " you can see this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 258.98,
+      "end": 260.98,
+      "text": " so this is our blog app"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 260.98,
+      "end": 262.98,
+      "text": " I'll click here and I can zoom in"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 262.98,
+      "end": 264.98,
+      "text": " and zoom in and see"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 264.98,
+      "end": 266.98,
+      "text": " how it looks"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 266.98,
+      "end": 268.98,
+      "text": " so someone has designed this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 268.98,
+      "end": 270.98,
+      "text": " and he has decided that the blog"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 270.98,
+      "end": 272.98,
+      "text": " will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 272.98,
+      "end": 274.98,
+      "text": " and here I'll get my name"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 274.98,
+      "end": 276.98,
+      "text": " and the blog, projects, design"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 276.98,
+      "end": 278.98,
+      "text": " and here everything is light and dark"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 278.98,
+      "end": 280.98,
+      "text": " and he has given me resources"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 280.98,
+      "end": 282.98,
+      "text": " so copy from here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 282.98,
+      "end": 284.98,
+      "text": " and I'll show you something"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 284.98,
+      "end": 286.98,
+      "text": " how easy it is to make Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 286.98,
+      "end": 288.98,
+      "text": " so this is your home page, light theme"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 288.98,
+      "end": 290.98,
+      "text": " dark theme, everything is here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 290.98,
+      "end": 292.98,
+      "text": " you just have to convert it into code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 292.98,
+      "end": 294.98,
+      "text": " now let me tell you something"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 294.98,
+      "end": 296.98,
+      "text": " this is not a photoshop file"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 296.98,
+      "end": 298.98,
+      "text": " I'll show you something"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 298.98,
+      "end": 300.98,
+      "text": " if I click on open with Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 300.98,
+      "end": 302.98,
+      "text": " and log in to my account"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 302.98,
+      "end": 304.98,
+      "text": " I can log in and go to my Figma account"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 304.98,
+      "end": 306.98,
+      "text": " so after logging in"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 306.98,
+      "end": 308.98,
+      "text": " I'll open in Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 308.98,
+      "end": 310.98,
+      "text": " so I can use it as a web app"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 310.98,
+      "end": 312.98,
+      "text": " I can download its desktop app"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 312.98,
+      "end": 314.98,
+      "text": " so it's up to you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 314.98,
+      "end": 316.98,
+      "text": " when you open Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 316.98,
+      "end": 318.98,
+      "text": " it looks like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 318.98,
+      "end": 320.98,
+      "text": " don't be haunted by its interface"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 320.98,
+      "end": 322.98,
+      "text": " just press control and zoom in"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 322.98,
+      "end": 324.98,
+      "text": " otherwise you'll just scroll"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 324.98,
+      "end": 326.98,
+      "text": " so control scroll will zoom in"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 326.98,
+      "end": 328.98,
+      "text": " and scroll will be like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 328.98,
+      "end": 330.98,
+      "text": " so let's say we want to make this page"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 330.98,
+      "end": 332.98,
+      "text": " so we'll come here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 332.98,
+      "end": 334.98,
+      "text": " and click here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 334.98,
+      "end": 336.98,
+      "text": " we'll get to know a lot about it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 336.98,
+      "end": 338.98,
+      "text": " Figma has a new thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 338.98,
+      "end": 340.98,
+      "text": " which is development mode"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 340.98,
+      "end": 342.98,
+      "text": " which will give you code directly"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 342.98,
+      "end": 344.98,
+      "text": " but I won't use it now"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 344.98,
+      "end": 346.98,
+      "text": " because it's experimental"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 346.98,
+      "end": 348.98,
+      "text": " and there will be a lot of updates"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 348.98,
+      "end": 350.98,
+      "text": " so watch for this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 350.98,
+      "end": 352.98,
+      "text": " maybe it'll get updated"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 352.98,
+      "end": 354.98,
+      "text": " but you can see here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 354.98,
+      "end": 356.98,
+      "text": " you can see all the gaps"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 356.98,
+      "end": 358.98,
+      "text": " it says make navbar"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 358.98,
+      "end": 360.98,
+      "text": " and put all these"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 360.98,
+      "end": 362.98,
+      "text": " then I'll show you one more thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 362.98,
+      "end": 364.98,
+      "text": " you can click here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 364.98,
+      "end": 366.98,
+      "text": " and open with code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 366.98,
+      "end": 368.98,
+      "text": " and using Figma's"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 368.98,
+      "end": 370.98,
+      "text": " VS Code extension"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 370.98,
+      "end": 372.98,
+      "text": " you can make it right into VS Code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 372.98,
+      "end": 374.98,
+      "text": " but I won't tell you that in this video"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 374.98,
+      "end": 376.98,
+      "text": " I'll just cover Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 376.98,
+      "end": 378.98,
+      "text": " which will be most useful"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 378.98,
+      "end": 380.98,
+      "text": " to you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 380.98,
+      "end": 382.98,
+      "text": " so the most useful property"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 382.98,
+      "end": 384.98,
+      "text": " I'll say feature sorry not property"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 384.98,
+      "end": 386.98,
+      "text": " feature of sigma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 386.98,
+      "end": 388.98,
+      "text": " you'll just click here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 388.98,
+      "end": 390.98,
+      "text": " or you can put a comment"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 390.98,
+      "end": 392.98,
+      "text": " let's say we're making this website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 392.98,
+      "end": 394.98,
+      "text": " and we're deciding"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 394.98,
+      "end": 396.98,
+      "text": " the design of this website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 396.98,
+      "end": 398.98,
+      "text": " let's say there's a guy"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 398.98,
+      "end": 400.98,
+      "text": " named Vaibhav"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 400.98,
+      "end": 402.98,
+      "text": " and I want to tell him"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 402.98,
+      "end": 404.98,
+      "text": " that the blog you've written here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 404.98,
+      "end": 406.98,
+      "text": " is not looking good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 406.98,
+      "end": 408.98,
+      "text": " so I'll write"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 408.98,
+      "end": 410.98,
+      "text": " this large image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 410.98,
+      "end": 412.98,
+      "text": " is not looking good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 412.98,
+      "end": 414.98,
+      "text": " large text is not looking good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 414.98,
+      "end": 416.98,
+      "text": " I can say something like"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 416.98,
+      "end": 418.98,
+      "text": " either replace it with an image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 418.98,
+      "end": 420.98,
+      "text": " or remove it altogether"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 420.98,
+      "end": 422.98,
+      "text": " remove it altogether"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 422.98,
+      "end": 424.98,
+      "text": " so I'll write"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 424.98,
+      "end": 426.98,
+      "text": " altogether"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 426.98,
+      "end": 428.98,
+      "text": " I can say something like"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 428.98,
+      "end": 430.98,
+      "text": " I've put my comment"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 430.98,
+      "end": 432.98,
+      "text": " and here it is"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 432.98,
+      "end": 434.98,
+      "text": " so whenever Vaibhav opens"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 434.98,
+      "end": 436.98,
+      "text": " he'll say ok"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 436.98,
+      "end": 438.98,
+      "text": " large text is not looking good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 438.98,
+      "end": 440.98,
+      "text": " he'll say ok"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 440.98,
+      "end": 442.98,
+      "text": " so he'll remove it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 442.98,
+      "end": 444.98,
+      "text": " and here he'll mark"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 444.98,
+      "end": 446.98,
+      "text": " this comment as resolved"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 446.98,
+      "end": 448.98,
+      "text": " so the comment here is resolved"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 448.98,
+      "end": 450.98,
+      "text": " but still you want to see"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 450.98,
+      "end": 452.98,
+      "text": " your resolved comments"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 452.98,
+      "end": 454.98,
+      "text": " so you can click on the filter and see"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 454.98,
+      "end": 456.98,
+      "text": " your resolved comments"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 456.98,
+      "end": 458.98,
+      "text": " you'll see the comments here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 458.98,
+      "end": 460.98,
+      "text": " so what Vaibhav can do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 460.98,
+      "end": 462.98,
+      "text": " is"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 462.98,
+      "end": 464.98,
+      "text": " remove your resolved comments"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 464.98,
+      "end": 466.98,
+      "text": " so you can add as many comments"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 466.98,
+      "end": 468.98,
+      "text": " as you want"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 468.98,
+      "end": 470.98,
+      "text": " so Vaibhav will fix this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 470.98,
+      "end": 472.98,
+      "text": " so he'll delete it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 472.98,
+      "end": 474.98,
+      "text": " so he'll say ok"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 474.98,
+      "end": 476.98,
+      "text": " let's delete the blog"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 476.98,
+      "end": 478.98,
+      "text": " so he'll come to the hero section"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 478.98,
+      "end": 480.98,
+      "text": " and delete the blog"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 480.98,
+      "end": 482.98,
+      "text": " so he'll delete the blog"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 482.98,
+      "end": 484.98,
+      "text": " and he'll also"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 484.98,
+      "end": 486.98,
+      "text": " delete this container"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 486.98,
+      "end": 488.98,
+      "text": " sorry not this container"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 488.98,
+      "end": 490.98,
+      "text": " he'll delete this container"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 490.98,
+      "end": 492.98,
+      "text": " so he'll remove it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 492.98,
+      "end": 494.98,
+      "text": " so he can do this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 494.98,
+      "end": 496.98,
+      "text": " so I'll do CTRL Z"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 496.98,
+      "end": 498.98,
+      "text": " as it was before"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 498.98,
+      "end": 500.98,
+      "text": " you can do it in your word"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 500.98,
+      "end": 502.98,
+      "text": " so it's over all"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 502.98,
+      "end": 504.98,
+      "text": " I'll close it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 504.98,
+      "end": 506.98,
+      "text": " because I want to show you from scratch"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 506.98,
+      "end": 508.98,
+      "text": " one more thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 508.98,
+      "end": 510.98,
+      "text": " so I'll create a new file"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 510.98,
+      "end": 512.98,
+      "text": " and tell you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 512.98,
+      "end": 514.98,
+      "text": " so I'll write Figma.com"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 514.98,
+      "end": 516.98,
+      "text": " got it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 516.98,
+      "end": 518.98,
+      "text": " Figma.com"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 518.98,
+      "end": 520.98,
+      "text": " and as I write Figma.com"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 520.98,
+      "end": 522.98,
+      "text": " Figma's website will open"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 522.98,
+      "end": 524.98,
+      "text": " and here you can see the interface"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 524.98,
+      "end": 526.98,
+      "text": " you can create anything"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 526.98,
+      "end": 528.98,
+      "text": " so you can create anything"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 528.98,
+      "end": 530.98,
+      "text": " so you can see the plus design file"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 530.98,
+      "end": 532.98,
+      "text": " click on it and you'll get a new design file"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 532.98,
+      "end": 534.98,
+      "text": " here it's written untitled Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 534.98,
+      "end": 536.98,
+      "text": " there are two ways to use Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 536.98,
+      "end": 538.98,
+      "text": " either you can use Figma's web app"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 538.98,
+      "end": 540.98,
+      "text": " or Figma's desktop app"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 540.98,
+      "end": 542.98,
+      "text": " the benefit of using Figma's desktop app"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 542.98,
+      "end": 544.98,
+      "text": " is that if you live in a place where"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 544.98,
+      "end": 546.98,
+      "text": " internet is not available or you want to use"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 546.98,
+      "end": 548.98,
+      "text": " Figma in flight"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 548.98,
+      "end": 550.98,
+      "text": " then you can do it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 550.98,
+      "end": 552.98,
+      "text": " otherwise I prefer my web app"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 552.98,
+      "end": 554.98,
+      "text": " now you can see"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 554.98,
+      "end": 556.98,
+      "text": " many things in it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 556.98,
+      "end": 558.98,
+      "text": " like in Photoshop"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 558.98,
+      "end": 560.98,
+      "text": " all the icons are here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 560.98,
+      "end": 562.98,
+      "text": " all the tools are here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 562.98,
+      "end": 564.98,
+      "text": " you can double click"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 564.98,
+      "end": 566.98,
+      "text": " and change the name of the tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 566.98,
+      "end": 568.98,
+      "text": " suppose I'm creating a website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 568.98,
+      "end": 570.98,
+      "text": " and that website is"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 570.98,
+      "end": 572.98,
+      "text": " whirlpool website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 572.98,
+      "end": 574.98,
+      "text": " suppose I'm creating a website for whirlpool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 574.98,
+      "end": 576.98,
+      "text": " so I've written whirlpool website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 576.98,
+      "end": 578.98,
+      "text": " and after writing whirlpool website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 578.98,
+      "end": 580.98,
+      "text": " the first thing I'll do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 580.98,
+      "end": 582.98,
+      "text": " is to create a frame"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 582.98,
+      "end": 584.98,
+      "text": " and by creating a frame"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 584.98,
+      "end": 586.98,
+      "text": " I can choose the size"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 586.98,
+      "end": 588.98,
+      "text": " of my frame"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 588.98,
+      "end": 590.98,
+      "text": " so in most of the cases I choose"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 590.98,
+      "end": 592.98,
+      "text": " desktop or if you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 592.98,
+      "end": 594.98,
+      "text": " don't want to choose desktop"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 594.98,
+      "end": 596.98,
+      "text": " then suppose"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 596.98,
+      "end": 598.98,
+      "text": " you want to choose a 1080p monitor"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 598.98,
+      "end": 600.98,
+      "text": " then what will you do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 600.98,
+      "end": 602.98,
+      "text": " you'll come to presentation and choose"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 602.98,
+      "end": 604.98,
+      "text": " 1920x1080"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 604.98,
+      "end": 606.98,
+      "text": " but in most of the cases if you choose"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 606.98,
+      "end": 608.98,
+      "text": " MacBook Pro then it will work"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 608.98,
+      "end": 610.98,
+      "text": " or you can choose desktop"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 610.98,
+      "end": 612.98,
+      "text": " so I've chosen desktop"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 612.98,
+      "end": 614.98,
+      "text": " now what I can do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 614.98,
+      "end": 616.98,
+      "text": " I'll show you the tools one by one"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 616.98,
+      "end": 618.98,
+      "text": " there is a move tool and scale tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 618.98,
+      "end": 620.98,
+      "text": " scale tool will scale all your elements"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 620.98,
+      "end": 622.98,
+      "text": " I'll show you in a while"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 622.98,
+      "end": 624.98,
+      "text": " but let's say I want to create a navbar"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 624.98,
+      "end": 626.98,
+      "text": " so I'll come to rectangle"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 626.98,
+      "end": 628.98,
+      "text": " and suppose I want to create a navbar"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 628.98,
+      "end": 630.98,
+      "text": " which will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 630.98,
+      "end": 632.98,
+      "text": " and I want my navbar to be black"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 632.98,
+      "end": 634.98,
+      "text": " so I can use fill and black"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 634.98,
+      "end": 636.98,
+      "text": " suppose I want to add some text"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 636.98,
+      "end": 638.98,
+      "text": " so I'll use this text tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 638.98,
+      "end": 640.98,
+      "text": " and suppose I want to write whirlpool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 640.98,
+      "end": 642.98,
+      "text": " and I want to resize this whirlpool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 642.98,
+      "end": 644.98,
+      "text": " so if I resize like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 644.98,
+      "end": 646.98,
+      "text": " then I can't do it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 646.98,
+      "end": 648.98,
+      "text": " you can see I can't resize"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 648.98,
+      "end": 650.98,
+      "text": " so here we use scale tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 650.98,
+      "end": 652.98,
+      "text": " I'll come to scale tool and resize"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 652.98,
+      "end": 654.98,
+      "text": " so the text will also get bigger"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 654.98,
+      "end": 656.98,
+      "text": " so why did we use kumila and figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 656.98,
+      "end": 658.98,
+      "text": " we used it because"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 658.98,
+      "end": 660.98,
+      "text": " if we write this in code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 660.98,
+      "end": 662.98,
+      "text": " then we'll show the person who is consuming"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 662.98,
+      "end": 664.98,
+      "text": " our client, client will say"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 664.98,
+      "end": 666.98,
+      "text": " no it doesn't look good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 666.98,
+      "end": 668.98,
+      "text": " so I wrote this much code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 668.98,
+      "end": 670.98,
+      "text": " and he didn't like it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 670.98,
+      "end": 672.98,
+      "text": " so we need a drag and drop system"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 672.98,
+      "end": 674.98,
+      "text": " so I wrote the whirlpool like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 674.98,
+      "end": 676.98,
+      "text": " as you can see"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 676.98,
+      "end": 678.98,
+      "text": " so let me show you one more thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 678.98,
+      "end": 680.98,
+      "text": " when I go to community"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 680.98,
+      "end": 682.98,
+      "text": " I search here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 682.98,
+      "end": 684.98,
+      "text": " and I write icons"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 684.98,
+      "end": 686.98,
+      "text": " I wrote icons"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 686.98,
+      "end": 688.98,
+      "text": " so I'll get some icons"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 688.98,
+      "end": 690.98,
+      "text": " which people have already made"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 690.98,
+      "end": 692.98,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 692.98,
+      "end": 694.98,
+      "text": " someone has made a UI toolkit"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 694.98,
+      "end": 696.98,
+      "text": " which is paid"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 696.98,
+      "end": 698.98,
+      "text": " but let's do one thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 698.98,
+      "end": 700.98,
+      "text": " we'll get many things free"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 700.98,
+      "end": 702.98,
+      "text": " we'll see only free resources"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 702.98,
+      "end": 704.98,
+      "text": " and we'll say we want only free"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 704.98,
+      "end": 706.98,
+      "text": " so let me tell you that people work well"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 706.98,
+      "end": 708.98,
+      "text": " make good icons"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 708.98,
+      "end": 710.98,
+      "text": " make paid ones, you can also earn money"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 710.98,
+      "end": 712.98,
+      "text": " I just want to tell you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 712.98,
+      "end": 714.98,
+      "text": " let me show you one thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 714.98,
+      "end": 716.98,
+      "text": " suppose I want to use this icon"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 716.98,
+      "end": 718.98,
+      "text": " in whirlpool I want to use this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 718.98,
+      "end": 720.98,
+      "text": " suppose, I may not use this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 720.98,
+      "end": 722.98,
+      "text": " but suppose I want to use this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 722.98,
+      "end": 724.98,
+      "text": " I'll double click"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 724.98,
+      "end": 726.98,
+      "text": " I'll do ctrl c"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 726.98,
+      "end": 728.98,
+      "text": " and it'll come here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 728.98,
+      "end": 730.98,
+      "text": " now what I can do is"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 730.98,
+      "end": 732.98,
+      "text": " change the color of icon"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 732.98,
+      "end": 734.98,
+      "text": " it's black now"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 734.98,
+      "end": 736.98,
+      "text": " so how will I make it white"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 736.98,
+      "end": 738.98,
+      "text": " so first I'll bring it here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 738.98,
+      "end": 740.98,
+      "text": " bring to front"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 740.98,
+      "end": 742.98,
+      "text": " and I want to make it white"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 742.98,
+      "end": 744.98,
+      "text": " so if you click on design"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 744.98,
+      "end": 746.98,
+      "text": " you can see here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 746.98,
+      "end": 748.98,
+      "text": " I'll make its selection color white"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 748.98,
+      "end": 750.98,
+      "text": " and I'll put it here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 750.98,
+      "end": 752.98,
+      "text": " this is my logo"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 752.98,
+      "end": 754.98,
+      "text": " now it's looking good or not"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 754.98,
+      "end": 756.98,
+      "text": " that's a different thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 756.98,
+      "end": 758.98,
+      "text": " I'll decide while designing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 758.98,
+      "end": 760.98,
+      "text": " and then maybe"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 760.98,
+      "end": 762.98,
+      "text": " I'll make a rectangle here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 762.98,
+      "end": 764.98,
+      "text": " like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 764.98,
+      "end": 766.98,
+      "text": " and in this rectangle"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 766.98,
+      "end": 768.98,
+      "text": " I'll write home"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 768.98,
+      "end": 770.98,
+      "text": " about and all that"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 770.98,
+      "end": 772.98,
+      "text": " so you can do all this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 772.98,
+      "end": 774.98,
+      "text": " or you can put different text"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 774.98,
+      "end": 776.98,
+      "text": " if you're starting out"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 776.98,
+      "end": 778.98,
+      "text": " I'll write home"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 778.98,
+      "end": 780.98,
+      "text": " and then I'll replicate it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 780.98,
+      "end": 782.98,
+      "text": " and I'll use scale tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 782.98,
+      "end": 784.98,
+      "text": " and make it smaller"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 784.98,
+      "end": 786.98,
+      "text": " so I want to tell you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 786.98,
+      "end": 788.98,
+      "text": " that you can make your design"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 788.98,
+      "end": 790.98,
+      "text": " now I'll replicate it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 790.98,
+      "end": 792.98,
+      "text": " about, contact us"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 792.98,
+      "end": 794.98,
+      "text": " I'm leaving space for 44"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 794.98,
+      "end": 796.98,
+      "text": " so I'll write it here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 796.98,
+      "end": 798.98,
+      "text": " about us"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 798.98,
+      "end": 800.98,
+      "text": " then I'll"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 800.98,
+      "end": 802.98,
+      "text": " use selection tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 802.98,
+      "end": 804.98,
+      "text": " and move tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 804.98,
+      "end": 806.98,
+      "text": " and select both"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 806.98,
+      "end": 808.98,
+      "text": " and drag them here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 808.98,
+      "end": 810.98,
+      "text": " so I'll drag them to 44"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 810.98,
+      "end": 812.98,
+      "text": " so I've made it to 44"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 812.98,
+      "end": 814.98,
+      "text": " and I'll put it here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 814.98,
+      "end": 816.98,
+      "text": " and I'll do what I want"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 816.98,
+      "end": 818.98,
+      "text": " so I can make this website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 818.98,
+      "end": 820.98,
+      "text": " now"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 820.98,
+      "end": 822.98,
+      "text": " pen tool is very useful"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 822.98,
+      "end": 824.98,
+      "text": " suppose I want to make a circle"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 824.98,
+      "end": 826.98,
+      "text": " so I'll go to shape section"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 826.98,
+      "end": 828.98,
+      "text": " and make arrow"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 828.98,
+      "end": 830.98,
+      "text": " ellipse"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 830.98,
+      "end": 832.98,
+      "text": " if I press shift and drag it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 832.98,
+      "end": 834.98,
+      "text": " it'll be my circle"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 834.98,
+      "end": 836.98,
+      "text": " but if I don't press shift"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 836.98,
+      "end": 838.98,
+      "text": " and select it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 838.98,
+      "end": 840.98,
+      "text": " I can make any shape"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 840.98,
+      "end": 842.98,
+      "text": " suppose I want to make this shape"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 842.98,
+      "end": 844.98,
+      "text": " and I want to fill it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 844.98,
+      "end": 846.98,
+      "text": " I can do it with green color"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 846.98,
+      "end": 848.98,
+      "text": " I know it's not looking good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 848.98,
+      "end": 850.98,
+      "text": " but let's do it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 850.98,
+      "end": 852.98,
+      "text": " I can do it like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 852.98,
+      "end": 854.98,
+      "text": " and suppose I want"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 854.98,
+      "end": 856.98,
+      "text": " a rectangle"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 856.98,
+      "end": 858.98,
+      "text": " which is here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 858.98,
+      "end": 860.98,
+      "text": " and I want to put a copy of it here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 860.98,
+      "end": 862.98,
+      "text": " and you can see dots"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 862.98,
+      "end": 864.98,
+      "text": " I can give border radius"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 864.98,
+      "end": 866.98,
+      "text": " which was done with border radius"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 866.98,
+      "end": 868.98,
+      "text": " it can be easily done here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 868.98,
+      "end": 870.98,
+      "text": " and suppose I want to put"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 870.98,
+      "end": 872.98,
+      "text": " another image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 872.98,
+      "end": 874.98,
+      "text": " so you can use Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 874.98,
+      "end": 876.98,
+      "text": " to make such websites"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 876.98,
+      "end": 878.98,
+      "text": " you can take many things from community"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 878.98,
+      "end": 880.98,
+      "text": " you can make components"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 880.98,
+      "end": 882.98,
+      "text": " so what you'll do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 882.98,
+      "end": 884.98,
+      "text": " by making components"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 884.98,
+      "end": 886.98,
+      "text": " is you can use them"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 886.98,
+      "end": 888.98,
+      "text": " now another thing I like about Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 888.98,
+      "end": 890.98,
+      "text": " is suppose you want to export it as an image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 890.98,
+      "end": 892.98,
+      "text": " so by clicking on export"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 892.98,
+      "end": 894.98,
+      "text": " and any format"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 894.98,
+      "end": 896.98,
+      "text": " be it pdf, jpg or svg"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 896.98,
+      "end": 898.98,
+      "text": " you can export it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 898.98,
+      "end": 900.98,
+      "text": " and how much size png you want to export"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 900.98,
+      "end": 902.98,
+      "text": " it will be your choice"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 902.98,
+      "end": 904.98,
+      "text": " so you can export it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 904.98,
+      "end": 906.98,
+      "text": " as soon as you click on export ellipse 1"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 906.98,
+      "end": 908.98,
+      "text": " and preview it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 908.98,
+      "end": 910.98,
+      "text": " it's exported as an image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 910.98,
+      "end": 912.98,
+      "text": " so any community design"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 912.98,
+      "end": 914.98,
+      "text": " and if there's something in it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 914.98,
+      "end": 916.98,
+      "text": " you can export it as an image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 916.98,
+      "end": 918.98,
+      "text": " so you can take out"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 918.98,
+      "end": 920.98,
+      "text": " images from your Figma design"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 920.98,
+      "end": 922.98,
+      "text": " and use it in your website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 922.98,
+      "end": 924.98,
+      "text": " which is a great thing in my opinion"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 924.98,
+      "end": 926.98,
+      "text": " it's very easy"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 926.98,
+      "end": 928.98,
+      "text": " now you can make multiple pages"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 928.98,
+      "end": 930.98,
+      "text": " so I've made page 2"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 930.98,
+      "end": 932.98,
+      "text": " page 1 has all these things"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 932.98,
+      "end": 934.98,
+      "text": " suppose I want to make page 2"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 934.98,
+      "end": 936.98,
+      "text": " suppose some other page"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 936.98,
+      "end": 938.98,
+      "text": " some people make different pages in different frames"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 938.98,
+      "end": 940.98,
+      "text": " so if I press ctrl and zoom out"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 940.98,
+      "end": 942.98,
+      "text": " so what can we do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 942.98,
+      "end": 944.98,
+      "text": " we can use another frame"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 944.98,
+      "end": 946.98,
+      "text": " we can say show me in phone"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 946.98,
+      "end": 948.98,
+      "text": " so I'll say iPhone 14 and 15 Pro Max"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 948.98,
+      "end": 950.98,
+      "text": " I've taken this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 950.98,
+      "end": 952.98,
+      "text": " and zoom in and show you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 952.98,
+      "end": 954.98,
+      "text": " how it looks in 14 and 15"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 954.98,
+      "end": 956.98,
+      "text": " so we'll make it in different ways"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 956.98,
+      "end": 958.98,
+      "text": " so it's very honest and self explanatory"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 958.98,
+      "end": 960.98,
+      "text": " I don't want to tell you one by one"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 960.98,
+      "end": 962.98,
+      "text": " what is polygon, ellipse, star"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 962.98,
+      "end": 964.98,
+      "text": " this is place image and video"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 964.98,
+      "end": 966.98,
+      "text": " but before that"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 966.98,
+      "end": 968.98,
+      "text": " I'll make a rectangle"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 968.98,
+      "end": 970.98,
+      "text": " and by making this rectangle"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 970.98,
+      "end": 972.98,
+      "text": " and by keeping it like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 972.98,
+      "end": 974.98,
+      "text": " I'll fill it with black"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 974.98,
+      "end": 976.98,
+      "text": " like I did in the desktop layout"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 976.98,
+      "end": 978.98,
+      "text": " so suppose I've made it like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 978.98,
+      "end": 980.98,
+      "text": " now what I can do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 980.98,
+      "end": 982.98,
+      "text": " I can make it an auto layout"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 982.98,
+      "end": 984.98,
+      "text": " and after this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 984.98,
+      "end": 986.98,
+      "text": " I want to tell you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 986.98,
+      "end": 988.98,
+      "text": " what is place image and video"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 988.98,
+      "end": 990.98,
+      "text": " so here I have an image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 990.98,
+      "end": 992.98,
+      "text": " which is"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 992.98,
+      "end": 994.98,
+      "text": " this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 994.98,
+      "end": 996.98,
+      "text": " I've already selected this image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 996.98,
+      "end": 998.98,
+      "text": " and what I'll do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 998.98,
+      "end": 1000.98,
+      "text": " is keep it like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1000.98,
+      "end": 1002.98,
+      "text": " so you can see that my image is"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1002.98,
+      "end": 1004.98,
+      "text": " resizing automatically"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1004.98,
+      "end": 1006.98,
+      "text": " so you can see that I can rotate this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1006.98,
+      "end": 1008.98,
+      "text": " and resize it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1008.98,
+      "end": 1010.98,
+      "text": " and if I resize it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1010.98,
+      "end": 1012.98,
+      "text": " it will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1012.98,
+      "end": 1014.98,
+      "text": " so your image is coming"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1014.98,
+      "end": 1016.98,
+      "text": " so I can put it like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1016.98,
+      "end": 1018.98,
+      "text": " and I can change its image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1018.98,
+      "end": 1020.98,
+      "text": " I'll show you here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1020.98,
+      "end": 1022.98,
+      "text": " and I can also do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1022.98,
+      "end": 1024.98,
+      "text": " some basic color correction"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1024.98,
+      "end": 1026.98,
+      "text": " I've increased contrast, I've played with saturation"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1026.98,
+      "end": 1028.98,
+      "text": " I've played with tint"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1028.98,
+      "end": 1030.98,
+      "text": " I can do all these things with CSS filters"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1030.98,
+      "end": 1032.98,
+      "text": " if I had written this code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1032.98,
+      "end": 1034.98,
+      "text": " I would have to use CSS filters"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1034.98,
+      "end": 1036.98,
+      "text": " after this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1036.98,
+      "end": 1038.98,
+      "text": " I'll show you that you can change its image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1038.98,
+      "end": 1040.98,
+      "text": " so in order to"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1040.98,
+      "end": 1042.98,
+      "text": " change the image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1042.98,
+      "end": 1044.98,
+      "text": " you can click on choose image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1044.98,
+      "end": 1046.98,
+      "text": " and change the image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1046.98,
+      "end": 1048.98,
+      "text": " you have this option"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1048.98,
+      "end": 1050.98,
+      "text": " you can put any image you want"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1050.98,
+      "end": 1052.98,
+      "text": " and then I like slice tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1052.98,
+      "end": 1054.98,
+      "text": " so when you click on slice"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1054.98,
+      "end": 1056.98,
+      "text": " it has a shortcut"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1056.98,
+      "end": 1058.98,
+      "text": " S"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1058.98,
+      "end": 1060.98,
+      "text": " you'll remember these shortcuts"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1060.98,
+      "end": 1062.98,
+      "text": " and you'll press S directly"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1062.98,
+      "end": 1064.98,
+      "text": " so let's press S"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1064.98,
+      "end": 1066.98,
+      "text": " and let's say I'm doing control zoom out"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1066.98,
+      "end": 1068.98,
+      "text": " and let's say I want to export"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1068.98,
+      "end": 1070.98,
+      "text": " this much image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1070.98,
+      "end": 1072.98,
+      "text": " for some reason"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1072.98,
+      "end": 1074.98,
+      "text": " I want this much image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1074.98,
+      "end": 1076.98,
+      "text": " so I can select it and export"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1076.98,
+      "end": 1078.98,
+      "text": " and preview it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1078.98,
+      "end": 1080.98,
+      "text": " so this image will export"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1080.98,
+      "end": 1082.98,
+      "text": " and I can use it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1082.98,
+      "end": 1084.98,
+      "text": " which is a very good thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1084.98,
+      "end": 1086.98,
+      "text": " and in my favorite format"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1086.98,
+      "end": 1088.98,
+      "text": " I can export it in SVG"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1088.98,
+      "end": 1090.98,
+      "text": " and I can view it in SVG"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1090.98,
+      "end": 1092.98,
+      "text": " as simple as that"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1092.98,
+      "end": 1094.98,
+      "text": " if you want to see its code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1094.98,
+      "end": 1096.98,
+      "text": " then this is its code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1096.98,
+      "end": 1098.98,
+      "text": " and you can use it with Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1098.98,
+      "end": 1100.98,
+      "text": " and then I'll ask you to"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1100.98,
+      "end": 1102.98,
+      "text": " explore all these tools by yourself"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1102.98,
+      "end": 1104.98,
+      "text": " this hand tool helps you move"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1104.98,
+      "end": 1106.98,
+      "text": " in this way"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1106.98,
+      "end": 1108.98,
+      "text": " and then you can download"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1108.98,
+      "end": 1110.98,
+      "text": " some plugins"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1110.98,
+      "end": 1112.98,
+      "text": " like locofy"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1112.98,
+      "end": 1114.98,
+      "text": " which tries to convert"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1114.98,
+      "end": 1116.98,
+      "text": " your design in code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1116.98,
+      "end": 1118.98,
+      "text": " so you can explore all these things"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1118.98,
+      "end": 1120.98,
+      "text": " there are many plugins"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1120.98,
+      "end": 1122.98,
+      "text": " which can be used with Figma to HTML"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1122.98,
+      "end": 1124.98,
+      "text": " and there are some plugins which"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1124.98,
+      "end": 1126.98,
+      "text": " can be used with Figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1126.98,
+      "end": 1128.98,
+      "text": " so Figma is a very good tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1128.98,
+      "end": 1130.98,
+      "text": " and then you have a pen tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1130.98,
+      "end": 1132.98,
+      "text": " you can use the pencil like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1132.98,
+      "end": 1134.98,
+      "text": " it doesn't work that much"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1134.98,
+      "end": 1136.98,
+      "text": " but the pen tool helps a lot"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1136.98,
+      "end": 1138.98,
+      "text": " you can make shapes with the pen tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1138.98,
+      "end": 1140.98,
+      "text": " let's say I want to make a shape"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1140.98,
+      "end": 1142.98,
+      "text": " which looks like a leaf"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1142.98,
+      "end": 1144.98,
+      "text": " so I'll do this, then this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1144.98,
+      "end": 1146.98,
+      "text": " then this, then this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1146.98,
+      "end": 1148.98,
+      "text": " and when my shape is complete"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1148.98,
+      "end": 1150.98,
+      "text": " I'll click on done"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1150.98,
+      "end": 1152.98,
+      "text": " but if my shape is not"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1152.98,
+      "end": 1154.98,
+      "text": " complete yet"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1154.98,
+      "end": 1156.98,
+      "text": " then I'll click here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1156.98,
+      "end": 1158.98,
+      "text": " and then click on these points"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1158.98,
+      "end": 1160.98,
+      "text": " and when I click on these points"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1160.98,
+      "end": 1162.98,
+      "text": " you can see that"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1162.98,
+      "end": 1164.98,
+      "text": " a leaf is formed"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1164.98,
+      "end": 1166.98,
+      "text": " and I can bend this point"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1166.98,
+      "end": 1168.98,
+      "text": " or I can make this point"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1168.98,
+      "end": 1170.98,
+      "text": " a little bit more pointed"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1170.98,
+      "end": 1172.98,
+      "text": " so that it looks like a leaf"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1172.98,
+      "end": 1174.98,
+      "text": " then I'll use another pen tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1174.98,
+      "end": 1176.98,
+      "text": " and click on the pen tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1176.98,
+      "end": 1178.98,
+      "text": " and from here to here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1178.98,
+      "end": 1180.98,
+      "text": " I can make it like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1180.98,
+      "end": 1182.98,
+      "text": " so that it looks like a leaf"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1182.98,
+      "end": 1184.98,
+      "text": " and let's say I do something like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1184.98,
+      "end": 1186.98,
+      "text": " and then I click here and do this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1186.98,
+      "end": 1188.98,
+      "text": " and let's say I bend it a little bit"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1188.98,
+      "end": 1190.98,
+      "text": " so that it looks natural"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1190.98,
+      "end": 1192.98,
+      "text": " and now it looks like a leaf"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1192.98,
+      "end": 1194.98,
+      "text": " and after making this shape"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1194.98,
+      "end": 1196.98,
+      "text": " what I can do is"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1196.98,
+      "end": 1198.98,
+      "text": " I can fill this shape"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1198.98,
+      "end": 1200.98,
+      "text": " with my favorite color"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1200.98,
+      "end": 1202.98,
+      "text": " so I filled this shape"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1202.98,
+      "end": 1204.98,
+      "text": " and now I'll fill this shape"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1204.98,
+      "end": 1206.98,
+      "text": " with my favorite color"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1206.98,
+      "end": 1208.98,
+      "text": " so if I fill it with green"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1208.98,
+      "end": 1210.98,
+      "text": " then I can make it like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1210.98,
+      "end": 1212.98,
+      "text": " so it becomes a little easier"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1212.98,
+      "end": 1214.98,
+      "text": " to make green leaf for you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1214.98,
+      "end": 1216.98,
+      "text": " now this line I should have made in one shape"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1216.98,
+      "end": 1218.98,
+      "text": " but again, if you want to do this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1218.98,
+      "end": 1220.98,
+      "text": " then you can do that"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1220.98,
+      "end": 1222.98,
+      "text": " now let's say I want to make a component"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1222.98,
+      "end": 1224.98,
+      "text": " so I'll right click it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1224.98,
+      "end": 1226.98,
+      "text": " and click on create component"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1226.98,
+      "end": 1228.98,
+      "text": " and you can see here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1228.98,
+      "end": 1230.98,
+      "text": " it will appear in assets"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1230.98,
+      "end": 1232.98,
+      "text": " and this is component 1"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1232.98,
+      "end": 1234.98,
+      "text": " so whenever I want to use this leaf"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1234.98,
+      "end": 1236.98,
+      "text": " I can use it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1236.98,
+      "end": 1238.98,
+      "text": " so let's say you want to make a lot of buttons"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1238.98,
+      "end": 1240.98,
+      "text": " and let's say I want to make a tree"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1240.98,
+      "end": 1242.98,
+      "text": " and I want to show you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1242.98,
+      "end": 1244.98,
+      "text": " a lot of leaves"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1244.98,
+      "end": 1246.98,
+      "text": " let's say I want to show you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1246.98,
+      "end": 1248.98,
+      "text": " fallen leaves"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1248.98,
+      "end": 1250.98,
+      "text": " and I want to make them small"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1250.98,
+      "end": 1252.98,
+      "text": " make sure that when you use scale tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1252.98,
+      "end": 1254.98,
+      "text": " when you are making them small"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1254.98,
+      "end": 1256.98,
+      "text": " then all your selected will be small"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1256.98,
+      "end": 1258.98,
+      "text": " if you select like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1258.98,
+      "end": 1260.98,
+      "text": " and scale it down"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1260.98,
+      "end": 1262.98,
+      "text": " and after that you can bring all the components"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1262.98,
+      "end": 1264.98,
+      "text": " and rotate them like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1264.98,
+      "end": 1266.98,
+      "text": " and you can make your design"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1266.98,
+      "end": 1268.98,
+      "text": " so sometimes we have to make this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1268.98,
+      "end": 1270.98,
+      "text": " this design doesn't look that good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1270.98,
+      "end": 1272.98,
+      "text": " but I am just demonstrating how to use figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1272.98,
+      "end": 1274.98,
+      "text": " then after this there is blend mode"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1274.98,
+      "end": 1276.98,
+      "text": " which we have a lot of options"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1276.98,
+      "end": 1278.98,
+      "text": " if you have used photoshop then you know"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1278.98,
+      "end": 1280.98,
+      "text": " what is blend mode"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1280.98,
+      "end": 1282.98,
+      "text": " and if you don't know then it's ok"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1282.98,
+      "end": 1284.98,
+      "text": " blend mode means when you put one color"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1284.98,
+      "end": 1286.98,
+      "text": " on another color then how it is being blended"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1286.98,
+      "end": 1288.98,
+      "text": " so if I will lighten it then it will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1288.98,
+      "end": 1290.98,
+      "text": " if I will turn off the color then it will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1290.98,
+      "end": 1292.98,
+      "text": " and if I will make it darker then it will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1292.98,
+      "end": 1294.98,
+      "text": " if I will make it soft then it will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1294.98,
+      "end": 1296.98,
+      "text": " if I will make it hard then it will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1296.98,
+      "end": 1298.98,
+      "text": " if I will make it different then it will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1298.98,
+      "end": 1300.98,
+      "text": " and then you can use color luminosity"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1300.98,
+      "end": 1302.98,
+      "text": " which is the same situation"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1302.98,
+      "end": 1304.98,
+      "text": " so use whatever you have"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1304.98,
+      "end": 1306.98,
+      "text": " and after that you can give it to your developer"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1306.98,
+      "end": 1308.98,
+      "text": " and then the developer will design it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1308.98,
+      "end": 1310.98,
+      "text": " once it gets approved"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1310.98,
+      "end": 1312.98,
+      "text": " so figma is used"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1312.98,
+      "end": 1314.98,
+      "text": " so that you can know"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1314.98,
+      "end": 1316.98,
+      "text": " that this is how my design is going to be"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1316.98,
+      "end": 1318.98,
+      "text": " when my website is ready"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1318.98,
+      "end": 1320.98,
+      "text": " it will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1320.98,
+      "end": 1322.98,
+      "text": " now let's say I want"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1322.98,
+      "end": 1324.98,
+      "text": " that the pages go behind this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1324.98,
+      "end": 1326.98,
+      "text": " so I will right click and bring back"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1326.98,
+      "end": 1328.98,
+      "text": " bring to back"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1328.98,
+      "end": 1330.98,
+      "text": " move to page"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1330.98,
+      "end": 1332.98,
+      "text": " no bring to"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1332.98,
+      "end": 1334.98,
+      "text": " send to back"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1334.98,
+      "end": 1336.98,
+      "text": " so I have done send to back"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1336.98,
+      "end": 1338.98,
+      "text": " now I will send to back this too"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1338.98,
+      "end": 1340.98,
+      "text": " and this will come in between"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1340.98,
+      "end": 1342.98,
+      "text": " so this is the page first"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1342.98,
+      "end": 1344.98,
+      "text": " and then this is the page"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1344.98,
+      "end": 1346.98,
+      "text": " so you can stack things like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1346.98,
+      "end": 1348.98,
+      "text": " so figma is made"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1348.98,
+      "end": 1350.98,
+      "text": " so that you don't need to write code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1350.98,
+      "end": 1352.98,
+      "text": " but you need to write code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1352.98,
+      "end": 1354.98,
+      "text": " because you can use any figma plugin"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1354.98,
+      "end": 1356.98,
+      "text": " or any other"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1356.98,
+      "end": 1358.98,
+      "text": " if you want to write clean code"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1358.98,
+      "end": 1360.98,
+      "text": " then you have to write from scratch"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1360.98,
+      "end": 1362.98,
+      "text": " and export images"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1362.98,
+      "end": 1364.98,
+      "text": " and we will come back to figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1364.98,
+      "end": 1366.98,
+      "text": " we will use many things"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1366.98,
+      "end": 1368.98,
+      "text": " which will be from the community"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1368.98,
+      "end": 1370.98,
+      "text": " like some images, some designs"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1370.98,
+      "end": 1372.98,
+      "text": " which we will take inspiration from"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1372.98,
+      "end": 1374.98,
+      "text": " and we will recreate them"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1374.98,
+      "end": 1376.98,
+      "text": " so we will know that we are going to make this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1376.98,
+      "end": 1378.98,
+      "text": " and we will make it by looking at figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1378.98,
+      "end": 1380.98,
+      "text": " so if you come to the community"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1380.98,
+      "end": 1382.98,
+      "text": " and search here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1382.98,
+      "end": 1384.98,
+      "text": " suppose I search food delivery"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1384.98,
+      "end": 1386.98,
+      "text": " so many people have"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1386.98,
+      "end": 1388.98,
+      "text": " related to food delivery"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1388.98,
+      "end": 1390.98,
+      "text": " and I will make it free"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1390.98,
+      "end": 1392.98,
+      "text": " so here you can see"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1392.98,
+      "end": 1394.98,
+      "text": " food delivery related UI"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1394.98,
+      "end": 1396.98,
+      "text": " now if I make this with HTML"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1396.98,
+      "end": 1398.98,
+      "text": " obviously it will look good"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1398.98,
+      "end": 1400.98,
+      "text": " but if I am randomly"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1400.98,
+      "end": 1402.98,
+      "text": " reading something"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1402.98,
+      "end": 1404.98,
+      "text": " how will it look?"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1404.98,
+      "end": 1406.98,
+      "text": " but if I try to make this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1406.98,
+      "end": 1408.98,
+      "text": " I mean I will"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1408.98,
+      "end": 1410.98,
+      "text": " put my life into it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1410.98,
+      "end": 1412.98,
+      "text": " and open figma first"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1412.98,
+      "end": 1414.98,
+      "text": " and then I will start"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1414.98,
+      "end": 1416.98,
+      "text": " coding"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1416.98,
+      "end": 1418.98,
+      "text": " and do something like"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1418.98,
+      "end": 1420.98,
+      "text": " this is my final product"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1420.98,
+      "end": 1422.98,
+      "text": " it will look like this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1422.98,
+      "end": 1424.98,
+      "text": " now what will I need for this?"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1424.98,
+      "end": 1426.98,
+      "text": " I will definitely need images"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1426.98,
+      "end": 1428.98,
+      "text": " now it is loading"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1428.98,
+      "end": 1430.98,
+      "text": " so what I will have to do"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1430.98,
+      "end": 1432.98,
+      "text": " first I will unlock it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1432.98,
+      "end": 1434.98,
+      "text": " and then I will understand"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1434.98,
+      "end": 1436.98,
+      "text": " how it is made"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1436.98,
+      "end": 1438.98,
+      "text": " it is actually a single image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1438.98,
+      "end": 1440.98,
+      "text": " nobody has done a good job"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1440.98,
+      "end": 1442.98,
+      "text": " of making it single"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1442.98,
+      "end": 1444.98,
+      "text": " but you can still take inspiration from it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1444.98,
+      "end": 1446.98,
+      "text": " I don't think you need anything"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1446.98,
+      "end": 1448.98,
+      "text": " you can bring a bowl image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1448.98,
+      "end": 1450.98,
+      "text": " you can make this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1450.98,
+      "end": 1452.98,
+      "text": " you can write are you starving"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1452.98,
+      "end": 1454.98,
+      "text": " you can also add delivery pick up"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1454.98,
+      "end": 1456.98,
+      "text": " and you can make this website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1456.98,
+      "end": 1458.98,
+      "text": " you won't have any problem"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1458.98,
+      "end": 1460.98,
+      "text": " but I just want to tell you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1460.98,
+      "end": 1462.98,
+      "text": " if you open it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1462.98,
+      "end": 1464.98,
+      "text": " you will see"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1464.98,
+      "end": 1466.98,
+      "text": " many things"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1466.98,
+      "end": 1468.98,
+      "text": " and many people have"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1468.98,
+      "end": 1470.98,
+      "text": " given their links"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1470.98,
+      "end": 1472.98,
+      "text": " but let's do one thing"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1472.98,
+      "end": 1474.98,
+      "text": " let's open it in figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1474.98,
+      "end": 1476.98,
+      "text": " and after opening it we will see"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1476.98,
+      "end": 1478.98,
+      "text": " if it has all its assets"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1478.98,
+      "end": 1480.98,
+      "text": " and if it does, it will be very easy"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1480.98,
+      "end": 1482.98,
+      "text": " for us to make it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1482.98,
+      "end": 1484.98,
+      "text": " so I guess this is a good example"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1484.98,
+      "end": 1486.98,
+      "text": " because you can see here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1486.98,
+      "end": 1488.98,
+      "text": " it is broken into components and made in figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1488.98,
+      "end": 1490.98,
+      "text": " this is one image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1490.98,
+      "end": 1492.98,
+      "text": " this is another image"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1492.98,
+      "end": 1494.98,
+      "text": " and this is a very simple"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1494.98,
+      "end": 1496.98,
+      "text": " and minimal website"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1496.98,
+      "end": 1498.98,
+      "text": " so"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1498.98,
+      "end": 1500.98,
+      "text": " you can take inspiration from this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1500.98,
+      "end": 1502.98,
+      "text": " there are many good designs"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1502.98,
+      "end": 1504.98,
+      "text": " of figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1504.98,
+      "end": 1506.98,
+      "text": " which you can use"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1506.98,
+      "end": 1508.98,
+      "text": " and make it exactly"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1508.98,
+      "end": 1510.98,
+      "text": " like if I want to use"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1510.98,
+      "end": 1512.98,
+      "text": " this UI"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1512.98,
+      "end": 1514.98,
+      "text": " or any other UI"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1514.98,
+      "end": 1516.98,
+      "text": " I can open it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1516.98,
+      "end": 1518.98,
+      "text": " and it is made here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1518.98,
+      "end": 1520.98,
+      "text": " you can make prototypes"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1520.98,
+      "end": 1522.98,
+      "text": " of the app"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1522.98,
+      "end": 1524.98,
+      "text": " and what it will look like"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1524.98,
+      "end": 1526.98,
+      "text": " you can use figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1526.98,
+      "end": 1528.98,
+      "text": " to preview it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1528.98,
+      "end": 1530.98,
+      "text": " and we have tools like pen tool"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1530.98,
+      "end": 1532.98,
+      "text": " collaboration"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1532.98,
+      "end": 1534.98,
+      "text": " but I will come here for icons"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1534.98,
+      "end": 1536.98,
+      "text": " and if we use figma file"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1536.98,
+      "end": 1538.98,
+      "text": " you know why I came here"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1538.98,
+      "end": 1540.98,
+      "text": " and why we are using figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1540.98,
+      "end": 1542.98,
+      "text": " and if you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1542.98,
+      "end": 1544.98,
+      "text": " as a developer give a freelancing job"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1544.98,
+      "end": 1546.98,
+      "text": " you will be told that I am sending figma file"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1546.98,
+      "end": 1548.98,
+      "text": " and if you say that we don't know"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1548.98,
+      "end": 1550.98,
+      "text": " what is figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1550.98,
+      "end": 1552.98,
+      "text": " then you will have a problem"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1552.98,
+      "end": 1554.98,
+      "text": " I don't want you to face such a situation"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1554.98,
+      "end": 1556.98,
+      "text": " that you are saying that we don't know"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1556.98,
+      "end": 1558.98,
+      "text": " what is figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1558.98,
+      "end": 1560.98,
+      "text": " so I hope you are understanding"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1560.98,
+      "end": 1562.98,
+      "text": " what is the role of figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1562.98,
+      "end": 1564.98,
+      "text": " why I put it in sigma web development course"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1564.98,
+      "end": 1566.98,
+      "text": " and let me tell you this was not"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1566.98,
+      "end": 1568.98,
+      "text": " figma comprehensive tutorial"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1568.98,
+      "end": 1570.98,
+      "text": " we will learn as much as figma"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1570.98,
+      "end": 1572.98,
+      "text": " we will move forward with knowledge"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1572.98,
+      "end": 1574.98,
+      "text": " about figma web development"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1574.98,
+      "end": 1576.98,
+      "text": " so if you haven't accessed the playlist"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1576.98,
+      "end": 1578.98,
+      "text": " you can access it as soon as possible"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1578.98,
+      "end": 1580.98,
+      "text": " and save it by booking"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1580.98,
+      "end": 1582.98,
+      "text": " we have already hit 1 million views"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1582.98,
+      "end": 1584.98,
+      "text": " on the playlist which means the course is going great"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1584.98,
+      "end": 1586.98,
+      "text": " in the first video"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1586.98,
+      "end": 1588.98,
+      "text": " you can add the initial review"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1588.98,
+      "end": 1590.98,
+      "text": " of the course"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1590.98,
+      "end": 1592.98,
+      "text": " so that they can know about the new course"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1592.98,
+      "end": 1594.98,
+      "text": " and they are planning to do it"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1594.98,
+      "end": 1596.98,
+      "text": " do me this favor please go"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1596.98,
+      "end": 1598.98,
+      "text": " and this is a free course"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1598.98,
+      "end": 1600.98,
+      "text": " sigma web development"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1600.98,
+      "end": 1602.98,
+      "text": " but I want all of you"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1602.98,
+      "end": 1604.98,
+      "text": " who have watched this course"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1604.98,
+      "end": 1606.98,
+      "text": " go to the first video"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1606.98,
+      "end": 1608.98,
+      "text": " and tell people how much fun this course is"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1608.98,
+      "end": 1610.98,
+      "text": " and I will be very happy"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1610.98,
+      "end": 1612.98,
+      "text": " if you do this"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1612.98,
+      "end": 1614.98,
+      "text": " that's it for this video"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1614.98,
+      "end": 1616.98,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1616.98,
+      "end": 1618.98,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "52",
+      "title": "Figma Basics in One Video \uff5c Sigma Web Development Course",
+      "start": 1630.98,
+      "end": 1632.98,
+      "text": " Thank you"
+    }
+  ],
+  "text": " You know when I started my web development journey I didn't know anything about Figma I thought that I should write HTML, style it with CSS, write it with JavaScript and make a website But that doesn't happen Designing is very important and designing is a designer's job I personally got frustrated seeing that the designs of my website are not as good as the people who make it and this is where Figma works that you guys should design your website like this so that it looks good because yes you guys will bring fonts you guys will make navbars you guys will be responsive to your website but you guys have to think about the look and feel of your website and that's what Figma is used for I was introduced to Figma when I went to Lovebaro University and after learning Figma there my web development journey changed forever because now I was focusing on designs instead of only focusing on code and this changes a lot I will tell you about Figma how it unlocks new possibilities and how much power you get just by learning Figma you guys just like this video and write sigma bachop in the comment section below let's go to the computer screen let's roll the intro so guys this video might come as a surprise but Figma is a very important tool and it's very important to understand it now what is Figma if I tell you what is Figma and if you write it on Google what is Figma then you will get to see it here Figma is the leading collaborative design tool for building meaningful products suppose I am making a website I have asked you to make a website of Lenskart or Flipkart or Amazon or any other website you get hired now what will you do you won't just write code even if you start writing there is a very less chance that you will make a good website because to make a good website your design should be good so there are two things to develop first of all, I understood this thing very late in my career I will be very honest with you design means to make something that looks good and developing means to remove the design completely in the code so this is our development you have to write HTML CSS and achieve exactly what is designed before making HTML CSS in JavaScript people used to make it in Photoshop and you will get to see more of it in the future so what used to happen there were freelancing jobs for PSD to HTML they used to make it in PSD and then they used to say this is our Photoshop file convert it to HTML so people from PSD to HTML used to earn a lot of money because the work was full of development but now things are getting modern and Figma is a tool which is made for this so you can collaborate with people and keep your designs in front now if you see here Figma is a leading collaborative design tool for building meaningful products not for websites so this is not only for websites it is used to make products you can draw with it you can make vectors with it you can make icons with it you can make logo with it you can do all the work with this when you use Figma it is a community you get instant access to the things made by people you can go to Figma and show designs you can use designs which people have made and kept in the community you can make those open source designs with different people you can work on one design and that design can start with a design which someone else has made so you can see this when you come to Figma.com now let's say I search Figma, I'll write Figma and I'll write blog so you'll get a lot of things in Figma community I'll write blog design and you'll get files in Figma community so in Figma.com community I'll get some free files which I can make so here someone has made this blog app and if I open it you can see this so this is our blog app I'll click here and I can zoom in and zoom in and see how it looks so someone has designed this and he has decided that the blog will look like this and here I'll get my name and the blog, projects, design and here everything is light and dark and he has given me resources so copy from here and I'll show you something how easy it is to make Figma so this is your home page, light theme dark theme, everything is here you just have to convert it into code now let me tell you something this is not a photoshop file I'll show you something if I click on open with Figma and log in to my account I can log in and go to my Figma account so after logging in I'll open in Figma so I can use it as a web app I can download its desktop app so it's up to you when you open Figma it looks like this don't be haunted by its interface just press control and zoom in otherwise you'll just scroll so control scroll will zoom in and scroll will be like this so let's say we want to make this page so we'll come here and click here we'll get to know a lot about it Figma has a new thing which is development mode which will give you code directly but I won't use it now because it's experimental and there will be a lot of updates so watch for this maybe it'll get updated but you can see here you can see all the gaps it says make navbar and put all these then I'll show you one more thing you can click here and open with code and using Figma's VS Code extension you can make it right into VS Code but I won't tell you that in this video I'll just cover Figma which will be most useful to you so the most useful property I'll say feature sorry not property feature of sigma you'll just click here or you can put a comment let's say we're making this website and we're deciding the design of this website let's say there's a guy named Vaibhav and I want to tell him that the blog you've written here is not looking good so I'll write this large image is not looking good large text is not looking good I can say something like either replace it with an image or remove it altogether remove it altogether so I'll write altogether I can say something like I've put my comment and here it is so whenever Vaibhav opens he'll say ok large text is not looking good he'll say ok so he'll remove it and here he'll mark this comment as resolved so the comment here is resolved but still you want to see your resolved comments so you can click on the filter and see your resolved comments you'll see the comments here so what Vaibhav can do is remove your resolved comments so you can add as many comments as you want so Vaibhav will fix this so he'll delete it so he'll say ok let's delete the blog so he'll come to the hero section and delete the blog so he'll delete the blog and he'll also delete this container sorry not this container he'll delete this container so he'll remove it so he can do this so I'll do CTRL Z as it was before you can do it in your word so it's over all I'll close it because I want to show you from scratch one more thing so I'll create a new file and tell you so I'll write Figma.com got it Figma.com and as I write Figma.com Figma's website will open and here you can see the interface you can create anything so you can create anything so you can see the plus design file click on it and you'll get a new design file here it's written untitled Figma there are two ways to use Figma either you can use Figma's web app or Figma's desktop app the benefit of using Figma's desktop app is that if you live in a place where internet is not available or you want to use Figma in flight then you can do it otherwise I prefer my web app now you can see many things in it like in Photoshop all the icons are here all the tools are here you can double click and change the name of the tool suppose I'm creating a website and that website is whirlpool website suppose I'm creating a website for whirlpool so I've written whirlpool website and after writing whirlpool website the first thing I'll do is to create a frame and by creating a frame I can choose the size of my frame so in most of the cases I choose desktop or if you don't want to choose desktop then suppose you want to choose a 1080p monitor then what will you do you'll come to presentation and choose 1920x1080 but in most of the cases if you choose MacBook Pro then it will work or you can choose desktop so I've chosen desktop now what I can do I'll show you the tools one by one there is a move tool and scale tool scale tool will scale all your elements I'll show you in a while but let's say I want to create a navbar so I'll come to rectangle and suppose I want to create a navbar which will look like this and I want my navbar to be black so I can use fill and black suppose I want to add some text so I'll use this text tool and suppose I want to write whirlpool and I want to resize this whirlpool so if I resize like this then I can't do it you can see I can't resize so here we use scale tool I'll come to scale tool and resize so the text will also get bigger so why did we use kumila and figma we used it because if we write this in code then we'll show the person who is consuming our client, client will say no it doesn't look good so I wrote this much code and he didn't like it so we need a drag and drop system so I wrote the whirlpool like this as you can see so let me show you one more thing when I go to community I search here and I write icons I wrote icons so I'll get some icons which people have already made and you can see here someone has made a UI toolkit which is paid but let's do one thing we'll get many things free we'll see only free resources and we'll say we want only free so let me tell you that people work well make good icons make paid ones, you can also earn money I just want to tell you let me show you one thing suppose I want to use this icon in whirlpool I want to use this suppose, I may not use this but suppose I want to use this I'll double click I'll do ctrl c and it'll come here now what I can do is change the color of icon it's black now so how will I make it white so first I'll bring it here bring to front and I want to make it white so if you click on design you can see here I'll make its selection color white and I'll put it here this is my logo now it's looking good or not that's a different thing I'll decide while designing and then maybe I'll make a rectangle here like this and in this rectangle I'll write home about and all that so you can do all this or you can put different text if you're starting out I'll write home and then I'll replicate it and I'll use scale tool and make it smaller so I want to tell you that you can make your design now I'll replicate it about, contact us I'm leaving space for 44 so I'll write it here about us then I'll use selection tool and move tool and select both and drag them here so I'll drag them to 44 so I've made it to 44 and I'll put it here and I'll do what I want so I can make this website now pen tool is very useful suppose I want to make a circle so I'll go to shape section and make arrow ellipse if I press shift and drag it it'll be my circle but if I don't press shift and select it I can make any shape suppose I want to make this shape and I want to fill it I can do it with green color I know it's not looking good but let's do it I can do it like this and suppose I want a rectangle which is here and I want to put a copy of it here and you can see dots I can give border radius which was done with border radius it can be easily done here and suppose I want to put another image so you can use Figma to make such websites you can take many things from community you can make components so what you'll do by making components is you can use them now another thing I like about Figma is suppose you want to export it as an image so by clicking on export and any format be it pdf, jpg or svg you can export it and how much size png you want to export it will be your choice so you can export it as soon as you click on export ellipse 1 and preview it it's exported as an image so any community design and if there's something in it you can export it as an image so you can take out images from your Figma design and use it in your website which is a great thing in my opinion it's very easy now you can make multiple pages so I've made page 2 page 1 has all these things suppose I want to make page 2 suppose some other page some people make different pages in different frames so if I press ctrl and zoom out so what can we do we can use another frame we can say show me in phone so I'll say iPhone 14 and 15 Pro Max I've taken this and zoom in and show you how it looks in 14 and 15 so we'll make it in different ways so it's very honest and self explanatory I don't want to tell you one by one what is polygon, ellipse, star this is place image and video but before that I'll make a rectangle and by making this rectangle and by keeping it like this I'll fill it with black like I did in the desktop layout so suppose I've made it like this now what I can do I can make it an auto layout and after this I want to tell you what is place image and video so here I have an image which is this I've already selected this image and what I'll do is keep it like this so you can see that my image is resizing automatically so you can see that I can rotate this and resize it and if I resize it it will look like this so your image is coming so I can put it like this and I can change its image I'll show you here and I can also do some basic color correction I've increased contrast, I've played with saturation I've played with tint I can do all these things with CSS filters if I had written this code I would have to use CSS filters after this I'll show you that you can change its image so in order to change the image you can click on choose image and change the image you have this option you can put any image you want and then I like slice tool so when you click on slice it has a shortcut S you'll remember these shortcuts and you'll press S directly so let's press S and let's say I'm doing control zoom out and let's say I want to export this much image for some reason I want this much image so I can select it and export and preview it so this image will export and I can use it which is a very good thing and in my favorite format I can export it in SVG and I can view it in SVG as simple as that if you want to see its code then this is its code and you can use it with Figma and then I'll ask you to explore all these tools by yourself this hand tool helps you move in this way and then you can download some plugins like locofy which tries to convert your design in code so you can explore all these things there are many plugins which can be used with Figma to HTML and there are some plugins which can be used with Figma so Figma is a very good tool and then you have a pen tool you can use the pencil like this it doesn't work that much but the pen tool helps a lot you can make shapes with the pen tool let's say I want to make a shape which looks like a leaf so I'll do this, then this then this, then this and when my shape is complete I'll click on done but if my shape is not complete yet then I'll click here and then click on these points and when I click on these points you can see that a leaf is formed and I can bend this point or I can make this point a little bit more pointed so that it looks like a leaf then I'll use another pen tool and click on the pen tool and from here to here I can make it like this so that it looks like a leaf and let's say I do something like this and then I click here and do this and let's say I bend it a little bit so that it looks natural and now it looks like a leaf and after making this shape what I can do is I can fill this shape with my favorite color so I filled this shape and now I'll fill this shape with my favorite color so if I fill it with green then I can make it like this so it becomes a little easier to make green leaf for you now this line I should have made in one shape but again, if you want to do this then you can do that now let's say I want to make a component so I'll right click it and click on create component and you can see here it will appear in assets and this is component 1 so whenever I want to use this leaf I can use it so let's say you want to make a lot of buttons and let's say I want to make a tree and I want to show you a lot of leaves let's say I want to show you fallen leaves and I want to make them small make sure that when you use scale tool when you are making them small then all your selected will be small if you select like this and scale it down and after that you can bring all the components and rotate them like this and you can make your design so sometimes we have to make this this design doesn't look that good but I am just demonstrating how to use figma then after this there is blend mode which we have a lot of options if you have used photoshop then you know what is blend mode and if you don't know then it's ok blend mode means when you put one color on another color then how it is being blended so if I will lighten it then it will look like this if I will turn off the color then it will look like this and if I will make it darker then it will look like this if I will make it soft then it will look like this if I will make it hard then it will look like this if I will make it different then it will look like this and then you can use color luminosity which is the same situation so use whatever you have and after that you can give it to your developer and then the developer will design it once it gets approved so figma is used so that you can know that this is how my design is going to be when my website is ready it will look like this now let's say I want that the pages go behind this so I will right click and bring back bring to back move to page no bring to send to back so I have done send to back now I will send to back this too and this will come in between so this is the page first and then this is the page so you can stack things like this so figma is made so that you don't need to write code but you need to write code because you can use any figma plugin or any other if you want to write clean code then you have to write from scratch and export images and we will come back to figma we will use many things which will be from the community like some images, some designs which we will take inspiration from and we will recreate them so we will know that we are going to make this and we will make it by looking at figma so if you come to the community and search here suppose I search food delivery so many people have related to food delivery and I will make it free so here you can see food delivery related UI now if I make this with HTML obviously it will look good but if I am randomly reading something how will it look? but if I try to make this I mean I will put my life into it and open figma first and then I will start coding and do something like this is my final product it will look like this now what will I need for this? I will definitely need images now it is loading so what I will have to do first I will unlock it and then I will understand how it is made it is actually a single image nobody has done a good job of making it single but you can still take inspiration from it I don't think you need anything you can bring a bowl image you can make this you can write are you starving you can also add delivery pick up and you can make this website you won't have any problem but I just want to tell you if you open it you will see many things and many people have given their links but let's do one thing let's open it in figma and after opening it we will see if it has all its assets and if it does, it will be very easy for us to make it so I guess this is a good example because you can see here it is broken into components and made in figma this is one image this is another image and this is a very simple and minimal website so you can take inspiration from this there are many good designs of figma which you can use and make it exactly like if I want to use this UI or any other UI I can open it and it is made here you can make prototypes of the app and what it will look like you can use figma to preview it and we have tools like pen tool collaboration but I will come here for icons and if we use figma file you know why I came here and why we are using figma and if you as a developer give a freelancing job you will be told that I am sending figma file and if you say that we don't know what is figma then you will have a problem I don't want you to face such a situation that you are saying that we don't know what is figma so I hope you are understanding what is the role of figma why I put it in sigma web development course and let me tell you this was not figma comprehensive tutorial we will learn as much as figma we will move forward with knowledge about figma web development so if you haven't accessed the playlist you can access it as soon as possible and save it by booking we have already hit 1 million views on the playlist which means the course is going great in the first video you can add the initial review of the course so that they can know about the new course and they are planning to do it do me this favor please go and this is a free course sigma web development but I want all of you who have watched this course go to the first video and tell people how much fun this course is and I will be very happy if you do this that's it for this video thank you so much for watching this video and I will see you next time Thank you"
+}

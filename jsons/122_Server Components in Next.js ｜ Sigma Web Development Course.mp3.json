@@ -1,0 +1,2217 @@
+{
+  "chunks": [
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.28,
+      "text": " In today's video, we'll see how to use server components in Next.js"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 4.28,
+      "end": 7.04,
+      "text": " Like this video and write in the comment section below"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 7.04,
+      "end": 8.84,
+      "text": " Next.js OPP"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 8.84,
+      "end": 10.34,
+      "text": " Let's go to the video screen"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 10.34,
+      "end": 12.34,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 20.34,
+      "end": 22.34,
+      "text": " Alright, so today we'll talk about server components"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 22.34,
+      "end": 26.060000000000002,
+      "text": " Why we should use server components in Next.js"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 26.060000000000002,
+      "end": 28.060000000000002,
+      "text": " Actually, when we worked in React"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 28.099999999999998,
+      "end": 32.1,
+      "text": " We saw that we were able to use the use state and use effect very easily"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 32.1,
+      "end": 34.1,
+      "text": " We were not facing any problem"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 34.1,
+      "end": 36.1,
+      "text": " But I want to show you something"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 36.1,
+      "end": 38.1,
+      "text": " Let's open VS Code quickly"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 38.1,
+      "end": 40.1,
+      "text": " And create a new project"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 40.1,
+      "end": 42.1,
+      "text": " We'll do create next app"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 42.1,
+      "end": 44.099999999999994,
+      "text": " So I'll simply run the same command"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 44.099999999999994,
+      "end": 46.099999999999994,
+      "text": " npx create next app at the latest"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 46.099999999999994,
+      "end": 48.099999999999994,
+      "text": " So that we can create a Next.js 14 project"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 48.099999999999994,
+      "end": 50.099999999999994,
+      "text": " I'll name this project"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 50.099999999999994,
+      "end": 52.099999999999994,
+      "text": " I'll just name it MyApp"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 52.099999999999994,
+      "end": 54.099999999999994,
+      "text": " No TypeScript, Yes, Tailwind, Yes"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 54.099999999999994,
+      "end": 56.099999999999994,
+      "text": " No SRC Directory"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 56.14,
+      "end": 58.14,
+      "text": " No MyApp Router, Yes, Import, Alias"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 58.14,
+      "end": 60.14,
+      "text": " And as soon as this is done"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 60.14,
+      "end": 62.14,
+      "text": " I'll show you that"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 62.14,
+      "end": 64.14,
+      "text": " When we'll try to create a use state"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 64.14,
+      "end": 66.14,
+      "text": " In our project"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 66.14,
+      "end": 68.14,
+      "text": " Or when we'll try to use the use effect"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 68.14,
+      "end": 70.14,
+      "text": " We'll face some problem there"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 70.14,
+      "end": 72.14,
+      "text": " And why are you facing problems"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 72.14,
+      "end": 74.14,
+      "text": " React was better than this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 74.14,
+      "end": 76.14,
+      "text": " But no, Next.js is better"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 76.14,
+      "end": 78.14,
+      "text": " Next.js is better because"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 78.14,
+      "end": 80.14,
+      "text": " By default, every component in Next.js is a server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 80.14,
+      "end": 82.14,
+      "text": " So I'll simply run code-r myapp"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 82.14,
+      "end": 84.14,
+      "text": " Once it's complete"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 84.18,
+      "end": 86.18,
+      "text": " And I'll start my server"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 86.18,
+      "end": 88.18,
+      "text": " By running npm run-dev"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 88.18,
+      "end": 90.18,
+      "text": " And you'll see"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 90.18,
+      "end": 92.18,
+      "text": " When I'll edit"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 92.18,
+      "end": 94.18,
+      "text": " This page.js file"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 94.18,
+      "end": 96.18,
+      "text": " I'll edit this page.js file"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 96.18,
+      "end": 98.18,
+      "text": " And I'll show you"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 98.18,
+      "end": 100.18,
+      "text": " That if I'll try to create a state"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 100.18,
+      "end": 102.18,
+      "text": " I'll write a div here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 102.18,
+      "end": 104.18,
+      "text": " And I'll write it as"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 104.18,
+      "end": 106.18,
+      "text": " jsx"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 106.18,
+      "end": 108.18,
+      "text": " And as soon as I'll write a div"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 108.18,
+      "end": 110.18,
+      "text": " I'll write"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 110.18,
+      "end": 112.18,
+      "text": " I am a component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 112.22000000000001,
+      "end": 114.22000000000001,
+      "text": " And obviously"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 114.22000000000001,
+      "end": 116.22000000000001,
+      "text": " I'll go to localhost 3000"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 116.22000000000001,
+      "end": 118.22000000000001,
+      "text": " Not localhost 5173"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 118.22000000000001,
+      "end": 120.22000000000001,
+      "text": " But localhost 3000"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 120.22000000000001,
+      "end": 122.22000000000001,
+      "text": " So you'll see"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 122.22000000000001,
+      "end": 124.22000000000001,
+      "text": " I am a component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 124.22000000000001,
+      "end": 126.22000000000001,
+      "text": " But if I say"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 126.22000000000001,
+      "end": 128.22,
+      "text": " I'll remove this image"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 128.22,
+      "end": 130.22,
+      "text": " I'll say import use state"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 130.22,
+      "end": 132.22,
+      "text": " From react"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 132.22,
+      "end": 134.22,
+      "text": " And use effect from react"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 134.22,
+      "end": 136.22,
+      "text": " And suppose I use use state snippet"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 136.22,
+      "end": 138.22,
+      "text": " And what I'll do"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 138.22,
+      "end": 140.22,
+      "text": " I'll create a count"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 140.26,
+      "end": 142.26,
+      "text": " And I'll make count 0"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 142.26,
+      "end": 144.26,
+      "text": " And suppose I'll make a count"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 144.26,
+      "end": 146.26,
+      "text": " Oops I put return here by mistake"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 146.26,
+      "end": 148.26,
+      "text": " And I'll say count"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 148.26,
+      "end": 150.26,
+      "text": " And as soon as I'll show you"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 150.26,
+      "end": 152.26,
+      "text": " That it's throwing an error"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 152.26,
+      "end": 154.26,
+      "text": " You'll be shocked"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 154.26,
+      "end": 156.26,
+      "text": " The reason for throwing an error"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 156.26,
+      "end": 158.26,
+      "text": " Is that it's a"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 158.26,
+      "end": 160.26,
+      "text": " Server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 160.26,
+      "end": 162.26,
+      "text": " Whereas to use use state"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 162.26,
+      "end": 164.26,
+      "text": " We'll have to make it a client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 164.26,
+      "end": 166.26,
+      "text": " Now you'll ask what is client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 166.26,
+      "end": 168.26,
+      "text": " And what is server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 168.29999999999998,
+      "end": 170.29999999999998,
+      "text": " In jgs everything is a server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 170.29999999999998,
+      "end": 172.29999999999998,
+      "text": " Which means"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 172.29999999999998,
+      "end": 174.29999999999998,
+      "text": " That your page.js file"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 174.29999999999998,
+      "end": 176.29999999999998,
+      "text": " Will be on server"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 176.29999999999998,
+      "end": 178.29999999999998,
+      "text": " And will be html and reach client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 178.29999999999998,
+      "end": 180.29999999999998,
+      "text": " And if you want it to go on client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 180.29999999999998,
+      "end": 182.29999999999998,
+      "text": " Like we were doing in normal react"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 182.29999999999998,
+      "end": 184.29999999999998,
+      "text": " Then you'll have to give use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 184.29999999999998,
+      "end": 186.29999999999998,
+      "text": " I'll show you"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 186.29999999999998,
+      "end": 188.29999999999998,
+      "text": " Use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 188.29999999999998,
+      "end": 190.29999999999998,
+      "text": " So I'll write use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 190.29999999999998,
+      "end": 192.29999999999998,
+      "text": " And now it'll work"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 192.29999999999998,
+      "end": 194.29999999999998,
+      "text": " Component is 0"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 194.29999999999998,
+      "end": 196.29999999999998,
+      "text": " Now I'll create a button"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 196.34,
+      "end": 198.34,
+      "text": " And when you click on it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 198.34,
+      "end": 200.34,
+      "text": " You'll have to run an arrow function"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 200.34,
+      "end": 202.34,
+      "text": " What will you do?"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 202.34,
+      "end": 204.34,
+      "text": " Set count"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 204.34,
+      "end": 206.34,
+      "text": " And you can do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 206.34,
+      "end": 208.34,
+      "text": " And as soon as you do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 208.34,
+      "end": 210.34,
+      "text": " I'll refresh it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 210.34,
+      "end": 212.34,
+      "text": " Why there is no button"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 212.34,
+      "end": 214.34,
+      "text": " I've not added anything"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 214.34,
+      "end": 216.34,
+      "text": " I'll add click me"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 216.34,
+      "end": 218.34,
+      "text": " And as you can see"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 218.34,
+      "end": 220.34,
+      "text": " It's increasing"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 220.34,
+      "end": 222.34,
+      "text": " So it's increasing"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 222.34,
+      "end": 224.34,
+      "text": " So here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 224.38,
+      "end": 226.38,
+      "text": " We can create a basic"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 226.38,
+      "end": 228.38,
+      "text": " Client side page"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 228.38,
+      "end": 230.38,
+      "text": " But why did you do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 230.38,
+      "end": 232.38,
+      "text": " Why we have to write use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 232.38,
+      "end": 234.38,
+      "text": " To use use state and use effect"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 234.38,
+      "end": 236.38,
+      "text": " Now if I lock some console"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 236.38,
+      "end": 238.38,
+      "text": " For example"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 238.38,
+      "end": 240.38,
+      "text": " For once we'll remove this state"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 240.38,
+      "end": 242.38,
+      "text": " And this button"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 242.38,
+      "end": 244.38,
+      "text": " And this count"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 244.38,
+      "end": 246.38,
+      "text": " We can remove this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 246.38,
+      "end": 248.38,
+      "text": " I'll do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 248.38,
+      "end": 250.38,
+      "text": " We'll remove this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 250.38,
+      "end": 252.38,
+      "text": " And what I'll do"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 252.42,
+      "end": 254.42,
+      "text": " I'll write a console log here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 254.42,
+      "end": 256.42,
+      "text": " Hey I am Harry"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 256.42,
+      "end": 258.42,
+      "text": " Ok I wrote this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 258.42,
+      "end": 260.42,
+      "text": " So when I'm using use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 260.42,
+      "end": 262.42,
+      "text": " The console log of I am Harry"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 262.42,
+      "end": 264.42,
+      "text": " Will come here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 264.42,
+      "end": 266.42,
+      "text": " See here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 266.42,
+      "end": 268.42,
+      "text": " But as soon as I remove"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 268.42,
+      "end": 270.42,
+      "text": " Hey I am Harry"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 270.42,
+      "end": 272.42,
+      "text": " It won't come here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 272.42,
+      "end": 274.42,
+      "text": " I'll remove use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 274.42,
+      "end": 276.42,
+      "text": " From top"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 276.42,
+      "end": 278.42,
+      "text": " So when I remove use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 278.42,
+      "end": 280.42,
+      "text": " First of all, there is a problem"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 280.46000000000004,
+      "end": 282.46000000000004,
+      "text": " Why did you do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 282.46000000000004,
+      "end": 284.46000000000004,
+      "text": " When it's a server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 284.46000000000004,
+      "end": 286.46000000000004,
+      "text": " So here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 286.46000000000004,
+      "end": 288.46000000000004,
+      "text": " Hey I am Harry didn't come"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 288.46000000000004,
+      "end": 290.46000000000004,
+      "text": " So where is this log"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 290.46000000000004,
+      "end": 292.46000000000004,
+      "text": " Hey I am Harry is logged in server"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 292.46000000000004,
+      "end": 294.46000000000004,
+      "text": " And here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 294.46000000000004,
+      "end": 296.46000000000004,
+      "text": " As soon as I access this page"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 296.46000000000004,
+      "end": 298.46000000000004,
+      "text": " Hey I am Harry will be logged"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 298.46000000000004,
+      "end": 300.46000000000004,
+      "text": " So this is happening"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 300.46000000000004,
+      "end": 302.46000000000004,
+      "text": " Because this page is running"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 302.46000000000004,
+      "end": 304.46000000000004,
+      "text": " On server side"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 304.46000000000004,
+      "end": 306.46000000000004,
+      "text": " You should know that whenever"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 306.46000000000004,
+      "end": 308.46000000000004,
+      "text": " Something is running on server side"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 308.5,
+      "end": 310.5,
+      "text": " If something is running on client side"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 310.5,
+      "end": 312.5,
+      "text": " It will be logged on client side"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 312.5,
+      "end": 314.5,
+      "text": " It can be difficult for you"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 314.5,
+      "end": 316.5,
+      "text": " If you don't know how to use it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 316.5,
+      "end": 318.5,
+      "text": " But you can understand it like this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 318.5,
+      "end": 320.5,
+      "text": " I can directly authenticate"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 320.5,
+      "end": 322.5,
+      "text": " User"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 322.5,
+      "end": 324.5,
+      "text": " I can do that sensitive work"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 324.5,
+      "end": 326.5,
+      "text": " Which I don't want user to see"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 326.5,
+      "end": 328.5,
+      "text": " For example"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 328.5,
+      "end": 330.5,
+      "text": " If I want to read a file"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 330.5,
+      "end": 332.5,
+      "text": " Using note.js fs module"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 332.5,
+      "end": 334.5,
+      "text": " I can import fs"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 334.5,
+      "end": 336.5,
+      "text": " And from"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 336.54,
+      "end": 338.54,
+      "text": " I did this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 338.54,
+      "end": 340.54,
+      "text": " And if I do"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 340.54,
+      "end": 342.54,
+      "text": " Let A is equal to fs.readfile"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 342.54,
+      "end": 344.54,
+      "text": " And suppose I read"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 344.54,
+      "end": 346.54,
+      "text": " Which file"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 346.54,
+      "end": 348.54,
+      "text": " Suppose I do"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 348.54,
+      "end": 350.54,
+      "text": " I read .getignore"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 350.54,
+      "end": 352.54,
+      "text": " So I can do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 352.54,
+      "end": 354.54,
+      "text": " So I will show you how to do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 354.54,
+      "end": 356.54,
+      "text": " So I will write"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 356.54,
+      "end": 358.54,
+      "text": " And I can't use wait"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 358.54,
+      "end": 360.54,
+      "text": " Because"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 360.54,
+      "end": 362.54,
+      "text": " This is a promise"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 362.54,
+      "end": 364.54,
+      "text": " I will use a dot then"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 364.58000000000004,
+      "end": 366.58000000000004,
+      "text": " I will write here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 366.58000000000004,
+      "end": 368.58000000000004,
+      "text": " And console.log e"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 368.58000000000004,
+      "end": 370.58000000000004,
+      "text": " So I can do it like this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 370.58000000000004,
+      "end": 372.58000000000004,
+      "text": " And I will show you"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 372.58000000000004,
+      "end": 374.58000000000004,
+      "text": " That"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 374.58000000000004,
+      "end": 376.58000000000004,
+      "text": " This file's content is logged"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 376.58000000000004,
+      "end": 378.58000000000004,
+      "text": " You can see that file is read"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 378.58000000000004,
+      "end": 380.58000000000004,
+      "text": " So I can do here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 380.58000000000004,
+      "end": 382.58000000000004,
+      "text": " E.toString"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 382.58000000000004,
+      "end": 384.58000000000004,
+      "text": " And you can see that"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 384.58000000000004,
+      "end": 386.58000000000004,
+      "text": " This file's content is logged"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 386.58000000000004,
+      "end": 388.58000000000004,
+      "text": " Can I do this if it was a client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 388.58000000000004,
+      "end": 390.58000000000004,
+      "text": " No, I can't do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 390.58000000000004,
+      "end": 392.58000000000004,
+      "text": " If I use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 392.62,
+      "end": 394.62,
+      "text": " Then I can't do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 394.62,
+      "end": 396.62,
+      "text": " Then what will happen"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 396.62,
+      "end": 398.62,
+      "text": " It says can't resolve fs promises"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 398.62,
+      "end": 400.62,
+      "text": " You can see"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 400.62,
+      "end": 402.62,
+      "text": " Can't resolve fs promises"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 402.62,
+      "end": 404.62,
+      "text": " Because now"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 404.62,
+      "end": 406.62,
+      "text": " This code is running"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 406.62,
+      "end": 408.62,
+      "text": " In browser"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 408.62,
+      "end": 410.62,
+      "text": " And in browser"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 410.62,
+      "end": 412.62,
+      "text": " It didn't get this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 412.62,
+      "end": 414.62,
+      "text": " So now understand the difference between server and client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 414.62,
+      "end": 416.62,
+      "text": " Now understand that whenever we"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 416.62,
+      "end": 418.62,
+      "text": " Make a component by default"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 418.62,
+      "end": 420.62,
+      "text": " It is a server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 420.66,
+      "end": 422.66,
+      "text": " And everything is running on client side"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 422.66,
+      "end": 424.66,
+      "text": " Next.js is"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 424.66,
+      "end": 426.66,
+      "text": " Full stack framework"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 426.66,
+      "end": 428.66,
+      "text": " Means you can write frontend"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 428.66,
+      "end": 430.66,
+      "text": " And backend in it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 430.66,
+      "end": 432.66,
+      "text": " If you don't understand this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 432.66,
+      "end": 434.66,
+      "text": " Then don't worry"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 434.66,
+      "end": 436.66,
+      "text": " Because in upcoming videos"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 436.66,
+      "end": 438.66,
+      "text": " We will see when we will use server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 438.66,
+      "end": 440.66,
+      "text": " And when we will use client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 440.66,
+      "end": 442.66,
+      "text": " Now suppose"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 442.66,
+      "end": 444.66,
+      "text": " I have a file named data.json"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 444.66,
+      "end": 446.66,
+      "text": " I will tell you"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 446.66,
+      "end": 448.66,
+      "text": " Data.json"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 448.70000000000005,
+      "end": 450.70000000000005,
+      "text": " I have a file named data.json"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 450.70000000000005,
+      "end": 452.70000000000005,
+      "text": " I will go to json placeholder"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 452.70000000000005,
+      "end": 454.70000000000005,
+      "text": " And I will get some sample data"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 454.70000000000005,
+      "end": 456.70000000000005,
+      "text": " From there"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 456.70000000000005,
+      "end": 458.70000000000005,
+      "text": " So I will get some sample data"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 458.70000000000005,
+      "end": 460.70000000000005,
+      "text": " So that I can copy it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 460.70000000000005,
+      "end": 462.70000000000005,
+      "text": " I have my json"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 462.70000000000005,
+      "end": 464.70000000000005,
+      "text": " I have pasted it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 464.70000000000005,
+      "end": 466.70000000000005,
+      "text": " So I have this json"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 466.70000000000005,
+      "end": 468.70000000000005,
+      "text": " Now I can use this json"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 468.70000000000005,
+      "end": 470.70000000000005,
+      "text": " I will do one thing"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 470.70000000000005,
+      "end": 472.70000000000005,
+      "text": " I will remove this array"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 472.70000000000005,
+      "end": 474.70000000000005,
+      "text": " And I will use this json directly"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 474.70000000000005,
+      "end": 476.70000000000005,
+      "text": " I will right click"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 476.74,
+      "end": 478.74,
+      "text": " And I will do format data"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 478.74,
+      "end": 480.74,
+      "text": " Or let's do one thing"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 480.74,
+      "end": 482.74,
+      "text": " Let's leave this array"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 482.74,
+      "end": 484.74,
+      "text": " And here what we will do"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 484.74,
+      "end": 486.74,
+      "text": " We can import this data.json"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 486.74,
+      "end": 488.74,
+      "text": " We can read it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 488.74,
+      "end": 490.74,
+      "text": " So to read it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 490.74,
+      "end": 492.74,
+      "text": " I will have to use it like a server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 492.74,
+      "end": 494.74,
+      "text": " Otherwise I will get error of fspromises"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 494.74,
+      "end": 496.74,
+      "text": " So I want to make those components"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 496.74,
+      "end": 498.74,
+      "text": " As server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 498.74,
+      "end": 500.74,
+      "text": " Who are using sensitive information"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 500.74,
+      "end": 502.74,
+      "text": " Who are connecting with database"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 502.74,
+      "end": 504.74,
+      "text": " Who are authenticating the user"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 504.78000000000003,
+      "end": 506.78000000000003,
+      "text": " I want to treat it as backend"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 506.78000000000003,
+      "end": 508.78000000000003,
+      "text": " And once whatever we are rendering"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 508.78000000000003,
+      "end": 510.78000000000003,
+      "text": " It will become our HTML"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 510.78000000000003,
+      "end": 512.78,
+      "text": " And will go to the browser"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 512.78,
+      "end": 514.78,
+      "text": " So whatever logic you will write"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 514.78,
+      "end": 516.78,
+      "text": " Which I have written here"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 516.78,
+      "end": 518.78,
+      "text": " That logic will be executed"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 518.78,
+      "end": 520.78,
+      "text": " And you will get to see this HTML"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 520.78,
+      "end": 522.78,
+      "text": " In the browser"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 522.78,
+      "end": 524.78,
+      "text": " So you can write backend logic"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 524.78,
+      "end": 526.78,
+      "text": " If you have server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 526.78,
+      "end": 528.78,
+      "text": " But if you have client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 528.78,
+      "end": 530.78,
+      "text": " You have to be very careful"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 530.78,
+      "end": 532.78,
+      "text": " Because whatever you do in client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 532.8199999999999,
+      "end": 534.8199999999999,
+      "text": " Will go to client side"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 534.8199999999999,
+      "end": 536.8199999999999,
+      "text": " And you will get to know this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 536.8199999999999,
+      "end": 538.8199999999999,
+      "text": " When we will make projects"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 538.8199999999999,
+      "end": 540.8199999999999,
+      "text": " So I hope you understood server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 540.8199999999999,
+      "end": 542.8199999999999,
+      "text": " Very simple thing"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 542.8199999999999,
+      "end": 544.8199999999999,
+      "text": " You have to write use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 544.8199999999999,
+      "end": 546.8199999999999,
+      "text": " If you want to make any component as client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 546.8199999999999,
+      "end": 548.8199999999999,
+      "text": " And you can use it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 548.8199999999999,
+      "end": 550.8199999999999,
+      "text": " One more thing"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 550.8199999999999,
+      "end": 552.8199999999999,
+      "text": " Suppose you are making navbar"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 552.8199999999999,
+      "end": 554.8199999999999,
+      "text": " And you want to use state"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 554.8199999999999,
+      "end": 556.8199999999999,
+      "text": " So you can make navbar as use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 556.8199999999999,
+      "end": 558.8199999999999,
+      "text": " And you can embed it in server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 558.8199999999999,
+      "end": 560.8199999999999,
+      "text": " To do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 560.86,
+      "end": 562.86,
+      "text": " You can make a folder with the name of component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 562.86,
+      "end": 564.86,
+      "text": " Suppose I can make it on outer side"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 564.86,
+      "end": 566.86,
+      "text": " Or in outer most"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 566.86,
+      "end": 568.86,
+      "text": " portion of directory"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 568.86,
+      "end": 570.86,
+      "text": " Components"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 570.86,
+      "end": 572.86,
+      "text": " Navbar.jsx"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 572.86,
+      "end": 574.86,
+      "text": " You don't need to do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 574.86,
+      "end": 576.86,
+      "text": " You can just do jsp"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 576.86,
+      "end": 578.86,
+      "text": " And after doing this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 578.86,
+      "end": 580.86,
+      "text": " We will do RAFCE"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 580.86,
+      "end": 582.86,
+      "text": " And I will write navbar"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 582.86,
+      "end": 584.86,
+      "text": " And I will make it as client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 584.86,
+      "end": 586.86,
+      "text": " So I can write use client"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 586.86,
+      "end": 588.86,
+      "text": " And I can import it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 588.9,
+      "end": 590.9,
+      "text": " So I can say import navbar"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 590.9,
+      "end": 592.9,
+      "text": " And I can use navbar"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 592.9,
+      "end": 594.9,
+      "text": " So I will say"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 594.9,
+      "end": 596.9,
+      "text": " Return navbar"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 596.9,
+      "end": 598.9,
+      "text": " And I can import it"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 598.9,
+      "end": 600.9,
+      "text": " Navbar is a client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 600.9,
+      "end": 602.9,
+      "text": " Page.js is a server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 602.9,
+      "end": 604.9,
+      "text": " I have used client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 604.9,
+      "end": 606.9,
+      "text": " In server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 606.9,
+      "end": 608.9,
+      "text": " And you can do this very easily"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 608.9,
+      "end": 610.9,
+      "text": " No tension"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 610.9,
+      "end": 612.9,
+      "text": " You will not get any error"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 612.9,
+      "end": 614.9,
+      "text": " We need to do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 614.9,
+      "end": 616.9,
+      "text": " When we take a particular"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 616.9399999999999,
+      "end": 618.9399999999999,
+      "text": " Portion of logic"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 618.9399999999999,
+      "end": 620.9399999999999,
+      "text": " In it we need to do use state"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 620.9399999999999,
+      "end": 622.9399999999999,
+      "text": " Use effect"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 622.9399999999999,
+      "end": 624.9399999999999,
+      "text": " So if you want to do this"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 624.9399999999999,
+      "end": 626.9399999999999,
+      "text": " You can take out that portion"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 626.9399999999999,
+      "end": 628.9399999999999,
+      "text": " From server component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 628.9399999999999,
+      "end": 630.9399999999999,
+      "text": " And make it as client component"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 630.9399999999999,
+      "end": 632.9399999999999,
+      "text": " And this is very easy"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 632.9399999999999,
+      "end": 634.9399999999999,
+      "text": " When we will see its application"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 634.9399999999999,
+      "end": 636.9399999999999,
+      "text": " And when we will see"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 636.9399999999999,
+      "end": 638.9399999999999,
+      "text": " How components are separated"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 638.9399999999999,
+      "end": 640.9399999999999,
+      "text": " For now if you haven't access to sigma playlist"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 640.9399999999999,
+      "end": 642.9399999999999,
+      "text": " Then do access"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 642.9399999999999,
+      "end": 644.9399999999999,
+      "text": " And in first video"
+    },
+    {
+      "tut_num": "122",
+      "title": "Server Components in Next.js \uff5c Sigma Web Development Course",
+      "start": 644.94,
+      "end": 645.98,
+      "text": " Do write"
+    }
+  ],
+  "text": " In today's video, we'll see how to use server components in Next.js Like this video and write in the comment section below Next.js OPP Let's go to the video screen Let's roll the intro Alright, so today we'll talk about server components Why we should use server components in Next.js Actually, when we worked in React We saw that we were able to use the use state and use effect very easily We were not facing any problem But I want to show you something Let's open VS Code quickly And create a new project We'll do create next app So I'll simply run the same command npx create next app at the latest So that we can create a Next.js 14 project I'll name this project I'll just name it MyApp No TypeScript, Yes, Tailwind, Yes No SRC Directory No MyApp Router, Yes, Import, Alias And as soon as this is done I'll show you that When we'll try to create a use state In our project Or when we'll try to use the use effect We'll face some problem there And why are you facing problems React was better than this But no, Next.js is better Next.js is better because By default, every component in Next.js is a server component So I'll simply run code-r myapp Once it's complete And I'll start my server By running npm run-dev And you'll see When I'll edit This page.js file I'll edit this page.js file And I'll show you That if I'll try to create a state I'll write a div here And I'll write it as jsx And as soon as I'll write a div I'll write I am a component And obviously I'll go to localhost 3000 Not localhost 5173 But localhost 3000 So you'll see I am a component But if I say I'll remove this image I'll say import use state From react And use effect from react And suppose I use use state snippet And what I'll do I'll create a count And I'll make count 0 And suppose I'll make a count Oops I put return here by mistake And I'll say count And as soon as I'll show you That it's throwing an error You'll be shocked The reason for throwing an error Is that it's a Server component Whereas to use use state We'll have to make it a client component Now you'll ask what is client component And what is server component In jgs everything is a server component Which means That your page.js file Will be on server And will be html and reach client And if you want it to go on client Like we were doing in normal react Then you'll have to give use client I'll show you Use client So I'll write use client And now it'll work Component is 0 Now I'll create a button And when you click on it You'll have to run an arrow function What will you do? Set count And you can do this And as soon as you do this I'll refresh it Why there is no button I've not added anything I'll add click me And as you can see It's increasing So it's increasing So here We can create a basic Client side page But why did you do this Why we have to write use client To use use state and use effect Now if I lock some console For example For once we'll remove this state And this button And this count We can remove this I'll do this We'll remove this And what I'll do I'll write a console log here Hey I am Harry Ok I wrote this So when I'm using use client The console log of I am Harry Will come here See here But as soon as I remove Hey I am Harry It won't come here I'll remove use client From top So when I remove use client First of all, there is a problem Why did you do this When it's a server component So here Hey I am Harry didn't come So where is this log Hey I am Harry is logged in server And here As soon as I access this page Hey I am Harry will be logged So this is happening Because this page is running On server side You should know that whenever Something is running on server side If something is running on client side It will be logged on client side It can be difficult for you If you don't know how to use it But you can understand it like this I can directly authenticate User I can do that sensitive work Which I don't want user to see For example If I want to read a file Using note.js fs module I can import fs And from I did this And if I do Let A is equal to fs.readfile And suppose I read Which file Suppose I do I read .getignore So I can do this So I will show you how to do this So I will write And I can't use wait Because This is a promise I will use a dot then I will write here And console.log e So I can do it like this And I will show you That This file's content is logged You can see that file is read So I can do here E.toString And you can see that This file's content is logged Can I do this if it was a client component No, I can't do this If I use client Then I can't do this Then what will happen It says can't resolve fs promises You can see Can't resolve fs promises Because now This code is running In browser And in browser It didn't get this So now understand the difference between server and client Now understand that whenever we Make a component by default It is a server component And everything is running on client side Next.js is Full stack framework Means you can write frontend And backend in it If you don't understand this Then don't worry Because in upcoming videos We will see when we will use server component And when we will use client component Now suppose I have a file named data.json I will tell you Data.json I have a file named data.json I will go to json placeholder And I will get some sample data From there So I will get some sample data So that I can copy it I have my json I have pasted it So I have this json Now I can use this json I will do one thing I will remove this array And I will use this json directly I will right click And I will do format data Or let's do one thing Let's leave this array And here what we will do We can import this data.json We can read it So to read it I will have to use it like a server component Otherwise I will get error of fspromises So I want to make those components As server component Who are using sensitive information Who are connecting with database Who are authenticating the user I want to treat it as backend And once whatever we are rendering It will become our HTML And will go to the browser So whatever logic you will write Which I have written here That logic will be executed And you will get to see this HTML In the browser So you can write backend logic If you have server component But if you have client component You have to be very careful Because whatever you do in client component Will go to client side And you will get to know this When we will make projects So I hope you understood server component Very simple thing You have to write use client If you want to make any component as client And you can use it One more thing Suppose you are making navbar And you want to use state So you can make navbar as use client And you can embed it in server component To do this You can make a folder with the name of component Suppose I can make it on outer side Or in outer most portion of directory Components Navbar.jsx You don't need to do this You can just do jsp And after doing this We will do RAFCE And I will write navbar And I will make it as client component So I can write use client And I can import it So I can say import navbar And I can use navbar So I will say Return navbar And I can import it Navbar is a client component Page.js is a server component I have used client component In server component And you can do this very easily No tension You will not get any error We need to do this When we take a particular Portion of logic In it we need to do use state Use effect So if you want to do this You can take out that portion From server component And make it as client component And this is very easy When we will see its application And when we will see How components are separated For now if you haven't access to sigma playlist Then do access And in first video Do write"
+}

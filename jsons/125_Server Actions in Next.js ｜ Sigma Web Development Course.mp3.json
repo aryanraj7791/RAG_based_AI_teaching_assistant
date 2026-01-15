@@ -1,0 +1,2658 @@
+{
+  "chunks": [
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.56,
+      "text": " In today's video, I'll tell you about next year's server actions"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 3.56,
+      "end": 8.14,
+      "text": " Just like this video and write nextjsop in the comment section"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 8.14,
+      "end": 9.68,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 9.68,
+      "end": 11.68,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 19.68,
+      "end": 21.68,
+      "text": " So guys, next year's server actions are"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 21.68,
+      "end": 23.68,
+      "text": " and the biggest work of server actions is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 23.68,
+      "end": 26.560000000000002,
+      "text": " that they give you a php-like feel"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 26.560000000000002,
+      "end": 27.84,
+      "text": " and you'll be like what is this?"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 27.84,
+      "end": 29.84,
+      "text": " what does php-like feel mean?"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 29.84,
+      "end": 31.84,
+      "text": " So I'm making a new project here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 31.84,
+      "end": 33.84,
+      "text": " in the name of server actions"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 33.84,
+      "end": 35.84,
+      "text": " and by selecting all the defaults here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 35.84,
+      "end": 37.84,
+      "text": " I'll open this in VS code"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 37.84,
+      "end": 39.84,
+      "text": " and run it in NPM run dev"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 39.84,
+      "end": 41.84,
+      "text": " and it'll be done in that time"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 41.84,
+      "end": 43.84,
+      "text": " so basically we've made a new next year's project"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 43.84,
+      "end": 45.84,
+      "text": " and I'm making this server action in NPM run dev"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 45.84,
+      "end": 47.84,
+      "text": " to start the server"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 47.84,
+      "end": 49.84,
+      "text": " let's say I have a form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 49.84,
+      "end": 53.84,
+      "text": " and I want to submit that form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 53.84,
+      "end": 55.84,
+      "text": " and I want to submit something in such a way"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 55.84,
+      "end": 57.84,
+      "text": " that the data goes to my server"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 57.84,
+      "end": 59.84,
+      "text": " so what used to happen is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 59.84,
+      "end": 61.84,
+      "text": " we had to do this work through API"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 61.84,
+      "end": 63.84,
+      "text": " that you make a client side component"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 63.84,
+      "end": 65.84,
+      "text": " or use effect or"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 65.84,
+      "end": 67.84,
+      "text": " you make a function by handling submit"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 67.84,
+      "end": 71.84,
+      "text": " and you give responsibility to that handle submit function"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 71.84,
+      "end": 75.84,
+      "text": " to send that data to your server"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 75.84,
+      "end": 79.84,
+      "text": " so we can do this very simply"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 79.84,
+      "end": 81.84,
+      "text": " that we'll route our form in page.js"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 81.84,
+      "end": 83.84,
+      "text": " through an API"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 83.84,
+      "end": 85.84,
+      "text": " and our work will be done"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 85.84,
+      "end": 87.84,
+      "text": " but server actions say no"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 87.84,
+      "end": 89.84,
+      "text": " earlier we used to do a lot of work in PHP"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 89.84,
+      "end": 91.84,
+      "text": " and when we used to do a lot of work in PHP"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 91.84,
+      "end": 93.84,
+      "text": " then we used to appreciate one thing"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 93.84,
+      "end": 95.84,
+      "text": " of PHP"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 95.84,
+      "end": 97.84,
+      "text": " that your HTML was in one file"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 97.84,
+      "end": 99.84,
+      "text": " your post request was in one file"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 99.84,
+      "end": 101.84,
+      "text": " and your HTML was in one file"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 101.84,
+      "end": 103.84,
+      "text": " and your HTML was in one file"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 103.84,
+      "end": 105.84,
+      "text": " and your HTML was in one file"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 105.84,
+      "end": 107.84,
+      "text": " and next year's server action"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 107.84,
+      "end": 109.84,
+      "text": " is trying to bring that PHP feel"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 109.84,
+      "end": 111.84,
+      "text": " but at the same time"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 111.84,
+      "end": 113.84,
+      "text": " it should be present in modern JavaScript"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 113.84,
+      "end": 115.84,
+      "text": " so let me tell you how you can do this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 115.84,
+      "end": 117.84,
+      "text": " so what I'll do here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 117.84,
+      "end": 119.84,
+      "text": " I'll make a basic form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 119.84,
+      "end": 121.84,
+      "text": " so I'll make a form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 121.84,
+      "end": 123.84,
+      "text": " action is equal to blank"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 123.84,
+      "end": 125.84,
+      "text": " and I'll put a div here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 125.84,
+      "end": 127.84,
+      "text": " and I'll put an input tag"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 127.84,
+      "end": 129.84,
+      "text": " and here I'll simply"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 129.84,
+      "end": 131.84,
+      "text": " put a class"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 131.84,
+      "end": 133.84,
+      "text": " class name is equal to text white"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 133.84,
+      "end": 135.84,
+      "text": " and I'll put text white"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 135.84,
+      "end": 137.84,
+      "text": " and I'll replicate it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 137.84,
+      "end": 139.84,
+      "text": " suppose I'll say"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 139.84,
+      "end": 141.84,
+      "text": " this is my name"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 141.84,
+      "end": 143.84,
+      "text": " I'll label it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 143.84,
+      "end": 145.84,
+      "text": " html for is equal to"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 145.84,
+      "end": 147.84,
+      "text": " name"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 147.84,
+      "end": 149.84,
+      "text": " and here I'll say name is equal to name"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 149.84,
+      "end": 151.84,
+      "text": " and id is equal to name"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 151.84,
+      "end": 153.84,
+      "text": " and I'll replicate it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 153.84,
+      "end": 155.84,
+      "text": " the way I made the name"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 155.84,
+      "end": 157.84,
+      "text": " the same way I'll make an address"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 157.84,
+      "end": 159.84,
+      "text": " add for address"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 159.84,
+      "end": 161.84,
+      "text": " and here I'll write address"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 161.84,
+      "end": 163.84,
+      "text": " so this is a very basic form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 163.84,
+      "end": 165.84,
+      "text": " I'm making in HTML"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 165.84,
+      "end": 167.84,
+      "text": " and after this I'll make a button"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 167.84,
+      "end": 169.84,
+      "text": " and in that button I'll say submit"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 169.84,
+      "end": 171.84,
+      "text": " and I'll put this button in div"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 171.84,
+      "end": 173.84,
+      "text": " just so that our form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 173.84,
+      "end": 175.84,
+      "text": " gets styled"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 175.84,
+      "end": 177.84,
+      "text": " so if I go to localhost 3000"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 177.84,
+      "end": 179.84,
+      "text": " my app looks like this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 179.84,
+      "end": 181.84,
+      "text": " it looks like I didn't run the server"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 181.84,
+      "end": 183.84,
+      "text": " my server crashed"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 183.84,
+      "end": 185.84,
+      "text": " something is wrong"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 185.84,
+      "end": 187.84,
+      "text": " I'll run npm run dev"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 187.84,
+      "end": 189.84,
+      "text": " and I've run it very fast"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 189.84,
+      "end": 191.84,
+      "text": " maybe my app wasn't ready"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 191.84,
+      "end": 193.84,
+      "text": " but that should be fine"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 193.84,
+      "end": 195.84,
+      "text": " here I have a name, address and a button"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 195.84,
+      "end": 197.84,
+      "text": " it would be great if I"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 197.84,
+      "end": 199.84,
+      "text": " give div a class"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 199.84,
+      "end": 201.84,
+      "text": " I'll say class name is equal to"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 201.84,
+      "end": 203.84,
+      "text": " and width 2x3"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 203.84,
+      "end": 205.84,
+      "text": " and give mx auto"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 205.84,
+      "end": 207.84,
+      "text": " and by doing this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 207.84,
+      "end": 209.84,
+      "text": " it'll be centered"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 209.84,
+      "end": 211.84,
+      "text": " and I'll give it a little more"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 211.84,
+      "end": 213.84,
+      "text": " I gave it mx"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 213.84,
+      "end": 215.84,
+      "text": " and here's my form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 215.84,
+      "end": 217.84,
+      "text": " and you can give it class"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 217.84,
+      "end": 219.84,
+      "text": " I'm not going much on styling"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 219.84,
+      "end": 221.84,
+      "text": " I'll give it mx4"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 221.84,
+      "end": 223.84,
+      "text": " so it'll make a little distance"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 223.84,
+      "end": 225.84,
+      "text": " you can do all these things"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 225.84,
+      "end": 227.84,
+      "text": " you can style your app"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 227.84,
+      "end": 229.84,
+      "text": " you got the point"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 229.84,
+      "end": 231.84,
+      "text": " I'll give it border"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 231.84,
+      "end": 233.84,
+      "text": " let's say 2"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 233.84,
+      "end": 235.84,
+      "text": " and I'll"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 235.84,
+      "end": 237.84,
+      "text": " actually I'll make the border white"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 237.84,
+      "end": 239.84,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 239.84,
+      "end": 241.84,
+      "text": " I'll give it padding"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 241.84,
+      "end": 243.84,
+      "text": " you can do all that"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 243.84,
+      "end": 245.84,
+      "text": " let's talk about the crux of this video"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 245.84,
+      "end": 247.84,
+      "text": " I wrote name"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 247.84,
+      "end": 249.84,
+      "text": " oops I think I've made the text white"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 249.84,
+      "end": 251.84,
+      "text": " I should make it black"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 251.84,
+      "end": 253.84,
+      "text": " in input"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 253.84,
+      "end": 255.84,
+      "text": " not text white, text black"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 255.84,
+      "end": 257.84000000000003,
+      "text": " it should be black"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 257.84000000000003,
+      "end": 259.84000000000003,
+      "text": " let's say I'll write in address"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 259.84000000000003,
+      "end": 261.84000000000003,
+      "text": " india"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 261.84000000000003,
+      "end": 263.84000000000003,
+      "text": " and when I'll click on submit"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 263.84000000000003,
+      "end": 265.84000000000003,
+      "text": " it'll reload the page"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 265.84000000000003,
+      "end": 267.84000000000003,
+      "text": " and it'll do"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 267.84000000000003,
+      "end": 269.84000000000003,
+      "text": " now what can I do"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 269.84000000000003,
+      "end": 271.84000000000003,
+      "text": " either I'll do something like"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 271.84000000000003,
+      "end": 273.84000000000003,
+      "text": " I'll make a handler"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 273.84000000000003,
+      "end": 275.84000000000003,
+      "text": " and call that handler"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 275.84000000000003,
+      "end": 277.84000000000003,
+      "text": " e.preventDefault"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 277.84000000000003,
+      "end": 279.84000000000003,
+      "text": " but next.js has a new way"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 279.84000000000003,
+      "end": 281.84000000000003,
+      "text": " it says action is equal to"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 281.84,
+      "end": 283.84,
+      "text": " you make a function"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 283.84,
+      "end": 285.84,
+      "text": " I'll call it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 285.84,
+      "end": 287.84,
+      "text": " submitAction"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 287.84,
+      "end": 289.84,
+      "text": " it'll be a function"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 289.84,
+      "end": 291.84,
+      "text": " and we'll say"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 291.84,
+      "end": 293.84,
+      "text": " which serverAction is equal to"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 293.84,
+      "end": 295.84,
+      "text": " an arrow function"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 295.84,
+      "end": 297.84,
+      "text": " and in arrow function"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 297.84,
+      "end": 299.84,
+      "text": " we'll write"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 299.84,
+      "end": 301.84,
+      "text": " useServer"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 301.84,
+      "end": 303.84,
+      "text": " now wait a minute"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 303.84,
+      "end": 305.84,
+      "text": " I'm basically saying"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 305.84,
+      "end": 307.84,
+      "text": " when this function will work"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 307.84,
+      "end": 309.84,
+      "text": " listen carefully"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 309.84,
+      "end": 311.84,
+      "text": " it'll work in server"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 311.84,
+      "end": 313.84,
+      "text": " so I can access"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 313.84,
+      "end": 315.84,
+      "text": " file system"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 315.84,
+      "end": 317.84,
+      "text": " database"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 317.84,
+      "end": 319.84,
+      "text": " and all the backend work"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 319.84,
+      "end": 321.84,
+      "text": " I'll make a file"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 321.84,
+      "end": 323.84,
+      "text": " first of all"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 323.84,
+      "end": 325.84,
+      "text": " I'll import"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 325.84,
+      "end": 327.84,
+      "text": " fs from fs promises"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 327.84,
+      "end": 329.84,
+      "text": " and I'll say"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 329.84,
+      "end": 331.84,
+      "text": " fs.writeFile"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 331.84,
+      "end": 333.84,
+      "text": " and I'll make it async function"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 333.84,
+      "end": 335.84,
+      "text": " I'll say fs.writeFile"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 335.84,
+      "end": 337.84,
+      "text": " file name is harry.txt"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 337.84,
+      "end": 339.84,
+      "text": " and what I'll do in this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 339.84,
+      "end": 341.84,
+      "text": " I'll write"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 341.84,
+      "end": 343.84,
+      "text": " hey I'm good"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 343.84,
+      "end": 345.84,
+      "text": " and after doing this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 345.84,
+      "end": 347.84,
+      "text": " what I'll do"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 347.84,
+      "end": 349.84,
+      "text": " as soon as I'll submit"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 349.84,
+      "end": 351.84,
+      "text": " I'll get my data"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 351.84,
+      "end": 353.84,
+      "text": " and it should be written in the file"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 353.84,
+      "end": 355.84,
+      "text": " I'll do one thing"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 355.84,
+      "end": 357.84,
+      "text": " I'll console.log"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 357.84,
+      "end": 359.84,
+      "text": " and I'll say"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 359.84,
+      "end": 361.84,
+      "text": " e.get"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 361.84,
+      "end": 363.84,
+      "text": " name"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 363.84,
+      "end": 365.84,
+      "text": " and e.get add"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 365.84,
+      "end": 367.84,
+      "text": " so basically I'll get this name and address"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 367.84,
+      "end": 369.84,
+      "text": " so I'll show you"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 369.84,
+      "end": 371.84,
+      "text": " if I write"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 371.84,
+      "end": 373.84,
+      "text": " name harry and address 34"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 373.84,
+      "end": 375.84,
+      "text": " then what will happen"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 375.84,
+      "end": 377.84,
+      "text": " I'll go to network tab"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 377.84,
+      "end": 379.84,
+      "text": " as soon as I'll submit"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 379.84,
+      "end": 381.84,
+      "text": " you'll see a post request"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 381.84,
+      "end": 383.84,
+      "text": " I'll remove this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 383.84,
+      "end": 385.84,
+      "text": " it doesn't mean anything"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 385.84,
+      "end": 387.84,
+      "text": " if I write harry and india"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 387.84,
+      "end": 389.84,
+      "text": " and I'll submit"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 389.84,
+      "end": 391.84,
+      "text": " you'll see a post request"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 391.84,
+      "end": 393.84,
+      "text": " and this post request will be in same url"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 393.84,
+      "end": 395.84,
+      "text": " I'll show you this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 395.84,
+      "end": 397.84,
+      "text": " back end"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 397.84,
+      "end": 399.84,
+      "text": " I'll scroll down"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 399.84,
+      "end": 401.84,
+      "text": " I've console.logged"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 401.84,
+      "end": 403.84,
+      "text": " this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 403.84,
+      "end": 405.84,
+      "text": " which is our e.get name"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 405.84,
+      "end": 407.84,
+      "text": " e is our form data"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 407.84,
+      "end": 409.84,
+      "text": " I've named e.get and added"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 409.84,
+      "end": 411.84,
+      "text": " and I got these two"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 411.84,
+      "end": 413.84,
+      "text": " how convenient is that"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 413.84,
+      "end": 415.84,
+      "text": " and at the same time"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 415.84,
+      "end": 417.84,
+      "text": " I'll write"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 417.84,
+      "end": 419.84,
+      "text": " let a is equal to await"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 419.84,
+      "end": 421.84,
+      "text": " console.log a"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 421.84,
+      "end": 423.84,
+      "text": " and here you'll see harry.txt"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 423.84,
+      "end": 425.84,
+      "text": " which means"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 425.84,
+      "end": 427.84,
+      "text": " all this work"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 427.84,
+      "end": 429.84,
+      "text": " we are doing on server side"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 429.84,
+      "end": 431.84,
+      "text": " not on client side"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 431.84,
+      "end": 433.84,
+      "text": " but on server side"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 433.84,
+      "end": 435.84,
+      "text": " because if we were doing on client side"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 435.84,
+      "end": 437.84,
+      "text": " we wouldn't be able to use these promises"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 437.84,
+      "end": 439.84,
+      "text": " alright I hope you understood"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 439.84,
+      "end": 441.84,
+      "text": " what will happen if I don't write use server"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 441.84,
+      "end": 443.84,
+      "text": " I'll be shown an error"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 443.84,
+      "end": 445.84,
+      "text": " and here it's written functions cannot be passed directly"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 445.84,
+      "end": 447.84,
+      "text": " to client component unless you"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 447.84,
+      "end": 449.84,
+      "text": " expose it by marking it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 449.84,
+      "end": 451.84,
+      "text": " so it's saying that this won't work"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 451.84,
+      "end": 453.84,
+      "text": " you'll have to use server"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 453.84,
+      "end": 455.84,
+      "text": " so that all this is on server side"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 455.84,
+      "end": 457.84,
+      "text": " or you can make it client component"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 457.84,
+      "end": 459.84,
+      "text": " and then without using server"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 459.84,
+      "end": 461.84,
+      "text": " all this work will be on client side"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 461.84,
+      "end": 463.84,
+      "text": " but if you want all this work to be on server side"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 463.84,
+      "end": 465.84,
+      "text": " then you'll have to use server"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 465.84,
+      "end": 467.84,
+      "text": " and here you'll see"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 467.84,
+      "end": 469.84,
+      "text": " what I can do in harry.txt"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 469.84,
+      "end": 471.84,
+      "text": " instead of writing hey I am good"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 471.84,
+      "end": 473.84,
+      "text": " I can say"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 473.84,
+      "end": 475.84,
+      "text": " name is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 475.84,
+      "end": 477.84,
+      "text": " and I'll add dollar here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 477.84,
+      "end": 479.84,
+      "text": " and I'll add name"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 479.84,
+      "end": 481.84,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 481.84,
+      "end": 483.84,
+      "text": " I'll add"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 483.84,
+      "end": 485.84,
+      "text": " address is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 485.84,
+      "end": 487.84,
+      "text": " and I'll add e.getAddress"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 487.84,
+      "end": 489.84,
+      "text": " and I made a mistake here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 489.84,
+      "end": 491.84,
+      "text": " I'll fix it quickly"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 491.84,
+      "end": 493.84,
+      "text": " and address is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 493.84,
+      "end": 495.84,
+      "text": " and I'll use dollar syntax again"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 495.84,
+      "end": 497.84,
+      "text": " and write add"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 497.84,
+      "end": 499.84,
+      "text": " and now you'll see"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 499.84,
+      "end": 501.84,
+      "text": " as soon as I'll write harry"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 501.84,
+      "end": 503.84,
+      "text": " and suppose I'll write addd address 45"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 503.84,
+      "end": 505.84,
+      "text": " and submit"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 505.84,
+      "end": 507.84,
+      "text": " and here you'll see"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 507.84,
+      "end": 509.84,
+      "text": " name is harry and address is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 509.84,
+      "end": 511.84,
+      "text": " now we can use"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 511.84,
+      "end": 513.8399999999999,
+      "text": " database"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 513.8399999999999,
+      "end": 515.8399999999999,
+      "text": " note that"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 515.8399999999999,
+      "end": 517.8399999999999,
+      "text": " we won't write file like this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 517.8399999999999,
+      "end": 519.8399999999999,
+      "text": " why I wrote file"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 519.8399999999999,
+      "end": 521.8399999999999,
+      "text": " so that I can tell you"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 521.8399999999999,
+      "end": 523.8399999999999,
+      "text": " that you can access backend"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 523.8399999999999,
+      "end": 525.8399999999999,
+      "text": " whatever you can do in backend"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 525.8399999999999,
+      "end": 527.8399999999999,
+      "text": " like we did in mongoose"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 527.8399999999999,
+      "end": 529.8399999999999,
+      "text": " we can do all that here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 529.8399999999999,
+      "end": 531.8399999999999,
+      "text": " now what happens is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 531.8399999999999,
+      "end": 533.8399999999999,
+      "text": " we organize our server actions"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 533.84,
+      "end": 535.84,
+      "text": " and for that"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 535.84,
+      "end": 537.84,
+      "text": " I'll make"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 537.84,
+      "end": 539.84,
+      "text": " actions slash"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 539.84,
+      "end": 541.84,
+      "text": " form.js"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 541.84,
+      "end": 543.84,
+      "text": " and you can"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 543.84,
+      "end": 545.84,
+      "text": " name it whatever you want"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 545.84,
+      "end": 547.84,
+      "text": " and I'll remove this action"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 547.84,
+      "end": 549.84,
+      "text": " and take it here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 549.84,
+      "end": 551.84,
+      "text": " and make use server up"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 551.84,
+      "end": 553.84,
+      "text": " and I'll put all my actions here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 553.84,
+      "end": 555.84,
+      "text": " so what I did here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 555.84,
+      "end": 557.84,
+      "text": " I removed the submit action"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 557.84,
+      "end": 559.84,
+      "text": " and I'll put this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 559.84,
+      "end": 561.84,
+      "text": " fs file and import here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 561.84,
+      "end": 563.84,
+      "text": " and now what I can do here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 563.84,
+      "end": 565.84,
+      "text": " I'll remove this image component"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 565.84,
+      "end": 567.84,
+      "text": " I can say import"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 567.84,
+      "end": 569.84,
+      "text": " submit action"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 569.84,
+      "end": 571.84,
+      "text": " from"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 571.84,
+      "end": 573.84,
+      "text": " and where I'll do it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 573.84,
+      "end": 575.84,
+      "text": " at the rate actions slash form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 575.84,
+      "end": 577.84,
+      "text": " so I've imported"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 577.84,
+      "end": 579.84,
+      "text": " the submit action"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 579.84,
+      "end": 581.84,
+      "text": " so this is our submit action"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 581.84,
+      "end": 583.84,
+      "text": " we've imported it but I haven't"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 583.84,
+      "end": 585.84,
+      "text": " exported it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 585.84,
+      "end": 587.84,
+      "text": " so let's do one thing"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 587.84,
+      "end": 589.84,
+      "text": " export call submit action is equal to"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 589.84,
+      "end": 591.84,
+      "text": " in which case"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 591.84,
+      "end": 593.84,
+      "text": " you'll get the"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 593.84,
+      "end": 595.84,
+      "text": " submit action like this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 595.84,
+      "end": 597.84,
+      "text": " and now if you'll use it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 597.84,
+      "end": 599.84,
+      "text": " you'll be able to use it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 599.84,
+      "end": 601.84,
+      "text": " so I'll refresh it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 601.84,
+      "end": 603.84,
+      "text": " let's say I'll write 1212"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 603.84,
+      "end": 605.84,
+      "text": " and submit"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 605.84,
+      "end": 607.84,
+      "text": " and here it's 200 ok"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 607.84,
+      "end": 609.84,
+      "text": " and in backend you'll see 1212"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 609.84,
+      "end": 611.84,
+      "text": " let me show you"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 611.84,
+      "end": 613.84,
+      "text": " and why it's coming undefined"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 613.84,
+      "end": 615.84,
+      "text": " it's coming undefined because"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 615.84,
+      "end": 617.84,
+      "text": " it doesn't return anything"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 617.84,
+      "end": 619.84,
+      "text": " because we're not writing it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 619.84,
+      "end": 621.84,
+      "text": " so here you can see 1212"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 621.84,
+      "end": 623.84,
+      "text": " we've put our server actions"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 623.84,
+      "end": 625.84,
+      "text": " in one place"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 625.84,
+      "end": 627.84,
+      "text": " what we can do is we can make our own"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 627.84,
+      "end": 629.84,
+      "text": " server actions and import them"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 629.84,
+      "end": 631.84,
+      "text": " not on one page but on multiple pages"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 631.84,
+      "end": 633.84,
+      "text": " so these kind of server actions are always"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 633.84,
+      "end": 635.84,
+      "text": " very helpful"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 635.84,
+      "end": 637.84,
+      "text": " and along with that you've noticed one thing"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 637.84,
+      "end": 639.84,
+      "text": " when I submitted this form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 639.84,
+      "end": 641.84,
+      "text": " this page didn't get deload"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 641.84,
+      "end": 643.84,
+      "text": " and at the same time when I submitted this form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 643.84,
+      "end": 645.84,
+      "text": " this form didn't get cleared"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 645.84,
+      "end": 647.84,
+      "text": " so one simple way to do this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 647.84,
+      "end": 649.84,
+      "text": " is that I'll"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 649.84,
+      "end": 651.84,
+      "text": " use client"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 651.84,
+      "end": 653.84,
+      "text": " first I'll make it a client component"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 653.84,
+      "end": 655.84,
+      "text": " and if I don't make it a client component"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 655.84,
+      "end": 657.84,
+      "text": " then what will happen? I want to show you"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 657.84,
+      "end": 659.84,
+      "text": " so I'll import use ref"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 659.84,
+      "end": 661.84,
+      "text": " and I'll write"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 661.84,
+      "end": 663.84,
+      "text": " let ref is equal to use ref"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 663.84,
+      "end": 665.84,
+      "text": " oops use ref"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 665.84,
+      "end": 667.84,
+      "text": " use ref"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 667.84,
+      "end": 669.84,
+      "text": " and I'll do something like this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 669.84,
+      "end": 671.84,
+      "text": " then I'll say ref is equal to ref"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 671.84,
+      "end": 673.84,
+      "text": " and after doing this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 673.84,
+      "end": 675.84,
+      "text": " what we'll do is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 675.84,
+      "end": 677.84,
+      "text": " see here we've got an error"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 677.84,
+      "end": 679.84,
+      "text": " what is this error? it's saying use ref"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 679.84,
+      "end": 681.84,
+      "text": " and you're using it in server component"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 681.84,
+      "end": 683.84,
+      "text": " make it a client component"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 683.84,
+      "end": 685.84,
+      "text": " so let's make it"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 685.84,
+      "end": 687.84,
+      "text": " a client component"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 687.84,
+      "end": 689.84,
+      "text": " and now you see here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 689.84,
+      "end": 691.84,
+      "text": " ref is equal to ref action is equal to"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 691.84,
+      "end": 693.84,
+      "text": " submit action but let me do one thing"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 693.84,
+      "end": 695.84,
+      "text": " let me create it as"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 695.84,
+      "end": 697.84,
+      "text": " an arrow function"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 697.84,
+      "end": 699.84,
+      "text": " and here something like this"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 699.84,
+      "end": 701.84,
+      "text": " what we'll do is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 701.84,
+      "end": 703.84,
+      "text": " we'll write here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 703.84,
+      "end": 705.84,
+      "text": " submit action e"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 705.84,
+      "end": 707.84,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 707.84,
+      "end": 709.84,
+      "text": " what we'll do by using semicolon"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 709.84,
+      "end": 711.84,
+      "text": " we'll say ref.current."
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 711.84,
+      "end": 713.84,
+      "text": " we've seen in use ref video"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 713.84,
+      "end": 715.84,
+      "text": " that you get current element from ref.current"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 715.84,
+      "end": 717.84,
+      "text": " and after this I'll reset"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 717.84,
+      "end": 719.84,
+      "text": " so I'll say ref.current.reset"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 719.84,
+      "end": 721.84,
+      "text": " which means reset the form"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 721.84,
+      "end": 723.84,
+      "text": " let's see if that works"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 723.84,
+      "end": 725.84,
+      "text": " so I'll do harry here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 725.84,
+      "end": 727.84,
+      "text": " I'll do india and submit"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 727.84,
+      "end": 729.84,
+      "text": " and you see my form is reset"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 729.84,
+      "end": 731.84,
+      "text": " so I'll come back here"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 731.84,
+      "end": 733.84,
+      "text": " so you see harry india is logged on my console"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 733.84,
+      "end": 735.84,
+      "text": " and along with that"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 735.84,
+      "end": 737.84,
+      "text": " you see here this form is reset"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 737.84,
+      "end": 739.84,
+      "text": " so that was about server actions"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 739.84,
+      "end": 741.84,
+      "text": " you don't always need to create api"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 741.84,
+      "end": 743.84,
+      "text": " you can use server actions"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 743.84,
+      "end": 745.84,
+      "text": " to submit your forms"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 745.84,
+      "end": 747.84,
+      "text": " let me know if that was helpful"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 747.84,
+      "end": 749.84,
+      "text": " and would you prefer server components"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 749.84,
+      "end": 751.84,
+      "text": " or create api"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 751.84,
+      "end": 753.84,
+      "text": " and why would you do that"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 753.84,
+      "end": 755.84,
+      "text": " do let me know in the comment section below"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 755.84,
+      "end": 757.84,
+      "text": " if you haven't accessed sigma course"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 757.84,
+      "end": 759.84,
+      "text": " it's a free course"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 759.84,
+      "end": 761.84,
+      "text": " and do write your reviews in the first video"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 761.84,
+      "end": 763.84,
+      "text": " so that other people get to know"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 763.84,
+      "end": 765.84,
+      "text": " that sigma course is actually a meaningful course"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 765.84,
+      "end": 767.84,
+      "text": " in the first video tell people"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 767.84,
+      "end": 769.84,
+      "text": " how this course is"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 769.84,
+      "end": 771.84,
+      "text": " that's it for this video"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 771.84,
+      "end": 773.84,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 773.84,
+      "end": 775.84,
+      "text": " and I'll see you next time"
+    },
+    {
+      "tut_num": "125",
+      "title": "Server Actions in Next.js \uff5c Sigma Web Development Course",
+      "start": 787.84,
+      "end": 789.84,
+      "text": " bye"
+    }
+  ],
+  "text": " In today's video, I'll tell you about next year's server actions Just like this video and write nextjsop in the comment section Let's go to the computer screen Let's roll the intro So guys, next year's server actions are and the biggest work of server actions is that they give you a php-like feel and you'll be like what is this? what does php-like feel mean? So I'm making a new project here in the name of server actions and by selecting all the defaults here I'll open this in VS code and run it in NPM run dev and it'll be done in that time so basically we've made a new next year's project and I'm making this server action in NPM run dev to start the server let's say I have a form and I want to submit that form and I want to submit something in such a way that the data goes to my server so what used to happen is we had to do this work through API that you make a client side component or use effect or you make a function by handling submit and you give responsibility to that handle submit function to send that data to your server so we can do this very simply that we'll route our form in page.js through an API and our work will be done but server actions say no earlier we used to do a lot of work in PHP and when we used to do a lot of work in PHP then we used to appreciate one thing of PHP that your HTML was in one file your post request was in one file and your HTML was in one file and your HTML was in one file and your HTML was in one file and next year's server action is trying to bring that PHP feel but at the same time it should be present in modern JavaScript so let me tell you how you can do this so what I'll do here I'll make a basic form so I'll make a form action is equal to blank and I'll put a div here and I'll put an input tag and here I'll simply put a class class name is equal to text white and I'll put text white and I'll replicate it suppose I'll say this is my name I'll label it html for is equal to name and here I'll say name is equal to name and id is equal to name and I'll replicate it the way I made the name the same way I'll make an address add for address and here I'll write address so this is a very basic form I'm making in HTML and after this I'll make a button and in that button I'll say submit and I'll put this button in div just so that our form gets styled so if I go to localhost 3000 my app looks like this it looks like I didn't run the server my server crashed something is wrong I'll run npm run dev and I've run it very fast maybe my app wasn't ready but that should be fine here I have a name, address and a button it would be great if I give div a class I'll say class name is equal to and width 2x3 and give mx auto and by doing this it'll be centered and I'll give it a little more I gave it mx and here's my form and you can give it class I'm not going much on styling I'll give it mx4 so it'll make a little distance you can do all these things you can style your app you got the point I'll give it border let's say 2 and I'll actually I'll make the border white and after that I'll give it padding you can do all that let's talk about the crux of this video I wrote name oops I think I've made the text white I should make it black in input not text white, text black it should be black let's say I'll write in address india and when I'll click on submit it'll reload the page and it'll do now what can I do either I'll do something like I'll make a handler and call that handler e.preventDefault but next.js has a new way it says action is equal to you make a function I'll call it submitAction it'll be a function and we'll say which serverAction is equal to an arrow function and in arrow function we'll write useServer now wait a minute I'm basically saying when this function will work listen carefully it'll work in server so I can access file system database and all the backend work I'll make a file first of all I'll import fs from fs promises and I'll say fs.writeFile and I'll make it async function I'll say fs.writeFile file name is harry.txt and what I'll do in this I'll write hey I'm good and after doing this what I'll do as soon as I'll submit I'll get my data and it should be written in the file I'll do one thing I'll console.log and I'll say e.get name and e.get add so basically I'll get this name and address so I'll show you if I write name harry and address 34 then what will happen I'll go to network tab as soon as I'll submit you'll see a post request I'll remove this it doesn't mean anything if I write harry and india and I'll submit you'll see a post request and this post request will be in same url I'll show you this back end I'll scroll down I've console.logged this which is our e.get name e is our form data I've named e.get and added and I got these two how convenient is that and at the same time I'll write let a is equal to await console.log a and here you'll see harry.txt which means all this work we are doing on server side not on client side but on server side because if we were doing on client side we wouldn't be able to use these promises alright I hope you understood what will happen if I don't write use server I'll be shown an error and here it's written functions cannot be passed directly to client component unless you expose it by marking it so it's saying that this won't work you'll have to use server so that all this is on server side or you can make it client component and then without using server all this work will be on client side but if you want all this work to be on server side then you'll have to use server and here you'll see what I can do in harry.txt instead of writing hey I am good I can say name is and I'll add dollar here and I'll add name and along with that I'll add address is and I'll add e.getAddress and I made a mistake here I'll fix it quickly and address is and I'll use dollar syntax again and write add and now you'll see as soon as I'll write harry and suppose I'll write addd address 45 and submit and here you'll see name is harry and address is now we can use database note that we won't write file like this why I wrote file so that I can tell you that you can access backend whatever you can do in backend like we did in mongoose we can do all that here now what happens is we organize our server actions and for that I'll make actions slash form.js and you can name it whatever you want and I'll remove this action and take it here and make use server up and I'll put all my actions here so what I did here I removed the submit action and I'll put this fs file and import here and now what I can do here I'll remove this image component I can say import submit action from and where I'll do it at the rate actions slash form so I've imported the submit action so this is our submit action we've imported it but I haven't exported it so let's do one thing export call submit action is equal to in which case you'll get the submit action like this and now if you'll use it you'll be able to use it so I'll refresh it let's say I'll write 1212 and submit and here it's 200 ok and in backend you'll see 1212 let me show you and why it's coming undefined it's coming undefined because it doesn't return anything because we're not writing it so here you can see 1212 we've put our server actions in one place what we can do is we can make our own server actions and import them not on one page but on multiple pages so these kind of server actions are always very helpful and along with that you've noticed one thing when I submitted this form this page didn't get deload and at the same time when I submitted this form this form didn't get cleared so one simple way to do this is that I'll use client first I'll make it a client component and if I don't make it a client component then what will happen? I want to show you so I'll import use ref and I'll write let ref is equal to use ref oops use ref use ref and I'll do something like this then I'll say ref is equal to ref and after doing this what we'll do is see here we've got an error what is this error? it's saying use ref and you're using it in server component make it a client component so let's make it a client component and now you see here ref is equal to ref action is equal to submit action but let me do one thing let me create it as an arrow function and here something like this what we'll do is we'll write here submit action e and along with that what we'll do by using semicolon we'll say ref.current. we've seen in use ref video that you get current element from ref.current and after this I'll reset so I'll say ref.current.reset which means reset the form let's see if that works so I'll do harry here I'll do india and submit and you see my form is reset so I'll come back here so you see harry india is logged on my console and along with that you see here this form is reset so that was about server actions you don't always need to create api you can use server actions to submit your forms let me know if that was helpful and would you prefer server components or create api and why would you do that do let me know in the comment section below if you haven't accessed sigma course it's a free course and do write your reviews in the first video so that other people get to know that sigma course is actually a meaningful course in the first video tell people how this course is that's it for this video thank you so much for watching this video and I'll see you next time bye"
+}

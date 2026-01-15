@@ -1,0 +1,2378 @@
+{
+  "chunks": [
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 4.7,
+      "text": " Today we will talk about how to navigate in Next.js"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 4.7,
+      "end": 7.3,
+      "text": " We will see some important client side hooks"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 7.3,
+      "end": 10.8,
+      "text": " which you can see in the Next.js Navigation Package"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 10.8,
+      "end": 14.6,
+      "text": " It is very easy to make these hooks for you"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 14.6,
+      "end": 17.1,
+      "text": " We will see how they work in the action"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 17.1,
+      "end": 18.3,
+      "text": " I am really very excited"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 18.3,
+      "end": 22.7,
+      "text": " Just like this video and write Next.js in the comment section below"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 22.7,
+      "end": 24.3,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 24.3,
+      "end": 26.3,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 30.0,
+      "end": 34.2,
+      "text": " Music"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 34.2,
+      "end": 38.6,
+      "text": " So guys, as always I have made a folder named Video 132"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 38.6,
+      "end": 40.3,
+      "text": " and I am going to open it in VS Code"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 40.3,
+      "end": 44.6,
+      "text": " I will click on Shift and then open it in VS Code"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 44.6,
+      "end": 45.9,
+      "text": " and we will do the same thing here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 45.9,
+      "end": 47.8,
+      "text": " we are going to make a Next.js project"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 47.8,
+      "end": 50.400000000000006,
+      "text": " So, what we will do in this video is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 50.400000000000006,
+      "end": 52.6,
+      "text": " we will understand some navigation specific hooks"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 52.6,
+      "end": 54.3,
+      "text": " which Next.js provides"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 54.4,
+      "end": 61.0,
+      "text": " So, I want to take you guys to the documentation of Next.js Navigation"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 61.0,
+      "end": 62.9,
+      "text": " Always open the documentation"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 62.9,
+      "end": 66.89999999999999,
+      "text": " because it provides you with the up to date code"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 66.89999999999999,
+      "end": 68.1,
+      "text": " The second thing is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 68.1,
+      "end": 72.7,
+      "text": " the major change in Next.js was in the 12th to 13th version"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 72.7,
+      "end": 76.4,
+      "text": " If the next.js 15th version is coming after 14th"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 76.4,
+      "end": 79.7,
+      "text": " then don't be demotivated"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 79.7,
+      "end": 83.2,
+      "text": " because I will tell you that there is no such change in Next.js 15th"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 83.3,
+      "end": 86.0,
+      "text": " which will impact your app majorly"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 86.0,
+      "end": 87.3,
+      "text": " There are many changes"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 87.3,
+      "end": 89.10000000000001,
+      "text": " and there are many changes in the backend"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 89.10000000000001,
+      "end": 91.60000000000001,
+      "text": " in which the processes in the backend"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 91.60000000000001,
+      "end": 94.9,
+      "text": " which you don't care about if you just want to make an app"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 94.9,
+      "end": 98.8,
+      "text": " so, those processes have been changed and made better"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 98.8,
+      "end": 103.4,
+      "text": " so, those are mostly changes to make the next.js better"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 103.4,
+      "end": 105.0,
+      "text": " so, don't worry"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 105.0,
+      "end": 106.80000000000001,
+      "text": " Now, I am using the app router here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 106.80000000000001,
+      "end": 108.2,
+      "text": " let me tell you again"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 108.2,
+      "end": 111.5,
+      "text": " so, app router and pages router are two different ways"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 111.5,
+      "end": 113.0,
+      "text": " to make apps in Next.js"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 113.0,
+      "end": 117.7,
+      "text": " I told you that pages router was introduced before Next.js 12"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 117.7,
+      "end": 119.7,
+      "text": " Next.js 13 onwards we have app router"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 119.7,
+      "end": 121.6,
+      "text": " which is the best approach for me"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 121.6,
+      "end": 123.2,
+      "text": " so, we will take this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 123.2,
+      "end": 124.9,
+      "text": " Now, what we will do"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 124.9,
+      "end": 128.8,
+      "text": " is we will run npx create next app latest"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 128.8,
+      "end": 130.9,
+      "text": " so that our Next.js app is made"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 130.9,
+      "end": 132.3,
+      "text": " and then I will put a dot"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 132.3,
+      "end": 137.1,
+      "text": " that will spread all my files here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 137.1,
+      "end": 139.5,
+      "text": " see, the versions of everything keep coming"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 139.5,
+      "end": 142.2,
+      "text": " and here it says that you can't make a video with 132 names"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 142.2,
+      "end": 142.89999999999998,
+      "text": " so, no problem"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 142.89999999999998,
+      "end": 146.2,
+      "text": " we will make another app here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 146.2,
+      "end": 147.39999999999998,
+      "text": " and we will name it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 147.39999999999998,
+      "end": 150.2,
+      "text": " Next Navigation Tutorial"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 150.2,
+      "end": 153.2,
+      "text": " and I won't use TypeScript for now"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 153.2,
+      "end": 155.39999999999998,
+      "text": " ESLint yes, Tailwind CSS yes"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 155.39999999999998,
+      "end": 156.89999999999998,
+      "text": " I won't do such a directory"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 156.89999999999998,
+      "end": 157.89999999999998,
+      "text": " app router definitely"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 157.89999999999998,
+      "end": 158.39999999999998,
+      "text": " I will do it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 158.39999999999998,
+      "end": 160.39999999999998,
+      "text": " Next.js is recommending app router"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 160.39999999999998,
+      "end": 163.2,
+      "text": " and I won't touch the import alias"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 163.2,
+      "end": 165.2,
+      "text": " so, now I will tell you"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 165.2,
+      "end": 167.2,
+      "text": " how we will go to this folder"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 167.2,
+      "end": 169.2,
+      "text": " and open it in VS Code"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 169.2,
+      "end": 172.1,
+      "text": " and we will talk about the specific hooks from Next Navigation"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 172.1,
+      "end": 173.29999999999998,
+      "text": " there are many amazing hooks"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 173.29999999999998,
+      "end": 174.79999999999998,
+      "text": " and I am saying amazing because"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 174.79999999999998,
+      "end": 176.79999999999998,
+      "text": " those hooks are very useful"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 176.79999999999998,
+      "end": 178.79999999999998,
+      "text": " so, I will wait for it and come back"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 178.79999999999998,
+      "end": 180.29999999999998,
+      "text": " so, our app is made"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 180.29999999999998,
+      "end": 182.29999999999998,
+      "text": " so, I will open it here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 182.29999999999998,
+      "end": 184.29999999999998,
+      "text": " and I will close this app"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 184.29999999999998,
+      "end": 188.29999999999998,
+      "text": " and I will open this folder by right clicking on shift and open with code"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 188.29999999999998,
+      "end": 190.29999999999998,
+      "text": " so, we have app and node modules"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 190.29999999999998,
+      "end": 193.29999999999998,
+      "text": " we have all the initial files"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 193.29999999999998,
+      "end": 195.79999999999998,
+      "text": " definitely page.js is in app directory"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 195.79999999999998,
+      "end": 197.5,
+      "text": " so, I will run npm run dev"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 197.5,
+      "end": 200.5,
+      "text": " npm run dev and my Next.js app will run"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 200.7,
+      "end": 203.7,
+      "text": " now, it will show a basic Next.js app"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 203.7,
+      "end": 205.7,
+      "text": " but I will delete it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 205.7,
+      "end": 207.7,
+      "text": " and these pages will keep changing with versions"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 207.7,
+      "end": 210.7,
+      "text": " if you remember when we started in Next.js course"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 210.7,
+      "end": 212.7,
+      "text": " then next.js had a separate page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 212.7,
+      "end": 213.7,
+      "text": " and it will keep changing"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 213.7,
+      "end": 215.7,
+      "text": " so, don't worry about it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 215.7,
+      "end": 217.7,
+      "text": " don't worry about it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 217.7,
+      "end": 219.7,
+      "text": " so, I will make a div"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 219.7,
+      "end": 220.7,
+      "text": " and I will write here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 220.7,
+      "end": 222.7,
+      "text": " hey this is our page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 222.7,
+      "end": 224.7,
+      "text": " and here you can see"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 224.7,
+      "end": 225.7,
+      "text": " hey this is our page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 225.7,
+      "end": 228.7,
+      "text": " now, I will tell you how you can use it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 228.89999999999998,
+      "end": 230.89999999999998,
+      "text": " to create a next navigation specific hook"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 230.89999999999998,
+      "end": 233.89999999999998,
+      "text": " so, the first hook is important"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 233.89999999999998,
+      "end": 234.89999999999998,
+      "text": " there are many hooks"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 234.89999999999998,
+      "end": 236.89999999999998,
+      "text": " the thing is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 236.89999999999998,
+      "end": 238.89999999999998,
+      "text": " the biggest benefit of this kind of courses is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 238.89999999999998,
+      "end": 240.89999999999998,
+      "text": " that you get to see important things"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 240.89999999999998,
+      "end": 242.89999999999998,
+      "text": " so, I will tell you about the use path name"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 242.89999999999998,
+      "end": 244.89999999999998,
+      "text": " what is this use path name"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 244.89999999999998,
+      "end": 245.89999999999998,
+      "text": " so, what we will do"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 245.89999999999998,
+      "end": 247.89999999999998,
+      "text": " first of all, we will make it a client component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 247.89999999999998,
+      "end": 249.89999999999998,
+      "text": " this page is not a client component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 249.89999999999998,
+      "end": 251.89999999999998,
+      "text": " this page is a server component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 251.89999999999998,
+      "end": 254.89999999999998,
+      "text": " any page in Next.js is by default a server component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 254.89999999999998,
+      "end": 256.9,
+      "text": " so, I made it a client component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 257.09999999999997,
+      "end": 259.09999999999997,
+      "text": " and then I will write here import"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 259.09999999999997,
+      "end": 263.09999999999997,
+      "text": " and I will write use path name from next navigation"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 263.09999999999997,
+      "end": 265.09999999999997,
+      "text": " see it took automatically"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 265.09999999999997,
+      "end": 267.09999999999997,
+      "text": " now, I will write path name is equal to"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 267.09999999999997,
+      "end": 269.09999999999997,
+      "text": " use path name like this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 269.09999999999997,
+      "end": 271.09999999999997,
+      "text": " and I will const it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 271.09999999999997,
+      "end": 273.09999999999997,
+      "text": " and as soon as I will do this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 273.09999999999997,
+      "end": 275.09999999999997,
+      "text": " path name is equal to use path name"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 275.09999999999997,
+      "end": 277.09999999999997,
+      "text": " I have used this hook"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 277.09999999999997,
+      "end": 279.09999999999997,
+      "text": " now, what will happen here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 279.09999999999997,
+      "end": 283.09999999999997,
+      "text": " that the path name will print the path of this particular page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 283.09999999999997,
+      "end": 286.09999999999997,
+      "text": " now, you will say why this is important"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 286.3,
+      "end": 288.3,
+      "text": " why, what is the benefit of this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 288.3,
+      "end": 290.3,
+      "text": " I know which page I am on"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 290.3,
+      "end": 292.3,
+      "text": " now, I will tell you"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 292.3,
+      "end": 294.3,
+      "text": " when you will get the benefit of this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 294.3,
+      "end": 296.3,
+      "text": " so, suppose I make component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 296.3,
+      "end": 298.3,
+      "text": " navbar.js"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 298.3,
+      "end": 300.3,
+      "text": " and I will make a navbar component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 300.3,
+      "end": 302.3,
+      "text": " by doing RAFCE"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 302.3,
+      "end": 304.3,
+      "text": " and I will put it in layout"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 304.3,
+      "end": 306.3,
+      "text": " so, I will import navbar in layout"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 306.3,
+      "end": 308.3,
+      "text": " and I will put navbar in body"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 308.3,
+      "end": 310.3,
+      "text": " before children"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 310.3,
+      "end": 312.3,
+      "text": " so, I have put navbar here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 312.3,
+      "end": 314.3,
+      "text": " and I will also import navbar"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 314.3,
+      "end": 319.3,
+      "text": " import navbar from components navbar"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 319.3,
+      "end": 321.3,
+      "text": " now, I will bring this whole story here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 321.3,
+      "end": 324.3,
+      "text": " I will make navbar as a client component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 324.3,
+      "end": 326.3,
+      "text": " and after this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 326.3,
+      "end": 328.3,
+      "text": " I will use the path name here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 328.3,
+      "end": 330.3,
+      "text": " navbar"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 330.3,
+      "end": 332.3,
+      "text": " you have to understand what I am doing"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 332.3,
+      "end": 334.3,
+      "text": " and after this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 334.3,
+      "end": 338.3,
+      "text": " I have imported use path name from next navigation"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 338.3,
+      "end": 340.3,
+      "text": " now, I can know from use path name"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 340.3,
+      "end": 342.3,
+      "text": " that which page I am on"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 342.3,
+      "end": 344.3,
+      "text": " and which navbar is on which page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 344.3,
+      "end": 346.3,
+      "text": " so, suppose I have one more page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 346.3,
+      "end": 348.3,
+      "text": " so, I have this app page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 348.3,
+      "end": 350.3,
+      "text": " I have told you the home page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 350.3,
+      "end": 352.3,
+      "text": " suppose I have one more page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 352.3,
+      "end": 354.3,
+      "text": " which is about"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 354.3,
+      "end": 358.3,
+      "text": " so, I will make about slash page.js"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 358.3,
+      "end": 360.3,
+      "text": " so, I will make about in app"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 360.3,
+      "end": 362.3,
+      "text": " I will do RAFCE in this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 362.3,
+      "end": 365.3,
+      "text": " and I will put about here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 365.3,
+      "end": 368.3,
+      "text": " and now, navbar will also come here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 368.3,
+      "end": 370.3,
+      "text": " so, I will go to slash about"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 370.3,
+      "end": 372.3,
+      "text": " I will go to slash about"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 372.3,
+      "end": 374.3,
+      "text": " so, navbar and about will also come here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 374.3,
+      "end": 377.3,
+      "text": " so, now I can do something like this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 377.3,
+      "end": 379.3,
+      "text": " I can say here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 379.3,
+      "end": 381.3,
+      "text": " see, what to do here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 381.3,
+      "end": 383.3,
+      "text": " put a div"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 383.3,
+      "end": 385.3,
+      "text": " in fact, I will do one thing"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 385.3,
+      "end": 387.3,
+      "text": " I will put another div"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 387.3,
+      "end": 389.3,
+      "text": " and write navbar"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 389.3,
+      "end": 391.3,
+      "text": " and here I will write div"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 391.3,
+      "end": 393.3,
+      "text": " and here I will write"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 393.3,
+      "end": 395.3,
+      "text": " you are inside"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 395.3,
+      "end": 397.3,
+      "text": " and here I will write path name"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 397.3,
+      "end": 399.3,
+      "text": " so, what happens is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 399.3,
+      "end": 401.3,
+      "text": " here is slash about"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 401.3,
+      "end": 403.3,
+      "text": " so, you are inside slash about"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 403.3,
+      "end": 405.3,
+      "text": " and here if I am on home page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 405.3,
+      "end": 407.3,
+      "text": " it will say you are inside slash"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 407.3,
+      "end": 409.3,
+      "text": " which page you have to find out"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 409.3,
+      "end": 411.3,
+      "text": " use path name"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 411.3,
+      "end": 413.3,
+      "text": " so, this is one hook"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 413.3,
+      "end": 415.3,
+      "text": " now, let's understand what is this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 415.3,
+      "end": 417.3,
+      "text": " use params is a client component hook"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 417.3,
+      "end": 421.3,
+      "text": " which is used to read dynamic params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 421.3,
+      "end": 423.3,
+      "text": " we are using javascript"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 423.3,
+      "end": 425.3,
+      "text": " so, I am switching it to javascript"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 425.3,
+      "end": 427.3,
+      "text": " now, you see what is this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 427.3,
+      "end": 429.3,
+      "text": " so, what is params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 429.3,
+      "end": 431.3,
+      "text": " suppose you have made a dynamic root"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 431.3,
+      "end": 435.3,
+      "text": " you have made a blog post slash slug"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 435.3,
+      "end": 438.3,
+      "text": " and then you have made a page.js"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 438.3,
+      "end": 440.3,
+      "text": " so, you have made a blog post slash slug"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 440.3,
+      "end": 442.3,
+      "text": " so, what you can do here is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 442.3,
+      "end": 444.3,
+      "text": " import use params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 444.3,
+      "end": 446.3,
+      "text": " and here you will write"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 446.3,
+      "end": 449.3,
+      "text": " const params is equal to use params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 449.3,
+      "end": 451.3,
+      "text": " and after doing this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 451.3,
+      "end": 453.3,
+      "text": " here if you write use params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 453.3,
+      "end": 455.3,
+      "text": " sorry, if you write params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 455.3,
+      "end": 457.3,
+      "text": " so, what will happen is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 457.3,
+      "end": 459.3,
+      "text": " obviously, this is an object"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 459.3,
+      "end": 461.3,
+      "text": " so, if you write params dot slug"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 461.3,
+      "end": 463.3,
+      "text": " then you will get the slug"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 463.3,
+      "end": 467.3,
+      "text": " so, if I go to slash blog post slash harry"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 467.3,
+      "end": 469.3,
+      "text": " so, here an error has come"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 469.3,
+      "end": 471.3,
+      "text": " let's see why this error has come"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 471.3,
+      "end": 473.3,
+      "text": " so, I went to slash blog post slash harry"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 473.3,
+      "end": 476.3,
+      "text": " and I didn't make this as client component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 476.3,
+      "end": 478.3,
+      "text": " so, you can do all this work in client component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 478.3,
+      "end": 480.3,
+      "text": " remember"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 480.3,
+      "end": 482.3,
+      "text": " you can't do this in server component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 482.3,
+      "end": 484.3,
+      "text": " so, here if I refresh this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 484.3,
+      "end": 486.3,
+      "text": " slash blog post slash harry"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 486.3,
+      "end": 488.3,
+      "text": " see, this is coming here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 488.3,
+      "end": 490.3,
+      "text": " if I refresh this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 490.3,
+      "end": 492.3,
+      "text": " slash blog post slash rohan"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 492.3,
+      "end": 494.3,
+      "text": " then you will see rohan here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 494.3,
+      "end": 496.3,
+      "text": " so, basically, here whatever I write in url"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 496.3,
+      "end": 498.3,
+      "text": " I can catch it on this page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 498.3,
+      "end": 500.3,
+      "text": " and for this we use use params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 500.3,
+      "end": 502.3,
+      "text": " so, we have seen use path name"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 502.3,
+      "end": 504.3,
+      "text": " we have seen use params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 504.3,
+      "end": 506.3,
+      "text": " now we will see use router"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 506.3,
+      "end": 508.3,
+      "text": " which is fairly straight forward"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 508.3,
+      "end": 510.3,
+      "text": " we have seen that you can change the page by"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 510.3,
+      "end": 512.3,
+      "text": " pushing router dot"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 512.3,
+      "end": 514.3,
+      "text": " so, I will do this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 514.3,
+      "end": 516.3,
+      "text": " I will go to slash dashboard"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 516.3,
+      "end": 518.3,
+      "text": " so, what I will do"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 518.3,
+      "end": 520.3,
+      "text": " suppose I do this on this page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 520.3,
+      "end": 522.3,
+      "text": " so, what I will do"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 522.3,
+      "end": 524.3,
+      "text": " I will do something like this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 524.3,
+      "end": 526.3,
+      "text": " I will say import router"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 526.3,
+      "end": 528.3,
+      "text": " import router from next navigation"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 528.3,
+      "end": 530.3,
+      "text": " so, use router from next navigation"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 530.3,
+      "end": 532.3,
+      "text": " and I will say const router is equal to"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 532.3,
+      "end": 534.3,
+      "text": " const router is equal to use router"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 534.3,
+      "end": 536.3,
+      "text": " so, I will do this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 536.3,
+      "end": 538.3,
+      "text": " so, what I can do"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 538.3,
+      "end": 540.3,
+      "text": " I can do this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 540.3,
+      "end": 542.3,
+      "text": " what will happen if I do this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 542.3,
+      "end": 544.3,
+      "text": " see here rohan dashboard"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 544.3,
+      "end": 546.3,
+      "text": " I will click on dashboard"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 546.3,
+      "end": 548.3,
+      "text": " and I will go to slash dashboard"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 548.3,
+      "end": 550.3,
+      "text": " I can do this with link"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 550.3,
+      "end": 552.3,
+      "text": " but by using router dot"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 552.3,
+      "end": 554.3,
+      "text": " I can do this automatically"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 554.3,
+      "end": 556.3,
+      "text": " suppose I want to automatically"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 556.3,
+      "end": 558.3,
+      "text": " use router dot"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 558.3,
+      "end": 560.3,
+      "text": " so, I can do this in use effect"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 560.3,
+      "end": 562.3,
+      "text": " I can say use effect"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 562.3,
+      "end": 564.3,
+      "text": " and what I will do in use effect"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 564.3,
+      "end": 566.3,
+      "text": " I will write use effect here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 566.3,
+      "end": 568.3,
+      "text": " and I will do this here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 568.3,
+      "end": 570.3,
+      "text": " and I can do something like this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 570.3,
+      "end": 572.3,
+      "text": " I can say"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 572.3,
+      "end": 574.3,
+      "text": " see here it is like this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 574.3,
+      "end": 576.3,
+      "text": " set timeout"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 576.3,
+      "end": 578.3,
+      "text": " and after 2 seconds"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 578.3,
+      "end": 580.3,
+      "text": " push router dot"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 580.3,
+      "end": 582.3,
+      "text": " so, I can do this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 582.3,
+      "end": 584.3,
+      "text": " and obviously, I will have to import this from react"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 584.3,
+      "end": 586.3,
+      "text": " so, I will have to import use effect"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 586.3,
+      "end": 588.3,
+      "text": " import use effect is done"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 588.3,
+      "end": 590.3,
+      "text": " I will back it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 590.3,
+      "end": 592.3,
+      "text": " now I am refreshing it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 592.3,
+      "end": 594.3,
+      "text": " I am not doing anything, my hand is also up"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 594.3,
+      "end": 596.3,
+      "text": " now see automatically after 2 seconds"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 596.3,
+      "end": 598.3,
+      "text": " so, if we want to do this kind of work"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 598.3,
+      "end": 600.3,
+      "text": " we use use router"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 600.3,
+      "end": 602.3,
+      "text": " and last but not the least"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 602.3,
+      "end": 604.3,
+      "text": " use search params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 604.3,
+      "end": 606.3,
+      "text": " which helps us in getting this search params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 606.3,
+      "end": 608.3,
+      "text": " suppose I have this page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 608.3,
+      "end": 610.3,
+      "text": " home page"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 610.3,
+      "end": 612.3,
+      "text": " and I want to write"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 612.3,
+      "end": 614.3,
+      "text": " question mark blog is equal to harry"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 614.3,
+      "end": 616.3,
+      "text": " and I want to put"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 616.3,
+      "end": 618.3,
+      "text": " utm source is equal to"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 618.3,
+      "end": 620.3,
+      "text": " and I want to write"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 620.3,
+      "end": 622.3,
+      "text": " instagram"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 622.3,
+      "end": 624.3,
+      "text": " suppose we are making a blog"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 624.3,
+      "end": 626.3,
+      "text": " so, I want to get this blog"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 626.3,
+      "end": 628.3,
+      "text": " and utm source here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 628.3,
+      "end": 630.3,
+      "text": " how will I do this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 630.3,
+      "end": 632.3,
+      "text": " and for that use search params is used"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 632.3,
+      "end": 634.3,
+      "text": " I will make it a client component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 634.3,
+      "end": 636.3,
+      "text": " and what I will do here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 636.3,
+      "end": 638.3,
+      "text": " I will write import"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 638.3,
+      "end": 640.3,
+      "text": " use search params from next"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 640.3,
+      "end": 642.3,
+      "text": " navigation"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 642.3,
+      "end": 644.3,
+      "text": " and if you use vscode, then everything gets suggested"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 644.3,
+      "end": 646.3,
+      "text": " you enter little by little"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 646.3,
+      "end": 648.3,
+      "text": " and things get easy for you"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 648.3,
+      "end": 650.3,
+      "text": " so, I will write here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 650.3,
+      "end": 652.3,
+      "text": " this is our page and"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 652.3,
+      "end": 654.3,
+      "text": " blog is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 654.3,
+      "end": 656.3,
+      "text": " I will write here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 656.3,
+      "end": 658.3,
+      "text": " const search params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 658.3,
+      "end": 660.3,
+      "text": " is equal to use search params"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 660.3,
+      "end": 662.3,
+      "text": " and I will write"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 662.3,
+      "end": 664.3,
+      "text": " search params dot blog"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 664.3,
+      "end": 666.3,
+      "text": " and"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 666.3,
+      "end": 668.3,
+      "text": " and what else"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 668.3,
+      "end": 670.3,
+      "text": " and utm source is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 670.3,
+      "end": 672.3,
+      "text": " what is our utm source"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 672.3,
+      "end": 674.3,
+      "text": " I want to get utm underscore source"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 674.3,
+      "end": 676.3,
+      "text": " so, I will write"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 676.3,
+      "end": 678.3,
+      "text": " search params dot utm underscore source"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 678.3,
+      "end": 680.3,
+      "text": " search params dot"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 680.3,
+      "end": 682.3,
+      "text": " utm underscore source"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 682.3,
+      "end": 684.3,
+      "text": " and after doing this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 684.3,
+      "end": 686.3,
+      "text": " you see"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 686.3,
+      "end": 688.3,
+      "text": " this is our page and blog is"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 688.3,
+      "end": 690.3,
+      "text": " our blog and utm source is not here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 690.3,
+      "end": 692.3,
+      "text": " why this happened"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 692.3,
+      "end": 694.3,
+      "text": " so, we have to use get method"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 694.3,
+      "end": 696.3,
+      "text": " we can't take it like this"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 696.3,
+      "end": 698.3,
+      "text": " we have to use get method"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 698.3,
+      "end": 700.3,
+      "text": " so, this is a mistake"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 700.3,
+      "end": 702.3,
+      "text": " which I personally do a lot"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 702.3,
+      "end": 704.3,
+      "text": " because I feel"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 704.3,
+      "end": 706.3,
+      "text": " this is an object"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 706.3,
+      "end": 708.3,
+      "text": " but it's not an object"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 708.3,
+      "end": 710.3,
+      "text": " so, we can use get method"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 710.3,
+      "end": 712.3,
+      "text": " on this object"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 712.3,
+      "end": 714.3,
+      "text": " and directly it doesn't have blog and utm source"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 714.3,
+      "end": 716.3,
+      "text": " but dot get blog and dot get utm source"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 716.3,
+      "end": 718.3,
+      "text": " so, it will come here"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 718.3,
+      "end": 720.3,
+      "text": " here is harry and here is utm source instagram"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 720.3,
+      "end": 722.3,
+      "text": " now, if I make it facebook"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 722.3,
+      "end": 724.3,
+      "text": " so, here is facebook"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 724.3,
+      "end": 726.3,
+      "text": " so, we can catch"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 726.3,
+      "end": 728.3,
+      "text": " this kind of parameters"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 728.3,
+      "end": 730.3,
+      "text": " within our client component"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 730.3,
+      "end": 732.3,
+      "text": " so, I hope you are enjoying this course"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 732.3,
+      "end": 734.3,
+      "text": " if you haven't accessed the course playlist"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 734.3,
+      "end": 736.3,
+      "text": " then do do it"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 736.3,
+      "end": 738.3,
+      "text": " and in upcoming videos"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 738.3,
+      "end": 740.3,
+      "text": " we will be reading some important things"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 740.3,
+      "end": 742.3,
+      "text": " so, I hope you guys liked this video"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 742.3,
+      "end": 744.3,
+      "text": " thank you so much guys for watching this video"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 744.3,
+      "end": 746.3,
+      "text": " and I will see you"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 746.3,
+      "end": 748.3,
+      "text": " next time"
+    },
+    {
+      "tut_num": "132",
+      "title": "Understanding next\u29f8navigation module in Next.js \uff5c Sigma Web Development Course",
+      "start": 766.3,
+      "end": 768.3,
+      "text": " bye"
+    }
+  ],
+  "text": " Today we will talk about how to navigate in Next.js We will see some important client side hooks which you can see in the Next.js Navigation Package It is very easy to make these hooks for you We will see how they work in the action I am really very excited Just like this video and write Next.js in the comment section below Let's go to the computer screen Let's roll the intro Music So guys, as always I have made a folder named Video 132 and I am going to open it in VS Code I will click on Shift and then open it in VS Code and we will do the same thing here we are going to make a Next.js project So, what we will do in this video is we will understand some navigation specific hooks which Next.js provides So, I want to take you guys to the documentation of Next.js Navigation Always open the documentation because it provides you with the up to date code The second thing is the major change in Next.js was in the 12th to 13th version If the next.js 15th version is coming after 14th then don't be demotivated because I will tell you that there is no such change in Next.js 15th which will impact your app majorly There are many changes and there are many changes in the backend in which the processes in the backend which you don't care about if you just want to make an app so, those processes have been changed and made better so, those are mostly changes to make the next.js better so, don't worry Now, I am using the app router here let me tell you again so, app router and pages router are two different ways to make apps in Next.js I told you that pages router was introduced before Next.js 12 Next.js 13 onwards we have app router which is the best approach for me so, we will take this Now, what we will do is we will run npx create next app latest so that our Next.js app is made and then I will put a dot that will spread all my files here see, the versions of everything keep coming and here it says that you can't make a video with 132 names so, no problem we will make another app here and we will name it Next Navigation Tutorial and I won't use TypeScript for now ESLint yes, Tailwind CSS yes I won't do such a directory app router definitely I will do it Next.js is recommending app router and I won't touch the import alias so, now I will tell you how we will go to this folder and open it in VS Code and we will talk about the specific hooks from Next Navigation there are many amazing hooks and I am saying amazing because those hooks are very useful so, I will wait for it and come back so, our app is made so, I will open it here and I will close this app and I will open this folder by right clicking on shift and open with code so, we have app and node modules we have all the initial files definitely page.js is in app directory so, I will run npm run dev npm run dev and my Next.js app will run now, it will show a basic Next.js app but I will delete it and these pages will keep changing with versions if you remember when we started in Next.js course then next.js had a separate page and it will keep changing so, don't worry about it don't worry about it so, I will make a div and I will write here hey this is our page and here you can see hey this is our page now, I will tell you how you can use it to create a next navigation specific hook so, the first hook is important there are many hooks the thing is the biggest benefit of this kind of courses is that you get to see important things so, I will tell you about the use path name what is this use path name so, what we will do first of all, we will make it a client component this page is not a client component this page is a server component any page in Next.js is by default a server component so, I made it a client component and then I will write here import and I will write use path name from next navigation see it took automatically now, I will write path name is equal to use path name like this and I will const it and as soon as I will do this path name is equal to use path name I have used this hook now, what will happen here that the path name will print the path of this particular page now, you will say why this is important why, what is the benefit of this I know which page I am on now, I will tell you when you will get the benefit of this so, suppose I make component navbar.js and I will make a navbar component by doing RAFCE and I will put it in layout so, I will import navbar in layout and I will put navbar in body before children so, I have put navbar here and I will also import navbar import navbar from components navbar now, I will bring this whole story here I will make navbar as a client component and after this I will use the path name here navbar you have to understand what I am doing and after this I have imported use path name from next navigation now, I can know from use path name that which page I am on and which navbar is on which page so, suppose I have one more page so, I have this app page I have told you the home page suppose I have one more page which is about so, I will make about slash page.js so, I will make about in app I will do RAFCE in this and I will put about here and now, navbar will also come here so, I will go to slash about I will go to slash about so, navbar and about will also come here so, now I can do something like this I can say here see, what to do here put a div in fact, I will do one thing I will put another div and write navbar and here I will write div and here I will write you are inside and here I will write path name so, what happens is here is slash about so, you are inside slash about and here if I am on home page it will say you are inside slash which page you have to find out use path name so, this is one hook now, let's understand what is this use params is a client component hook which is used to read dynamic params we are using javascript so, I am switching it to javascript now, you see what is this so, what is params suppose you have made a dynamic root you have made a blog post slash slug and then you have made a page.js so, you have made a blog post slash slug so, what you can do here is import use params and here you will write const params is equal to use params and after doing this here if you write use params sorry, if you write params so, what will happen is obviously, this is an object so, if you write params dot slug then you will get the slug so, if I go to slash blog post slash harry so, here an error has come let's see why this error has come so, I went to slash blog post slash harry and I didn't make this as client component so, you can do all this work in client component remember you can't do this in server component so, here if I refresh this slash blog post slash harry see, this is coming here if I refresh this slash blog post slash rohan then you will see rohan here so, basically, here whatever I write in url I can catch it on this page and for this we use use params so, we have seen use path name we have seen use params now we will see use router which is fairly straight forward we have seen that you can change the page by pushing router dot so, I will do this I will go to slash dashboard so, what I will do suppose I do this on this page so, what I will do I will do something like this I will say import router import router from next navigation so, use router from next navigation and I will say const router is equal to const router is equal to use router so, I will do this so, what I can do I can do this what will happen if I do this see here rohan dashboard I will click on dashboard and I will go to slash dashboard I can do this with link but by using router dot I can do this automatically suppose I want to automatically use router dot so, I can do this in use effect I can say use effect and what I will do in use effect I will write use effect here and I will do this here and I can do something like this I can say see here it is like this set timeout and after 2 seconds push router dot so, I can do this and obviously, I will have to import this from react so, I will have to import use effect import use effect is done I will back it now I am refreshing it I am not doing anything, my hand is also up now see automatically after 2 seconds so, if we want to do this kind of work we use use router and last but not the least use search params which helps us in getting this search params suppose I have this page home page and I want to write question mark blog is equal to harry and I want to put utm source is equal to and I want to write instagram suppose we are making a blog so, I want to get this blog and utm source here how will I do this and for that use search params is used I will make it a client component and what I will do here I will write import use search params from next navigation and if you use vscode, then everything gets suggested you enter little by little and things get easy for you so, I will write here this is our page and blog is I will write here const search params is equal to use search params and I will write search params dot blog and and what else and utm source is what is our utm source I want to get utm underscore source so, I will write search params dot utm underscore source search params dot utm underscore source and after doing this you see this is our page and blog is our blog and utm source is not here why this happened so, we have to use get method we can't take it like this we have to use get method so, this is a mistake which I personally do a lot because I feel this is an object but it's not an object so, we can use get method on this object and directly it doesn't have blog and utm source but dot get blog and dot get utm source so, it will come here here is harry and here is utm source instagram now, if I make it facebook so, here is facebook so, we can catch this kind of parameters within our client component so, I hope you are enjoying this course if you haven't accessed the course playlist then do do it and in upcoming videos we will be reading some important things so, I hope you guys liked this video thank you so much guys for watching this video and I will see you next time bye"
+}

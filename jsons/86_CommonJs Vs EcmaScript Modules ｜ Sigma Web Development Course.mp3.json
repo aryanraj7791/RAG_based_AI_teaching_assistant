@@ -1,0 +1,3582 @@
+{
+  "chunks": [
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 0.0,
+      "end": 3.04,
+      "text": " Guys, there are two ways to make modules in Node.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 3.04,
+      "end": 6.0,
+      "text": " One is using ECMAScript and TS6 modules"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 6.0,
+      "end": 9.0,
+      "text": " and the other is using CommonJS module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 9.0,
+      "end": 11.5,
+      "text": " In this video, we are going to see both these methods"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 11.5,
+      "end": 15.5,
+      "text": " Do like this video and write sigma batch of it in the comment section below"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 15.5,
+      "end": 17.0,
+      "text": " Let's go to the computer screen"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 17.0,
+      "end": 19.0,
+      "text": " Let's roll the intro"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 19.0,
+      "end": 27.0,
+      "text": " Music"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 27.0,
+      "end": 29.0,
+      "text": " So guys, we have seen in the previous video"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 29.0,
+      "end": 32.0,
+      "text": " how to use NPM"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 32.0,
+      "end": 35.0,
+      "text": " and Node.js to initialize a project"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 35.0,
+      "end": 37.0,
+      "text": " I have made a folder named video-tsx"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 37.0,
+      "end": 39.0,
+      "text": " and here I will do the same thing again"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 39.0,
+      "end": 43.0,
+      "text": " NPM init, if I write NPM init, it will ask me some questions"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 43.0,
+      "end": 45.0,
+      "text": " but if I want to skip all those questions"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 45.0,
+      "end": 47.0,
+      "text": " then I will write NPM init minus y"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 47.0,
+      "end": 49.0,
+      "text": " and it will make the work faster"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 49.0,
+      "end": 53.0,
+      "text": " and later you can edit your content in package.json"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 53.0,
+      "end": 55.0,
+      "text": " so this is a benefit for us"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 55.0,
+      "end": 58.0,
+      "text": " if we use NPM init minus y"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 58.0,
+      "end": 60.0,
+      "text": " Now if you look here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 60.0,
+      "end": 62.0,
+      "text": " we have made a new NPM project"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 62.0,
+      "end": 64.0,
+      "text": " I can install many modules here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 64.0,
+      "end": 66.0,
+      "text": " I can do NPM I express"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 66.0,
+      "end": 68.0,
+      "text": " I have to do multiple modules"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 68.0,
+      "end": 73.0,
+      "text": " so I can write NPM I express, JSON web token, .env"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 73.0,
+      "end": 75.0,
+      "text": " and all these modules will be installed"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 75.0,
+      "end": 76.0,
+      "text": " what is module?"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 76.0,
+      "end": 78.0,
+      "text": " the second code which we borrowed from someone"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 78.0,
+      "end": 81.0,
+      "text": " and we can use that in our script"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 81.0,
+      "end": 83.0,
+      "text": " and Node modules and package.json"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 83.0,
+      "end": 85.0,
+      "text": " which have exact versions of the modules"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 85.0,
+      "end": 88.0,
+      "text": " that is made so that the Node modules folder"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 88.0,
+      "end": 90.0,
+      "text": " can be replicated"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 90.0,
+      "end": 91.0,
+      "text": " Now what we will do here is"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 91.0,
+      "end": 92.0,
+      "text": " we will make a new file"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 92.0,
+      "end": 94.0,
+      "text": " and we will name it main.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 94.0,
+      "end": 98.0,
+      "text": " you can keep main.js, server.js, anything"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 98.0,
+      "end": 102.0,
+      "text": " I will show you how to learn NPM and Node.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 102.0,
+      "end": 104.0,
+      "text": " there is a very good resource"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 104.0,
+      "end": 106.0,
+      "text": " which is nodejs.org"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 106.0,
+      "end": 108.0,
+      "text": " there are many things mentioned here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 108.0,
+      "end": 110.0,
+      "text": " but I will borrow this example"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 110.0,
+      "end": 112.0,
+      "text": " and show you a basic server"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 112.0,
+      "end": 114.0,
+      "text": " which we made in the previous video"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 114.0,
+      "end": 116.0,
+      "text": " but I will show you again"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 116.0,
+      "end": 118.0,
+      "text": " how to make a basic server"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 118.0,
+      "end": 120.0,
+      "text": " here we used this module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 120.0,
+      "end": 121.0,
+      "text": " which is called HTTP"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 121.0,
+      "end": 123.0,
+      "text": " we get this by default"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 123.0,
+      "end": 125.0,
+      "text": " and we used the required syntax"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 125.0,
+      "end": 128.0,
+      "text": " then we used hostname, port, server"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 128.0,
+      "end": 130.0,
+      "text": " in the HTTP module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 130.0,
+      "end": 132.0,
+      "text": " there is a method called createServer"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 132.0,
+      "end": 135.0,
+      "text": " we set the status code, header"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 135.0,
+      "end": 137.0,
+      "text": " and then we asked to send the content"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 137.0,
+      "end": 140.0,
+      "text": " and here we asked the content type"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 140.0,
+      "end": 142.0,
+      "text": " to be text slash plain"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 142.0,
+      "end": 143.0,
+      "text": " now I will show you something"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 143.0,
+      "end": 145.0,
+      "text": " suppose I write h1 here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 145.0,
+      "end": 147.0,
+      "text": " means I write html format"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 147.0,
+      "end": 149.0,
+      "text": " and I write hello world"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " and if I write h1 again"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 151.0,
+      "end": 153.0,
+      "text": " and close it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 153.0,
+      "end": 154.0,
+      "text": " then you see here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 154.0,
+      "end": 156.0,
+      "text": " res.statuscode200"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 156.0,
+      "end": 157.0,
+      "text": " send header"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 157.0,
+      "end": 158.0,
+      "text": " here is text plain"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 158.0,
+      "end": 160.0,
+      "text": " means I will reload it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 160.0,
+      "end": 162.0,
+      "text": " and I will restart the server"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 162.0,
+      "end": 164.0,
+      "text": " now here is a pane"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 164.0,
+      "end": 166.0,
+      "text": " we have to restart the server"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 166.0,
+      "end": 168.0,
+      "text": " and for that we have a package called nodemon"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 168.0,
+      "end": 170.0,
+      "text": " so what I will do here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 170.0,
+      "end": 172.0,
+      "text": " I will write npm install"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 172.0,
+      "end": 174.0,
+      "text": " minus minus global"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 174.0,
+      "end": 176.0,
+      "text": " means what it will do"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 176.0,
+      "end": 178.0,
+      "text": " not only for this npm project"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 178.0,
+      "end": 180.0,
+      "text": " but it will install it for my computer"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 180.0,
+      "end": 182.0,
+      "text": " it's name is nodemon"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 182.0,
+      "end": 184.0,
+      "text": " n-o-d-e-m-o-n"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 184.0,
+      "end": 186.0,
+      "text": " and nodemon restarts"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 186.0,
+      "end": 188.0,
+      "text": " whenever we make changes in the file"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 188.0,
+      "end": 190.0,
+      "text": " so if I write nodemon"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 190.0,
+      "end": 192.0,
+      "text": " main.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 192.0,
+      "end": 194.0,
+      "text": " then it will start"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 194.0,
+      "end": 196.0,
+      "text": " watching the file extension"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 196.0,
+      "end": 198.0,
+      "text": " if it changes"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 198.0,
+      "end": 200.0,
+      "text": " it will restart the server"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 200.0,
+      "end": 202.0,
+      "text": " I gave space here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 202.0,
+      "end": 204.0,
+      "text": " and it restarted"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 204.0,
+      "end": 206.0,
+      "text": " so you keep changing and it will restart"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 206.0,
+      "end": 208.0,
+      "text": " now we have a problem"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 208.0,
+      "end": 210.0,
+      "text": " h1, hello world, h1"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 210.0,
+      "end": 212.0,
+      "text": " means our content type is"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 212.0,
+      "end": 214.0,
+      "text": " html, sorry plain"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 214.0,
+      "end": 216.0,
+      "text": " but I have to do html"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 216.0,
+      "end": 218.0,
+      "text": " so I will reload it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 218.0,
+      "end": 220.0,
+      "text": " so it looks like a html file"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 220.0,
+      "end": 222.0,
+      "text": " so our content type header"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 222.0,
+      "end": 224.0,
+      "text": " determines"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 224.0,
+      "end": 226.0,
+      "text": " how your content will be output"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 226.0,
+      "end": 228.0,
+      "text": " so these are some basics"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 228.0,
+      "end": 230.0,
+      "text": " which I wanted to tell you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 230.0,
+      "end": 232.0,
+      "text": " now here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 232.0,
+      "end": 234.0,
+      "text": " many of you have installed"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 234.0,
+      "end": 236.0,
+      "text": " old node.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 236.0,
+      "end": 238.0,
+      "text": " when you are working with node.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 238.0,
+      "end": 240.0,
+      "text": " so when you write node minus minus"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 240.0,
+      "end": 242.0,
+      "text": " version, your 20.10.0 will come"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 242.0,
+      "end": 244.0,
+      "text": " maybe your 18"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 244.0,
+      "end": 246.0,
+      "text": " my 20.10.0 will come"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 246.0,
+      "end": 248.0,
+      "text": " your 16.10.0 will come"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 248.0,
+      "end": 250.0,
+      "text": " so node versions keep updating"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 250.0,
+      "end": 252.0,
+      "text": " and very quickly"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 252.0,
+      "end": 254.0,
+      "text": " the node version changes"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 254.0,
+      "end": 256.0,
+      "text": " now there is a nvm utility"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 256.0,
+      "end": 258.0,
+      "text": " I will show you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 258.0,
+      "end": 260.0,
+      "text": " they have discussed how to install node.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 260.0,
+      "end": 262.0,
+      "text": " and here there is a utility called nvm"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 262.0,
+      "end": 264.0,
+      "text": " which is called node version manager"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 264.0,
+      "end": 266.0,
+      "text": " it is helpful to work with different versions of node"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 266.0,
+      "end": 268.0,
+      "text": " suppose you are working with node"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 268.0,
+      "end": 270.0,
+      "text": " version 16"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 270.0,
+      "end": 272.0,
+      "text": " so you will write nvm use 16"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 272.0,
+      "end": 274.0,
+      "text": " and node version 16 will be used"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 274.0,
+      "end": 276.0,
+      "text": " and you will write nvm use 14"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 276.0,
+      "end": 278.0,
+      "text": " so node.js version 14 will start using it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 278.0,
+      "end": 280.0,
+      "text": " if you write node minus v"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 280.0,
+      "end": 282.0,
+      "text": " it will tell you your current version"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 282.0,
+      "end": 284.0,
+      "text": " you can install it with nvm"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 284.0,
+      "end": 286.0,
+      "text": " so if you want to maintain multiple versions of node.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 286.0,
+      "end": 288.0,
+      "text": " then the package called nvm can be very useful"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 288.0,
+      "end": 290.0,
+      "text": " now this is not required"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 290.0,
+      "end": 292.0,
+      "text": " for basic development"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 292.0,
+      "end": 294.0,
+      "text": " but it happens"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 294.0,
+      "end": 296.0,
+      "text": " that you get a lot of benefits from knowing"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 296.0,
+      "end": 298.0,
+      "text": " so you should know"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 298.0,
+      "end": 300.0,
+      "text": " this is my point"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 300.0,
+      "end": 302.0,
+      "text": " now let's come to the point"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 302.0,
+      "end": 304.0,
+      "text": " and discuss akma script and common.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 304.0,
+      "end": 306.0,
+      "text": " now when we imported module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 306.0,
+      "end": 308.0,
+      "text": " we used require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 308.0,
+      "end": 310.0,
+      "text": " we said we are importing"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 310.0,
+      "end": 312.0,
+      "text": " htp module from require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 312.0,
+      "end": 314.0,
+      "text": " if we import any type of module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 314.0,
+      "end": 316.0,
+      "text": " we will use require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 316.0,
+      "end": 318.0,
+      "text": " I will tell you about this module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 318.0,
+      "end": 320.0,
+      "text": " in the next video"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 320.0,
+      "end": 322.0,
+      "text": " but I am just importing"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 322.0,
+      "end": 324.0,
+      "text": " now if I write require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 324.0,
+      "end": 326.0,
+      "text": " and fs"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 326.0,
+      "end": 328.0,
+      "text": " then this module will be imported"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 328.0,
+      "end": 331.0,
+      "text": " I can use it in create, read stream, fs."
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " read file sync"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " I can use it in such methods"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " now I will tell you about these methods"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " in the next video"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " but I just want to tell you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " that we import module from require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " so we imported module from require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " and this was our common.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " so you are importing module from common.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " so if I type module from this module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " then it will show us"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " that we are importing module from common.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " now if I type module from this module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " common.js has default value"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " if I type module from this module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " which is es6 onwards"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " and new syntax"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " and it solves many problems"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " for example, that modules loaded"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " by this module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " are loaded asynchronously"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " these modules are loaded asynchronously"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " by using blocking code"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " so this module is more modern"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " ok"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " now since I have type it to module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " then server will stop working"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " if I show you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " see my app crashed"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " so my app crashed"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " because it is complaining to me"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " that your node.js type"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " is module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " so how are you using require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " so we can't use require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " now we will use importHTTP"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " fromHTTP"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " and now it will work"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " now see server is working"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " so import syntax"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " this one is modern and this one is like python"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " which is very similar"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " to what I am saying"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " so this is our basic server"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " which you have already imported"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " now we have seen that"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " common.js is required"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " and the import is es6"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " but I want to explain"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " to you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " how these two work"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " how require syntax works"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " and how common.js works"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " and this is important because"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " you have to understand"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " suppose I have a main.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " and I have a file here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " which I will name as"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " mymodule.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " now if I am using es6 modules"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " then what I will do"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " I will export something like this"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " I will write export const a is equal to"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " harry, suppose a is equal to 1"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " and similarly"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " I will make some other values"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " b is equal to 2, c is equal to 3"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " d is equal to 4 and so on"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " so I will make 4 and 5 here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " and d and e"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " now if I want to use these values"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " again these values can be functions"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " and these values can be constants"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " or anything else"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 479.0,
+      "end": 481.0,
+      "text": " we are just exporting them"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 481.0,
+      "end": 483.0,
+      "text": " now if I want to use a here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 483.0,
+      "end": 485.0,
+      "text": " then what I will do"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 485.0,
+      "end": 487.0,
+      "text": " I will use import syntax"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 487.0,
+      "end": 489.0,
+      "text": " I will write import"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 489.0,
+      "end": 491.0,
+      "text": " and then I will write a from"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 491.0,
+      "end": 493.0,
+      "text": " and I will write mymodule.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 493.0,
+      "end": 495.0,
+      "text": " so I have to import"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 495.0,
+      "end": 497.0,
+      "text": " a from mymodule.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 497.0,
+      "end": 499.0,
+      "text": " so if I want to import a"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 499.0,
+      "end": 501.0,
+      "text": " then I will do something like this"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 501.0,
+      "end": 503.0,
+      "text": " and I will get a"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 503.0,
+      "end": 505.0,
+      "text": " so I will do console.log a"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 505.0,
+      "end": 507.0,
+      "text": " and run it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 507.0,
+      "end": 509.0,
+      "text": " similarly I can also"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 509.0,
+      "end": 511.0,
+      "text": " export b from this module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 511.0,
+      "end": 513.0,
+      "text": " this means export is happening"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 513.0,
+      "end": 515.0,
+      "text": " now export is two types"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 515.0,
+      "end": 517.0,
+      "text": " one is default export and the other is"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 517.0,
+      "end": 519.0,
+      "text": " named export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 519.0,
+      "end": 521.0,
+      "text": " why is it named export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 521.0,
+      "end": 523.0,
+      "text": " because I am exporting"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 523.0,
+      "end": 525.0,
+      "text": " it and I am importing it here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 525.0,
+      "end": 527.0,
+      "text": " so I said export a"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 527.0,
+      "end": 529.0,
+      "text": " so it will be exported by this name"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 529.0,
+      "end": 531.0,
+      "text": " oops, it will be exported by this name"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 531.0,
+      "end": 533.0,
+      "text": " I am also based on this"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 533.0,
+      "end": 535.0,
+      "text": " so all these are named exports"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 535.0,
+      "end": 537.0,
+      "text": " so I can use a,b,c,d here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 537.0,
+      "end": 539.0,
+      "text": " and if I do a,b,d here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 539.0,
+      "end": 541.0,
+      "text": " then I will get all these values"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 541.0,
+      "end": 543.0,
+      "text": " if I run and show you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 543.0,
+      "end": 545.0,
+      "text": " so I got 1,2,4 and I skipped c"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 545.0,
+      "end": 547.0,
+      "text": " so I did a,b,d so I got these"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 547.0,
+      "end": 549.0,
+      "text": " I can also do c and e"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 549.0,
+      "end": 551.0,
+      "text": " I am not doing it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 551.0,
+      "end": 553.0,
+      "text": " so this is default export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 553.0,
+      "end": 555.0,
+      "text": " if I say export default"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 555.0,
+      "end": 557.0,
+      "text": " and obj is equal to"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 557.0,
+      "end": 559.0,
+      "text": " I will write a5"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 559.0,
+      "end": 561.0,
+      "text": " suppose I write y"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 561.0,
+      "end": 563.0,
+      "text": " I don't want to confuse it so I will write x"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 563.0,
+      "end": 565.0,
+      "text": " x5, y7"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 565.0,
+      "end": 567.0,
+      "text": " so I am exporting obj default"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 567.0,
+      "end": 569.0,
+      "text": " so if I want to import it here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 569.0,
+      "end": 571.0,
+      "text": " then how will I do it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 571.0,
+      "end": 573.0,
+      "text": " I will import it from any name"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 573.0,
+      "end": 575.0,
+      "text": " and because it is default export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 575.0,
+      "end": 577.0,
+      "text": " by default export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 577.0,
+      "end": 579.0,
+      "text": " so I don't need to write obj"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 579.0,
+      "end": 581.0,
+      "text": " I will explain it to you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 581.0,
+      "end": 583.0,
+      "text": " so this is how we import"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 583.0,
+      "end": 585.0,
+      "text": " named export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 585.0,
+      "end": 587.0,
+      "text": " now I will show you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 587.0,
+      "end": 589.0,
+      "text": " how we can import"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 589.0,
+      "end": 591.0,
+      "text": " our default obj"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 591.0,
+      "end": 593.0,
+      "text": " by"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 593.0,
+      "end": 595.0,
+      "text": " console.log"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 595.0,
+      "end": 597.0,
+      "text": " so I will show you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 597.0,
+      "end": 599.0,
+      "text": " I will run it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 599.0,
+      "end": 601.0,
+      "text": " here it says"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 601.0,
+      "end": 603.0,
+      "text": " obj is not defined"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 603.0,
+      "end": 605.0,
+      "text": " I import obj from"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 605.0,
+      "end": 607.0,
+      "text": " mymodule.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 607.0,
+      "end": 609.0,
+      "text": " and export default obj is equal to"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 609.0,
+      "end": 611.0,
+      "text": " actually I have to do let obj"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 611.0,
+      "end": 613.0,
+      "text": " and after that"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 613.0,
+      "end": 615.0,
+      "text": " I will do export default"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 615.0,
+      "end": 617.0,
+      "text": " so I will run it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 617.0,
+      "end": 619.0,
+      "text": " so here it says x5, y7"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 619.0,
+      "end": 621.0,
+      "text": " I can also do it from this side"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 621.0,
+      "end": 623.0,
+      "text": " const obj is equal to this"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 623.0,
+      "end": 625.0,
+      "text": " and export default obj"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 625.0,
+      "end": 627.0,
+      "text": " so you just have to make obj and export default"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 627.0,
+      "end": 629.0,
+      "text": " and as you do"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 629.0,
+      "end": 631.0,
+      "text": " here you will get obj"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 631.0,
+      "end": 633.0,
+      "text": " x5 and y7"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 633.0,
+      "end": 635.0,
+      "text": " now the fun part is"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 635.0,
+      "end": 637.0,
+      "text": " I am just saying"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 637.0,
+      "end": 639.0,
+      "text": " that you can import"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 639.0,
+      "end": 641.0,
+      "text": " any default value from this module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 641.0,
+      "end": 643.0,
+      "text": " as harry"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 643.0,
+      "end": 645.0,
+      "text": " so I don't need to write obj"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 645.0,
+      "end": 647.0,
+      "text": " because it is not named export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 647.0,
+      "end": 649.0,
+      "text": " it is default export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 649.0,
+      "end": 651.0,
+      "text": " and I can import default export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 651.0,
+      "end": 653.0,
+      "text": " from any name"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 653.0,
+      "end": 655.0,
+      "text": " note that curly brackets"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 655.0,
+      "end": 657.0,
+      "text": " are not present here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 657.0,
+      "end": 659.0,
+      "text": " so I hope you understood the difference"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 659.0,
+      "end": 661.0,
+      "text": " between named export and default export"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 661.0,
+      "end": 663.0,
+      "text": " now let's come to"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 663.0,
+      "end": 665.0,
+      "text": " the required syntax"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 665.0,
+      "end": 667.0,
+      "text": " if I want to use the required syntax"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 667.0,
+      "end": 669.0,
+      "text": " I will do"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 669.0,
+      "end": 671.0,
+      "text": " mymodule2.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 671.0,
+      "end": 673.0,
+      "text": " and mymodule2"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 673.0,
+      "end": 675.0,
+      "text": " is our required common"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 675.0,
+      "end": 677.0,
+      "text": " JS, now I can write it or not"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 677.0,
+      "end": 679.0,
+      "text": " it doesn't matter, I can comment it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 679.0,
+      "end": 681.0,
+      "text": " like this, it means"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 681.0,
+      "end": 683.0,
+      "text": " that type is equal to module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 683.0,
+      "end": 685.0,
+      "text": " I will remove it because you can't comment it like this"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 685.0,
+      "end": 687.0,
+      "text": " now I have converted"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 687.0,
+      "end": 689.0,
+      "text": " the main.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 689.0,
+      "end": 691.0,
+      "text": " into common JS"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 691.0,
+      "end": 693.0,
+      "text": " so if I run it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 693.0,
+      "end": 695.0,
+      "text": " it will give me an error"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 695.0,
+      "end": 697.0,
+      "text": " it will say that if you want to load"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 697.0,
+      "end": 699.0,
+      "text": " the es module, type is equal to module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 699.0,
+      "end": 701.0,
+      "text": " why are you bothering me"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 701.0,
+      "end": 703.0,
+      "text": " so what you have to do here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 703.0,
+      "end": 705.0,
+      "text": " is import from mymodule2"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 705.0,
+      "end": 707.0,
+      "text": " what you have to do here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 707.0,
+      "end": 709.0,
+      "text": " const a is equal to"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 709.0,
+      "end": 711.0,
+      "text": " require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 711.0,
+      "end": 713.0,
+      "text": " and you have to import"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 713.0,
+      "end": 715.0,
+      "text": " mymodule2.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 715.0,
+      "end": 717.0,
+      "text": " and from here you have to"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 717.0,
+      "end": 719.0,
+      "text": " module.exports"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 719.0,
+      "end": 721.0,
+      "text": " module.exports"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 721.0,
+      "end": 723.0,
+      "text": " is equal to"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 723.0,
+      "end": 725.0,
+      "text": " and you can do it like this"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 725.0,
+      "end": 727.0,
+      "text": " a1 b4"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 727.0,
+      "end": 729.0,
+      "text": " and if you run"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 729.0,
+      "end": 731.0,
+      "text": " console.log"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 731.0,
+      "end": 733.0,
+      "text": " console.log a"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 733.0,
+      "end": 735.0,
+      "text": " and as you do console.log a"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 735.0,
+      "end": 737.0,
+      "text": " here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 737.0,
+      "end": 739.0,
+      "text": " cannot find module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 739.0,
+      "end": 741.0,
+      "text": " mymodule2.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 741.0,
+      "end": 743.0,
+      "text": " what is this problem, I have to write .slash"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 743.0,
+      "end": 745.0,
+      "text": " and it will work"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 745.0,
+      "end": 747.0,
+      "text": " so here you can see a1 b4"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 747.0,
+      "end": 749.0,
+      "text": " and if I add something else"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 749.0,
+      "end": 751.0,
+      "text": " module.exports"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 751.0,
+      "end": 753.0,
+      "text": " I can give a variable name"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 753.0,
+      "end": 755.0,
+      "text": " and if I comment it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 755.0,
+      "end": 757.0,
+      "text": " and after that I write"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 757.0,
+      "end": 759.0,
+      "text": " let c equal to"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 759.0,
+      "end": 761.0,
+      "text": " 56"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 761.0,
+      "end": 763.0,
+      "text": " and module.exports"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 763.0,
+      "end": 765.0,
+      "text": " is equal to c"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 765.0,
+      "end": 767.0,
+      "text": " so as I do this"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 767.0,
+      "end": 769.0,
+      "text": " you see here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 769.0,
+      "end": 771.0,
+      "text": " console.log a is 56"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 771.0,
+      "end": 773.0,
+      "text": " because I have"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 773.0,
+      "end": 775.0,
+      "text": " imported it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 775.0,
+      "end": 777.0,
+      "text": " from here using require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 777.0,
+      "end": 779.0,
+      "text": " so I have used require syntax"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 779.0,
+      "end": 781.0,
+      "text": " so"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 781.0,
+      "end": 783.0,
+      "text": " whatever old code you see"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 783.0,
+      "end": 785.0,
+      "text": " require is used but all modern codes"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 785.0,
+      "end": 787.0,
+      "text": " import syntax is used"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 787.0,
+      "end": 789.0,
+      "text": " and module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 789.0,
+      "end": 791.0,
+      "text": " you can use in your javascript files"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 791.0,
+      "end": 793.0,
+      "text": " let me tell you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 793.0,
+      "end": 795.0,
+      "text": " so I hope you understood this"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 795.0,
+      "end": 797.0,
+      "text": " and I hope you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 797.0,
+      "end": 799.0,
+      "text": " enjoyed it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 799.0,
+      "end": 801.0,
+      "text": " now I want to show you one thing"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 801.0,
+      "end": 803.0,
+      "text": " if I make index.html here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 803.0,
+      "end": 805.0,
+      "text": " suppose I write script and module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 805.0,
+      "end": 807.0,
+      "text": " so I can import"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 807.0,
+      "end": 809.0,
+      "text": " a module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 809.0,
+      "end": 811.0,
+      "text": " so if I write mymodule.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 811.0,
+      "end": 813.0,
+      "text": " so I have imported it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 813.0,
+      "end": 815.0,
+      "text": " mymodule.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 815.0,
+      "end": 817.0,
+      "text": " and now"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 817.0,
+      "end": 819.0,
+      "text": " I can write script here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 819.0,
+      "end": 821.0,
+      "text": " and I can write"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 821.0,
+      "end": 823.0,
+      "text": " that I want to import"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 823.0,
+      "end": 825.0,
+      "text": " mymodule.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 825.0,
+      "end": 827.0,
+      "text": " so I will write script colon module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 827.0,
+      "end": 829.0,
+      "text": " and here I will write"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 829.0,
+      "end": 831.0,
+      "text": " mymodule3.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 831.0,
+      "end": 833.0,
+      "text": " and mymodule3.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 833.0,
+      "end": 835.0,
+      "text": " or main.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 835.0,
+      "end": 837.0,
+      "text": " I will comment this part"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 837.0,
+      "end": 839.0,
+      "text": " and I will keep this part"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 839.0,
+      "end": 841.0,
+      "text": " and if I include"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 841.0,
+      "end": 843.0,
+      "text": " main.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 843.0,
+      "end": 845.0,
+      "text": " I will say main.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 845.0,
+      "end": 847.0,
+      "text": " and as I run it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 847.0,
+      "end": 849.0,
+      "text": " I will show you its preview"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 849.0,
+      "end": 851.0,
+      "text": " and console"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 851.0,
+      "end": 853.0,
+      "text": " so here it is written"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 853.0,
+      "end": 855.0,
+      "text": " that this object is printed"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 855.0,
+      "end": 857.0,
+      "text": " x5 and y7"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 857.0,
+      "end": 859.0,
+      "text": " so I can use this module syntax"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 859.0,
+      "end": 861.0,
+      "text": " so what I did here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 861.0,
+      "end": 863.0,
+      "text": " I exported it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 863.0,
+      "end": 865.0,
+      "text": " and what I did here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 865.0,
+      "end": 867.0,
+      "text": " I imported it and made console.log"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 867.0,
+      "end": 869.0,
+      "text": " here this object was"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 869.0,
+      "end": 871.0,
+      "text": " exported by default"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 871.0,
+      "end": 873.0,
+      "text": " so you can use it in browser"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 873.0,
+      "end": 875.0,
+      "text": " I mean modules"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 875.0,
+      "end": 877.0,
+      "text": " you just have to type is equal to module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 877.0,
+      "end": 879.0,
+      "text": " and we will do this in projects"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 879.0,
+      "end": 881.0,
+      "text": " we will do it when the time comes"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 881.0,
+      "end": 883.0,
+      "text": " and when I do it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 883.0,
+      "end": 885.0,
+      "text": " you should know"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 885.0,
+      "end": 887.0,
+      "text": " so this was the whole story"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 887.0,
+      "end": 889.0,
+      "text": " of mymodule3.js, es6 and"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 889.0,
+      "end": 891.0,
+      "text": " our common.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 891.0,
+      "end": 893.0,
+      "text": " now some of you may have doubt"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 893.0,
+      "end": 895.0,
+      "text": " that we are writing so many things"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 895.0,
+      "end": 897.0,
+      "text": " we have run the module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 897.0,
+      "end": 899.0,
+      "text": " here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 899.0,
+      "end": 901.0,
+      "text": " from require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 901.0,
+      "end": 903.0,
+      "text": " and it worked"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 903.0,
+      "end": 905.0,
+      "text": " but tell me one thing"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 905.0,
+      "end": 907.0,
+      "text": " where is this require coming from"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 907.0,
+      "end": 909.0,
+      "text": " if I run this program"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 909.0,
+      "end": 911.0,
+      "text": " you can see 56 came"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 911.0,
+      "end": 913.0,
+      "text": " because mymodule2 was exported from 56"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 913.0,
+      "end": 915.0,
+      "text": " so it is normal till here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 915.0,
+      "end": 917.0,
+      "text": " but if I write two more variables here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 917.0,
+      "end": 919.0,
+      "text": " like I write underscore underscore"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 919.0,
+      "end": 921.0,
+      "text": " dirname"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 921.0,
+      "end": 923.0,
+      "text": " so you can see"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 923.0,
+      "end": 925.0,
+      "text": " here the directory name is written"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 925.0,
+      "end": 927.0,
+      "text": " you will say that we have never"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 927.0,
+      "end": 929.0,
+      "text": " made this dirname"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 929.0,
+      "end": 931.0,
+      "text": " where is this coming from"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 931.0,
+      "end": 933.0,
+      "text": " what is happening here"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 933.0,
+      "end": 935.0,
+      "text": " so I will tell you"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 935.0,
+      "end": 937.0,
+      "text": " neither there is any magic"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 937.0,
+      "end": 939.0,
+      "text": " nor any tona"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 939.0,
+      "end": 941.0,
+      "text": " we just have to understand one thing"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 941.0,
+      "end": 943.0,
+      "text": " I will show you one more thing"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 943.0,
+      "end": 945.0,
+      "text": " you will say that yes, it is fine"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 945.0,
+      "end": 947.0,
+      "text": " how did you do it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 947.0,
+      "end": 949.0,
+      "text": " now what happens is"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 949.0,
+      "end": 951.0,
+      "text": " our module code"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 951.0,
+      "end": 953.0,
+      "text": " wraps in this function"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 953.0,
+      "end": 955.0,
+      "text": " so automatically"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 955.0,
+      "end": 957.0,
+      "text": " you get exports"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 957.0,
+      "end": 959.0,
+      "text": " require, module, filename"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 959.0,
+      "end": 961.0,
+      "text": " dirname"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 961.0,
+      "end": 963.0,
+      "text": " so if you are wondering"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 963.0,
+      "end": 965.0,
+      "text": " where is module.exports"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 965.0,
+      "end": 967.0,
+      "text": " where is module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 967.0,
+      "end": 969.0,
+      "text": " so where is module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 969.0,
+      "end": 971.0,
+      "text": " module came in this function"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 971.0,
+      "end": 973.0,
+      "text": " because it wraps automatically"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 973.0,
+      "end": 975.0,
+      "text": " so module.exports came"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 975.0,
+      "end": 977.0,
+      "text": " now you will say where is require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 977.0,
+      "end": 979.0,
+      "text": " because whatever code you write in note.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 979.0,
+      "end": 981.0,
+      "text": " if you are using common.js"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 981.0,
+      "end": 983.0,
+      "text": " it wraps automatically in this function"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 983.0,
+      "end": 985.0,
+      "text": " you don't have to do that"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 985.0,
+      "end": 987.0,
+      "text": " but it wraps"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 987.0,
+      "end": 991.0,
+      "text": " and you get to use exports, require, module, filename, dirname"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 991.0,
+      "end": 993.0,
+      "text": " so you should know this"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 993.0,
+      "end": 995.0,
+      "text": " I am telling you this because it is asked in interviews"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 995.0,
+      "end": 997.0,
+      "text": " at this point if you don't know"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 997.0,
+      "end": 999.0,
+      "text": " then you can make projects"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 999.0,
+      "end": 1001.0,
+      "text": " but in interviews"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1001.0,
+      "end": 1003.0,
+      "text": " someone asked"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1003.0,
+      "end": 1005.0,
+      "text": " if you make variable without error"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1005.0,
+      "end": 1007.0,
+      "text": " then where is require"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1007.0,
+      "end": 1009.0,
+      "text": " where is module"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1009.0,
+      "end": 1011.0,
+      "text": " where is filename, dirname"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1011.0,
+      "end": 1013.0,
+      "text": " sometimes we need it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1013.0,
+      "end": 1015.0,
+      "text": " what is the name of file"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1015.0,
+      "end": 1017.0,
+      "text": " sometimes we need it"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1017.0,
+      "end": 1019.0,
+      "text": " so it is useful for that"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1019.0,
+      "end": 1021.0,
+      "text": " so this was"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1021.0,
+      "end": 1023.0,
+      "text": " common.js and esx modules"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1023.0,
+      "end": 1025.0,
+      "text": " I hope you understood"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1025.0,
+      "end": 1027.0,
+      "text": " you can access sigma playlist"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1027.0,
+      "end": 1029.0,
+      "text": " in upcoming videos we will do many things"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1029.0,
+      "end": 1031.0,
+      "text": " if you didn't access playlist"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1031.0,
+      "end": 1033.0,
+      "text": " click here and save"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1033.0,
+      "end": 1035.0,
+      "text": " and if possible"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1035.0,
+      "end": 1037.0,
+      "text": " then go to first video and review this course"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1037.0,
+      "end": 1039.0,
+      "text": " that how is this course"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1039.0,
+      "end": 1041.0,
+      "text": " that's it for this video"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1041.0,
+      "end": 1043.0,
+      "text": " thank you so much for watching this video"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1043.0,
+      "end": 1045.0,
+      "text": " and I will see you next time"
+    },
+    {
+      "tut_num": "86",
+      "title": "CommonJs Vs EcmaScript Modules \uff5c Sigma Web Development Course",
+      "start": 1057.0,
+      "end": 1059.0,
+      "text": " Thank you"
+    }
+  ],
+  "text": " Guys, there are two ways to make modules in Node.js One is using ECMAScript and TS6 modules and the other is using CommonJS module In this video, we are going to see both these methods Do like this video and write sigma batch of it in the comment section below Let's go to the computer screen Let's roll the intro Music So guys, we have seen in the previous video how to use NPM and Node.js to initialize a project I have made a folder named video-tsx and here I will do the same thing again NPM init, if I write NPM init, it will ask me some questions but if I want to skip all those questions then I will write NPM init minus y and it will make the work faster and later you can edit your content in package.json so this is a benefit for us if we use NPM init minus y Now if you look here we have made a new NPM project I can install many modules here I can do NPM I express I have to do multiple modules so I can write NPM I express, JSON web token, .env and all these modules will be installed what is module? the second code which we borrowed from someone and we can use that in our script and Node modules and package.json which have exact versions of the modules that is made so that the Node modules folder can be replicated Now what we will do here is we will make a new file and we will name it main.js you can keep main.js, server.js, anything I will show you how to learn NPM and Node.js there is a very good resource which is nodejs.org there are many things mentioned here but I will borrow this example and show you a basic server which we made in the previous video but I will show you again how to make a basic server here we used this module which is called HTTP we get this by default and we used the required syntax then we used hostname, port, server in the HTTP module there is a method called createServer we set the status code, header and then we asked to send the content and here we asked the content type to be text slash plain now I will show you something suppose I write h1 here means I write html format and I write hello world and if I write h1 again and close it then you see here res.statuscode200 send header here is text plain means I will reload it and I will restart the server now here is a pane we have to restart the server and for that we have a package called nodemon so what I will do here I will write npm install minus minus global means what it will do not only for this npm project but it will install it for my computer it's name is nodemon n-o-d-e-m-o-n and nodemon restarts whenever we make changes in the file so if I write nodemon main.js then it will start watching the file extension if it changes it will restart the server I gave space here and it restarted so you keep changing and it will restart now we have a problem h1, hello world, h1 means our content type is html, sorry plain but I have to do html so I will reload it so it looks like a html file so our content type header determines how your content will be output so these are some basics which I wanted to tell you now here many of you have installed old node.js when you are working with node.js so when you write node minus minus version, your 20.10.0 will come maybe your 18 my 20.10.0 will come your 16.10.0 will come so node versions keep updating and very quickly the node version changes now there is a nvm utility I will show you they have discussed how to install node.js and here there is a utility called nvm which is called node version manager it is helpful to work with different versions of node suppose you are working with node version 16 so you will write nvm use 16 and node version 16 will be used and you will write nvm use 14 so node.js version 14 will start using it if you write node minus v it will tell you your current version you can install it with nvm so if you want to maintain multiple versions of node.js then the package called nvm can be very useful now this is not required for basic development but it happens that you get a lot of benefits from knowing so you should know this is my point now let's come to the point and discuss akma script and common.js now when we imported module we used require we said we are importing htp module from require if we import any type of module we will use require I will tell you about this module in the next video but I am just importing now if I write require and fs then this module will be imported I can use it in create, read stream, fs. read file sync I can use it in such methods now I will tell you about these methods in the next video but I just want to tell you that we import module from require so we imported module from require and this was our common.js so you are importing module from common.js so if I type module from this module then it will show us that we are importing module from common.js now if I type module from this module common.js has default value if I type module from this module which is es6 onwards and new syntax and it solves many problems for example, that modules loaded by this module are loaded asynchronously these modules are loaded asynchronously by using blocking code so this module is more modern ok now since I have type it to module then server will stop working if I show you see my app crashed so my app crashed because it is complaining to me that your node.js type is module so how are you using require so we can't use require now we will use importHTTP fromHTTP and now it will work now see server is working so import syntax this one is modern and this one is like python which is very similar to what I am saying so this is our basic server which you have already imported now we have seen that common.js is required and the import is es6 but I want to explain to you how these two work how require syntax works and how common.js works and this is important because you have to understand suppose I have a main.js and I have a file here which I will name as mymodule.js now if I am using es6 modules then what I will do I will export something like this I will write export const a is equal to harry, suppose a is equal to 1 and similarly I will make some other values b is equal to 2, c is equal to 3 d is equal to 4 and so on so I will make 4 and 5 here and d and e now if I want to use these values again these values can be functions and these values can be constants or anything else we are just exporting them now if I want to use a here then what I will do I will use import syntax I will write import and then I will write a from and I will write mymodule.js so I have to import a from mymodule.js so if I want to import a then I will do something like this and I will get a so I will do console.log a and run it similarly I can also export b from this module this means export is happening now export is two types one is default export and the other is named export why is it named export because I am exporting it and I am importing it here so I said export a so it will be exported by this name oops, it will be exported by this name I am also based on this so all these are named exports so I can use a,b,c,d here and if I do a,b,d here then I will get all these values if I run and show you so I got 1,2,4 and I skipped c so I did a,b,d so I got these I can also do c and e I am not doing it so this is default export if I say export default and obj is equal to I will write a5 suppose I write y I don't want to confuse it so I will write x x5, y7 so I am exporting obj default so if I want to import it here then how will I do it I will import it from any name and because it is default export by default export so I don't need to write obj I will explain it to you so this is how we import named export now I will show you how we can import our default obj by console.log so I will show you I will run it here it says obj is not defined I import obj from mymodule.js and export default obj is equal to actually I have to do let obj and after that I will do export default so I will run it so here it says x5, y7 I can also do it from this side const obj is equal to this and export default obj so you just have to make obj and export default and as you do here you will get obj x5 and y7 now the fun part is I am just saying that you can import any default value from this module as harry so I don't need to write obj because it is not named export it is default export and I can import default export from any name note that curly brackets are not present here so I hope you understood the difference between named export and default export now let's come to the required syntax if I want to use the required syntax I will do mymodule2.js and mymodule2 is our required common JS, now I can write it or not it doesn't matter, I can comment it like this, it means that type is equal to module I will remove it because you can't comment it like this now I have converted the main.js into common JS so if I run it it will give me an error it will say that if you want to load the es module, type is equal to module why are you bothering me so what you have to do here is import from mymodule2 what you have to do here const a is equal to require and you have to import mymodule2.js and from here you have to module.exports module.exports is equal to and you can do it like this a1 b4 and if you run console.log console.log a and as you do console.log a here cannot find module mymodule2.js what is this problem, I have to write .slash and it will work so here you can see a1 b4 and if I add something else module.exports I can give a variable name and if I comment it and after that I write let c equal to 56 and module.exports is equal to c so as I do this you see here console.log a is 56 because I have imported it from here using require so I have used require syntax so whatever old code you see require is used but all modern codes import syntax is used and module you can use in your javascript files let me tell you so I hope you understood this and I hope you enjoyed it now I want to show you one thing if I make index.html here suppose I write script and module so I can import a module so if I write mymodule.js so I have imported it mymodule.js and now I can write script here and I can write that I want to import mymodule.js so I will write script colon module and here I will write mymodule3.js and mymodule3.js or main.js I will comment this part and I will keep this part and if I include main.js I will say main.js and as I run it I will show you its preview and console so here it is written that this object is printed x5 and y7 so I can use this module syntax so what I did here I exported it and what I did here I imported it and made console.log here this object was exported by default so you can use it in browser I mean modules you just have to type is equal to module and we will do this in projects we will do it when the time comes and when I do it you should know so this was the whole story of mymodule3.js, es6 and our common.js now some of you may have doubt that we are writing so many things we have run the module here from require and it worked but tell me one thing where is this require coming from if I run this program you can see 56 came because mymodule2 was exported from 56 so it is normal till here but if I write two more variables here like I write underscore underscore dirname so you can see here the directory name is written you will say that we have never made this dirname where is this coming from what is happening here so I will tell you neither there is any magic nor any tona we just have to understand one thing I will show you one more thing you will say that yes, it is fine how did you do it now what happens is our module code wraps in this function so automatically you get exports require, module, filename dirname so if you are wondering where is module.exports where is module so where is module module came in this function because it wraps automatically so module.exports came now you will say where is require because whatever code you write in note.js if you are using common.js it wraps automatically in this function you don't have to do that but it wraps and you get to use exports, require, module, filename, dirname so you should know this I am telling you this because it is asked in interviews at this point if you don't know then you can make projects but in interviews someone asked if you make variable without error then where is require where is module where is filename, dirname sometimes we need it what is the name of file sometimes we need it so it is useful for that so this was common.js and esx modules I hope you understood you can access sigma playlist in upcoming videos we will do many things if you didn't access playlist click here and save and if possible then go to first video and review this course that how is this course that's it for this video thank you so much for watching this video and I will see you next time Thank you"
+}
