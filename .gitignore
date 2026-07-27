@@ -4,6 +4,7 @@
 .vscode/
 
 response.txt
+prompt.txt
 
 *.joblib
 *.pkl
