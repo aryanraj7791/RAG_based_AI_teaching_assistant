@@ -4,7 +4,11 @@ import joblib
 import requests
 import os
 from openai import OpenAI
-from config import api_key
+from dotenv import load_dotenv
+
+load_dotenv()
+
+api_key = os.getenv("API_KEY")
 
 df = joblib.load('embeddings.joblib')
 
