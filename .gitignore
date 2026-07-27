@@ -1,7 +1,14 @@
 /videos
 /audios
+
+.vscode/
+
+response.txt
+
 *.joblib
 *.pkl
+
 .env
+
 __pycache__/
 *.pyc
